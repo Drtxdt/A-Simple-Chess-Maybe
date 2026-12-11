@@ -1,0 +1,23 @@
+{
+  "exe_sha256": "7c431b6096614e6a63c23f9e1d36d9a49c2e12289f2d2b35480d494ca7173fc5",
+  "passed": true,
+  "exit": 0,
+  "checks": 457,
+  "screenshots": 18,
+  "seconds": 222.19,
+  "driver": "Actual Windows export, scripted acceptance, offscreen GPU; no native mouse/keyboard input",
+  "other_task_tests_complete_before_start": true,
+  "command": [
+    "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.2-Windows\\A-Simple-Chess-Maybe.exe",
+    "--windowed",
+    "--position",
+    "-32000,-32000",
+    "--resolution",
+    "1920x1080",
+    "--",
+    "--qa",
+    "--capture",
+    "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v032_windows\\gpu",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v032_windows\\gpu\\acceptance.json"
+  ]
+}

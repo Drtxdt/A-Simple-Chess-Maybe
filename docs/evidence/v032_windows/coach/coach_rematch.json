@@ -1,0 +1,58 @@
+{
+  "checks": 60,
+  "failures": [],
+  "variants": {
+    "A": {
+      "moves": [
+        "h2g3",
+        "h7g7",
+        "a2h2",
+        "e6h3",
+        "g3h3",
+        "g7g1",
+        "h2g2",
+        "g1a1",
+        "g2g5"
+      ],
+      "outcome": "black_win"
+    },
+    "B": {
+      "moves": [
+        "h2g2",
+        "e6f5",
+        "a2b2c",
+        "h5h4",
+        "b2b4",
+        "h7h5",
+        "d6f4",
+        "f5g4",
+        "f4g5"
+      ],
+      "outcome": "black_win"
+    },
+    "C": {
+      "moves": [
+        "h2g1",
+        "h5h4",
+        "a2a4c",
+        "h7h5",
+        "d6f4",
+        "h4h3",
+        "f7g5"
+      ],
+      "outcome": "black_win"
+    },
+    "D": {
+      "moves": [
+        "h2g1",
+        "h5h4",
+        "d6f4",
+        "e6b3",
+        "f7h6",
+        "h7h8",
+        "a2h2"
+      ],
+      "outcome": "black_win"
+    }
+  }
+}

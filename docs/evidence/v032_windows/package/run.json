@@ -1,0 +1,116 @@
+{
+  "exe_sha256": "7c431b6096614e6a63c23f9e1d36d9a49c2e12289f2d2b35480d494ca7173fc5",
+  "runs": [
+    {
+      "test": "runtime",
+      "passed": true,
+      "exit": 0,
+      "checks": 439,
+      "seconds": 60.97,
+      "command": [
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.2-Windows\\A-Simple-Chess-Maybe.exe",
+        "--headless",
+        "--quit-after",
+        "1000000",
+        "--",
+        "--qa",
+        "--acceptance",
+        "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v032_windows\\package\\acceptance.json"
+      ]
+    },
+    {
+      "test": "ink_set_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 218,
+      "seconds": 0.39,
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.2-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\runtime\\v032_package\\external\\ink_set_test.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v032_windows\\package"
+      ]
+    },
+    {
+      "test": "rook_input",
+      "passed": true,
+      "exit": 0,
+      "checks": 152,
+      "seconds": 2.6,
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.2-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\runtime\\v032_package\\external\\rook_input.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v032_windows\\package"
+      ]
+    },
+    {
+      "test": "ordinary_input_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 822,
+      "seconds": 41.17,
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.2-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\runtime\\v032_package\\external\\ordinary_input_test.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v032_windows\\package"
+      ]
+    },
+    {
+      "test": "camera_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 529,
+      "seconds": 0.76,
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.2-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\runtime\\v032_package\\external\\camera_test.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v032_windows\\package"
+      ]
+    }
+  ],
+  "external_scripts": {
+    "ink_set_test": {
+      "source_sha256": "c828b72117770db6c59347e449cd733a15f07f1bdadfb8d948d96e2cb685b6d0",
+      "external_sha256": "c0dc782d4da80daf46742b934c5d54c9894308fa0c14e23b836534a06fb352e7",
+      "change": "Only writable report destination res://tests/output -> user://tests/output; newline normalization"
+    },
+    "rook_input": {
+      "source_sha256": "1e43e15f177741cb3236a78bf78362a22faaa52ee766833996af7c4aee8b893c",
+      "external_sha256": "b934ef202aa74dba24ebeda715fd1180e2fd5891f4ccf25394017384ba35313e",
+      "change": "Only writable report destination res://tests/output -> user://tests/output; newline normalization"
+    },
+    "ordinary_input_test": {
+      "source_sha256": "f5b040c3015d14a3ba92170be4bb5c613198f36474e10e9551445e96ec7f6b02",
+      "external_sha256": "7c1e673d77537cb4bc45c6382f08dcdaf2fcb040723a4e728d9cca83a6ba913c",
+      "change": "Only writable report destination res://tests/output -> user://tests/output; newline normalization"
+    },
+    "camera_test": {
+      "source_sha256": "11a5f8c51072728fd0546d9c7ca6b700bc358464ca7eab6c4ccdb5c9eb49648c",
+      "external_sha256": "5409f402904f609513187b1ebb5a22163e78ee12bec730d3897f085fd3d7d2d0",
+      "change": "Only writable report destination res://tests/output -> user://tests/output; newline normalization"
+    }
+  }
+}

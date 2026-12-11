@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "exit": 0,
+  "checks": 97,
+  "script_sha256": "da728ff2f82db22dba5eba44bc336f3cf6a5895bab3857bf68d03c6e991bc31c",
+  "exe_sha256": "7c431b6096614e6a63c23f9e1d36d9a49c2e12289f2d2b35480d494ca7173fc5",
+  "seconds": 0.39,
+  "command": [
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+    "--headless",
+    "--main-pack",
+    "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.2-Windows\\A-Simple-Chess-Maybe.exe",
+    "--script",
+    "E:\\my_code\\Creative\\chess\\tests\\art\\actor_test.gd",
+    "--",
+    "--qa"
+  ]
+}

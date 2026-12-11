@@ -1,0 +1,9 @@
+{
+  "patch_file": "E:\\A-Simple-Chess-Maybe-0.3.2.patch",
+  "patch_sha256": "2969ef5fa6ece0423d784064c444426e0d73b7eef0307bf8cd283acda0187dac",
+  "base_commit": "8530be0c275d7575a4b87261157b306e0ffcb174",
+  "patch_commit": "6a641634890a97d6065a0bce799909423b657ec1",
+  "application": "git apply, no conflicts or patch edits",
+  "supplied_evidence": "docs/evidence/v032/ retained unchanged; local Windows results live here",
+  "zip_created": false
+}

@@ -1,0 +1,12 @@
+{
+  "source": "Clean build staging resources plus current tests/tools",
+  "commit": "6a641634890a97d6065a0bce799909423b657ec1",
+  "current_source_bytes_match": 15,
+  "supplied_core_hashes_match_after_lf_normalization": 15,
+  "crlf_paths": [
+    "scripts/core/endgame_guide.gd"
+  ],
+  "jobs": 4,
+  "timing_scope": "Parallel headless acceptance; not a performance benchmark",
+  "setup_note": "First preflight compared Linux raw hashes to Windows CRLF and stopped before tests. Rechecked exact snapshot/current bytes and normalized historical text hashes."
+}

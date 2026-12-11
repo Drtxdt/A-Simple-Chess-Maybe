@@ -1,0 +1,71 @@
+[
+  {
+    "test": "v03_coach_smoke",
+    "passed": true,
+    "seconds": 0.56
+  },
+  {
+    "test": "v03_coach_contracts",
+    "passed": true,
+    "seconds": 0.55
+  },
+  {
+    "test": "v03_coach_history",
+    "passed": true,
+    "seconds": 1.19
+  },
+  {
+    "test": "v03_coach_rematch",
+    "passed": true,
+    "seconds": 0.92
+  },
+  {
+    "test": "v03_coach_actual_memory",
+    "passed": true,
+    "seconds": 1.68
+  },
+  {
+    "test": "v03_coach_variety",
+    "passed": true,
+    "seconds": 2.22
+  },
+  {
+    "test": "v03_coach_roots",
+    "passed": true,
+    "seconds": 1.29
+  },
+  {
+    "test": "v03_coach_coverage",
+    "passed": true,
+    "seconds": 175.45
+  },
+  {
+    "test": "v03_coach_double",
+    "passed": true,
+    "seconds": 283.62
+  },
+  {
+    "test": "v03_coach_two_ply",
+    "passed": true,
+    "seconds": 349.68
+  },
+  {
+    "test": "v03_coach_rematch_short",
+    "passed": true,
+    "seconds": 23.04
+  },
+  {
+    "test": "v03_coach_long",
+    "passed": true,
+    "seconds": 12.95
+  },
+  {
+    "test": "v03_coach_replay",
+    "passed": true,
+    "seconds": 38.85
+  },
+  {
+    "test": "coverage_csv_audit",
+    "passed": true
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "inspected": [
+    "04_reveal.png",
+    "05_ink.png",
+    "06_overhead.png",
+    "07_small_window.png",
+    "12_rematch_offer.png",
+    "14_death.png",
+    "15_debt_receipt.png"
+  ],
+  "observations": "Ink piece silhouettes, white/black contrast, square overhead cells, small-window controls, rematch and debt menus are visible. Death pieces remain darker as in earlier versions.",
+  "source": "Actual exported renderer; scripted flow, not native pointer input"
+}
