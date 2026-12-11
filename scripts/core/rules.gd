@@ -307,6 +307,10 @@ static func position_key(state: BoardState) -> String:
 	return str(Array(state.cells)) + ":%d:%d:%d:%d:%d" % [state.turn, state.castling, ep, state.white_relic, state.black_relic]
 
 static func insufficient_material(state: BoardState) -> bool:
+	# A lone cannon can only give check using its own king as a screen.
+	# From that line at least one sideways escape always remains.
+	if state.cells.count(0) == 61 and (state.cells.has(CANNON) or state.cells.has(-CANNON)):
+		return true
 	var minors: Array[int] = []
 	var bishop_colors: Array[int] = []
 	for i in range(64):

@@ -9,10 +9,9 @@ func run() -> void:
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--evasion="): evasion = arg.trim_prefix("--evasion=")
 		if arg.begins_with("--white-depth="): white_depth = int(arg.trim_prefix("--white-depth="))
-	var state := ChessRules.from_fen(ChessRules.OPENING_FEN)
-	state.white_relic = 1
-	var history: Array = []
-	for move in ["e4h7","b7h7c",evasion,"e6a2"]:
+	var state := Prologue.checkpoint()
+	var history: Array = Prologue.COUNTER.duplicate()
+	for move in [evasion]:
 		var action := ChessRules.find_action(state,move)
 		assert(not action.is_empty())
 		state = ChessRules.apply_unchecked(state,action,true)
@@ -23,7 +22,8 @@ func run() -> void:
 		outcome = ChessRules.evaluate_outcome(state)
 		if outcome != "": break
 		var started := Time.get_ticks_msec()
-		var move := ai.choose(state,4 if state.turn == -1 else white_depth,state.turn == 1,45000 if state.turn == -1 else 12000)
+		var move := ChessRules.find_action(state,Prologue.suggestion(history))
+		if move.is_empty(): move = ai.choose(state,4 if state.turn == -1 else white_depth,state.turn == 1,45000 if state.turn == -1 else 12000)
 		history.append(ChessRules.uci(move))
 		state = ChessRules.apply_unchecked(state,move,true)
 		print("PLY ",ply," ",history[-1]," ",Time.get_ticks_msec()-started,"ms ",ChessRules.to_fen(state))

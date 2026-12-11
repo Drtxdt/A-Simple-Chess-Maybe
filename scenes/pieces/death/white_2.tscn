@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_death_2_carving.obj" id="1"]
+[ext_resource type="Material" path="res://assets/materials/death_white.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_death_2_inlay.obj" id="3"]
+[ext_resource type="Material" path="res://assets/materials/death_gold.tres" id="4"]
+
+[node name="Piece" type="Node3D"]
+
+[node name="Carving" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
+material_override = ExtResource("2")
+rotation = Vector3(0.00000, 2.78159, 0.00000)
+
+[node name="Inlay" type="MeshInstance3D" parent="."]
+mesh = ExtResource("3")
+material_override = ExtResource("4")
+rotation = Vector3(0.00000, 2.78159, 0.00000)

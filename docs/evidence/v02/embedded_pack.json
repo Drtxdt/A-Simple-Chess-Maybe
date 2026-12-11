@@ -1,0 +1,12 @@
+{
+	"debt": 1.0,
+	"debug_bridge": false,
+	"engine": "4.7.2-stable (official)",
+	"executable": "/opt/godot/4.7.2/Godot_v4.7.2-stable_linux.x86_64",
+	"failures": [],
+	"mate_fen": "8/5n2/3b2C1/7K/8/7k/8/7c w - - 0 6",
+	"performance": {},
+	"plies": 9,
+	"practice_count": 4,
+	"saved_fate": "spare"
+}

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dj630jgt0cdqp"
+path="res://.godot/imported/scroll_Bank1.obj-2aa92afbe8a5ca9d314931b62041c129.mesh"
+
+[deps]
+
+files=["res://.godot/imported/scroll_Bank1.obj-2aa92afbe8a5ca9d314931b62041c129.mesh"]
+
+source_file="res://assets/models/scroll_Bank1.obj"
+dest_files=["res://.godot/imported/scroll_Bank1.obj-2aa92afbe8a5ca9d314931b62041c129.mesh", "res://.godot/imported/scroll_Bank1.obj-2aa92afbe8a5ca9d314931b62041c129.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

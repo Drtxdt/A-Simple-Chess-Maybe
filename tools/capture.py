@@ -3,8 +3,8 @@ from pathlib import Path
 import hashlib, json, os, subprocess
 
 root=Path(__file__).resolve().parents[1]
-exe=root/'builds/TheLastCourtesy-0.1.0-Windows/TheLastCourtesy.exe'
-destination=root/'docs/evidence'
+exe=root/'builds/A-Simple-Chess-Maybe-0.2.0-Windows/A-Simple-Chess-Maybe.exe'
+destination=root/'docs/evidence/v02_windows'
 destination.mkdir(exist_ok=True)
 (destination/'release_acceptance.json').unlink(missing_ok=True)
 env=os.environ.copy()

@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="最后的礼节"
+config/name="一个简单的国际象棋……也许"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
@@ -33,6 +33,10 @@ window/size/min_height=576
 
 [shader_globals]
 
+death_blend={
+"type": "float",
+"value": 0.0
+}
 ink_blend={
 "type": "float",
 "value": 0.0

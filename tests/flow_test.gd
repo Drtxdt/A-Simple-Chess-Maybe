@@ -71,7 +71,7 @@ func run() -> void:
 	check(game.move_log.count("b7h7c") == 1,"Atomic conversion committed exactly once")
 	check(ChessRules.legal_actions(game.board).size() == 4,"Four real cannon evasions")
 	await move("h2g3")
-	check(game.board.cells[ChessRules.square("a2")] == ChessRules.BISHOP,"Counterattack legally takes the rook")
+	check(game.board.cells[ChessRules.square("a2")] == -ChessRules.ROOK,"First evasion keeps the rook")
 	check(game.board.turn == -1,"Returns control to player after counterattack")
 	game.save_game()
 	var saved_fen := ChessRules.to_fen(game.board)
@@ -98,20 +98,20 @@ func run() -> void:
 	game.advance()
 	await move("g6g7")
 	check(game.phase == "revival" and game.profile.ledger.revivals == 1,"Solved death puzzle wins revival")
-	game.restart_encounter()
-	check(game.phase == "opening","Revival skips tutorial")
-	# Three unsuccessful puzzle attempts are voluntary and unlock credit only then.
+	game.resume_at_counter()
+	check(game.phase == "battle","Revival skips tutorial and opening")
+	# Three attempts are optional. The exit is already available on first arrival.
 	game.enter_death()
 	game.death_index = 0
 	for attempt in range(3):
 		game.retry_death()
 		await move("g6g5")
 		check(game.phase == "death_fail","Unsolved one-move puzzle counts an attempt")
-		check(game.profile.ledger.debt_unlocked == (attempt == 2),"Credit threshold attempt "+str(attempt+1))
+		check(game.profile.ledger.debt_unlocked,"Voluntary skip attempt "+str(attempt+1))
 	game.borrow_return()
-	check(game.phase == "opening" and game.profile.ledger.debts == 1,"Credit returns without a chess penalty")
+	check(game.phase == "battle" and game.profile.ledger.debts == 1,"Credit returns without a chess penalty")
 	game.enter_death()
-	check(game.modal_open and game.choices.size() == 2,"Later deaths offer immediate unlocked credit")
+	check(game.next_button.visible and game.profile.ledger.debt_unlocked,"Later deaths retain the pause exit")
 	game.borrow_return()
 	check(game.profile.ledger.debts == 2,"Subsequent credit recorded")
 	for index in [1,2]:

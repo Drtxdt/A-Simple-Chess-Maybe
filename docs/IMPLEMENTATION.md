@@ -1,17 +1,11 @@
-# Approved prologue
+# Prologue 0.2.0
 
-Chinese, offline Windows x64, Godot 4.7.2, stylized dark 3D tabletop. Target 20–30 minutes. No audio. Single prompts are 1–2 lines.
+A Simple Chess ...Maybe is the title. The Last Courtesy is the first chapter. Offline, single challenger, Windows x64, Godot 4.7.2. No audio.
 
-Sequence: invitation → captured pawn question → optional eight-step practical memory tutorial → guided Qe4-h7 → atomic rook-to-cannon capture b7-h7 and ink manifestation → free legal mixed-rules battle → execute/confiscate/spare-release verdict → relic-use exercise and three optional practice puzzles. The last verdict gives no relic; practice is separate.
+Keep the initial FEN, orthodox Qh7 mate threat and the atomic b7h7c response. The reveal lends the black player one rook conversion for the current attempt. A borrowed conversion and a permanent verdict reward are independent. The second appearance of a position, a bare black king or nine black battle decisions offers an optional rewind. Retain the legal draw and mate checks. Neither side may directly capture a king.
 
-Opening FEN: `8/1R3n2/3bB3/7K/4q3/8/r6k/8 b - - 0 1`. Standard unique mate-in-two first move Qh7+, forced Kg4, Qh3#. Cannon counter leaves exactly Kg1/Kg2/Kg3/Nh6 as black evasions. White Bxa2 is then legal in every case. Preserve the reversal; validate a real route against the shipped AI.
+Four evasion branches have short legal demonstration lines. The book supplies optional hints and a few planned white replies. Validate every move with ChessRules, and switch to free search when play diverges. Never assign victory from history, elapsed time, a piece count or a button. A rematch offers a different idea, with ordinary legal alternatives left intact.
 
-Cannon: rook-like noncapturing move without jumping; captures over exactly one occupied square. Relic: once per encounter convert an own rook and make one cannon move, atomically, with final king safety. Clear the converted rook's castling right.
+Death uses orthodox puzzles. Winning and voluntarily borrowing both restore the checked post-reveal position. Pause is the narrative exit from the first meeting. Debt needs confirmation, is recorded once, and carries no mechanical penalty. The first miss also exposes the exit. Continue restores a settled board. Version 0.2 saves in user://demo_02 without touching 0.1.
 
-Death: short orthodox chess puzzle, no relics. Win restores encounter start, tutorial not repeated. Three unsuccessful attempts unlock voluntary debt return with “这局，先欠着。” No gameplay penalty. Ledger survives ordinary retry; new profile can reset it.
-
-Standard rules include castling, en passant, all promotions, checks/mate/stalemate, repetition and move-count draws. No king capture action. Presentation never modifies rules. Pause and skipping animations never duplicate state transitions.
-
-Presentation: seated view plus overhead; click/drag, cancel, legal destinations, threat lines. Authored low-poly pieces/opponent/hands; hall, warm memory, ink and black-water themes. Images are development assets, not runtime API calls. Assets and fonts must have recorded provenance.
-
-Deferred: other challengers, realtime mode, shotgun form, full campaign endings, audio.
+Build the hall, scroll and black water from authored resources. Author models in tools/carving.py and room, HUD and materials in tools/author_scene.py. The old landscape image is only historical reference. Defer new opponents, campaign expansion, sound and real-time modes.

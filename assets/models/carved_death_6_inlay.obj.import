@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://l20jtcucllox"
+path="res://.godot/imported/carved_death_6_inlay.obj-82a988a840f992e0739bb8985229e5a8.mesh"
+
+[deps]
+
+files=["res://.godot/imported/carved_death_6_inlay.obj-82a988a840f992e0739bb8985229e5a8.mesh"]
+
+source_file="res://assets/models/carved_death_6_inlay.obj"
+dest_files=["res://.godot/imported/carved_death_6_inlay.obj-82a988a840f992e0739bb8985229e5a8.mesh", "res://.godot/imported/carved_death_6_inlay.obj-82a988a840f992e0739bb8985229e5a8.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

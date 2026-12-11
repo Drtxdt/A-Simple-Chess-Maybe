@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ink_4_carving.obj" id="1"]
+[ext_resource type="Material" path="res://assets/materials/ink_white.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ink_4_inlay.obj" id="3"]
+[ext_resource type="Material" path="res://assets/materials/ink_gold.tres" id="4"]
+[ext_resource type="FontVariation" path="res://assets/fonts/Reading.tres" id="5"]
+
+[node name="Piece" type="Node3D"]
+
+[node name="Carving" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
+material_override = ExtResource("2")
+
+[node name="Inlay" type="MeshInstance3D" parent="."]
+mesh = ExtResource("3")
+material_override = ExtResource("4")
+
+[node name="Glyph" type="Label3D" parent="."]
+text = "车"
+font = ExtResource("5")
+font_size = 120
+pixel_size = 0.002567
+position = Vector3(0.00000, 0.26584, 0.03421)
+rotation = Vector3(-0.94000, 0.00000, 0.00000)
+modulate = Color(0.098, 0.09, 0.082, 1)
+outline_size = 1
+outline_modulate = Color(0.098, 0.09, 0.082, 1)
+double_sided = false
+no_depth_test = false
+cast_shadow = 0
+alpha_cut = 0
+render_priority = 1

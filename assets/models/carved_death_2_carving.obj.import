@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://viq0iimkeyhh"
+path="res://.godot/imported/carved_death_2_carving.obj-4a8b762a3260448eba1ff4b4b63a73fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/carved_death_2_carving.obj-4a8b762a3260448eba1ff4b4b63a73fa.mesh"]
+
+source_file="res://assets/models/carved_death_2_carving.obj"
+dest_files=["res://.godot/imported/carved_death_2_carving.obj-4a8b762a3260448eba1ff4b4b63a73fa.mesh", "res://.godot/imported/carved_death_2_carving.obj-4a8b762a3260448eba1ff4b4b63a73fa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

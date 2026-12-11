@@ -1,88 +1,18 @@
 [gd_scene format=3]
 
-[ext_resource type="Material" path="res://assets/materials/black.tres" id="1"]
-[ext_resource type="Material" path="res://assets/materials/gold.tres" id="2"]
-[ext_resource type="Material" path="res://assets/materials/hair.tres" id="3"]
-[ext_resource type="ArrayMesh" path="res://assets/models/horse.obj" id="4"]
-
-[sub_resource type="CylinderMesh" id="R1"]
-top_radius = 0.205
-bottom_radius = 0.205
-height = 0.055
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R2"]
-top_radius = 0.184
-bottom_radius = 0.184
-height = 0.045
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R3"]
-top_radius = 0.14
-bottom_radius = 0.178
-height = 0.07
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R4"]
-top_radius = 0.065
-bottom_radius = 0.13
-height = 0.3400000000000001
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R5"]
-top_radius = 0.12
-bottom_radius = 0.12
-height = 0.035
-radial_segments = 24
-
-[sub_resource type="SphereMesh" id="R6"]
-radius = 0.022
-height = 0.044
-radial_segments = 16
-rings = 8
-
-[sub_resource type="BoxMesh" id="R7"]
-size = Vector3(0.07000, 0.13000, 0.05500)
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_hall_2_carving.obj" id="1"]
+[ext_resource type="Material" path="res://assets/materials/black.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_hall_2_inlay.obj" id="3"]
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="4"]
 
 [node name="Piece" type="Node3D"]
 
-[node name="Foot" type="MeshInstance3D" parent="."]
-mesh = SubResource("R1")
-position = Vector3(0.00000, 0.02700, 0.00000)
-material_override = ExtResource("1")
-
-[node name="FootBead" type="MeshInstance3D" parent="."]
-mesh = SubResource("R2")
-position = Vector3(0.00000, 0.07200, 0.00000)
+[node name="Carving" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
 material_override = ExtResource("2")
+rotation = Vector3(0.00000, 0.36000, 0.00000)
 
-[node name="Plinth" type="MeshInstance3D" parent="."]
-mesh = SubResource("R3")
-position = Vector3(0.00000, 0.12000, 0.00000)
-material_override = ExtResource("1")
-
-[node name="Stem" type="MeshInstance3D" parent="."]
-mesh = SubResource("R4")
-position = Vector3(0.00000, 0.34000, 0.00000)
-material_override = ExtResource("1")
-
-[node name="Collar" type="MeshInstance3D" parent="."]
-mesh = SubResource("R5")
-position = Vector3(0.00000, 0.51500, 0.00000)
-material_override = ExtResource("2")
-
-[node name="Horse" type="MeshInstance3D" parent="."]
-mesh = ExtResource("4")
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, 1.57080, 0.00000)
-
-[node name="Eye" type="MeshInstance3D" parent="."]
-mesh = SubResource("R6")
-position = Vector3(0.08200, 0.62000, 0.10600)
-material_override = ExtResource("2")
-
-[node name="Ear" type="MeshInstance3D" parent="."]
-mesh = SubResource("R7")
-position = Vector3(0.00000, 0.75000, 0.00000)
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, 0.00000, -0.20000)
+[node name="Inlay" type="MeshInstance3D" parent="."]
+mesh = ExtResource("3")
+material_override = ExtResource("4")
+rotation = Vector3(0.00000, 0.36000, 0.00000)

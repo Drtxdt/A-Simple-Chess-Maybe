@@ -1,9 +1,11 @@
-# Asset provenance
+# A Simple Chess ...Maybe — credits
 
-- All tabletop meshes, characters, room geometry, shaders and layout: authored for The Last Courtesy in this project. Regeneration source: tools/author_scene.py.
-- Noto Sans SC: Google / Noto contributors, SIL Open Font License 1.1; local copy from the user's PleaseRegenerate project. License: fonts/OFL.txt.
-- Godot Engine: MIT; see GODOT-LICENSE.txt in the delivery package.
-- python-chess 1.11.2: GPL-3.0+, development-only independent rule oracle, not included in game runtime.
-- No sound, music or voice assets.
-- Ink landscape: original image generated with OpenAI image generation for this project; `textures/ink_landscape.png`. Generation brief is preserved alongside the source image. No runtime API or key is required.
-- Offline KBN/K distances: computed Syzygy data by Ronald de Man, from the Lichess mirror. Exact source URLs and hashes: `data/kbnk_provenance.json`. Symmetry-reduced data extracted for this game using MIT-licensed Fathom (development only; `data/FATHOM-LICENSE.txt`). The game has no Fathom executable or Python dependency.
+The meshes, room geometry, shaders and layout were created for this project. See tools/author_scene.py and tools/carving.py. The ink setting uses original world-space ridges and procedural shading. The legacy generated image in the source tree is excluded from the playable package.
+
+- Noto Sans SC by Google and Noto contributors. Original project font. SIL Open Font License 1.1, see OFL.txt.
+- Noto Serif CJK SC SemiBold 2.003, © 2017–2024 Adobe. DisplaySC.otf is a glyph subset made using fontTools 4.61.1. SIL Open Font License 1.1, see OFL.txt. [Source](https://github.com/notofonts/noto-cjk/blob/main/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-SemiBold.otf). Original SHA-256 d627b53dbcde61e07de1498d2623a8b287f78585ffbc90cc0618d0caaa2ed6b0.
+- Godot Engine. MIT. See GODOT-LICENSE.txt and GODOT-THIRD-PARTY.txt in the release.
+- python-chess 1.11.2. GPL-3.0+. Development-only independent rule oracle. Not shipped.
+- Offline KBN/K distances were computed from Ronald de Man's Syzygy data via the Lichess mirror. Hashes are in data/kbnk_provenance.json. The extraction used MIT-licensed Fathom. See FATHOM-LICENSE.txt. No Fathom executable or Python dependency in the game.
+
+No music, audio effects or voice assets.

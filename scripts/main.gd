@@ -18,13 +18,15 @@ var busy: bool = false
 var in_menu: bool = true
 var paused: bool = false
 var modal_open: bool = false
-var rules_open: bool = false
+var toast_id: int = 0
+var rewind_offered := false
 var choices: Array[Callable] = []
 var worker: Thread
 var worker_kind: String = ""
 var generation: int = 0
 var worker_generation: int = 0
-var hint_count: int = 0
+var second_line := false
+var camera_tween: Tween
 var campaign_evasions: int = 0
 var last_hover: int = -2
 var click_origin: int = -1
@@ -51,7 +53,7 @@ var qa_runner: RefCounted
 
 func _ready() -> void:
 	qa_mode = "--qa" in OS.get_cmdline_user_args()
-	store = SaveStore.new("user://qa" if qa_mode else "user://")
+	store = SaveStore.new("user://qa" if qa_mode else "user://demo_02")
 	profile = store.load_profile()
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN if profile.settings.fullscreen else DisplayServer.WINDOW_MODE_WINDOWED)
 	for i in range(6):
@@ -77,10 +79,6 @@ func _ready() -> void:
 		qa_runner.call_deferred("run",self)
 
 func _process(_delta: float) -> void:
-	if theme_name == "ink" or phase == "manifest":
-		# Keep the painted horizon outside the board at every camera angle.
-		$World/InkWorld/Landscape.global_transform = camera.global_transform
-		$World/InkWorld/Landscape.global_position -= camera.global_basis.z*20.0
 	if worker and not worker.is_alive():
 		var result: Dictionary = worker.wait_to_finish()
 		worker = null
@@ -109,11 +107,12 @@ func _deliver_search(result: Dictionary,kind: String) -> void:
 	else:
 		busy = false
 		if not result.is_empty():
+			use_relic = result.get("kind","") == "cannon"
 			selected = int(result.from)
 			selected_moves = _moves_from(selected)
 			view.highlight(selected,selected_moves,int(result.to))
 			update_piece_text(selected)
-			toast("试试 %s → %s。" % [ChessRules.coord(result.from),ChessRules.coord(result.to)])
+			toast(("借炮   " if use_relic else "")+"试试 %s → %s。" % [ChessRules.coord(result.from),ChessRules.coord(result.to)])
 	_refresh_controls()
 
 func _exit_tree() -> void:
@@ -162,7 +161,21 @@ func _choose(index: int) -> void:
 		action.call()
 
 func show_modal(title: String,text: String,options: Array) -> void:
+	var title_page := title == "一个简单的国际象棋……也许"
 	modal_open = true
+	$UI/Root/TopActions.visible = false
+	$UI/Root/TitleMark.visible = title_page
+	modal.anchor_left = .0 if title_page else .5
+	modal.anchor_right = modal.anchor_left
+	modal.offset_left = 95 if title_page else -283
+	modal.offset_right = 665 if title_page else 283
+	modal.offset_top = 10 if title_page else -250
+	modal.offset_bottom = 401 if title_page else 250
+	modal.add_theme_stylebox_override("panel", $UI/Root/TitleMark.get_theme_stylebox("panel") if title_page else ui.theme.get_stylebox("panel","PanelContainer"))
+	ui.get_node("Modal/Stack/Kicker").visible = not title_page
+	ui.get_node("Modal/Stack/Title").visible = not title_page
+	ui.get_node("Modal/Stack/Body").visible = not title_page
+	scrim.color = Color(.01,.018,.024,.13 if title_page else .48)
 	modal.show()
 	scrim.show()
 	ui.get_node("Modal/Stack/Title").text = title
@@ -178,19 +191,27 @@ func show_modal(title: String,text: String,options: Array) -> void:
 
 func hide_modal() -> void:
 	modal_open = false
+	$UI/Root/TitleMark.hide()
+	$UI/Root/TopActions.visible = not in_menu
 	modal.hide()
 	scrim.hide()
 	choices.clear()
 
 func show_main_menu() -> void:
 	in_menu = true
-	view.visible = false
+	clear_selection()
+	set_theme("hall")
+	view.present(ChessRules.from_fen(ChessRules.OPENING_FEN))
+	if camera_tween and camera_tween.is_running(): camera_tween.kill()
+	camera.h_offset = -1.62
+	camera.position = Vector3(0,4.68,6.28)
+	camera.rotation = Vector3(-.59,0,0)
+	view.visible = true
 	$World/Opponent.visible = false
 	$UI/Root/Side.hide()
 	$UI/Root/Dialogue.hide()
 	$UI/Root/BottomActions.hide()
 	$UI/Root/Header.hide()
-	$UI/Root/HeaderBacking.hide()
 	var options: Array = []
 	if not profile.get("session",{}).is_empty():
 		options.append(["继续觐见",resume_game])
@@ -199,7 +220,7 @@ func show_main_menu() -> void:
 		options.append(["桌边的练习",show_practice_menu])
 	options.append(["设置",show_settings])
 	options.append(["离席",_on_close])
-	show_modal("最后的礼节","请坐。晚餐还早。",options)
+	show_modal("一个简单的国际象棋……也许","",options)
 
 func confirm_new() -> void:
 	if profile.get("session",{}).is_empty():
@@ -209,6 +230,7 @@ func confirm_new() -> void:
 
 func begin_new() -> void:
 	generation += 1
+	second_line = not profile.get("session",{}).is_empty()
 	var settings: Dictionary = profile.settings.duplicate()
 	profile = SaveStore.fresh_profile()
 	profile.settings = settings
@@ -245,6 +267,9 @@ func resume_game() -> void:
 	puzzle_moves = int(data.get("puzzle_moves",0))
 	campaign_evasions = int(data.get("evasions",0))
 	move_log = data.get("move_log",[]).duplicate()
+	second_line = data.get("second_line",false)
+	if phase in ["death_intro","death","death_fail"]:
+		profile.ledger.debt_unlocked = true
 	in_menu = false
 	set_theme(str(data.get("theme","hall")))
 	view.present(board)
@@ -255,7 +280,7 @@ func resume_game() -> void:
 func save_game() -> void:
 	if board == null or in_menu:
 		return
-	profile.session = {"board":board.to_dict(),"phase":phase,"theme":theme_name,"lesson":lesson,
+	profile.session = {"second_line":second_line,"board":board.to_dict(),"phase":phase,"theme":theme_name,"lesson":lesson,
 		"practice_index":practice_index,"death_index":death_index,"death_attempts":death_attempts,
 		"puzzle_moves":puzzle_moves,"evasions":campaign_evasions,"move_log":move_log}
 	if not store.save_profile(profile):
@@ -266,19 +291,25 @@ func say(who: String,text: String) -> void:
 	line_label.text = text
 
 func show_phase() -> void:
+	if camera.h_offset != 0:
+		camera.h_offset = 0
+		apply_camera(false)
 	hide_modal()
+	rewind_offered = false
+	$UI/Root/Side/Stack/Eyebrow.text = "黑方执子"
+	toast("")
+	use_relic = false
 	view.show()
 	$World/Opponent.visible = phase not in ["epilogue","memory_intro","tutorial","memory_end"]
 	$UI/Root/Header.show()
-	$UI/Root/HeaderBacking.show()
 	$UI/Root/Side.show()
 	$UI/Root/Dialogue.show()
 	$UI/Root/BottomActions.show()
 	clear_selection()
 	match phase:
 		"arrival":
-			status.text = "胜负已定"
-			say("司律者","第 1472 场觐见。陛下，两步即可将死。")
+			status.text = "最后的礼节"
+			say("司律者","两步，陛下。他就只剩两步了。")
 		"pawn_question":
 			status.text = "桌边的一枚兵"
 			say("无名勇者","为什么……它不能回家？")
@@ -301,57 +332,84 @@ func show_phase() -> void:
 			view.marker(ChessRules.square("e4"),Color(.82,.68,.34,.9),true)
 			view.marker(ChessRules.square("h7"),Color(.65,.86,.68,.9),true)
 		"battle":
-			status.text = "山河 · 故土之物"
-			if ChessRules.in_check(board,-1):
-				say("司律者","陛下，您被将军了。")
-			else:
-				say("司律者","炮须隔一子才能吃子。现在，轮到您了。")
+			status.text = "山河"
+			battle_line()
 		"verdict":
 			status.text = "将死 · 裁决"
-			show_modal("裁决成立","陛下，请裁决。",[["依契处决 · 取走炮",func() -> void: choose_verdict("execute")],["没收炮 · 赦免",func() -> void: choose_verdict("spare")],["归还炮 · 释放",func() -> void: choose_verdict("release")]])
+			show_modal("将死",verdict_line(),[["依契处决 · 取走炮",func() -> void: choose_verdict("execute")],["没收炮 · 赦免",func() -> void: choose_verdict("spare")],["归还炮 · 释放",func() -> void: choose_verdict("release")]])
 		"epilogue":
 			var text := "椅子空了。炮留在桌边。"
 			if profile.fate == "spare": text = "他回望一眼，空手离开了大厅。"
 			elif profile.fate == "release": text = "他带着故乡之物离开。您没有索取什么。"
-			show_modal("礼节未尽",text,[["试试桌边的残局",show_practice_menu],["回到标题",show_main_menu]])
+			show_modal("最后的礼节",text,[["再来一盘 · 换个应招",resume_at_counter],["试试桌边的残局",show_practice_menu],["回到标题",show_main_menu]])
 		"death_intro":
-			status.text = "无岸之境"
-			say("死神","还是老规矩。赢了，你就回去。")
-			if profile.ledger.debt_unlocked:
-				show_modal("旧账未清","这局，先欠着。",[["坐下解局",retry_death],["再记一笔 · 返回",borrow_return]])
+			status.text = "无岸"
+			say("死神","赢了就回去。赶时间的话，按一下暂停。" if profile.ledger.debts == 0 else "上次借你的那一手，用得还顺吗？")
 		"death":
 			status.text = "无岸 · "+str(GameContent.DEATH[death_index].name)
 			say("死神",GameContent.DEATH[death_index].line)
 		"death_fail":
-			var options: Array = [["重新摆一局",retry_death],["给我一点提示",death_help]]
-			if profile.ledger.debt_unlocked:
-				options.append(["记在账上 · 返回",borrow_return])
-			show_modal("未解的残局","这局，先欠着。" if profile.ledger.debt_unlocked else "还差一点。再看看。",options)
+			show_modal("死神","你可以再试。也可以按暂停，借一手。",[["再来一局",retry_death],["指给我看",death_help],["借道返回 · 跳过残局",offer_debt]])
 		"revival":
-			show_modal("账簿添了一笔","画中的旧日，淡了一点。",[["返回棋桌",restart_encounter]])
+			show_modal("死神","这次你记得。回去吧。",[["回到炮落下时",resume_at_counter]])
 		"practice":
 			status.text = "桌边 · "+str(GameContent.PRACTICE[practice_index].name)
 			say("司律者",GameContent.PRACTICE[practice_index].line)
 		"practice_done":
 			show_modal("先例已明",GameContent.PRACTICE[practice_index].success,[["下一道",next_practice],["回到练习桌",show_practice_menu]])
 		"draw":
-			show_modal("和棋","这一局，没有裁决。",[["重新入席",restart_encounter],["回到标题",show_main_menu]])
+			show_modal("和棋","谁也没有将死对方。再试试另一条路？",[["回到炮落下时",resume_at_counter],["回到标题",show_main_menu]])
 	if phase in ["verdict","epilogue","draw","revival","death_fail","practice_done"]:
 		$UI/Root/Side.hide()
 		$UI/Root/Dialogue.hide()
 		$UI/Root/BottomActions.hide()
 	_refresh_controls()
 
+func battle_line() -> void:
+	if board.turn == 1:
+		say("无名勇者","……")
+		return
+	var count := int(board.repetition.get(ChessRules.position_key(board),0))
+	var bare := true
+	for man: int in board.cells:
+		if man < 0 and man != -ChessRules.KING:
+			bare = false
+			break
+	rewind_offered = bare or count >= 2 or campaign_evasions >= 9
+	if bare:
+		say("司律者","只剩王了。可以守和，也可以回到他落炮的那一刻。")
+	elif ChessRules.can_claim_draw(board):
+		say("司律者","这盘可以申请和棋了。按暂停就能封盘。")
+	elif count >= 2:
+		say("无名勇者","这里……刚才是不是下过？")
+	elif campaign_evasions == 0:
+		say("司律者","他拿白王当炮架。移开你的王，或再垫一枚棋。" if not second_line else "这次试试把王放在 g2。看看他往哪儿跑。")
+	else:
+		var key := Prologue.suggestion(move_log)
+		if key == "f7h6": say("司律者","两枚棋隔在中间。马能边将军，边腾出位置。")
+		elif Prologue.NOTES.has(key): say("司律者",Prologue.NOTES[key])
+		elif ChessRules.in_check(board,-1): say("司律者","将军。先解围。")
+		elif can_borrow(): say("司律者","这盘棋里，你也能把一辆车变成炮。")
+		elif campaign_evasions >= 9: say("司律者","想换个开局？棋谱还在。")
+		else: say("司律者","轮到你了。")
+	if can_borrow() and campaign_evasions >= 1 and not rewind_offered:
+		$UI/Root/Side/Stack/Eyebrow.text = "双方都能借炮"
+
 func _refresh_controls() -> void:
 	if not is_node_ready():
 		return
-	next_button.visible = phase in ["arrival","pawn_question","memory_end","death_intro","tutorial","practice","manifest"] and not modal_open
+	next_button.visible = (phase in ["arrival","pawn_question","memory_end","death_intro","tutorial","practice","manifest"] or rewind_offered) and not modal_open
+	next_button.disabled = busy and phase != "manifest"
 	next_button.text = "跳过教学" if phase == "tutorial" else ("重摆残局" if phase == "practice" else ("跳过演出" if phase == "manifest" else "继续 [Space]"))
+	if rewind_offered: next_button.text = "回到炮落下时"
+	if phase == "death_intro": next_button.text = "坐下解局"
 	hint_button.visible = phase in ["tutorial","opening","battle","practice","death"] and not modal_open
 	hint_button.disabled = busy or board == null or board.turn != -1
-	relic_button.visible = phase == "practice" and bool(GameContent.PRACTICE[practice_index].get("relic",false))
-	relic_button.text = "收起遗物" if use_relic else "故乡之炮"
+	relic_button.visible = can_borrow()
+	relic_button.disabled = busy or board.turn != -1 or modal_open
+	relic_button.text = "改回走车" if use_relic else ("借炮一次" if phase == "battle" else "故乡之炮")
 	$UI/Root/TopActions/Pause.disabled = in_menu
+	$UI/Root/Side/Stack/Rules.disabled = busy or modal_open
 
 func advance() -> void:
 	if paused or in_menu:
@@ -361,6 +419,9 @@ func advance() -> void:
 		view.fast_forward()
 		return
 	if modal_open or busy:
+		return
+	if phase == "battle" and rewind_offered:
+		resume_at_counter()
 		return
 	match phase:
 		"arrival": phase = "pawn_question"
@@ -396,11 +457,7 @@ func start_opening() -> void:
 	generation += 1
 	profile.tutorial_done = true
 	phase = "opening"
-	board = ChessRules.from_fen(ChessRules.OPENING_FEN)
-	# The ability is already part of the real state, before the narrative reveals it.
-	board.white_relic = 1
-	board.repetition.clear()
-	board.repetition[ChessRules.position_key(board)] = 1
+	board = Prologue.opening()
 	campaign_evasions = 0
 	move_log.clear()
 	set_theme("hall")
@@ -408,8 +465,12 @@ func start_opening() -> void:
 	show_phase()
 	save_game()
 
+func can_borrow() -> bool:
+	return phase in ["battle","practice"] and board != null and board.black_relic > 0 and board.cells.has(-ChessRules.ROOK)
+
 func _moves_from(index: int) -> Array:
 	var result: Array = []
+	if not can_borrow() or board.cells[index] != -ChessRules.ROOK: use_relic = false
 	for action: Dictionary in ChessRules.legal_actions(board):
 		if action.from == index and (action.get("kind","move") == "cannon") == use_relic:
 			result.append(action)
@@ -417,6 +478,8 @@ func _moves_from(index: int) -> Array:
 
 func clear_selection() -> void:
 	selected = -1
+	use_relic = false
+	if is_node_ready(): _refresh_controls()
 	selected_moves.clear()
 	if board and view.is_node_ready():
 		view.highlight(-1,[])
@@ -438,14 +501,20 @@ func select_square(index: int) -> void:
 		if candidates.size() == 1:
 			perform(candidates[0])
 			return
+	if selected >= 0 and board.cells[index] >= 0:
+		var why := Prologue.explanation(board,selected,index)
+		view.highlight(selected,selected_moves)
+		if why.has("from"):
+			view.danger(why.from,why.to)
+		toast(why.get("text","炮吃子要恰好隔一枚棋。" if use_relic else "这枚棋走不到这里。"))
+		return
 	if board.cells[index] < 0:
 		selected = index
 		selected_moves = _moves_from(index)
 		view.highlight(index,selected_moves)
 		update_piece_text(index)
+		_refresh_controls()
 	else:
-		if selected >= 0:
-			toast("这里不能落子。")
 		clear_selection()
 
 func play_uci(notation: String) -> bool:
@@ -500,13 +569,20 @@ func perform(action: Dictionary) -> void:
 			show_phase()
 			save_game()
 		else:
-			toast("这步合法；试试能解决题目的走法。")
 			start_practice(practice_index)
+			toast("这步能走。还有一着能解开这道题。")
 		return
 	if before_phase == "death" and moving_side == -1:
 		puzzle_moves += 1
 	var outcome := ChessRules.evaluate_outcome(board)
 	if outcome != "":
+		if before_phase == "battle" and outcome in ["white_win","black_win"] and not qa_mode:
+			busy = true
+			status.text = "将死"
+			say("司律者","白王无路可走了。" if outcome == "black_win" else "陛下，您输了。")
+			_refresh_controls()
+			await get_tree().create_timer(1.65,false).timeout
+			busy = false
 		finish_outcome(outcome)
 		return
 	if before_phase == "death" and moving_side == -1 and puzzle_moves >= int(GameContent.DEATH[death_index].limit):
@@ -534,28 +610,33 @@ func manifestation() -> void:
 	hide_modal()
 	_refresh_controls()
 	await _beat("对方只剩一种寻常的应将。",1.8)
-	if not profile.settings.reduced_motion: $World/Opponent/AnimationPlayer.play("offer")
+	if not skip_reveal and not qa_mode: $World/Opponent/AnimationPlayer.play("offer")
 	await _beat("等一下。我还有……这个。",1.7,"无名勇者")
-	await _beat("契约第二条：入席者，可携故土之物。",2.2)
+	await _beat("入席者，可携故土之物。",1.75)
+	view.prepare_ink(ChessRules.square("b7"))
+	$World/InkWorld.scale.y = .05
 	$World/InkWorld.show()
 	var progress := 0.0
 	while progress < 1.0:
 		await get_tree().process_frame
 		if not paused:
 			progress += get_process_delta_time()/(.08 if skip_reveal or qa_mode else 2.6)
-			RenderingServer.global_shader_parameter_set("ink_blend",minf(1.,progress))
+			var amount := minf(1.,progress)
+			RenderingServer.global_shader_parameter_set("ink_blend",amount)
+			view.wash(amount)
+			$World/InkWorld.scale.y = .05 + .95 * smoothstep(.12,.94,amount)
+			if amount > .34:
+				$World/Hall.hide()
+				$World/Environment.environment.background_color = Color(.82,.81,.73)
 	set_theme("ink")
 	var counter := ChessRules.find_action(board,"b7h7c")
 	assert(not counter.is_empty(),"Opening cannon counter must be legal")
 	var outcome := ChessRules.apply_action(board,counter)
-	board = outcome.state
+	board = Prologue.lend(outcome.state)
 	move_log.append("b7h7c")
 	await view.animate_action(counter,board,qa_mode or skip_reveal)
 	await _beat("重新计算。陛下……您被将军了。",2.)
-	ui.get_node("RevealTitle").text = "最后的礼节"
-	ui.get_node("RevealTitle").show()
-	await _beat("恰隔一子，便能吃子。",1.6)
-	ui.get_node("RevealTitle").hide()
+	await _beat("他拿自己的王作了炮架。",1.9)
 	phase = "battle"
 	busy = false
 	show_phase()
@@ -564,13 +645,13 @@ func manifestation() -> void:
 func start_opponent() -> void:
 	if busy or worker != null or board.turn != 1:
 		return
-	if phase == "battle" and campaign_evasions == 1:
-		var capture := ChessRules.find_action(board,"e6a2")
-		if not capture.is_empty():
-			perform(capture)
+	if phase == "battle":
+		var reply := ChessRules.find_action(board,Prologue.suggestion(move_log))
+		if not reply.is_empty():
+			perform(reply)
 			return
 	busy = true
-	say("司律者","对方正在落子。")
+	say("无名勇者","……")
 	_refresh_controls()
 	worker_kind = "opponent"
 	worker_generation = generation
@@ -587,25 +668,26 @@ func request_hint() -> void:
 		"tutorial": target = GameContent.TUTORIAL[lesson].move
 		"opening": target = "e4h7"
 		"battle":
-			if campaign_evasions == 0:
-				target = "h2g3"
+			target = Prologue.suggestion(move_log,second_line)
+			if not target.is_empty() and ChessRules.find_action(board,target).is_empty(): target = ""
 		"practice":
 			target = GameContent.PRACTICE[practice_index].move
 			toast(GameContent.PRACTICE[practice_index].hint)
-			if target.ends_with("c"): use_relic = true
+
 		"death":
 			toast(GameContent.DEATH[death_index].hint)
 			if death_index == 0: target = "g6g7"
 			elif death_index == 2: target = "b6b7"
 			else: target = "e4h7" if puzzle_moves == 0 else "h7h3"
 	if target != "":
+		use_relic = target.ends_with("c")
 		var action := ChessRules.find_action(board,target)
 		if not action.is_empty():
 			selected = action.from
 			selected_moves = _moves_from(selected)
 			view.highlight(selected,selected_moves,action.to)
 			update_piece_text(selected)
-			if phase not in ["death","practice"]: toast("%s → %s" % [ChessRules.coord(action.from),ChessRules.coord(action.to)])
+			if phase not in ["death","practice"]: toast(("借炮   " if use_relic else "")+"%s → %s" % [ChessRules.coord(action.from),ChessRules.coord(action.to)])
 		_refresh_controls()
 		return
 	if phase == "battle" and worker == null:
@@ -638,6 +720,14 @@ func finish_outcome(outcome: String) -> void:
 	show_phase()
 	save_game()
 
+func verdict_line() -> String:
+	var king := board.cells.find(ChessRules.KING)
+	var checking := ChessRules.attackers(board,king,-1)
+	if checking.size() > 1 and move_log.size() == 9 and move_log[6] == "d6f4": return "「我明明拿象挡住了……」"
+	if checking.size() == 1 and board.cells[checking[0]] == -ChessRules.CANNON and move_log.size() == 9 and move_log.back() in ["h2h1c","a2h2c","a7h7c"]:
+		return "「你拿我的象……吃了我的炮。」" if not move_log.is_empty() and move_log.back() == "a7h7c" else "「原来，你的王也能当炮架。」"
+	return "「你连我的炮都没借。」" if board.black_relic == 1 else "「我输了。」"
+
 func choose_verdict(fate: String) -> void:
 	if phase != "verdict" or fate not in ["execute","spare","release"]:
 		return
@@ -653,6 +743,7 @@ func choose_verdict(fate: String) -> void:
 	var duration := .08 if qa_mode or profile.settings.reduced_motion else 1.35
 	var tween := $World.create_tween().set_parallel(true).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
 	$World/Relic.show()
+	$UI/Root/Dialogue.show()
 	if fate == "execute":
 		say("司律者","依契，收回入席之名。")
 		tween.tween_property($World/Opponent/Head,"rotation:x",.55,duration*.5)
@@ -672,6 +763,7 @@ func choose_verdict(fate: String) -> void:
 func enter_death() -> void:
 	generation += 1
 	profile.ledger.deaths += 1
+	profile.ledger.debt_unlocked = true
 	death_index = (int(profile.ledger.deaths)-1)%GameContent.DEATH.size()
 	death_attempts = 0
 	puzzle_moves = 0
@@ -694,8 +786,6 @@ func retry_death() -> void:
 func fail_death() -> void:
 	death_attempts += 1
 	profile.ledger.failures += 1
-	if death_attempts >= 3:
-		profile.ledger.debt_unlocked = true
 	phase = "death_fail"
 	show_phase()
 	save_game()
@@ -705,11 +795,41 @@ func death_help() -> void:
 	request_hint()
 
 func borrow_return() -> void:
-	if not profile.ledger.debt_unlocked or phase not in ["death_intro","death_fail"]:
+	if busy or not profile.ledger.debt_unlocked or phase not in ["death_intro","death_fail","death"]:
 		return
 	profile.ledger.debts += 1
-	restart_encounter()
-	toast("这局，先欠着。")
+	resume_at_counter()
+	toast("死神把这一手记在了你的名下。")
+
+func offer_debt() -> void:
+	if busy or phase not in ["death_intro","death","death_fail"]: return
+	var words := "「我把『继续』借给你。下回，记得还我一盘。」"
+	if profile.ledger.debts > 0:
+		words = "「上回你也点了这里。算上这次，欠我 %d 盘。」" % (int(profile.ledger.debts)+1)
+	show_modal("死神",words,[["继续 · 回到炮落下时",borrow_return],["留下解局",cancel_debt]])
+
+func cancel_debt() -> void:
+	paused = false
+	get_tree().paused = false
+	if phase == "death": show_phase()
+	else: retry_death()
+
+func resume_at_counter() -> void:
+	if busy: return
+	generation += 1
+	profile.ledger.retries += 1
+	paused = false
+	get_tree().paused = false
+	in_menu = false
+	second_line = not second_line
+	board = Prologue.checkpoint()
+	move_log = Prologue.COUNTER.duplicate()
+	campaign_evasions = 0
+	phase = "battle"
+	set_theme("ink")
+	view.present(board)
+	show_phase()
+	save_game()
 
 func restart_encounter() -> void:
 	generation += 1
@@ -718,7 +838,7 @@ func restart_encounter() -> void:
 	start_opening()
 
 func show_practice_menu() -> void:
-	in_menu = false
+	in_menu = true
 	var options: Array = []
 	for i in range(GameContent.PRACTICE.size()):
 		var index := i
@@ -745,12 +865,16 @@ func next_practice() -> void:
 	start_practice((practice_index+1)%GameContent.PRACTICE.size())
 
 func toggle_relic() -> void:
-	if busy or board.black_relic < 1:
+	if busy or paused or modal_open or not can_borrow() or board.turn != -1:
 		return
 	use_relic = not use_relic
+	if use_relic and (selected == -1 or board.cells[selected] != -ChessRules.ROOK):
+		selected = board.cells.find(-ChessRules.ROOK)
 	if selected >= 0:
 		selected_moves = _moves_from(selected)
 		view.highlight(selected,selected_moves)
+		update_piece_text(selected)
+		if selected_moves.is_empty(): toast("先解将，再借炮。" if ChessRules.in_check(board,-1) else "这里暂时走不了炮。")
 	_refresh_controls()
 
 func update_piece_text(index: int) -> void:
@@ -760,16 +884,22 @@ func update_piece_text(index: int) -> void:
 		var kind := absi(board.cells[index])
 		piece_label.text = ("你的" if board.cells[index] < 0 else "对方的")+GameContent.PIECE_NAMES[kind]+" · "+ChessRules.coord(index)
 		rule_label.text = GameContent.RULE_LINES[kind]
+		if use_relic and selected == index:
+			piece_label.text = "借炮 · " + ChessRules.coord(index)
+			rule_label.text = GameContent.RULE_LINES[7]
 	else:
 		piece_label.text = "等待对方" if board.turn == 1 else "轮到你了"
-		rule_label.text = "点选黑棋，再点落点。\n也可以直接拖动。"
-	threat_label.text = "将军 · 先解除红线" if ChessRules.in_check(board,-1) else ""
+		rule_label.text = "点选黑棋，再点落点。" if phase in ["tutorial","opening"] else ""
+	threat_label.text = "将军 · 先解围" if ChessRules.in_check(board,-1) else ""
 	threat_label.visible = threat_label.text != ""
 
 func show_rules() -> void:
-	if busy or paused:
+	if busy or paused or modal_open:
 		return
-	show_modal("契约的一页","王不可被吃掉。被将军且无合法应将，才是将死。",[["看炮的规则",func() -> void: show_modal("故土之物","炮直行；恰隔一子才能吃子。两个炮架会阻断它。",[["合上契约",show_phase]])],["合上契约",show_phase]])
+	var options: Array = [["合上契约",show_phase]]
+	if phase in ["battle","practice"]:
+		options.push_front(["看炮的规则",func() -> void: show_modal("故土之物","炮走直线，隔一子才能吃。王也能做炮架。借炮会把车变成炮，走完才生效。",[["合上契约",show_phase]])])
+	show_modal("棋规","王不能走进对手控制的格子。被将军又无路可解，才算将死。",options)
 
 func toggle_pause() -> void:
 	if in_menu:
@@ -778,17 +908,30 @@ func toggle_pause() -> void:
 	get_tree().paused = paused
 	if paused:
 		var options: Array = [["继续",toggle_pause],["设置",show_settings]]
-		if phase == "battle" and ChessRules.can_claim_draw(board):
+		if not busy and phase == "battle" and board.turn == -1 and ChessRules.can_claim_draw(board):
 			options.append(["申请和棋",claim_draw])
 		if not busy:
-			options.append(["重新入席",func() -> void: paused=false;get_tree().paused=false;restart_encounter()])
+			if phase in ["death_intro","death","death_fail"]:
+				options.append(["跳过残局 · 借一手",offer_debt])
+			elif phase in ["battle","draw","revival"]:
+				options.append(["回到炮落下时",resume_at_counter])
+			elif phase == "practice":
+				options.append(["回到练习桌",func() -> void: paused=false;get_tree().paused=false;show_practice_menu()])
+			elif phase in ["tutorial","opening","arrival","memory_end","memory_intro","pawn_question"]:
+				options.append(["重新入席",func() -> void: paused=false;get_tree().paused=false;restart_encounter()])
 			options.append(["保存并回到标题",return_to_menu])
-		show_modal("稍候片刻","烛火也停了下来。",options)
+		if phase in ["death_intro","death","death_fail"]:
+			show_modal("已暂停","「棋停了。我可没停。」",options)
+		else:
+			show_modal("已暂停","",options)
 	else:
-		if phase == "manifest": hide_modal()
+		if busy:
+			hide_modal()
+			_refresh_controls()
 		else: show_phase()
 
 func claim_draw() -> void:
+	if busy or phase != "battle" or board.turn != -1: return
 	var claim := ChessRules.draw_claim(board)
 	if not claim.is_empty():
 		if not claim.current:
@@ -806,7 +949,7 @@ func return_to_menu() -> void:
 	show_main_menu()
 
 func show_settings() -> void:
-	show_modal("设置","留一点空间，看清下一步。",[
+	show_modal("设置","",[
 		["镜头："+("俯视" if profile.settings.overhead else "入席"),func() -> void: toggle_camera();show_settings()],
 		["减弱动态："+("开" if profile.settings.reduced_motion else "关"),func() -> void: profile.settings.reduced_motion=not profile.settings.reduced_motion;store.save_profile(profile);show_settings()],
 		["全屏："+("开" if profile.settings.fullscreen else "关"),toggle_fullscreen],
@@ -816,9 +959,7 @@ func settings_back() -> void:
 	if in_menu:
 		show_main_menu()
 	else:
-		paused = false
-		get_tree().paused = false
-		show_phase()
+		toggle_pause()
 
 func toggle_fullscreen() -> void:
 	profile.settings.fullscreen = not profile.settings.fullscreen
@@ -835,14 +976,22 @@ func apply_camera(animated: bool) -> void:
 	var overhead: bool = profile.settings.overhead
 	var pos := Vector3(0,8.5,.12) if overhead else Vector3(0,5.65,7.25)
 	var rot := Vector3(-PI/2,0,0) if overhead else Vector3(-.62,0,0)
-	if animated:
-		var tween := $World.create_tween().set_parallel(true).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
-		tween.tween_property(camera,"position",pos,.48)
-		tween.tween_property(camera,"rotation",rot,.48)
+	if camera_tween and camera_tween.is_running(): camera_tween.kill()
+	if animated and not in_menu and not paused:
+		camera_tween = $World.create_tween().set_parallel(true).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
+		camera_tween.tween_property(camera,"position",pos,.48)
+		camera_tween.tween_property(camera,"rotation",rot,.48)
 	else:
 		camera.position = pos
 		camera.rotation = rot
 	$UI/Root/TopActions/View.text = "入席 [Tab]" if overhead else "俯视 [Tab]"
+
+func _costume(node: Node, death: bool) -> void:
+	for child in node.get_children():
+		if child is Node3D:
+			if str(child.name).begins_with("Mortal"): child.visible = not death
+			if str(child.name).begins_with("Ferryman"): child.visible = death
+			_costume(child,death)
 
 func set_theme(theme: String) -> void:
 	theme_name = theme
@@ -850,14 +999,17 @@ func set_theme(theme: String) -> void:
 	var death := theme == "death"
 	var memory := theme == "memory"
 	RenderingServer.global_shader_parameter_set("ink_blend",1.0 if ink else 0.0)
+	RenderingServer.global_shader_parameter_set("death_blend",1.0 if death else 0.0)
+	view.set_family(theme)
+	$World/InkWorld.scale = Vector3.ONE
 	$World/Hall.visible = not ink and not death and not memory
 	$World/MemoryRoom.visible = memory
 	$World/InkWorld.visible = ink
 	$World/Water.visible = death
 	for child in $World.get_children():
 		if str(child.name).begins_with("Table") or str(child.name).begins_with("Chair") or str(child.name).begins_with("Contract") or str(child.name).begins_with("ScriptLine") or str(child.name).begins_with("Candle") or str(child.name).begins_with("Holder") or str(child.name).begins_with("Wax") or str(child.name).begins_with("Flame") or str(child.name).begins_with("Stem") or child.name == "Seal":
-			child.visible = not death
-	$World/PlayerHands.visible = not death
+			child.visible = not death and not ink
+	$World/PlayerHands.visible = not death and not ink
 	$World/Opponent.position = Vector3(0,-.05,-3.3)
 	$World/Opponent.rotation = Vector3.ZERO
 	$World/Opponent/Head.rotation = Vector3.ZERO
@@ -866,27 +1018,46 @@ func set_theme(theme: String) -> void:
 	captured_pawn.position = Vector3(-2.65,.12,.2)
 	captured_pawn.rotation = Vector3(0,0,1.3)
 	captured_pawn.scale = Vector3.ONE
-	captured_pawn.visible = not death and not memory
-	$World/Relic.visible = profile.get("relic",false) and not death and theme != "memory"
+	captured_pawn.visible = not death and not memory and not ink
+	$World/Relic.visible = profile.get("relic",false) and not death and (not ink or phase == "epilogue") and not memory
 	var environment: Environment = $World/Environment.environment
 	environment.background_color = Color(.80,.81,.75) if ink else (Color(.011,.025,.034) if death else Color(.018,.023,.029))
 	environment.ambient_light_energy = .65 if ink else (.42 if death else .48)
 	environment.fog_enabled = not ink
-	$World/Key.light_color = Color(.88,.91,.84) if ink else (Color(.41,.64,.73) if death else Color(1,.69,.37))
+	environment.fog_density = .036 if death else .018
+	$World/Rim.light_color = Color(.48,.81,1.) if death else (Color(.99,.93,.78) if ink else Color(.96,.63,.33))
+	$World/Key.light_color = Color(.88,.91,.84) if ink else (Color(.49,.76,.94) if death else Color(1,.79,.57))
 	$World/Key.light_energy = 3.0 if theme == "memory" else 2.6
 	$World/Fill.light_color = Color(1,.84,.57) if theme == "memory" else Color(.51,.65,.83)
-	$World/Fill.light_energy = 2.0 if theme == "memory" else 1.4
-	status.add_theme_color_override("font_color",Color(.90,.86,.76))
-	$UI/Root/Header/Chapter.add_theme_color_override("font_color",Color(.82,.64,.38))
-	$UI/Root/Toast.add_theme_color_override("font_color",Color(.14,.28,.23) if ink else Color(.94,.79,.48))
-	for child in $World/Opponent/Head.get_children():
-		if child.name in ["Face","Hair","Nose","Mouth"]:
-			child.visible = not death
+	$World/Fill.light_energy = 2.0 if theme == "memory" else 1.55
+	var ink_type := Color(.16,.15,.115)
+	var accent := Color(.57,.15,.06) if ink else (Color(.55,.81,.87) if death else Color(.86,.70,.48))
+	var body := ink_type if ink else Color(.95,.915,.83)
+	var ui_theme := ui.theme
+	ui_theme.set_color("font_color","Label",body)
+	ui_theme.set_color("font_color","Button",body)
+	ui_theme.set_color("font_hover_color","Button",accent)
+	ui_theme.set_color("font_focus_color","Button",accent)
+	ui_theme.set_color("font_pressed_color","Button",accent)
+	ui_theme.set_color("font_disabled_color","Button",Color(.43,.42,.38))
+	for label in [speaker,$UI/Root/Header/Chapter,$UI/Root/Side/Stack/Eyebrow,$UI/Root/Modal/Stack/Kicker]:
+		label.add_theme_color_override("font_color",accent)
+	threat_label.add_theme_color_override("font_color",Color(.61,.09,.045) if ink else Color(.97,.59,.37))
+	status.add_theme_color_override("font_color",body)
+	$UI/Root/Toast.add_theme_color_override("font_color",body)
+	$UI/Root/Toast.add_theme_color_override("font_outline_color",Color(.98,.95,.86,.98) if ink else Color(.02,.02,.02,.95))
+	ui_theme.get_stylebox("panel","PanelContainer").bg_color = Color(.949,.92,.82,.98) if ink else Color(.037,.060,.073,.975)
+	ui_theme.get_stylebox("hover","Button").bg_color = Color(.48,.21,.08,.085) if ink else Color(.9,.84,.63,.08)
+	ui_theme.get_stylebox("hover","Button").border_color = accent
+	$UI/Root/Edge.material.set_shader_parameter("paper",ink)
+	_costume($World/Opponent,death)
+	$UI/Root/Modal/Stack/Kicker.text = "无 岸" if death else ("山 河" if ink else "第 1472 场觐见")
 
 func toast(text: String) -> void:
+	toast_id += 1
+	var token := toast_id
 	$UI/Root/Toast.text = text
-
-
-
-
-
+	if text != "":
+		get_tree().create_timer(4.2,false).timeout.connect(func() -> void:
+			if token == toast_id: $UI/Root/Toast.text = ""
+		)

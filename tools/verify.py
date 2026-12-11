@@ -20,9 +20,10 @@ if not (ROOT/'.godot/global_script_class_cache.cfg').exists():
     if imported.returncode or 'SCRIPT ERROR:' in imported.stderr:
         raise RuntimeError(imported.stdout+imported.stderr)
 results=[]
-for script in ('rules_test','content_test','endgame_test','flow_test','campaign_test'):
+for script in ('rules_test','content_test','endgame_test','flow_test','campaign_test','demo_test','ai_loop_test','ink_reversal_proof','routes_input_test','presentation_test'):
     started=time.monotonic()
-    result=subprocess.run([str(engine),'--headless','--path',str(ROOT),'--script','tests/'+script+'.gd',
+    timing=['--fixed-fps','60'] if script == 'presentation_test' else []
+    result=subprocess.run([str(engine),'--headless',*timing,'--path',str(ROOT),'--script','tests/'+script+'.gd',
                            '--quit-after','100000','--','--qa'],capture_output=True,text=True,encoding='utf-8',errors='replace',env=env,timeout=120)
     log=result.stdout+result.stderr
     (output/(script+'.log')).write_text(log,encoding='utf-8')

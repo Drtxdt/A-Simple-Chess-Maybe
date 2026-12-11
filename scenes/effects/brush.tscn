@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/brush.gdshader" id="1"]
+
+[sub_resource type="ShaderMaterial" id="R1"]
+shader = ExtResource("1")
+
+[sub_resource type="PlaneMesh" id="R2"]
+size = Vector2(0.53, 1.0)
+
+[node name="Brush" type="Node3D"]
+
+[node name="Stroke" type="MeshInstance3D" parent="."]
+mesh = SubResource("R2")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = SubResource("R1")

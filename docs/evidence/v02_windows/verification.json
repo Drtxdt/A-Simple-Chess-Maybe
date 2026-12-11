@@ -1,0 +1,52 @@
+[
+  {
+    "test": "rules_test",
+    "passed": true,
+    "seconds": 3.94
+  },
+  {
+    "test": "content_test",
+    "passed": true,
+    "seconds": 0.31
+  },
+  {
+    "test": "endgame_test",
+    "passed": true,
+    "seconds": 0.75
+  },
+  {
+    "test": "flow_test",
+    "passed": true,
+    "seconds": 3.82
+  },
+  {
+    "test": "campaign_test",
+    "passed": true,
+    "seconds": 1.19
+  },
+  {
+    "test": "demo_test",
+    "passed": true,
+    "seconds": 1.57
+  },
+  {
+    "test": "ai_loop_test",
+    "passed": true,
+    "seconds": 0.66
+  },
+  {
+    "test": "ink_reversal_proof",
+    "passed": true,
+    "seconds": 0.54
+  },
+  {
+    "test": "routes_input_test",
+    "passed": true,
+    "seconds": 4.33
+  },
+  {
+    "test": "presentation_test",
+    "passed": true,
+    "seconds": 0.68
+  }
+]

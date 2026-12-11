@@ -1,0 +1,8 @@
+{
+	"elapsed_ms": 559,
+	"executable": "/opt/godot/4.7.2/Godot_v4.7.2-stable_linux.x86_64",
+	"failures": [],
+	"fen": "8/5n2/3b2C1/7K/8/7k/8/7c w - - 0 6",
+	"phase": "verdict",
+	"plies": 9
+}

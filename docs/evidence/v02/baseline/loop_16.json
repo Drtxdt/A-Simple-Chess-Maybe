@@ -1,0 +1,59 @@
+{
+  "fen": "8/8/8/4k3/2BC4/4K3/8/8 b - - 0 1",
+  "horizon_plies": 16,
+  "engine": "Godot 4.7.2",
+  "hint": {
+    "depth": 4,
+    "budget": 45000,
+    "novice": false
+  },
+  "opponent": {
+    "depth": 2,
+    "budget": 12000,
+    "novice": true
+  },
+  "baseline_18e0696": {
+    "history": [
+      "e5f5",
+      "c4d5",
+      "f5e5",
+      "d5c4",
+      "e5f5",
+      "c4d5",
+      "f5e5",
+      "d5c4",
+      "e5f5",
+      "c4d5",
+      "f5e5",
+      "d5c4",
+      "e5f5",
+      "c4d5",
+      "f5e5",
+      "d5c4"
+    ],
+    "max_occurrences": 5,
+    "outcome": "fivefold"
+  },
+  "revised_core": {
+    "history": [
+      "e5f5",
+      "c4d5",
+      "f5e5",
+      "d5c6",
+      "e5d6",
+      "c6b5",
+      "d6d5",
+      "d4e4",
+      "d5c5",
+      "b5d7",
+      "c5d6",
+      "d7b5",
+      "d6d5",
+      "b5d3",
+      "d5c5",
+      "e4d4"
+    ],
+    "max_occurrences": 1,
+    "outcome": ""
+  }
+}

@@ -1,127 +1,16 @@
 [gd_scene format=3]
 
-[ext_resource type="Material" path="res://assets/materials/black.tres" id="1"]
-[ext_resource type="Material" path="res://assets/materials/gold.tres" id="2"]
-[ext_resource type="Material" path="res://assets/materials/hair.tres" id="3"]
-
-[sub_resource type="CylinderMesh" id="R1"]
-top_radius = 0.205
-bottom_radius = 0.205
-height = 0.055
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R2"]
-top_radius = 0.184
-bottom_radius = 0.184
-height = 0.045
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R3"]
-top_radius = 0.14
-bottom_radius = 0.178
-height = 0.07
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R4"]
-top_radius = 0.065
-bottom_radius = 0.13
-height = 0.27
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R5"]
-top_radius = 0.12
-bottom_radius = 0.12
-height = 0.035
-radial_segments = 24
-
-[sub_resource type="CylinderMesh" id="R6"]
-top_radius = 0.145
-bottom_radius = 0.145
-height = 0.16
-radial_segments = 24
-
-[sub_resource type="BoxMesh" id="R7"]
-size = Vector3(0.08000, 0.08000, 0.07500)
-
-[sub_resource type="BoxMesh" id="R8"]
-size = Vector3(0.08000, 0.08000, 0.07500)
-
-[sub_resource type="BoxMesh" id="R9"]
-size = Vector3(0.08000, 0.08000, 0.07500)
-
-[sub_resource type="BoxMesh" id="R10"]
-size = Vector3(0.08000, 0.08000, 0.07500)
-
-[sub_resource type="BoxMesh" id="R11"]
-size = Vector3(0.08000, 0.08000, 0.07500)
-
-[sub_resource type="BoxMesh" id="R12"]
-size = Vector3(0.08000, 0.08000, 0.07500)
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_hall_4_carving.obj" id="1"]
+[ext_resource type="Material" path="res://assets/materials/black.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_hall_4_inlay.obj" id="3"]
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="4"]
 
 [node name="Piece" type="Node3D"]
 
-[node name="Foot" type="MeshInstance3D" parent="."]
-mesh = SubResource("R1")
-position = Vector3(0.00000, 0.02700, 0.00000)
-material_override = ExtResource("1")
-
-[node name="FootBead" type="MeshInstance3D" parent="."]
-mesh = SubResource("R2")
-position = Vector3(0.00000, 0.07200, 0.00000)
+[node name="Carving" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
 material_override = ExtResource("2")
 
-[node name="Plinth" type="MeshInstance3D" parent="."]
-mesh = SubResource("R3")
-position = Vector3(0.00000, 0.12000, 0.00000)
-material_override = ExtResource("1")
-
-[node name="Stem" type="MeshInstance3D" parent="."]
-mesh = SubResource("R4")
-position = Vector3(0.00000, 0.30500, 0.00000)
-material_override = ExtResource("1")
-
-[node name="Collar" type="MeshInstance3D" parent="."]
-mesh = SubResource("R5")
-position = Vector3(0.00000, 0.44500, 0.00000)
-material_override = ExtResource("2")
-
-[node name="Tower" type="MeshInstance3D" parent="."]
-mesh = SubResource("R6")
-position = Vector3(0.00000, 0.52500, 0.00000)
-material_override = ExtResource("1")
-
-[node name="Merlon0" type="MeshInstance3D" parent="."]
-mesh = SubResource("R7")
-position = Vector3(0.12500, 0.63000, 0.00000)
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, -0.00000, 0.00000)
-
-[node name="Merlon1" type="MeshInstance3D" parent="."]
-mesh = SubResource("R8")
-position = Vector3(0.06250, 0.63000, 0.10825)
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, -1.04720, 0.00000)
-
-[node name="Merlon2" type="MeshInstance3D" parent="."]
-mesh = SubResource("R9")
-position = Vector3(-0.06250, 0.63000, 0.10825)
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, -2.09440, 0.00000)
-
-[node name="Merlon3" type="MeshInstance3D" parent="."]
-mesh = SubResource("R10")
-position = Vector3(-0.12500, 0.63000, 0.00000)
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, -3.14159, 0.00000)
-
-[node name="Merlon4" type="MeshInstance3D" parent="."]
-mesh = SubResource("R11")
-position = Vector3(-0.06250, 0.63000, -0.10825)
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, -4.18879, 0.00000)
-
-[node name="Merlon5" type="MeshInstance3D" parent="."]
-mesh = SubResource("R12")
-position = Vector3(0.06250, 0.63000, -0.10825)
-material_override = ExtResource("1")
-rotation = Vector3(0.00000, -5.23599, 0.00000)
+[node name="Inlay" type="MeshInstance3D" parent="."]
+mesh = ExtResource("3")
+material_override = ExtResource("4")

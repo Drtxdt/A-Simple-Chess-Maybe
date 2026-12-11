@@ -3,7 +3,7 @@ from pathlib import Path
 import zipfile
 
 root=Path(__file__).resolve().parents[1]
-output=root/'builds/TheLastCourtesy-0.1.0-Source.zip'
+output=root/'builds/A-Simple-Chess-Maybe-0.2.0-Source.zip'
 files=[]
 for name in ('project.godot','export_presets.cfg','icon.svg','README.md','AGENTS.md','GODOT_AI.md','.gitignore','.gitattributes'):
     files.append(root/name)
@@ -18,7 +18,7 @@ for folder in ('assets','scenes','scripts','docs','tests','tools'):
         files.append(file)
 with zipfile.ZipFile(output,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
     for file in sorted(set(files)):
-        path='TheLastCourtesy/'+file.relative_to(root).as_posix()
+        path='A-Simple-Chess-Maybe/'+file.relative_to(root).as_posix()
         if file.name=='project.godot':
             project=file.read_text(encoding='utf-8').replace('ForgeRuntime="*res://addons/godot_forge/runtime/forge_runtime.gd"','').replace('enabled=PackedStringArray("res://addons/godot_forge/plugin.cfg")','enabled=PackedStringArray()')
             archive.writestr(path,project)
