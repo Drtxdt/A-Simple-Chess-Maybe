@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/marker.gdshader" id="1"]
+
+[sub_resource type="ShaderMaterial" id="R1"]
+shader = ExtResource("1")
+shader_parameter/color = Color(0.76, 0.61, 0.28, 0.85)
+
+[sub_resource type="PlaneMesh" id="R2"]
+size = Vector2(0.46, 0.46)
+
+[node name="Marker" type="Node3D"]
+
+[node name="Disc" type="MeshInstance3D" parent="."]
+mesh = SubResource("R2")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = SubResource("R1")

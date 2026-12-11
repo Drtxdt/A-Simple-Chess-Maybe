@@ -1,0 +1,354 @@
+class_name ChessRules
+extends RefCounted
+
+const PAWN := 1
+const KNIGHT := 2
+const BISHOP := 3
+const ROOK := 4
+const QUEEN := 5
+const KING := 6
+const CANNON := 7
+const START_FEN := "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+const OPENING_FEN := "8/1R3n2/3bB3/7K/4q3/8/r6k/8 b - - 0 1"
+const LETTERS := ".pnbrqkc"
+const STRAIGHT := [Vector2i(1,0), Vector2i(-1,0), Vector2i(0,1), Vector2i(0,-1)]
+const DIAGONAL := [Vector2i(1,1), Vector2i(1,-1), Vector2i(-1,1), Vector2i(-1,-1)]
+const HORSE := [Vector2i(1,2), Vector2i(2,1), Vector2i(-1,2), Vector2i(-2,1), Vector2i(1,-2), Vector2i(2,-1), Vector2i(-1,-2), Vector2i(-2,-1)]
+
+static func square(text: String) -> int:
+	if text.length() < 2:
+		return -1
+	return "abcdefgh".find(text[0]) + (int(text[1]) - 1) * 8
+
+static func coord(index: int) -> String:
+	return "abcdefgh"[index % 8] + str(index / 8 + 1)
+
+static func uci(action: Dictionary) -> String:
+	var value: String = coord(action.from) + coord(action.to)
+	if int(action.get("promotion", 0)) > 0:
+		value += LETTERS[int(action.promotion)]
+	return value + ("c" if action.get("kind", "move") == "cannon" else "")
+
+static func from_fen(fen: String) -> BoardState:
+	var state := BoardState.new()
+	var parts := fen.split(" ")
+	var ranks := parts[0].split("/")
+	for r in range(8):
+		var file := 0
+		for letter in ranks[r]:
+			if letter.is_valid_int():
+				file += int(letter)
+			else:
+				state.cells[(7-r)*8+file] = LETTERS.find(letter.to_lower()) * (1 if letter == letter.to_upper() else -1)
+				file += 1
+	state.turn = 1 if parts[1] == "w" else -1
+	for i in range(4):
+		if "KQkq"[i] in parts[2]:
+			state.castling |= 1 << i
+	state.en_passant = -1 if parts[3] == "-" else square(parts[3])
+	state.halfmove = int(parts[4]) if parts.size() > 4 else 0
+	state.fullmove = int(parts[5]) if parts.size() > 5 else 1
+	state.repetition[position_key(state)] = 1
+	return state
+
+static func to_fen(state: BoardState) -> String:
+	var rows: Array[String] = []
+	for rank in range(7, -1, -1):
+		var line := ""
+		var empties := 0
+		for file in range(8):
+			var p: int = state.cells[rank*8+file]
+			if p == 0:
+				empties += 1
+			else:
+				if empties > 0:
+					line += str(empties)
+					empties = 0
+				line += LETTERS[absi(p)].to_upper() if p > 0 else LETTERS[absi(p)]
+		if empties > 0:
+			line += str(empties)
+		rows.append(line)
+	var rights := ""
+	for i in range(4):
+		if state.castling & (1 << i):
+			rights += "KQkq"[i]
+	return "/".join(rows) + (" w " if state.turn == 1 else " b ") + (rights if rights else "-") + " " + (coord(state.en_passant) if state.en_passant >= 0 else "-") + " " + str(state.halfmove) + " " + str(state.fullmove)
+
+static func inside(file: int, rank: int) -> bool:
+	return file >= 0 and file < 8 and rank >= 0 and rank < 8
+
+static func attacks_from(state: BoardState, source: int, target: int) -> bool:
+	if source == target:
+		return false
+	var piece: int = state.cells[source]
+	var kind := absi(piece)
+	var dx := target % 8 - source % 8
+	var dy := target / 8 - source / 8
+	match kind:
+		PAWN:
+			return absi(dx) == 1 and dy == signi(piece)
+		KNIGHT:
+			return absi(dx) * absi(dy) == 2
+		KING:
+			return maxi(absi(dx), absi(dy)) == 1
+	var straight := dx == 0 or dy == 0
+	var diagonal := absi(dx) == absi(dy)
+	if not ((kind in [ROOK, QUEEN, CANNON] and straight) or (kind in [BISHOP, QUEEN] and diagonal)):
+		return false
+	var step_x := signi(dx)
+	var step_y := signi(dy)
+	var f := source % 8 + step_x
+	var r := source / 8 + step_y
+	var screens := 0
+	while r*8+f != target:
+		if state.cells[r*8+f] != 0:
+			screens += 1
+		f += step_x
+		r += step_y
+	return screens == (1 if kind == CANNON else 0)
+
+static func is_attacked(state: BoardState, target: int, attacker: int) -> bool:
+	for i in range(64):
+		if state.cells[i] * attacker > 0 and attacks_from(state, i, target):
+			return true
+	return false
+
+static func attackers(state: BoardState, target: int, attacker: int) -> Array[int]:
+	var result: Array[int] = []
+	for i in range(64):
+		if state.cells[i] * attacker > 0 and attacks_from(state, i, target):
+			result.append(i)
+	return result
+
+static func in_check(state: BoardState, side: int) -> bool:
+	var king := state.cells.find(side*KING)
+	return king < 0 or is_attacked(state, king, -side)
+
+static func _add(result: Array, source: int, target: int, extra: Dictionary = {}) -> void:
+	var move := {"from": source, "to": target, "kind": "move", "promotion": 0}
+	move.merge(extra, true)
+	result.append(move)
+
+static func _pawn_add(result: Array, source: int, target: int, extra: Dictionary = {}) -> void:
+	if target / 8 in [0, 7]:
+		for promotion in [QUEEN, ROOK, BISHOP, KNIGHT]:
+			var options := extra.duplicate()
+			options["promotion"] = promotion
+			_add(result, source, target, options)
+	else:
+		_add(result, source, target, extra)
+
+static func pseudo_actions(state: BoardState, source: int, as_cannon: bool = false) -> Array:
+	var result: Array = []
+	var piece: int = state.cells[source]
+	var side := signi(piece)
+	var kind := CANNON if as_cannon else absi(piece)
+	var file := source % 8
+	var rank := source / 8
+	if kind == PAWN:
+		var next := source + side*8
+		if next >= 0 and next < 64 and state.cells[next] == 0:
+			_pawn_add(result, source, next)
+			if rank == (1 if side == 1 else 6) and state.cells[source+side*16] == 0:
+				_add(result, source, source+side*16)
+		for delta: int in [-1, 1]:
+			if not inside(file+delta, rank+side):
+				continue
+			var target := next+delta
+			if state.cells[target]*side < 0 and absi(state.cells[target]) != KING:
+				_pawn_add(result, source, target)
+			elif target == state.en_passant and state.cells[target] == 0 and state.cells[target-side*8] == -side*PAWN:
+				_add(result, source, target, {"ep": true})
+	elif kind in [KING, KNIGHT]:
+		var offsets: Array = HORSE if kind == KNIGHT else STRAIGHT + DIAGONAL
+		for offset: Vector2i in offsets:
+			if inside(file+offset.x, rank+offset.y):
+				var target := source+offset.y*8+offset.x
+				if state.cells[target]*side <= 0 and absi(state.cells[target]) != KING:
+					_add(result, source, target)
+		if kind == KING:
+			_castles(state, source, result)
+	else:
+		var dirs: Array = []
+		if kind in [ROOK, QUEEN, CANNON]:
+			dirs.append_array(STRAIGHT)
+		if kind in [BISHOP, QUEEN]:
+			dirs.append_array(DIAGONAL)
+		for delta: Vector2i in dirs:
+			var f := file + delta.x
+			var r := rank + delta.y
+			var screens := 0
+			while inside(f, r):
+				var target := r*8+f
+				var occupied: int = state.cells[target]
+				if kind == CANNON:
+					if screens == 0:
+						if occupied == 0:
+							_add(result, source, target)
+						else:
+							screens = 1
+					elif occupied != 0:
+						if occupied*side < 0 and absi(occupied) != KING:
+							_add(result, source, target)
+						break
+				else:
+					if occupied*side <= 0 and absi(occupied) != KING:
+						_add(result, source, target)
+					if occupied != 0:
+						break
+				f += delta.x
+				r += delta.y
+	if as_cannon:
+		for action: Dictionary in result:
+			action.kind = "cannon"
+	return result
+
+static func _castles(state: BoardState, source: int, result: Array) -> void:
+	var side := signi(state.cells[source])
+	var base := 0 if side == 1 else 56
+	if source != base+4 or in_check(state, side):
+		return
+	for wing in range(2):
+		var bit := wing + (0 if side == 1 else 2)
+		if not state.castling & (1 << bit):
+			continue
+		var rook := base + (7 if wing == 0 else 0)
+		if state.cells[rook] != side*ROOK:
+			continue
+		var clear := true
+		for f in ([5,6] if wing == 0 else [1,2,3]):
+			if state.cells[base+f] != 0:
+				clear = false
+		if not clear:
+			continue
+		var step := 1 if wing == 0 else -1
+		var crossing := state.copy()
+		crossing.cells[source] = 0
+		crossing.cells[source+step] = side*KING
+		if not in_check(crossing, side):
+			_add(result, source, source+step*2, {"castle": rook})
+
+static func legal_actions(state: BoardState, side: int = 0) -> Array:
+	if side == 0:
+		side = state.turn
+	var result: Array = []
+	for source in range(64):
+		if state.cells[source]*side <= 0:
+			continue
+		var candidates := pseudo_actions(state, source)
+		if absi(state.cells[source]) == ROOK and (state.white_relic if side == 1 else state.black_relic) > 0:
+			candidates.append_array(pseudo_actions(state, source, true))
+		for action: Dictionary in candidates:
+			if not in_check(apply_unchecked(state, action), side):
+				result.append(action)
+	return result
+
+static func apply_unchecked(state: BoardState, action: Dictionary, record: bool = false) -> BoardState:
+	var next := state.copy()
+	var source: int = action.from
+	var target: int = action.to
+	var moving: int = state.cells[source]
+	var side := signi(moving)
+	var captured: int = state.cells[target]
+	next.cells[source] = 0
+	if action.get("kind", "move") == "cannon":
+		moving = side*CANNON
+		if side == 1:
+			next.white_relic -= 1
+		else:
+			next.black_relic -= 1
+	if action.get("ep", false):
+		captured = next.cells[target-side*8]
+		next.cells[target-side*8] = 0
+	next.cells[target] = moving if int(action.get("promotion", 0)) == 0 else side*int(action.promotion)
+	if action.has("castle"):
+		var rook: int = action.castle
+		next.cells[rook] = 0
+		next.cells[(source+target)/2] = side*ROOK
+	if absi(state.cells[source]) == KING:
+		next.castling &= ~(3 if side == 1 else 12)
+	for entry in [[7,1],[0,2],[63,4],[56,8]]:
+		if source == entry[0] or target == entry[0]:
+			next.castling &= ~int(entry[1])
+	next.en_passant = -1
+	if absi(state.cells[source]) == PAWN and absi(target-source) == 16:
+		next.en_passant = (source+target)/2
+	next.halfmove = 0 if captured != 0 or absi(moving) == PAWN or action.get("kind", "move") == "cannon" else state.halfmove+1
+	next.fullmove = state.fullmove + (1 if side == -1 else 0)
+	next.turn = -side
+	next.last_move = action.duplicate()
+	if record:
+		var key := position_key(next)
+		next.repetition[key] = int(next.repetition.get(key, 0)) + 1
+	return next
+
+static func apply_action(state: BoardState, action: Dictionary) -> Dictionary:
+	for legal: Dictionary in legal_actions(state):
+		if uci(legal) == uci(action):
+			var next := apply_unchecked(state, legal, true)
+			return {"ok": true, "state": next, "action": legal, "capture": state.cells[legal.to], "check": in_check(next, next.turn)}
+	return {"ok": false, "reason": "此步不能解除威胁。"}
+
+static func find_action(state: BoardState, notation: String) -> Dictionary:
+	for action: Dictionary in legal_actions(state):
+		if uci(action) == notation:
+			return action
+	return {}
+
+static func position_key(state: BoardState) -> String:
+	var ep := -1
+	if state.en_passant >= 0:
+		var rank: int = state.en_passant/8-state.turn
+		for file in [state.en_passant%8-1, state.en_passant%8+1]:
+			if inside(file,rank) and state.cells[rank*8+file] == state.turn*PAWN:
+				var a := {"from": rank*8+file, "to": state.en_passant, "ep": true}
+				if state.cells[state.en_passant-state.turn*8] == -state.turn*PAWN and not in_check(apply_unchecked(state,a),state.turn):
+					ep = state.en_passant
+	return str(Array(state.cells)) + ":%d:%d:%d:%d:%d" % [state.turn, state.castling, ep, state.white_relic, state.black_relic]
+
+static func insufficient_material(state: BoardState) -> bool:
+	var minors: Array[int] = []
+	var bishop_colors: Array[int] = []
+	for i in range(64):
+		var p := absi(state.cells[i])
+		if p in [0,KING]:
+			continue
+		if p not in [BISHOP,KNIGHT]:
+			return false
+		minors.append(p)
+		if p == BISHOP:
+			bishop_colors.append((i%8+i/8)%2)
+	if minors.size() <= 1:
+		return true
+	return not minors.has(KNIGHT) and (bishop_colors.all(func(c: int) -> bool: return c == bishop_colors[0]))
+
+static func can_claim_draw(state: BoardState) -> bool:
+	return not draw_claim(state).is_empty()
+
+static func draw_claim(state: BoardState) -> Dictionary:
+	if state.halfmove >= 100 or int(state.repetition.get(position_key(state),0)) >= 3:
+		return {"current":true}
+	# FIDE also permits a claim by recording a legal intended move in advance.
+	if state.halfmove < 99 and not state.repetition.values().any(func(count: Variant) -> bool: return int(count) >= 2):
+		return {}
+	for action: Dictionary in legal_actions(state):
+		var next := apply_unchecked(state,action,true)
+		if next.halfmove >= 100 or int(next.repetition.get(position_key(next),0)) >= 3:
+			return {"current":false,"move":action}
+	return {}
+
+static func evaluate_outcome(state: BoardState, moves: Array = []) -> String:
+	if moves.is_empty():
+		moves = legal_actions(state)
+	if moves.is_empty():
+		if in_check(state, state.turn):
+			return "black_win" if state.turn == 1 else "white_win"
+		return "stalemate"
+	if insufficient_material(state):
+		return "dead_position"
+	if state.halfmove >= 150:
+		return "seventy_five"
+	if int(state.repetition.get(position_key(state),0)) >= 5:
+		return "fivefold"
+	return ""
+

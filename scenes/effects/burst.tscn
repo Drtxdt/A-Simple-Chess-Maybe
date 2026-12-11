@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/black.tres" id="1"]
+
+[sub_resource type="BoxMesh" id="R1"]
+size = Vector3(0.03500, 0.05500, 0.02500)
+material = ExtResource("1")
+
+[node name="Burst" type="Node3D"]
+
+[node name="Particles" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 28
+lifetime = 0.9
+one_shot = true
+explosiveness = 1.0
+mesh = SubResource("R1")
+direction = Vector3(0.00000, 1.00000, 0.00000)
+spread = 65.0
+gravity = Vector3(0.00000, -2.00000, 0.00000)
+initial_velocity_min = 0.5
+initial_velocity_max = 1.8
+angular_velocity_min = -180.0
+angular_velocity_max = 180.0

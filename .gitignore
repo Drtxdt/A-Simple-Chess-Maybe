@@ -1,0 +1,13 @@
+.godot/
+/android/
+*.translation
+export_presets.cfg.bak
+.venv/
+builds/
+tests/output/
+tests/runtime/
+__pycache__/
+.env
+*.tmp
+tools/tablebase_cache/
+tools/fathom/

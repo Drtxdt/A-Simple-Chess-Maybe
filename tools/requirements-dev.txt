@@ -1,0 +1,2 @@
+# Only needed to regenerate independent chess fixtures, not to play or build.
+chess==1.11.2

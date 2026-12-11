@@ -1,0 +1,31 @@
+[
+  {
+    "test": "rules_test",
+    "passed": true,
+    "seconds": 4.22
+  },
+  {
+    "test": "content_test",
+    "passed": true,
+    "seconds": 0.28
+  },
+  {
+    "test": "endgame_test",
+    "passed": true,
+    "seconds": 0.65
+  },
+  {
+    "test": "flow_test",
+    "passed": true,
+    "seconds": 3.3
+  },
+  {
+    "test": "campaign_test",
+    "passed": true,
+    "seconds": 4.63
+  },
+  {
+    "test": "packaged_campaign",
+    "passed": true
+  }
+]

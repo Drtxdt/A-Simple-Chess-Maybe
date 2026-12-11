@@ -1,0 +1,94 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/white.tres" id="1"]
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="2"]
+[ext_resource type="Material" path="res://assets/materials/hair.tres" id="3"]
+
+[sub_resource type="CylinderMesh" id="R1"]
+top_radius = 0.205
+bottom_radius = 0.205
+height = 0.055
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R2"]
+top_radius = 0.184
+bottom_radius = 0.184
+height = 0.045
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R3"]
+top_radius = 0.14
+bottom_radius = 0.178
+height = 0.07
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R4"]
+top_radius = 0.065
+bottom_radius = 0.13
+height = 0.4
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R5"]
+top_radius = 0.12
+bottom_radius = 0.12
+height = 0.035
+radial_segments = 24
+
+[sub_resource type="SphereMesh" id="R6"]
+radius = 0.12
+height = 0.24
+radial_segments = 16
+rings = 8
+
+[sub_resource type="BoxMesh" id="R7"]
+size = Vector3(0.02400, 0.16000, 0.12000)
+
+[sub_resource type="SphereMesh" id="R8"]
+radius = 0.038
+height = 0.076
+radial_segments = 16
+rings = 8
+
+[node name="Piece" type="Node3D"]
+
+[node name="Foot" type="MeshInstance3D" parent="."]
+mesh = SubResource("R1")
+position = Vector3(0.00000, 0.02700, 0.00000)
+material_override = ExtResource("1")
+
+[node name="FootBead" type="MeshInstance3D" parent="."]
+mesh = SubResource("R2")
+position = Vector3(0.00000, 0.07200, 0.00000)
+material_override = ExtResource("2")
+
+[node name="Plinth" type="MeshInstance3D" parent="."]
+mesh = SubResource("R3")
+position = Vector3(0.00000, 0.12000, 0.00000)
+material_override = ExtResource("1")
+
+[node name="Stem" type="MeshInstance3D" parent="."]
+mesh = SubResource("R4")
+position = Vector3(0.00000, 0.37000, 0.00000)
+material_override = ExtResource("1")
+
+[node name="Collar" type="MeshInstance3D" parent="."]
+mesh = SubResource("R5")
+position = Vector3(0.00000, 0.57500, 0.00000)
+material_override = ExtResource("2")
+
+[node name="Mitre" type="MeshInstance3D" parent="."]
+mesh = SubResource("R6")
+position = Vector3(0.00000, 0.68000, 0.00000)
+material_override = ExtResource("1")
+scale = Vector3(0.78000, 1.50000, 0.78000)
+
+[node name="MitreCut" type="MeshInstance3D" parent="."]
+mesh = SubResource("R7")
+position = Vector3(0.04000, 0.71000, 0.00000)
+material_override = ExtResource("3")
+rotation = Vector3(0.00000, 0.00000, -0.43000)
+
+[node name="Finial" type="MeshInstance3D" parent="."]
+mesh = SubResource("R8")
+position = Vector3(0.00000, 0.86000, 0.00000)
+material_override = ExtResource("2")
