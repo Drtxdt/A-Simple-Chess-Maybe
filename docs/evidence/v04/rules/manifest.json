@@ -1,0 +1,59 @@
+{
+  "engine": "Godot 4.7.2.stable.official.ed1daf0bf",
+  "scope": "Headless rules only; no GPU, scene input, consumer policy or save acceptance is implied.",
+  "environment": {
+    "APPDATA": "tests/runtime/v04_rules/appdata",
+    "LOCALAPPDATA": "tests/runtime/v04_rules/local",
+    "OPENAI_API_KEY": "removed from child environment"
+  },
+  "commands": [
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/v04_returns_test.gd -- --qa",
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/v04_returns_fourth_probe.gd -- --qa",
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/rules_test.gd -- --qa",
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/rook_test.gd -- --qa",
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/endgame_test.gd -- --qa"
+  ],
+  "inputs": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+    "tests/v04_returns_reference.gd": "252e51b11171cb422a2851f03b5a7a32234021832b188f8b30eb711fc9aed51c",
+    "tests/v04_returns_test.gd": "6a3b95281b9617571cf1f71c249da889680fa8dff92e776505e48ee09473c55e",
+    "tests/v04_returns_fourth_probe.gd": "f649c4132dcb0e62991184d46246c1e8b739d0df51cb2d6534e034625018b978",
+    "tests/rules_test.gd": "c462ea24a46462789f64cfdc1ee9cb2d8e651df73fe88902635690fad0e4c2bf",
+    "tests/rook_test.gd": "a130113fd80a4e79b81c287491daed8dbfce36882fdb1605a9929d8af6e39d07",
+    "tests/endgame_test.gd": "2fe6038f722af16620519c73f2d34948e2c3b6d218a05d923aaf3bedb24e2403",
+    "tests/orthodox_oracles.json": "3ef567d6e245bc169aea913527c3c4f8adc98bd541e539a36cfae79bb527d785",
+    "tests/endgame_oracles.json": "d54f619cb208c4d05a99ac3a085461509f3afdb06b606919e31687826f17307f",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc",
+    "assets/data/kbnk.bin": "26b5f68bc15f1e41632721d6da734cecc7f183261ecb92100f5ab98eef4f6f2d"
+  },
+  "outputs": {
+    "v04_returns.json": "14d7232048bf63199e3c2d4874c470922e42dade3c7c056b78bb7b837896f163",
+    "v04_returns_corpus.json": "fdd20bfa9f2fe47a60804f0c406cbc8aee0a4be336fc1a78bb8601781fe3f22c",
+    "v04_returns_fourth.json": "d5c1418807b9b12ec0a4805c66704aa42c7c0ea56c3eec91f6aa7685b695a607",
+    "v04_returns_test.log": "4f2416cbc20fbf9f01e299d571f905f39b5817fd1e21ce028055741f629b7f4a",
+    "v04_returns_fourth_probe.log": "28a45c74f8ac703d8bb0be8777593517a8b843898135f01fc4f41fa896bc3287",
+    "rules.json": "6063e5619d98fa370af77aad1e053763e4d290dd66376ac596a5d01cd47aa6c5",
+    "rules_test.log": "7d389f5761a73fdff7e1e1aefffe21342f47a12550a29a3808efef875f6336ac",
+    "rook.json": "72567b30733279d5fd46152c1939d7b64f79ba43227986d92972555e138fb665",
+    "rook_test.log": "9e12a8e66164ec9a95f5a033cf68e921d86aef2b96212915786fbf5d0c81a24c",
+    "endgame.json": "7dc25c02ecc098c25524723591016a37124def28cdaa72ebea0072a304eb88cc",
+    "endgame_test.log": "116151b729778c97b569ed540d30f3b93c97079473d41ef96e4b1eb10a74b624"
+  },
+  "preliminary_failures": [
+    {
+      "test": "v04_returns_test",
+      "failure": "Test mislabeled empty d4 as occupied; corrected to occupied d5. No production differential mismatch."
+    },
+    {
+      "test": "fourth candidate",
+      "failure": "Rejected reused h8 king-net candidate; replaced with independent g1 back-rank setup."
+    },
+    {
+      "test": "fourth candidate",
+      "failure": "Earlier queen-threat candidates were refuted by f2xe3 and Rh1xh2; final f1 pinned-knight setup passed every white response."
+    }
+  ]
+}

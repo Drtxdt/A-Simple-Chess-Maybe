@@ -16,14 +16,33 @@ const DIAGONAL := [Vector2i(1,1), Vector2i(1,-1), Vector2i(-1,1), Vector2i(-1,-1
 const HORSE := [Vector2i(1,2), Vector2i(2,1), Vector2i(-1,2), Vector2i(-2,1), Vector2i(1,-2), Vector2i(2,-1), Vector2i(-1,-2), Vector2i(-2,-1)]
 
 static func square(text: String) -> int:
-	if text.length() < 2:
+	if text.length() != 2 or not text[0] in "abcdefgh" or not text[1] in "12345678":
 		return -1
 	return "abcdefgh".find(text[0]) + (int(text[1]) - 1) * 8
 
 static func coord(index: int) -> String:
+	if index < 0 or index >= 64: return ""
 	return "abcdefgh"[index % 8] + str(index / 8 + 1)
 
+static func _integer(value: Variant, minimum: int, maximum: int) -> bool:
+	return (value is int or value is float) and is_finite(float(value)) and value >= minimum and value <= maximum and value == int(value)
+
+static func action_shape_valid(action: Dictionary) -> bool:
+	if not _integer(action.get("to"), 0, 63): return false
+	var kind: Variant = action.get("kind", "move")
+	if not kind is String: return false
+	if kind == "return_pawn":
+		return action.size() == 2 and action.has("kind")
+	if kind not in ["move", "cannon"] or not _integer(action.get("from"), 0, 63): return false
+	if action.from == action.to: return false
+	if not _integer(action.get("promotion", 0), 0, 5) or int(action.get("promotion", 0)) == PAWN: return false
+	if not action.get("ep", false) is bool: return false
+	if action.has("castle") and (not _integer(action.castle, 0, 63) or int(action.castle) not in [0, 7, 56, 63]): return false
+	return true
+
 static func uci(action: Dictionary) -> String:
+	if not action_shape_valid(action): return ""
+	if action.get("kind", "move") == "return_pawn": return "P@" + coord(int(action.to))
 	var value: String = coord(action.from) + coord(action.to)
 	if int(action.get("promotion", 0)) > 0:
 		value += LETTERS[int(action.promotion)]
@@ -140,6 +159,7 @@ static func _pawn_add(result: Array, source: int, target: int, extra: Dictionary
 
 static func pseudo_actions(state: BoardState, source: int, as_cannon: bool = false) -> Array:
 	var result: Array = []
+	if source < 0 or source >= 64: return result
 	var piece: int = state.cells[source]
 	var side := signi(piece)
 	var kind := CANNON if as_cannon else absi(piece)
@@ -231,7 +251,20 @@ static func _castles(state: BoardState, source: int, result: Array) -> void:
 static func legal_actions(state: BoardState, side: int = 0) -> Array:
 	if side == 0:
 		side = state.turn
+	if side not in [-1, 1]: return []
+	if side != state.turn:
+		state = state.copy()
+		state.turn = side
+	var result := _ordinary_legal_actions(state)
+	if ticket(state, side) > 0:
+		for target in range(8, 56):
+			if return_rejection(state, target).is_empty():
+				result.append({"kind": "return_pawn", "to": target})
+	return result
+
+static func _ordinary_legal_actions(state: BoardState, first_only: bool = false) -> Array:
 	var result: Array = []
+	var side := state.turn
 	for source in range(64):
 		if state.cells[source]*side <= 0:
 			continue
@@ -241,10 +274,46 @@ static func legal_actions(state: BoardState, side: int = 0) -> Array:
 		for action: Dictionary in candidates:
 			if not in_check(apply_unchecked(state, action), side):
 				result.append(action)
+				if first_only: return result
 	return result
 
+static func ticket(state: BoardState, side: int) -> int:
+	return state.white_ticket if side == 1 else state.black_ticket
+
+static func _has_legal_action(state: BoardState) -> bool:
+	if not _ordinary_legal_actions(state, true).is_empty(): return true
+	if ticket(state, state.turn) > 0:
+		for target in range(8, 56):
+			if return_rejection(state, target).is_empty(): return true
+	return false
+
+static func return_rejection(state: BoardState, target: int) -> String:
+	if state.turn not in [-1, 1] or ticket(state, state.turn) != 1:
+		return "这边已经没有可用的归还票。"
+	if target < 8 or target >= 56: return "兵只能回到第 2 至第 7 横线。"
+	if state.cells[target] != 0: return "归还只能落在空格，不能吃掉这里的棋子。"
+	var after := apply_unchecked(state, {"kind": "return_pawn", "to": target})
+	if in_check(after, state.turn): return "这里仍会让自己的王受到将军。"
+	# Every hypothetical return has already spent a ticket. At most one ticket
+	# remains, so this never calls outcome evaluation or forms a generator cycle.
+	if in_check(after, after.turn) and not _has_legal_action(after):
+		return "归还这一步不能直接将死。对方需要仍有合法解将。"
+	return ""
+
 static func apply_unchecked(state: BoardState, action: Dictionary, record: bool = false) -> BoardState:
+	# Internal fast path: callers must supply a canonical legal/generated action.
 	var next := state.copy()
+	if action.get("kind", "move") == "return_pawn":
+		next.cells[int(action.to)] = state.turn * PAWN
+		if state.turn == 1: next.white_ticket -= 1
+		else: next.black_ticket -= 1
+		next.en_passant = -1
+		next.halfmove = 0
+		next.fullmove += int(state.turn == -1)
+		next.turn = -state.turn
+		next.last_move = action.duplicate()
+		_record(next, record)
+		return next
 	var source: int = action.from
 	var target: int = action.to
 	var moving: int = state.cells[source]
@@ -277,14 +346,29 @@ static func apply_unchecked(state: BoardState, action: Dictionary, record: bool 
 	next.fullmove = state.fullmove + (1 if side == -1 else 0)
 	next.turn = -side
 	next.last_move = action.duplicate()
-	if record:
-		var key := position_key(next)
-		next.repetition[key] = int(next.repetition.get(key, 0)) + 1
+	_record(next, record)
 	return next
 
+static func _record(state: BoardState, record: bool) -> void:
+	if not record: return
+	var key := position_key(state)
+	state.repetition[key] = int(state.repetition.get(key, 0)) + 1
+
 static func apply_action(state: BoardState, action: Dictionary) -> Dictionary:
-	for legal: Dictionary in legal_actions(state):
-		if uci(legal) == uci(action):
+	if not action_shape_valid(action): return {"ok": false, "reason": "这一步的记录不完整。"}
+	if action.get("kind", "move") == "return_pawn":
+		var reason := return_rejection(state, int(action.to))
+		if not reason.is_empty(): return {"ok": false, "reason": reason}
+		var legal := {"kind": "return_pawn", "to": int(action.to)}
+		var next := apply_unchecked(state, legal, true)
+		return {"ok": true, "state": next, "action": legal, "capture": 0, "check": in_check(next, next.turn)}
+	var notation := uci(action)
+	for legal: Dictionary in _ordinary_legal_actions(state):
+		if uci(legal) == notation:
+			# Optional special-move fields may be omitted by a coordinate input,
+			# but a supplied field must not falsely describe a different action.
+			if action.has("ep") and action.ep != legal.get("ep", false): continue
+			if action.has("castle") and action.castle != legal.get("castle", -1): continue
 			var next := apply_unchecked(state, legal, true)
 			return {"ok": true, "state": next, "action": legal, "capture": state.cells[legal.to], "check": in_check(next, next.turn)}
 	return {"ok": false, "reason": "此步不能解除威胁。"}
@@ -304,9 +388,14 @@ static func position_key(state: BoardState) -> String:
 				var a := {"from": rank*8+file, "to": state.en_passant, "ep": true}
 				if state.cells[state.en_passant-state.turn*8] == -state.turn*PAWN and not in_check(apply_unchecked(state,a),state.turn):
 					ep = state.en_passant
-	return str(Array(state.cells)) + ":%d:%d:%d:%d:%d" % [state.turn, state.castling, ep, state.white_relic, state.black_relic]
+	var key := str(Array(state.cells)) + ":%d:%d:%d:%d:%d" % [state.turn, state.castling, ep, state.white_relic, state.black_relic]
+	if state.white_ticket != 0 or state.black_ticket != 0:
+		key += ":tickets:%d:%d" % [state.white_ticket, state.black_ticket]
+	return key
 
 static func insufficient_material(state: BoardState) -> bool:
+	# A reserve pawn can still return and promote, even with only kings on board.
+	if state.white_ticket != 0 or state.black_ticket != 0: return false
 	# A lone cannon can only give check using its own king as a screen.
 	# From that line at least one sideways escape always remains.
 	if state.cells.count(0) == 61 and (state.cells.has(CANNON) or state.cells.has(-CANNON)):
