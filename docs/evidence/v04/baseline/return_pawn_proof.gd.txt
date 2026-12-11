@@ -1,0 +1,101 @@
+extends SceneTree
+## Three design fixtures for chapter II. No gameplay integration.
+## Model one finite reserve pawn per enabled side, never other pieces.
+## Only ordinary actions AFTER the reserve is gone may use evaluate_outcome directly.
+var errors: Array = []
+var proof: Array = []
+
+func check(ok: bool, label: String) -> void:
+	if not ok:
+		errors.append(label)
+		printerr("FAIL: ",label)
+
+func act(s: BoardState, u: String) -> BoardState:
+	var a := ChessRules.find_action(s,u)
+	if a.is_empty():
+		check(false,"Missing "+u)
+		return s
+	var r := ChessRules.apply_action(s,a)
+	check(r.ok,"Rejected "+u)
+	return r.state
+
+func drop(s: BoardState, to: int, opponent_has_pawn: bool = false) -> BoardState:
+	if to < 8 or to >= 56 or s.cells[to] != 0: return null
+	var t := s.copy()
+	t.cells[to] = s.turn * ChessRules.PAWN
+	if ChessRules.in_check(t,s.turn): return null
+	t.turn = -s.turn
+	t.en_passant = -1
+	t.halfmove = 0
+	t.fullmove += int(s.turn < 0)
+	t.last_move = {"kind":"return_pawn","to":to}
+	t.repetition = {ChessRules.position_key(t):1}
+	# This one-time visit cannot be a pawn-drop mate.
+	if ChessRules.in_check(t,t.turn) and ChessRules.legal_actions(t).is_empty():
+		if not opponent_has_pawn: return null
+		# At most one per side. After the first return there is no third reserve.
+		for sq in range(8,56):
+			if drop(t,sq) != null: return t
+		return null
+	return t
+
+func mates(s: BoardState) -> Array:
+	var wins := []
+	for a: Dictionary in ChessRules.legal_actions(s):
+		var t: BoardState = ChessRules.apply_action(s,a).state
+		if ChessRules.in_check(t,t.turn) and ChessRules.legal_actions(t).is_empty():
+			wins.append(ChessRules.uci(a))
+	wins.sort()
+	return wins
+
+func _initialize() -> void:
+	var start := ChessRules.from_fen("7K/5k2/r7/7b/5n2/8/8/8 b - - 0 1")
+	var checked := act(start,"a6h6")
+	check(ChessRules.evaluate_outcome(checked)=="black_win","Mate only in the control with no reserve")
+	var blocks := []
+	for i in range(64):
+		if drop(checked,i) != null: blocks.append(ChessRules.coord(i))
+	check(blocks == ["h7"], "Unique save")
+	var saved := drop(checked,ChessRules.square("h7"))
+	check(mates(saved)==["f4g6"],"Knight finishes after pawn interposition")
+	var end := act(saved,"f4g6")
+	check(ChessRules.evaluate_outcome(end)=="black_win","First finish is checkmate")
+	proof.append({"start":ChessRules.to_fen(start),"reserve":"white","line":["a6h6","P@h7","f4g6"],"blocks":blocks,"mates":mates(saved),"end":ChessRules.to_fen(end)})
+	var home := ChessRules.from_fen("8/8/8/3b4/2q3r1/8/2k2K2/8 b - - 0 1")
+	check(mates(home).is_empty(),"No standard mate in one")
+	var returned := drop(home,ChessRules.square("d2"))
+	var choices := ChessRules.legal_actions(returned).map(ChessRules.uci)
+	check(choices==["f2e3"],"Quiet drop restricts white")
+	var promotion := act(returned,"f2e3")
+	check(mates(promotion)==["d2d1n"],"Only immediate mate promotes to knight")
+	var alternatives := {}
+	for p in ["q","r","b","n"]:
+		var t := act(promotion,"d2d1"+p)
+		alternatives[p] = {"result":ChessRules.evaluate_outcome(t),"answers":ChessRules.legal_actions(t).map(ChessRules.uci)}
+	check(alternatives.n.result=="black_win","Second finish is checkmate")
+	proof.append({"start":ChessRules.to_fen(home),"reserve":"black","line":["P@d2","f2e3","d2d1n"],"after_drop":choices,"promotions":alternatives})
+	var both := ChessRules.from_fen("7K/5k2/8/7c/4r3/8/8/8 b - - 0 1")
+	check(mates(both).is_empty(),"No ordinary mate in one on the joint board")
+	var early := act(both,"e4e8")
+	check(ChessRules.legal_actions(early).map(ChessRules.uci)==["h8h7"],"Rook first leaves h7 before considering returns")
+	var h6 := ChessRules.square("h6")
+	check(drop(both,h6)==null,"A return delivering immediate mate is disallowed if White has no pawn")
+	var screen := drop(both,h6,true)
+	check(screen!=null and ChessRules.in_check(screen,1) and ChessRules.legal_actions(screen).is_empty(),"One screen checks. White still has a reserve")
+	var answers := []
+	for i in range(64):
+		if drop(screen,i) != null: answers.append(ChessRules.coord(i))
+	check(answers==["h7"],"White has only a second screen")
+	var stop := drop(screen,ChessRules.square("h7"))
+	check(not ChessRules.in_check(stop,1) and mates(stop)==["e4e8"],"The second screen stops the cannon and blocks the flight square")
+	var joined := act(stop,"e4e8")
+	check(ChessRules.evaluate_outcome(joined)=="black_win","The rook really mates")
+	proof.append({"start":ChessRules.to_fen(both),"reserve":"both","line":["P@h6","P@h7","e4e8"],"blocks":answers,"mates":mates(stop),"end":ChessRules.to_fen(joined)})
+	var report := {"engine":Engine.get_version_info().string,"failures":errors,"fixtures":proof}
+	DirAccess.make_dir_recursive_absolute("res://tests/output")
+	var file := FileAccess.open("res://tests/output/return_pawn_proof.json",FileAccess.WRITE)
+	file.store_string(JSON.stringify(report,"  "))
+	file.close()
+	print(JSON.stringify(report))
+	quit(0 if errors.is_empty() else 1)
+

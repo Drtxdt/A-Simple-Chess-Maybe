@@ -1,4 +1,16 @@
-# Progress · 0.3.2
+# Progress · 0.4 in progress
+
+## 0.4《失物招领》 · active Goal
+
+Branch `feat/demo-04-lost-and-found`, starting at `e8f635c`. Read the complete task book at `CHESS_GOAL/GOAL_Chess_v04.md` (SHA-256 `d4dde51c01489f5f5faf4e210417aaf1fdbb3a83faf8aef1b66730fc04ef94c3`). No ZIP, remote push, audio or API use. User-authorized native operation remains restricted to the game window.
+
+M0 complete: patch commit `6a64163` has the expected tree `49de13e6f446ec87a33099333436a5fc9e1323a2`. The immutable 0.3.2 copy replayed all 256 frozen cut points, retained the six success IDs, and passed the exact appendix's three positive/counterexample fixtures. Corpus hash is `c6ec0de2…`; no patch reapplied. Four legacy test slots/eight originals were copied with provenance and restored with the old engine/core (49 checks). No real player save was touched. Evidence is under `docs/evidence/v04/baseline` and `save_baseline`.
+
+Implementation ownership and shared ticket/action/save contract are in `docs/V04_CONTRACT.md`. M1 work in progress: a source development run reached 94/256 in-place real mates within ten black decisions, preserving all six historical successes; broader training, held-out samples and final-package acceptance remain pending. This is not a human success rate.
+
+M2 rule implementation passed 249,613 headless checks: 2,112 mixed positions, 70,781 successor comparisons, all 199 legal first moves/4,796 replies across the three fixtures. An independent fourth position has 14 pieces and two distinct first choices, with every one of 81 white replies followed by a real mate. Schema 4 migrations passed 91 checks; chapter transactions passed 328, plus twelve isolated subprocess failure scenarios. Save implementation commits are `5824266` and `d2bc0b6`.
+
+M3 integration is playable in source: title entry, physical pawn/tickets, all three games, four promotion choices, return selection, and read-only record restoration passed 38 controller checks. M4 has an authored room, caretaker, two slots, physical return gestures, promotion pieces and spatial material reveal. Six actual GPU composition images were inspected, then lighting, piece contrast, a leaked old relic and caretaker modelling were revised. These development captures are not final-package/native-input/performance acceptance. M5 real-controller fault tests and M6 full regression/export/native input are pending. The 0.4 EXE has not yet been built.
 
 ## 0.3.2　第一手与最后一车
 

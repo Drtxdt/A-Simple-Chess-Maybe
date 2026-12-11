@@ -1,0 +1,19 @@
+{
+  "baseline_commit": "e8f635c",
+  "patch_tree": "49de13e6f446ec87a33099333436a5fc9e1323a2",
+  "frozen_sha256": "c6ec0de2baee1998a084e83b1e2b419a5508fbe68d24c517a95eb3dda0eb6785",
+  "cases": 256,
+  "preserve_in_place_ids": [
+    "h2g2-early_cannon-0097",
+    "h2g2-same_piece-0113",
+    "h2g2-same_piece-0118",
+    "h2g2-take_cannon-0132",
+    "h2g2-random-0143",
+    "h2g3-check-0156"
+  ],
+  "krk_compressed_sha256": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc",
+  "krk_raw_sha256": "2212c2e9059f60f9be7a7f9f296a287f43e11dcca608884f0a49b714ae22f7d5",
+  "krk_bytes": 524544,
+  "snapshot": "builds/_verification/v032_coach",
+  "probe_source": "Exact GDScript block from GOAL_Chess_v04.md"
+}
