@@ -1,0 +1,324 @@
+{
+  "actions": [
+    {
+      "move": "f4g4",
+      "outcome": "",
+      "reply": "e2e3",
+      "verified": [
+        "g4f5",
+        "e3e2",
+        "f5f4",
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d8d7",
+        "e1f1",
+        "d7d1"
+      ]
+    },
+    {
+      "move": "f4e4",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "e4f4",
+        "f2g1",
+        "f4f3",
+        "g1h2",
+        "d8d1",
+        "h2h3",
+        "d1h1"
+      ]
+    },
+    {
+      "move": "f4f5",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "f5f4",
+        "f2g1",
+        "f4f3",
+        "g1h2",
+        "d8d1",
+        "h2h3",
+        "d1h1"
+      ]
+    },
+    {
+      "move": "f4g5",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "g5f4",
+        "f2g1",
+        "f4f3",
+        "g1h2",
+        "d8d1",
+        "h2h3",
+        "d1h1"
+      ]
+    },
+    {
+      "move": "f4g3",
+      "outcome": "",
+      "reply": "e2f1",
+      "verified": [
+        "d8e8",
+        "f1g1",
+        "e8e1"
+      ]
+    },
+    {
+      "move": "f4e5",
+      "outcome": "",
+      "reply": "e2f3",
+      "verified": [
+        "e5f5",
+        "f3f2",
+        "f5f4",
+        "f2g1",
+        "f4f3",
+        "g1h2",
+        "d8d1",
+        "h2h3",
+        "d1h1"
+      ]
+    },
+    {
+      "move": "d8e8",
+      "outcome": "",
+      "reply": "e2d2",
+      "verified": [
+        "e8e3",
+        "d2c2",
+        "f4f3",
+        "c2d2",
+        "f3f2",
+        "d2d1",
+        "e3e2",
+        "d1c1",
+        "f2e1",
+        "c1b1",
+        "e1d1",
+        "b1a1",
+        "d1c2",
+        "a1a2",
+        "e2e3",
+        "a2a1",
+        "e3a3"
+      ]
+    },
+    {
+      "move": "d8f8",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "f8e8",
+        "f2g2",
+        "e8e2",
+        "g2h1",
+        "f4g3",
+        "h1g1",
+        "e2e1"
+      ]
+    },
+    {
+      "move": "d8g8",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "g8e8",
+        "f2g2",
+        "e8e2",
+        "g2h1",
+        "f4g3",
+        "h1g1",
+        "e2e1"
+      ]
+    },
+    {
+      "move": "d8h8",
+      "outcome": "",
+      "reply": "e2f1",
+      "verified": [
+        "f4f3",
+        "f1e1",
+        "h8d8",
+        "e1f1",
+        "d8d1"
+      ]
+    },
+    {
+      "move": "d8c8",
+      "outcome": "",
+      "reply": "e2d3",
+      "verified": [
+        "f4e5",
+        "d3e3",
+        "c8d8",
+        "e3f3",
+        "e5f5",
+        "f3f2",
+        "f5f4",
+        "f2g1",
+        "f4f3",
+        "g1h2",
+        "d8d1",
+        "h2h3",
+        "d1h1"
+      ]
+    },
+    {
+      "move": "d8b8",
+      "outcome": "",
+      "reply": "e2f1",
+      "verified": [
+        "f4f3",
+        "f1e1",
+        "b8d8",
+        "e1f1",
+        "d8d1"
+      ]
+    },
+    {
+      "move": "d8a8",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "a8e8",
+        "f2g2",
+        "e8e2",
+        "g2h1",
+        "f4g3",
+        "h1g1",
+        "e2e1"
+      ]
+    },
+    {
+      "move": "d8d7",
+      "outcome": "",
+      "reply": "e2f1",
+      "verified": [
+        "f4f3",
+        "f1e1",
+        "d7d8",
+        "e1f1",
+        "d8d1"
+      ]
+    },
+    {
+      "move": "d8d6",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "d6e6",
+        "f2g2",
+        "e6e2",
+        "g2h1",
+        "f4g3",
+        "h1g1",
+        "e2e1"
+      ]
+    },
+    {
+      "move": "d8d5",
+      "outcome": "",
+      "reply": "e2f2",
+      "verified": [
+        "d5e5",
+        "f2f1",
+        "f4g3",
+        "f1g1",
+        "e5e1"
+      ]
+    },
+    {
+      "move": "d8d4",
+      "outcome": "",
+      "reply": "e2e1",
+      "verified": [
+        "f4f3",
+        "e1f1",
+        "d4d1"
+      ]
+    },
+    {
+      "move": "d8d3",
+      "outcome": "dead_position",
+      "reply": "e2d3"
+    },
+    {
+      "move": "d8d2",
+      "outcome": "dead_position",
+      "reply": "e2d2"
+    },
+    {
+      "move": "d8d1",
+      "outcome": "dead_position",
+      "reply": "e2d1"
+    },
+    {
+      "move": "d8e8c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8f8c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8g8c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8h8c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8c8c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8b8c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8a8c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8d7c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8d6c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8d5c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8d4c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8d3c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8d2c",
+      "outcome": "dead_position"
+    },
+    {
+      "move": "d8d1c",
+      "outcome": "dead_position"
+    }
+  ],
+  "counts": {
+    "draw_by_capture": 3,
+    "draw_on_conversion": 14,
+    "guided_mate": 17
+  },
+  "failures": [],
+  "options": 34
+}

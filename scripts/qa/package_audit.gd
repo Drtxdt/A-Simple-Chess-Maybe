@@ -36,7 +36,7 @@ func _initialize() -> void:
 	if files.size() < 100: failures.append("Resource inventory is unexpectedly incomplete")
 	if not str(ProjectSettings.get_setting("autoload/ForgeRuntime","")).is_empty(): failures.append("Editor debug bridge autoload is enabled")
 	if FileAccess.file_exists("res://addons/godot_forge/plugin.cfg"): failures.append("Editor plugin was exported")
-	for path: String in ["res://scenes/main.tscn","res://assets/data/coach_graph.json"]:
+	for path: String in ["res://scenes/main.tscn","res://assets/data/coach_graph.json","res://assets/data/krk.bin","res://assets/shaders/ink_carving.gdshader"]:
 		if not ResourceLoader.exists(path) and not FileAccess.file_exists(path): failures.append("Missing production resource: "+path)
 	var report := {"completed":true,"failures":failures,"file_count":files.size(),"resource_bytes":bytes,
 		"version":ProjectSettings.get_setting("application/config/version",""),"engine":Engine.get_version_info().string,

@@ -61,11 +61,9 @@
 [ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_thumb_finger.obj" id="59"]
 [ext_resource type="ArrayMesh" path="res://assets/models/carved_listener_reachupper.obj" id="60"]
 [ext_resource type="ArrayMesh" path="res://assets/models/carved_listener_reachforearm.obj" id="61"]
-[ext_resource type="Material" path="res://assets/materials/wood.tres" id="62"]
-[ext_resource type="Material" path="res://assets/materials/page.tres" id="63"]
-[ext_resource type="Material" path="res://assets/materials/hair.tres" id="64"]
-[ext_resource type="FontVariation" path="res://assets/fonts/Reading.tres" id="65"]
-[ext_resource type="PackedScene" path="res://scenes/pieces/white_7.tscn" id="66"]
+[ext_resource type="Material" path="res://assets/materials/page.tres" id="62"]
+[ext_resource type="Material" path="res://assets/materials/hair.tres" id="63"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_7.tscn" id="64"]
 
 [sub_resource type="StandardMaterial3D" id="R1"]
 shading_mode = 0
@@ -207,22 +205,53 @@ tracks/0/keys = {"times": PackedFloat32Array(0, 0.26, 0.72, 1), "transitions": P
 _data = {&"offer": SubResource("R16"), &"conceal": SubResource("R17"), &"hesitate": SubResource("R18"), &"continue": SubResource("R19"), &"move": SubResource("R20")}
 
 [sub_resource type="BoxMesh" id="R22"]
-size = Vector3(0.88000, 0.03500, 0.45000)
+size = Vector3(0.62000, 0.00900, 0.30000)
 
 [sub_resource type="BoxMesh" id="R23"]
-size = Vector3(0.84000, 0.01400, 0.41000)
+size = Vector3(0.62000, 0.01000, 0.30000)
 
 [sub_resource type="BoxMesh" id="R24"]
-size = Vector3(0.02500, 0.01200, 0.05500)
+size = Vector3(0.13800, 0.00180, 0.00800)
 
 [sub_resource type="BoxMesh" id="R25"]
-size = Vector3(0.02500, 0.01200, 0.05500)
+size = Vector3(0.07260, 0.00180, 0.00800)
 
 [sub_resource type="BoxMesh" id="R26"]
-size = Vector3(0.02500, 0.01200, 0.05500)
+size = Vector3(0.11454, 0.00180, 0.00800)
 
 [sub_resource type="BoxMesh" id="R27"]
-size = Vector3(0.02500, 0.01200, 0.05500)
+size = Vector3(0.11000, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R28"]
+size = Vector3(0.09108, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R29"]
+size = Vector3(0.09130, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R30"]
+size = Vector3(0.13800, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R31"]
+size = Vector3(0.07260, 0.00180, 0.00800)
+
+[sub_resource type="StandardMaterial3D" id="R32"]
+albedo_color = Color(0.52, 0.047, 0.019, 1)
+roughness = 0.73
+
+[sub_resource type="CylinderMesh" id="R33"]
+top_radius = 0.069
+bottom_radius = 0.075
+height = 0.011
+radial_segments = 13
+
+[sub_resource type="CylinderMesh" id="R34"]
+top_radius = 0.062
+bottom_radius = 0.057
+height = 0.004
+radial_segments = 16
+
+[sub_resource type="BoxMesh" id="R35"]
+size = Vector3(0.06100, 0.00100, 0.01100)
 
 [node name="Listener" type="Node3D"]
 script = ExtResource("1")
@@ -603,56 +632,81 @@ visible = false
 libraries = {&"": SubResource("R21")}
 
 [node name="ContinueProp" type="Node3D" parent="."]
-position = Vector3(0.90000, 0.18000, 0.25000)
-rotation = Vector3(0.00000, 3.14159, 0.00000)
+position = Vector3(0.80000, 0.17100, 0.25000)
+rotation = Vector3(0.00000, 3.03659, 0.00000)
 visible = false
 
-[node name="Backing" type="MeshInstance3D" parent="ContinueProp"]
+[node name="BottomLeaf" type="MeshInstance3D" parent="ContinueProp"]
 mesh = SubResource("R22")
 position = Vector3(0.00000, 0.00000, 0.00000)
 material_override = ExtResource("62")
+rotation = Vector3(0.00000, 0.04800, 0.00000)
 
 [node name="Page" type="MeshInstance3D" parent="ContinueProp"]
 mesh = SubResource("R23")
-position = Vector3(0.00000, 0.02800, 0.00000)
+position = Vector3(0.00000, 0.00900, 0.00000)
+material_override = ExtResource("62")
+
+[node name="Move0_0" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R24")
+position = Vector3(-0.18600, 0.01550, -0.09000)
 material_override = ExtResource("63")
 
-[node name="Stitch0" type="MeshInstance3D" parent="ContinueProp"]
-mesh = SubResource("R24")
-position = Vector3(-0.32000, 0.04100, 0.16000)
-material_override = ExtResource("64")
-
-[node name="Stitch1" type="MeshInstance3D" parent="ContinueProp"]
+[node name="Move0_1" type="MeshInstance3D" parent="ContinueProp"]
 mesh = SubResource("R25")
-position = Vector3(-0.11000, 0.04100, 0.16000)
-material_override = ExtResource("64")
+position = Vector3(-0.05270, 0.01550, -0.09000)
+material_override = ExtResource("63")
 
-[node name="Stitch2" type="MeshInstance3D" parent="ContinueProp"]
+[node name="Move1_0" type="MeshInstance3D" parent="ContinueProp"]
 mesh = SubResource("R26")
-position = Vector3(0.10000, 0.04100, 0.16000)
-material_override = ExtResource("64")
+position = Vector3(-0.19773, 0.01550, -0.03600)
+material_override = ExtResource("63")
 
-[node name="Stitch3" type="MeshInstance3D" parent="ContinueProp"]
+[node name="Move1_1" type="MeshInstance3D" parent="ContinueProp"]
 mesh = SubResource("R27")
-position = Vector3(0.31000, 0.04100, 0.16000)
-material_override = ExtResource("64")
+position = Vector3(-0.03400, 0.01550, -0.03600)
+material_override = ExtResource("63")
 
-[node name="Word" type="Label3D" parent="ContinueProp"]
-text = "继续"
-font = ExtResource("65")
-font_size = 72
-pixel_size = 0.005
-position = Vector3(0.00000, 0.04300, -0.01500)
-rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.14, 0.12, 0.08, 1)
-outline_size = 0
-no_depth_test = false
-double_sided = false
+[node name="Move2_0" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R28")
+position = Vector3(-0.20946, 0.01550, 0.01800)
+material_override = ExtResource("63")
+
+[node name="Move2_1" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R29")
+position = Vector3(-0.04335, 0.01550, 0.01800)
+material_override = ExtResource("63")
+
+[node name="Move3_0" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R30")
+position = Vector3(-0.18600, 0.01550, 0.07200)
+material_override = ExtResource("63")
+
+[node name="Move3_1" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R31")
+position = Vector3(-0.05270, 0.01550, 0.07200)
+material_override = ExtResource("63")
+
+[node name="Seal" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R33")
+position = Vector3(0.19200, 0.02200, 0.01200)
+material_override = SubResource("R32")
+
+[node name="Stamp" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R34")
+position = Vector3(0.19200, 0.02800, 0.01200)
+material_override = SubResource("R32")
+
+[node name="Cut" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R35")
+position = Vector3(0.19200, 0.03100, 0.01200)
+material_override = ExtResource("5")
+rotation = Vector3(0.00000, 0.55000, 0.00000)
 
 [node name="PressPoint" type="Marker3D" parent="ContinueProp"]
-position = Vector3(0.00000, 0.07000, 0.00000)
+position = Vector3(0.19200, 0.03200, 0.01200)
 
-[node name="HiddenSeal" parent="RightArm/Hand" instance=ExtResource("66")]
+[node name="HiddenSeal" parent="RightArm/Hand" instance=ExtResource("64")]
 position = Vector3(0.00000, 0.03500, -0.09000)
 scale = Vector3(0.43000, 0.43000, 0.43000)
 visible = false

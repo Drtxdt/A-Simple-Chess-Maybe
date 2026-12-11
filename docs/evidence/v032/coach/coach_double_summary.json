@@ -1,0 +1,13 @@
+{
+  "attempts": 305,
+  "failures": [],
+  "in_place": 6,
+  "max_new_black_decisions": 3,
+  "policy": "production OpponentPolicy and CoachSolver; no reseeding after failure",
+  "rejected_count": 49,
+  "rewind": 250,
+  "samples": 256,
+  "seed": 19283503,
+  "undo_between_errors": 0,
+  "unpromised_second_hint": 181
+}

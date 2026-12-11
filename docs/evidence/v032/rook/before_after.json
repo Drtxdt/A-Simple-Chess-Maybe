@@ -1,0 +1,294 @@
+{
+  "engine": "Godot 4.7.2 Linux headless",
+  "before_commit": "8530be0c275d7575a4b87261157b306e0ffcb174",
+  "method": "Reconstruct board, try both sides and both loan flags, no previous visits, guided first encounter. Simulate request and obey highest-priority hint. A timeout triggers draw advice if available. No GUI, player, save, or exact user history is assumed. Timings are illustrative under concurrent test load.",
+  "before": [
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 b - - 0 1",
+      "loan": 0,
+      "outcome": "black_win",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "d8d5",
+          "proof": "proven",
+          "stall": "none",
+          "time_ms": 940,
+          "timeout": false
+        },
+        {
+          "move": "e2e1"
+        },
+        {
+          "move": "f4f3",
+          "proof": "proven",
+          "stall": "none",
+          "time_ms": 186,
+          "timeout": false
+        },
+        {
+          "move": "e1f1"
+        },
+        {
+          "move": "d5d1",
+          "proof": "proven",
+          "stall": "mate_in_one",
+          "time_ms": 7,
+          "timeout": false
+        }
+      ]
+    },
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 b - - 0 1",
+      "loan": 1,
+      "outcome": "dead_position",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "d8e8c",
+          "proof": "unresolved",
+          "stall": "draw_move",
+          "time_ms": 1202,
+          "timeout": true
+        }
+      ]
+    },
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 w - - 0 1",
+      "loan": 0,
+      "outcome": "black_win",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "e2e1"
+        },
+        {
+          "move": "f4f3",
+          "proof": "proven",
+          "stall": "none",
+          "time_ms": 263,
+          "timeout": false
+        },
+        {
+          "move": "e1f1"
+        },
+        {
+          "move": "d8d1",
+          "proof": "proven",
+          "stall": "mate_in_one",
+          "time_ms": 7,
+          "timeout": false
+        }
+      ]
+    },
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 w - - 0 1",
+      "loan": 1,
+      "outcome": "dead_position",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "e2f1"
+        },
+        {
+          "move": "d8e8c",
+          "proof": "unresolved",
+          "stall": "draw_move",
+          "time_ms": 1204,
+          "timeout": true
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 b - - 0 1",
+      "loan": 0,
+      "outcome": "black_win",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "d8d7",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 41,
+          "timeout": false
+        },
+        {
+          "move": "e2f2"
+        },
+        {
+          "move": "d7e7",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 20,
+          "timeout": false
+        },
+        {
+          "move": "f2g2"
+        },
+        {
+          "move": "e7e2",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 15,
+          "timeout": false
+        },
+        {
+          "move": "g2g1"
+        },
+        {
+          "move": "f4g3",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 8,
+          "timeout": false
+        },
+        {
+          "move": "g1f1"
+        },
+        {
+          "move": "e2e3",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 4,
+          "timeout": false
+        },
+        {
+          "move": "f1g1"
+        },
+        {
+          "move": "e3e1",
+          "proof": "proven",
+          "stall": "mate_in_one",
+          "time_ms": 1,
+          "timeout": false
+        }
+      ]
+    },
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 b - - 0 1",
+      "loan": 1,
+      "outcome": "black_win",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "d8d7",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 20,
+          "timeout": false
+        },
+        {
+          "move": "e2f1"
+        },
+        {
+          "move": "f4f3",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 12,
+          "timeout": false
+        },
+        {
+          "move": "f1e1"
+        },
+        {
+          "move": "d7d8",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 6,
+          "timeout": false
+        },
+        {
+          "move": "e1f1"
+        },
+        {
+          "move": "d8d1",
+          "proof": "proven",
+          "stall": "mate_in_one",
+          "time_ms": 2,
+          "timeout": false
+        }
+      ]
+    },
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 w - - 0 1",
+      "loan": 0,
+      "outcome": "black_win",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "e2e1"
+        },
+        {
+          "move": "f4f3",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 6,
+          "timeout": false
+        },
+        {
+          "move": "e1f1"
+        },
+        {
+          "move": "d8d1",
+          "proof": "proven",
+          "stall": "mate_in_one",
+          "time_ms": 1,
+          "timeout": false
+        }
+      ]
+    },
+    {
+      "fen": "3r4/8/8/8/5k2/8/4K3/8 w - - 0 1",
+      "loan": 1,
+      "outcome": "black_win",
+      "repeated": [],
+      "steps": [
+        {
+          "move": "e2f1"
+        },
+        {
+          "move": "f4f3",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 17,
+          "timeout": false
+        },
+        {
+          "move": "f1e1"
+        },
+        {
+          "move": "d8d7",
+          "proof": "proven",
+          "stall": "rook_finish",
+          "time_ms": 8,
+          "timeout": false
+        },
+        {
+          "move": "e1f1"
+        },
+        {
+          "move": "d7d1",
+          "proof": "proven",
+          "stall": "mate_in_one",
+          "time_ms": 3,
+          "timeout": false
+        }
+      ]
+    }
+  ],
+  "hashes": {
+    "scripts/core/rook_guide.gd": "0d3394af5135c78f1195ceddd0b55a837ffafa103a385d884ff80d26a5bfd007",
+    "scripts/core/coach_solver.gd": "bc5627b543ad5892eb9331224600e15889938c0d8c35bd8a6d0c74165ed0bb47",
+    "scripts/core/coach_session.gd": "727b7ac5c8daf9702c6ea67cede5540c02748582624f05e640e7202b8741d6a2",
+    "scripts/core/chess_ai.gd": "eb79ff27bd361d16280a79b4b510808088c8ac1934535d216eafb3400395d200",
+    "scripts/core/move_preview.gd": "d7431cf455f914f5a105324a28be42c2b77789593238e9e5cce0c19329694aa8",
+    "scripts/core/opponent_policy.gd": "63f370ea720f33ed90cdf221832d7b484921516bde217447b03cbe86dd15266f",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/rules.gd": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366",
+    "tests/rook_probe.gd": "19f8ac51ab3462d8d271f9b0dabc4b28f29cfbcf6b7acab4de5598db64999673",
+    "tests/rook_coach_test.gd": "03405e23def86fc3c0b9b182f712ceaf88d31062a8374b21c343c534648de82c",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc"
+  }
+}

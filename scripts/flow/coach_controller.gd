@@ -227,7 +227,7 @@ func ready_turn() -> void:
 		advice_free = false
 		hint_level = int(game.profile.get("guide",{}).get("hint_levels",{}).get(signature.sha256_text(),0))
 		last_signature = signature
-		history.capture(game.board,game.move_log,intent,{"evasions":game.campaign_evasions,"phase":"battle","theme":"ink"})
+		history.capture(game.board,game.move_log,intent,{"evasions":game.campaign_evasions,"phase":"battle","theme":game.theme_name})
 		last_black_action = _logged_black_move()
 		var step := Session.decision_sample(game.board,intent,last_black_action)
 		if not samples.is_empty() and samples[-1].get("signature","") == signature: samples[-1] = step
@@ -394,6 +394,8 @@ func display_hint() -> void:
 	var action: Dictionary = proof.move if proof.get("status","") == "proven" else proof.fallback_move
 	game.view.highlight(-1,[])
 	panel.get_node("Hint/Level").text = "提示 · %d / 3" % hint_level
+	if proof.get("source","") == "krk":
+		panel.get_node("Hint/Level").text = "单车收网  ·  %d / 3" % hint_level
 	panel.get_node("Hint/Reason").text = proof.reason
 	if advice_free: panel.get_node("Hint/Reason").text = "这是一种合法走法，还没有核实能赢。"
 	if hint_level >= 2:
@@ -402,7 +404,8 @@ func display_hint() -> void:
 		game.view.marker(king,Color(.67,.48,.22,.90),true)
 	if hint_level >= 3:
 		game.view.hint_ghost(action)
-		panel.get_node("Hint/Reason").text = ("把车翻成炮，再落到棋影。" if action.get("kind","") == "cannon" else "拿起亮着的棋，落到棋影。")
+		if proof.get("source","") != "krk":
+			panel.get_node("Hint/Reason").text = ("把车翻成炮，再落到棋影。" if action.get("kind","") == "cannon" else "拿起亮着的棋，落到棋影。")
 		if advice_free: panel.get_node("Hint/Reason").text += " 这条路尚未核实能赢。"
 	# Advice deliberately neither selects a conversion nor consumes its charge.
 	refresh()
@@ -428,7 +431,7 @@ func preview_action(action: Dictionary) -> void:
 	refresh()
 
 func preview_reply() -> void:
-	if preview.is_empty() or not active(): return
+	if preview.is_empty() or not active() or preview.get("outcome","") != "": return
 	queue_job("reply",preview.state.copy())
 	panel.get_node("Preview/Reason").text = "只试一种合法应手。还没有落子。"
 
@@ -458,7 +461,7 @@ func before_move(action: Dictionary) -> void:
 	moves_before = game.board.copy()
 	if game.board.turn == -1:
 		last_black_action = action.duplicate(true)
-		history.capture(game.board,game.move_log,intent,{"evasions":game.campaign_evasions,"phase":"battle","theme":"ink"})
+		history.capture(game.board,game.move_log,intent,{"evasions":game.campaign_evasions,"phase":"battle","theme":game.theme_name})
 		if not proof.is_empty() and not needs_history_rebuild: history.mark_proven(proof)
 		loss.clear()
 	token += 1
@@ -499,8 +502,9 @@ func open_recovery(last_only: bool = false) -> void:
 	restore_needs_proof = not last_only
 	pending_restore = history.last_decision(game.board,intent) if last_only else history.latest_anchor(game.board,intent)
 	if pending_restore.is_empty():
-		game.show_modal("回到落炮时刻？","现局会保留在旧棋谱里。不会代你落子。",[
-			["回到落炮时刻",func() -> void: game.resume_at_counter()], ["留在这里",cancel_recovery]])
+		var label: String = game.return_label()
+		game.show_modal(label+"？","现局会保留在旧棋谱里。不会代你落子。",[
+			[label,func() -> void: game.resume_at_counter()], ["留在这里",cancel_recovery]])
 		return
 	var restored := BoardState.from_dict(pending_restore.state)
 	var depth: int = maxi(1,(game.move_log.size()-pending_restore.move_log.size()+1)/2)
@@ -607,6 +611,7 @@ func refresh() -> void:
 	panel.get_node("Tools/Trial").disabled = game.busy or game.board == null or game.board.turn != -1
 	panel.get_node("Tools/Box").disabled = game.busy
 	panel.get_node("Preview").visible = usable and not preview.is_empty()
+	panel.get_node("Preview/Reply").disabled = preview.get("outcome","") != ""
 	panel.get_node("Hint").visible = usable and hint_requested and preview.is_empty()
 	var reason := stagnation_reason() if usable and preview.is_empty() else ""
 	var priority: bool = proof.get("status","") != "proven" and stall.get("kind","") in ["mate_in_one","draw_move","draw_claim","forced_defence"]

@@ -121,6 +121,11 @@ func begin_match(repay: bool = false, variant: String = "first") -> Dictionary:
 	recording_offset = 0
 	return _current().duplicate(true)
 
+func is_ordinary() -> bool:
+	# Old imports may start with a plausible move but lack a trustworthy origin.
+	if recording_offset != 0 or recording_origin.is_empty() or not OpeningFreedom.is_plain(game.move_log): return false
+	return SaveStore.same_state(BoardState.from_dict(recording_origin),OpeningFreedom.plain_opening())
+
 func reset_recording() -> void:
 	# Explicit restoration to the canonical checkpoint has its own complete,
 	# verifiable opening prefix, even if this attempt began from an old import.
@@ -236,7 +241,7 @@ func before_death() -> bool:
 	if game.coach: anchor = game.coach.history.latest_anchor(game.board, _current().intent)
 	death_snapshot = {"match_id": id, "visit_id": "loss-" + id, "board": game.board.to_dict(),
 		"move_log": game.move_log.duplicate(true), "coach": coaching, "anchor": anchor,
-		"returned": false, "loan_confirmed": false}
+		"returned": false, "loan_confirmed": false, "ordinary": is_ordinary()}
 	_clear_return_cache()
 	# latest_anchor has just verified this live history's actual proof. Reusing
 	# that result does not reparse thirteen long logs every time a receipt opens.
@@ -358,6 +363,8 @@ func offer_debt() -> Dictionary:
 		return {"pending": true}
 	var visit := str(death_snapshot.get("visit_id", "loss-" + str(_current().id)))
 	pending_loan = Memory.prepare_loan(game.profile, visit, target.destination)
+	if not pending_loan.is_empty() and target.destination == "checkpoint" and death_snapshot.get("ordinary",false):
+		pending_loan.text = "回到第一手 · 欠一盘"
 	if pending_loan.is_empty(): return {}
 	game.show_modal("死神", "这个字，一直是我借给你的。", [
 		[pending_loan.text, confirm_debt], ["留在这里", cancel_debt]])
@@ -450,14 +457,23 @@ func return_from_death() -> bool:
 		game.board = BoardState.from_dict(entry.state)
 		game.move_log = entry.move_log.duplicate()
 		game.campaign_evasions = int(entry.get("meta", {}).get("evasions", 0))
+	elif death_snapshot.get("ordinary",false):
+		game.board = Prologue.opening()
+		game.move_log = []
+		game.campaign_evasions = 0
+		if game.coach:
+			game.coach.reset()
+			game.coach.intent = _current().intent.duplicate(true)
 	else:
 		game.board = Prologue.checkpoint()
 		game.move_log = Prologue.COUNTER.duplicate()
 		game.campaign_evasions = 0
 	game.profile.ledger.retries = int(game.profile.ledger.retries) + 1
 	death_snapshot["returned"] = true
-	game.phase = "battle"
-	game.theme_name = "ink"
+	game.phase = "opening" if game.move_log.is_empty() else "battle"
+	var plain: bool = bool(death_snapshot.get("ordinary",false)) and not game.move_log.is_empty()
+	game.theme_name = "hall" if plain or game.phase == "opening" else "ink"
+	if plain: recording_origin = OpeningFreedom.plain_opening().to_dict()
 	var saved := await _durable()
 	if not _owns_commit(epoch, id): return false
 	if not saved:
@@ -477,7 +493,7 @@ func return_from_death() -> bool:
 		return false
 	game.busy = false
 	if game.get("closing") == true: return true
-	game.set_theme("ink")
+	game.set_theme(game.theme_name)
 	game.view.present(game.board)
 	game.show_phase()
 	game.say("司律者", "棋留在这里。这次你来换一手。")
@@ -520,10 +536,11 @@ func play_other_continue(fate: String = "") -> void:
 	var motion: Tween
 	if actor:
 		actor.visible = true
-		actor.position = Vector3(0, -.05, -1.65) if fate == "execute" else Vector3(-.12, -.05, -1.70)
-		actor.rotation.y = 0.0 if fate == "execute" else -.10
+		# Keep the player in the opposite chair. The slip rests just beyond the board.
+		actor.position = Vector3(0, -.05, -1.65)
+		actor.rotation.y = 0.0
 		actor.show_continue(true, fate == "execute")
-	game.say("", "")
+	game.say("司律者", "棋谱已经封好了。")
 	_label("UI/Root/Header/Status", "")
 	_visible("UI/Root/Dialogue", true)
 	_visible("UI/Root/BottomActions", continue_started.size() >= 3)
@@ -534,7 +551,7 @@ func play_other_continue(fate: String = "") -> void:
 	if camera and not _quick():
 		lift = game.get_node("World").create_tween()
 		lift.tween_property(camera, "position", camera_position + Vector3(0, .48, -.18), .65)
-	await _beat(.65, token, generation)
+	await _beat(1.25, token, generation)
 	if _interrupted(token, generation):
 		_abort_continue(token, lift, motion, camera, camera_position)
 		return
@@ -546,11 +563,13 @@ func play_other_continue(fate: String = "") -> void:
 				_abort_continue(token, lift, motion, camera, camera_position)
 				return
 		if skip_continue: actor.cancel_performance()
-	game.say("死神", "你欠我一盘棋。我说过要跟谁下吗？" if int(game.profile.ledger.debts) > 0 else "这回，按继续的是他。")
+		actor.set_impression(true)
+	game.say("死神", "你欠的是一盘棋。陪他下，也算。" if int(game.profile.ledger.debts) > 0 else "别看我。这次读档的是他。")
 	var record: Dictionary = game.profile.campaign.get("last_record", {})
 	if _trusted_record(record):
 		var floor_ply := 2 if record.moves.slice(0, 2) == Prologue.COUNTER else 0
-		for ply in range(record.states.size() - 2, floor_ply - 1, -1):
+		# Only the last few moves turn back. Never make a long game play backwards in full.
+		for ply in range(record.states.size() - 2, maxi(floor_ply,record.states.size()-6) - 1, -1):
 			if skip_continue: break
 			var frame := Memory.replay(record, ply)
 			if frame.get("ok", false):
@@ -559,11 +578,11 @@ func play_other_continue(fate: String = "") -> void:
 				var source := ChessRules.square(code.substr(0, 2))
 				var destination := ChessRules.square(code.substr(2, 2))
 				game.view.line(destination, source, Color(.50, .43, .31, .7))
-			await _beat(.14, token, generation)
+			await _beat(.32, token, generation)
 			if _interrupted(token, generation):
 				_abort_continue(token, lift, motion, camera, camera_position)
 				return
-	await _beat(.8, token, generation)
+	await _beat(1.45, token, generation)
 	if _interrupted(token, generation):
 		_abort_continue(token, lift, motion, camera, camera_position)
 		return
@@ -614,7 +633,13 @@ func offer_rematch() -> void:
 	if int(game.profile.ledger.debts) > 0: options.append(["还他一盘", func() -> void: start_rematch(true)])
 	options.append(["把上一盘摆回来", func() -> void: open_replay()])
 	options.append(["到这里就好", decline_rematch])
-	game.show_modal("继续", "棋还在桌上。由你决定。", options)
+	var plain := is_ordinary()
+	if not plain:
+		options.insert(1,["从第一手重下", func() -> void: start_rematch(false,true)])
+	var line := "他把车摆回了原处。要看看它藏了什么吗？" if plain else "那枚印记还没干。他在等你点头。"
+	if bool(game.profile.get("settings",{}).get("reduced_motion",false)):
+		line = "死神说，这次读档的是他。"
+	game.show_modal("再来一盘？", line, options)
 	_persist()
 	refresh()
 
@@ -625,7 +650,7 @@ func decline_rematch() -> void:
 	_persist()
 	game.show_main_menu()
 
-func start_rematch(repay: bool = false) -> bool:
+func start_rematch(repay: bool = false, from_start: bool = false) -> bool:
 	if game.busy or game.phase == "replay": return false
 	if repay and int(game.profile.ledger.debts) <= 0: return false
 	_animation_token += 1
@@ -635,14 +660,15 @@ func start_rematch(repay: bool = false) -> bool:
 	game.in_menu = false
 	game.hide_modal()
 	if game.coach: game.coach.reset()
+	var reopen := from_start or is_ordinary()
 	begin_match(repay, "auto")
-	game.board = Prologue.checkpoint()
-	game.move_log = Prologue.COUNTER.duplicate()
+	game.board = Prologue.opening() if reopen else Prologue.checkpoint()
+	game.move_log = [] if reopen else Prologue.COUNTER.duplicate()
 	game.campaign_evasions = 0
-	game.phase = "battle"
+	game.phase = "opening" if reopen else "battle"
 	var actor := game.get_node_or_null("World/Opponent")
 	if actor: actor.show_continue(false)
-	game.set_theme("ink")
+	game.set_theme("hall" if reopen else "ink")
 	game.view.present(game.board)
 	game.show_phase()
 	_persist()
@@ -842,6 +868,7 @@ func refresh() -> void:
 		if actor:
 			actor.visible = true
 			actor.show_continue(true, _fate() == "execute")
+			if game.phase == "rematch_offer": actor.set_impression(true)
 		if game.phase == "rematch_offer":
 			var record: Dictionary = game.profile.campaign.get("last_record", {})
 			if _trusted_record(record):
@@ -863,7 +890,7 @@ func refresh() -> void:
 		_visible("UI/Root/Dialogue", true)
 		_visible("UI/Root/BottomActions", true)
 		var next := game.get_node_or_null("UI/Root/BottomActions/Next") as Button
-		if next: next.text = "继续 · 裁决"
+		if next: next.text = "裁决"
 
 func to_dict() -> Dictionary:
 	# Replay, trial boards and unconfirmed receipts never enter the save.

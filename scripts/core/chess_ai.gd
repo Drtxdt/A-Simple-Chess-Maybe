@@ -21,6 +21,8 @@ func choose(state: BoardState, depth: int = 3, novice: bool = false, budget: int
 	if moves.is_empty() or ChessRules.evaluate_outcome(state,moves) != "":
 		return {}
 	if not novice:
+		var rook_move := RookGuide.choose(state,moves)
+		if not rook_move.is_empty(): return rook_move
 		var guided := endgame.choose(state)
 		if not guided.is_empty(): return guided
 	# The same position cannot recur within fewer than four plies. For the usual

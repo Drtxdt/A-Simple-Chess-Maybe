@@ -21,7 +21,8 @@ STABLE_V03 = [
     "v03_persistence_test", "v03_save_queue_test", "v03_save_transaction_test", "v03_save_lifecycle_test", "v03_narrative_preparation_test",
     "v03_coach_session", "v03_controller_contracts", "v03_preview_test",
     "v03_lessons_test", "v03_lesson_flow", "v03_slice_test", "v03_narrative_test",
-    "v03_narrative_flow", "v03_reveal_test", "camera_test",
+    "v03_narrative_flow", "v03_reveal_test", "camera_test", "ink_set_test",
+    "rook_test", "rook_input", "rook_branches", "rook_coach_test", "opening_freedom_test", "ordinary_input_test",
 ]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--packaged", type=Path, help="Run real ordinary flow in the exported executable")

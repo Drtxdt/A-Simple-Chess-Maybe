@@ -85,7 +85,7 @@ func run() -> void:
 	expect(game.view.family == "ink" and game.view.get_node("Scroll").visible, "Ink scroll")
 	expect(game.get_node_or_null("World/InkWorld/Landscape") == null, "No camera card")
 	expect(game.get_node("World/InkWorld/Distant").mesh != null,"Mountain geometry")
-	expect(game.view.pieces[ChessRules.square("h5")].has_node("Glyph"),"White king wears a seal")
+	expect(not game.view.pieces[ChessRules.square("h5")].has_node("Glyph") and game.view.pieces[ChessRules.square("h7")].has_node("Glyph"),"Only the foreign cannon carries a seal")
 	var old: Dictionary = game.board.to_dict()
 	for level in range(3):
 		game.request_hint()

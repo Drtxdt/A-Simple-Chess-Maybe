@@ -1,0 +1,45 @@
+extends SceneTree
+## Report every legal first action at the screenshot position with the loan.
+func _initialize() -> void:
+	var s := ChessRules.from_fen("3r4/8/8/8/5k2/8/4K3/8 b - - 0 1")
+	s.black_relic = 1
+	s.repetition = {ChessRules.position_key(s):1}
+	var intent := {"mode":"guided","variant":"first","seed":0}
+	var policy := OpponentPolicy.new()
+	var solver := CoachSolver.new(policy)
+	var rows := []
+	var failures := []
+	var counts := {"draw_on_conversion":0,"draw_by_capture":0,"guided_mate":0}
+	for move: Dictionary in ChessRules.legal_actions(s):
+		var result := ChessRules.apply_action(s,move)
+		var t: BoardState = result.state
+		var row := {"move":ChessRules.uci(move),"outcome":ChessRules.evaluate_outcome(t)}
+		rows.append(row)
+		if move.kind=="cannon":
+			if row.outcome != "dead_position" or not MovePreview.inspect(s,move).text.contains("和棋"): failures.append(row)
+			counts.draw_on_conversion += 1
+			continue
+		var response := policy.choose(t,intent)
+		if response.is_empty():
+			failures.append(row)
+			continue
+		row.reply = ChessRules.uci(response)
+		var after := ChessRules.apply_action(t,response)
+		t = after.state
+		row.outcome = ChessRules.evaluate_outcome(t)
+		if row.outcome != "":
+			if row.outcome != "dead_position" or after.capture != -4: failures.append(row)
+			counts.draw_by_capture += 1
+			continue
+		var proof := solver.solve(t,intent)
+		if proof.status != "proven" or not solver.verify_line(t,intent,proof.line):
+			failures.append(row)
+			continue
+		row.verified = proof.line
+		counts.guided_mate += 1
+	var report := {"options":rows.size(),"counts":counts,"actions":rows,"failures":failures}
+	var file := FileAccess.open("res://tests/output/rook_detours.json",FileAccess.WRITE)
+	file.store_string(JSON.stringify(report,"  "))
+	file.close()
+	print(JSON.stringify(counts),failures)
+	quit(0 if failures.is_empty() else 1)

@@ -30,21 +30,26 @@ var presentation_epoch := 0
 static func point(index: int, height: float = HEIGHT) -> Vector3:
 	return Vector3((3.5-index%8)*CELL,height,(index/8-3.5)*CELL)
 
-func pick(camera: Camera3D, screen: Vector2) -> int:
-	# Treat the visible upper half as a handle. Plane picking by itself puts
-	# a click on the king's cross a full rank behind its actual base.
-	# Legal ground markers win over a silhouette passing behind the marker.
+# Use the exact same hit region before picking overlays and piece handles.
+# On the seated camera a floating rook choice can overlap the next rank.
+func _marker_at(camera: Camera3D, screen: Vector2) -> int:
 	for cell: int in destinations:
 		var center := to_global(point(cell))
 		var pixel := camera.unproject_position(center)
 		var radius := pixel.distance_to(camera.unproject_position(to_global(point(cell)+Vector3.RIGHT*.102)))
 		if screen.distance_to(pixel) < radius: return cell
+	return -1
+
+func pick(camera: Camera3D, screen: Vector2) -> int:
+	var marker_cell := _marker_at(camera,screen)
+	if marker_cell >= 0: return marker_cell
+	# Treat the visible upper half as a handle. Plane picking by itself puts
+	# a click on the king's cross a full rank behind its actual base.
 	if camera.rotation.x > -1.25:
 		for key: int in pieces:
 			if key == selected_square: continue
 			var kind := absi(state.cells[key])
 			var h: float = [.0,.335,.48,.55,.416,.61,.71,.155][kind]
-			if family == "ink": h = .27 if kind != 7 else .15
 			var low := camera.unproject_position(to_global(point(key)+Vector3.UP*.075))
 			var high := camera.unproject_position(to_global(point(key)+Vector3.UP*h))
 			var r := low.distance_to(camera.unproject_position(to_global(point(key)+Vector3(.092,.075,0))))
@@ -412,7 +417,7 @@ func show_rook_choice(square: int) -> void:
 	rook_choice.show()
 
 func pick_rook_choice(camera: Camera3D, screen: Vector2) -> int:
-	if not rook_choice.visible: return -1
+	if not rook_choice.visible or _marker_at(camera,screen) >= 0: return -1
 	for i in range(2):
 		var slot := rook_choice.get_node("Rook" if i == 0 else "Cannon") as Node3D
 		var center := camera.unproject_position(slot.global_position + Vector3.UP * .18)

@@ -112,7 +112,7 @@ def _steed(wood, foil, death):
     foil.turn([(.136,.14),(.15,.164),(.164,.161),(.174,.14)], 24)
 
 
-def _mitre(wood, foil, y):
+def _mitre(wood, foil, y, ink=False):
     # Two solid lobes separated by an actual oblique cut. The opening is also
     # legible from above: the plane dividing the lobes has a modest Z skew.
     for side in (-1,1):
@@ -122,18 +122,20 @@ def _mitre(wood, foil, y):
             ring = []
             for i in range(15):
                 a = pi*i/14
-                dx = side*(.018+r*sin(a)*.81)
+                dx = side*((.023 if ink else .018)+r*sin(a)*.81)
                 dz = r*cos(a)*.85
-                ring.append((dx+.36*(h-.14)+.24*dz, y+h, dz))
+                offset = .126*(h-.14)+.512*dz if ink else .36*(h-.14)+.24*dz
+                ring.append((dx+offset, y+h, dz))
             rings.append(ring if side == 1 else ring[::-1])
         wood.loft(rings)
-        # Narrow polished lips make the real cut legible in dark wood from above.
-        for direction in (-1,1):
-            foil.sweep([(side*.021+.36*(h-.14)+.24*direction*r*.85,y+h,
-                         direction*r*.85,.007,.007)
-                        for h,r in [(.04,.123),(.096,.153),(.151,.146),
-                                    (.198,.115),(.26,.058),(.298,.023)]],6)
-    foil.bud(.065, y+.312, 0, .036,.037)
+        if not ink:
+            # Narrow polished lips make the real cut legible in dark wood from above.
+            for direction in (-1,1):
+                foil.sweep([(side*.021+.36*(h-.14)+.24*direction*r*.85,y+h,
+                             direction*r*.85,.007,.007)
+                            for h,r in [(.04,.123),(.096,.153),(.151,.146),
+                                        (.198,.115),(.26,.058),(.298,.023)]],6)
+    foil.bud(.019 if ink else .065, y+.312, 0, .036,.037)
     foil.turn([(y-.01,.067),(y+.012,.106),(y+.021,.111),(y+.028,.087)])
 
 
@@ -159,7 +161,7 @@ def _star(wood, foil, y, death):
     foil.bud(0,y+.158,0,.036,.045)
 
 
-def _cross(wood, foil, y, death):
+def _cross(wood, foil, y, death, ink=False):
     wood.turn([(y-.025,.063),(y,.112),(y+.028,.146),(y+.048,.135),
                (y+.099,.09),(y+.11,0)])
     foil.turn([(y+.013,.12),(y+.024,.149),(y+.037,.151),(y+.044,.129)])
@@ -169,9 +171,16 @@ def _cross(wood, foil, y, death):
     outline = [(-.055,.15),(.055,.15),(.034,.037),(.134,.058),
                (.134,-.044),(.034,-.027),(.055,-.147),(-.055,-.147),
                (-.034,-.027),(-.134,-.044),(-.134,.058),(-.034,.037)]
-    foil.plate(outline,y+.205,0,.64,[(-.042,0),(-.041,.87),(-.03,1),
-                                     (.029,1),(.042,.88),(.043,0)])
-    wood.plate([(0,.057),(.057,0),(0,-.057),(-.057,0)],y+.205,0,.64,
+    tilt = .79 if ink else .64
+    if ink:
+        # Leave a lip of the body around the cross for pale squares and sky.
+        wood.plate(outline,y+.205,0,tilt,[(-.039,0),(-.037,1.16),(.024,1.16),
+                                           (.032,1.09),(.032,0)])
+        foil.plate(outline,y+.205,0,tilt,[(.032,0),(.033,1.025),(.045,1),(.046,0)])
+    else:
+        foil.plate(outline,y+.205,0,tilt,[(-.042,0),(-.041,.87),(-.03,1),
+                                         (.029,1),(.042,.88),(.043,0)])
+    wood.plate([(0,.057),(.057,0),(0,-.057),(-.057,0)],y+.205,0,tilt,
                [(.041,1),(.061,.82),(.076,0)])
     if death:
         # A broken nimbus floating behind the memorial cross.
@@ -180,7 +189,7 @@ def _cross(wood, foil, y, death):
                         (k*.20,y+.183,-.105,.021,.02),(k*.165,y+.297,-.16,0,0)],8)
 
 
-def _classic(kind, death):
+def _classic(kind, death, ink=False):
     wood, foil = Cut(), Cut()
     r = [0,.176,.212,.202,.223,.222,.24][kind]
     _foot(wood, foil, r, death)
@@ -213,7 +222,7 @@ def _classic(kind, death):
         if death:
             foil.turn([(y+.117,.1),(y+.13,.111),(y+.14,.104),(y+.15,.087)],12)
     elif kind == 3:
-        _mitre(wood, foil, y)
+        _mitre(wood, foil, y, ink)
     elif kind == 4:
         wood.turn([(y-.01,.121),(y+.013,.169),(y+.033,.185),
                    (y+.126,.185),(y+.137,.157),(y+.137,.105),
@@ -232,7 +241,7 @@ def _classic(kind, death):
     elif kind == 5:
         _star(wood,foil,y,death)
     elif kind == 6:
-        _cross(wood,foil,y,death)
+        _cross(wood,foil,y,death,ink)
     return wood,foil
 
 
@@ -324,50 +333,73 @@ def _funerary(kind):
     return stone,cut
 
 
-def _seal(kind):
-    """Inclined carved seals. Independent silhouettes frame large upright glyphs."""
+def _cannon():
+    # This is the only imported rule. Keep its round lacquer seal and red glyph.
     wood, foil = Cut(), Cut()
-    if kind == 7:
-        wood.turn([(0,0),(0,.194),(.018,.222),(.054,.237),(.119,.233),
-                   (.15,.223),(.168,.2),(.168,0)],40)
-        foil.turn([(.046,.232),(.057,.238),(.079,.237),(.085,.226)],40)
-        foil.turn([(.166,.206),(.177,.199),(.177,.18),(.166,.176)],40)
-        return wood,foil,(.184,0,pi/2,.309)
-    y = [0,.173,.234,.237,.219,.282,.317][kind]
-    tilt=.94
-    r = .182 if kind == 1 else .219
-    outlines = {
-        1: [(sin(a),cos(a)) for a in _angles(24)],
-        2: [(-.98,.64),(-.46,.95),(-.2,1.36),(.26,.92),(.91,.66),
-            (1.06,.18),(.94,-.76),(0,-1.06),(-.94,-.76)],
-        3: [(0,1.54),(.77,.9),(1.02,.33),(.95,-.68),(0,-1.16),
-            (-.95,-.68),(-1.02,.33),(-.77,.9)],
-        4: [(-1,1.15),(-.59,1.15),(-.59,.84),(-.21,.84),(-.21,1.15),
-            (.21,1.15),(.21,.84),(.59,.84),(.59,1.15),(1,1.15),(1,-.95),(-1,-.95)],
-        5: [(-1.14,1.28),(-.56,.93),(0,1.62),(.56,.93),(1.14,1.28),
-            (1,-.52),(.72,-.97),(-.72,-.97),(-1,-.52)],
-        6: [(-.28,1.55),(.28,1.55),(.28,1.19),(.92,1.19),(1.05,.85),
-            (1.05,-.79),(.78,-1.06),(-.78,-1.06),(-1.05,-.79),
-            (-1.05,.85),(-.92,1.19),(-.28,1.19)]
-    }
-    face = [(r*x,r*t) for x,t in outlines[kind]]
-    _foot(wood,foil,r,False)
-    wood.turn([(.106,.136),(.132,.12),(y-.04,.112),
-               (y-.028,.094),(y-.026,0)],16)
-    wood.plate(face,y,0,tilt,[(-.062,0),(-.061,.93),(-.047,1),
-                             (.035,1),(.052,.948),(.052,0)])
-    foil.plate(face,y,0,tilt,[(.051,.886),(.058,.9),(.058,.837),(.05,.832)])
-    return wood,foil,(y+.058*sin(tilt),.058*cos(tilt),tilt,.254 if kind==1 else .308)
+    wood.turn([(0,0),(0,.194),(.018,.222),(.054,.237),(.119,.233),
+               (.15,.223),(.168,.2),(.168,0)],40)
+    foil.turn([(.046,.232),(.057,.238),(.079,.237),(.085,.226)],40)
+    foil.turn([(.166,.206),(.177,.199),(.177,.18),(.166,.176)],40)
+    return wood,foil,(.184,0,pi/2,.309)
+
+
+def _ink_figure(kind):
+    """Same lathed profile in both worlds, with gilding replaced by ink cuts.
+    The extra contrasting marks are all relief on the physical piece, readable
+    both from the chair and from directly overhead. No text or billboard.
+    """
+    wood, trim = _classic(kind, False, ink=True)
+    if kind == 1:
+        # Thin collar at the shoulder, leaving the sphere unbroken.
+        trim.turn([(.303,.096),(.310,.105),(.318,.106),(.321,.099)],28)
+    elif kind == 2:
+        # The narrow light ridge leads from the mane to the brow.
+        trim.sweep([(x,h,0,r,w) for x,h,r,w in [
+            (-.194,.245,.026,.004),(-.18,.337,.025,.013),
+            (-.155,.46,.026,.017),(-.124,.555,.028,.023),
+            (-.068,.608,.041,.023),(-.021,.627,.033,.018),
+            (.022,.632,.027,.013),(.074,.614,.018,.008),(.105,.591,0,0)]],10)
+    elif kind == 3:
+        # An inlaid oblique groove between the mitre lobes. The dark or light
+        # contrasting side of the gap stays visible from the overhead camera.
+        trim.loft([[(.126*(h-.14) + .512*z + dx, .397+h, z)
+                   for dx,z in [(-.022,r),(.022,r),(.022,-r),(-.022,-r)]]
+                   for h,r in [(.026,.076),(.095,.132),(.149,.124),(.20,.097),
+                               (.26,.049),(.294,.018),(.31,0)]])
+    elif kind == 5:
+        # Follow each tapering crown point up to its pearl.
+        for i,a in enumerate(_angles(8)):
+            h = .698 - (.043 if i%2 else 0)
+            trim.sweep([(r*sin(a),y,r*cos(a),d,d)
+                        for r,y,d in [(.124,.562,.015),(.155,.599,.024),
+                                      (.183,h-.022,.017),(.193,h,.008)]],8)
+    return wood, trim
+
+
+def _ink_materials(write):
+    for finish in ['black_body', 'white_body', 'black_trim', 'white_trim', 'cinnabar']:
+        write(f'assets/materials/wash_{finish}.tres',
+              f'''[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+[ext_resource type="Shader" path="res://assets/shaders/ink_carving.gdshader" id="1"]
+[resource]
+shader = ExtResource("1")
+shader_parameter/light_piece = {str(finish.startswith('white')).lower()}
+shader_parameter/inlay = {str(finish.endswith('trim')).lower()}
+shader_parameter/vermilion = {str(finish == 'cinnabar').lower()}
+''')
 
 
 def build_pieces(Scene,mat,v,c,cyl,ball,box,write):
+    _ink_materials(write)
     for family in ('hall','ink','death'):
         prefix = '' if family == 'hall' else family+'_'
         folder = '' if not prefix else family+'/'
         for kind in range(1,8):
             glyph = None
-            if family == 'ink' or kind == 7:
-                body,band,glyph = _seal(kind)
+            if kind == 7:
+                body,band,glyph = _cannon()
+            elif family == 'ink':
+                body,band = _ink_figure(kind)
             elif family == 'death':
                 body,band = _funerary(kind)
             else:
@@ -378,19 +410,27 @@ def build_pieces(Scene,mat,v,c,cyl,ball,box,write):
             for side in ['black','white']:
                 s=Scene('Piece')
                 for name,path in parts:
+                    finish = prefix+(side if name=='Carving' else 'gold')
+                    if family == 'ink':
+                        finish = 'wash_'+side+('_body' if name=='Carving' else '_trim')
+                        if kind == 7 and name == 'Inlay':
+                            finish = 'wash_cinnabar'
                     props={'mesh':s.external(path,'ArrayMesh'),
-                           'material_override':mat(s,prefix+(side if name=='Carving' else 'gold'))}
+                           'material_override':mat(s,finish)}
                     if kind == 2 and not glyph:
                         props['rotation']=v(0,.36 if side=='black' else pi-.36,0)
                     s.node(name,'MeshInstance3D','.',props)
                 if glyph:
                     y,z,tilt,width=glyph
                     dark = side=='black'
-                    color = c(.99,.895,.63) if dark else c(.098,.09,.082)
-                    if kind == 7 and family != 'death':
-                        color = c(1,.56,.27) if dark else c(.63,.056,.012)
+                    color = c(1,.56,.27) if dark else c(.63,.056,.012)
+                    if family == 'death':
+                        color = c(.99,.895,.63) if dark else c(.098,.09,.082)
+                    if family == 'ink':
+                        color = c(1,.383,.197) if dark else c(.68,.104,.044)
+                        width = .262
                     s.node('Glyph','Label3D','.',{
-                        'text':'"'+ ' 兵马象车后王炮'[kind] +'"',
+                        'text':'"炮"',
                         'font':s.external('assets/fonts/Reading.tres','FontVariation'),
                         'font_size':120,'pixel_size':round(width/120,6),
                         'position':v(0,y,z),'rotation':v(-tilt,0,0),

@@ -8,4 +8,7 @@ The meshes, room geometry, shaders and layout were created for this project. See
 - python-chess 1.11.2. GPL-3.0+. Development-only independent rule oracle. Not shipped.
 - Offline KBN/K distances were computed from Ronald de Man's Syzygy data via the Lichess mirror. Hashes are in data/kbnk_provenance.json. The extraction used MIT-licensed Fathom. See FATHOM-LICENSE.txt. No Fathom executable or Python dependency in the game.
 
+- Ink chess pieces and brush material are original procedural meshes and shading. Only the cannon carries a red seal.
+- The offline king-and-rook table is computed locally by tools/make_rook_table.py by reverse traversal of legal positions.
+
 No music, audio effects or voice assets.

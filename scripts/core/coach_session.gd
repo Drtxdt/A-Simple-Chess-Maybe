@@ -43,8 +43,12 @@ static func rebuild_history(data: Variant,intent: Dictionary) -> Dictionary:
 	for entry: Dictionary in prior:
 		if _prefix(entry.move_log,full_log): known[JSON.stringify(entry.move_log)] = entry
 	var solver := CoachSolver.new()
-	var board := Prologue.checkpoint()
-	var log: Array = Prologue.COUNTER.duplicate()
+	var board := CoachHistory.decision_origin(full_log)
+	if board == null:
+		var invalid := result.to_dict()
+		invalid["rebuild"] = diagnostics
+		return invalid
+	var log := full_log.slice(0,2)
 	for index in range(2,full_log.size()+1):
 		if board.turn == -1 and ChessRules.evaluate_outcome(board) == "":
 			var old: Dictionary = known.get(JSON.stringify(log),{})
@@ -87,6 +91,7 @@ static func _prefix(shorter: Array,longer: Array) -> bool:
 static func _graph_proof(state: BoardState,intent: Dictionary,old: Dictionary,solver: CoachSolver) -> Dictionary:
 	var part: Dictionary = solver.policy.graph.variants.get(OpponentPolicy.variant(intent),solver.policy.graph.variants.first)
 	var candidates: Array = part.black.get(ChessRules.position_key(state),[]).duplicate()
+	if candidates.is_empty(): candidates = OpeningFreedom.candidates(state)
 	if old.get("status","") == "proven" and old.get("line",[]) is Array: candidates.append(old)
 	var best: Array = []
 	for candidate: Dictionary in candidates:
@@ -133,6 +138,10 @@ static func stall_reason(state: BoardState,recent: Array,proof: Dictionary,decli
 		if outcome == "black_win":
 			return _with_action(_reason("mate_in_one","这一手就能结束。你来落子。",position,false),action)
 		if outcome in ["stalemate","dead_position","fivefold","seventy_five"]: drawing.append(action)
+	# Don't recommend turning a winning lone rook into a drawn lone cannon,
+	# or ask the player to undo just because this position was seen before.
+	if RookGuide.can_finish(state) and (current_proof or proof.is_empty()):
+		return _reason("rook_finish","",position,false)
 	if not current_proof and not drawing.is_empty():
 		var safe := _with_action(_reason("draw_move","这一手可以守和。",position,false),drawing[0])
 		safe["unique_immediate_draw"] = drawing.size()==1

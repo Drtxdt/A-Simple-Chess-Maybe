@@ -1,5 +1,6 @@
 """Run production coaching proofs; --full includes all 509 and 256 adversarial cases."""
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 import argparse
 import hashlib
 import json
@@ -10,6 +11,7 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--full', action='store_true')
+parser.add_argument('--jobs',type=int,choices=range(1,7),default=1,help='Parallel headless suites. Use 1 for isolated timing.')
 args = parser.parse_args()
 engine = os.environ.get('GODOT_EXE', json.loads((ROOT/'tools/build-lock.json').read_text())['engine'])
 output = ROOT/'tests/output'
@@ -24,11 +26,12 @@ if args.full:
 results = []
 tracked = [ROOT/'scripts/core'/name for name in (
     'board_state.gd','rules.gd','chess_ai.gd','endgame_guide.gd','prologue.gd',
-    'opponent_policy.gd','coach_solver.gd','coach_history.gd')]+[ROOT/'assets/data/coach_graph.json']
+    'opponent_policy.gd','coach_solver.gd','coach_history.gd','coach_session.gd',
+    'opening_freedom.gd','rook_guide.gd')]+[ROOT/'assets/data/coach_graph.json',ROOT/'assets/data/krk.bin']
 tracked += [ROOT/'scripts/core/save_store.gd',ROOT/'scripts/core/encounter_memory.gd']
 fingerprint = {str(path.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(path.read_bytes()).hexdigest() for path in tracked}
 started_at = time.time()
-for suite in suites:
+def run_suite(suite):
     started = time.monotonic()
     try:
         result = subprocess.run([engine, '--headless', '--path', str(ROOT), '--script', f'tests/{suite}.gd', '--', '--qa'],
@@ -38,10 +41,28 @@ for suite in suites:
     except subprocess.TimeoutExpired:
         log, ok = 'FAIL test exceeded 1800 seconds\n', False
     (output/f'{suite}.log').write_text(log, encoding='utf-8')
-    results.append({'test': suite, 'passed': ok, 'seconds': round(time.monotonic()-started, 2)})
+    record = {'test': suite, 'passed': ok, 'seconds': round(time.monotonic()-started, 2)}
     print(suite, 'PASS' if ok else 'FAIL', flush=True)
     if not ok:
         print(log[-4000:], flush=True)
+    return record
+
+if args.jobs == 1:
+    results = [run_suite(suite) for suite in suites]
+else:
+    # Every worker writes different reports. Explicitly wait for upstream
+    # evidence used by replay and rematch_short. Never validate stale outputs.
+    dependencies = {'v03_coach_replay': ('v03_coach_coverage', 'v03_coach_double'),
+                    'v03_coach_rematch_short': ('v03_coach_actual_memory',)}
+    longest = ('v03_coach_two_ply','v03_coach_double','v03_coach_coverage','v03_coach_actual_memory')
+    queue = [s for s in longest if s in suites] + [s for s in suites if s not in longest]
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        tasks = {}
+        for suite in queue:
+            if any(not tasks[req].result()['passed'] for req in dependencies.get(suite, ())):
+                raise SystemExit(f'Blocked {suite}: prerequisite failed')
+            tasks[suite] = pool.submit(run_suite,suite)
+        results = [tasks[suite].result() for suite in suites]
 if args.full:
     checked = subprocess.run([os.sys.executable, '-X', 'utf8', str(ROOT/'tools/coach_score_coverage.py'),
                               '--check', str(output/'coverage_v03.csv')], capture_output=True, text=True, encoding='utf-8')
@@ -49,6 +70,6 @@ if args.full:
     results.append({'test': 'coverage_csv_audit', 'passed': checked.returncode == 0})
 (output/'coach_verification.json').write_text(json.dumps(results, indent=2), encoding='utf-8')
 unchanged = all(hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest for name,digest in fingerprint.items())
-(output/'coach_verification_source.json').write_text(json.dumps({'full':args.full,'started_epoch':started_at,
+(output/'coach_verification_source.json').write_text(json.dumps({'full':args.full,'jobs':args.jobs,'started_epoch':started_at,
     'completed_epoch':time.time(),'source_sha256':fingerprint,'source_unchanged_during_run':unchanged},indent=2),encoding='utf-8')
 raise SystemExit(0 if unchanged and all(r['passed'] for r in results) else 1)

@@ -3,8 +3,8 @@ extends RefCounted
 ## One presentation clock. Seeking backwards never rewinds an already committed move.
 signal finished
 
-const DURATION := 4.0
-const REDUCED_DURATION := 1.2
+const DURATION := 9.0
+const REDUCED_DURATION := 7.0
 const COMMIT_AT := .55
 const SOURCE := 49 # b7
 const TARGET := 55 # h7
@@ -17,6 +17,7 @@ const ACTOR_WAVE_PARAMETERS := ["wave_rest_enabled","wave_rest_origin","wave_res
 
 var game: Node
 var active := false
+var held := false
 var progress := 0.0
 var elapsed := 0.0
 var duration := DURATION
@@ -43,6 +44,7 @@ var _capture_line: Node3D
 var _opening_line: Node3D
 var _trapped_mark: Node3D
 var _threat_line: Node3D
+var _knight_mark: Node3D
 var _screen_mark: Node3D
 var _king_mark: Node3D
 var _families: Dictionary = {}
@@ -76,6 +78,7 @@ func start() -> bool:
 	reduced_motion = bool(game.profile.settings.reduced_motion)
 	duration = REDUCED_DURATION if reduced_motion else DURATION
 	active = true
+	held = false
 	committed = false
 	commit_count = 0
 	progress = 0.0
@@ -101,7 +104,7 @@ func tick(delta: float) -> void:
 	if not _context_valid():
 		cancel()
 		return
-	if game.paused or game.in_menu or game.get_tree().paused: return
+	if held or game.paused or game.in_menu or game.get_tree().paused: return
 	seek((elapsed + maxf(0.0,delta)) / duration)
 
 func seek(value: float) -> void:
@@ -115,6 +118,11 @@ func seek(value: float) -> void:
 	_render(progress)
 	if progress >= 1.0: _finish_presentation()
 
+func toggle_hold() -> void:
+	if not active or game.paused or game.in_menu: return
+	held = not held
+	game._refresh_controls()
+
 func skip() -> void:
 	finish()
 
@@ -125,6 +133,7 @@ func cancel() -> void:
 	if not active: return
 	var owns_context: bool = is_instance_valid(game) and game.generation == _generation and game.phase == "manifest"
 	active = false
+	held = false
 	_cleanup()
 	if owns_context:
 		# The caller is replacing/exiting this context. Never turn the post-Qh7
@@ -153,6 +162,7 @@ func _commit() -> bool:
 
 func _finish_presentation() -> void:
 	active = false
+	held = false
 	_cleanup()
 	game.set_theme("ink")
 	_view.present(game.board)
@@ -188,6 +198,7 @@ func _prepare_visuals() -> void:
 	_opening_line = _line(TARGET,SCREEN,Color(.80,.29,.12))
 	_trapped_mark = _mark(SCREEN,Color(.84,.35,.15,.85),1.12)
 	_threat_line = _line(TARGET,BLACK_KING,Color(.55,.12,.055))
+	_knight_mark = _mark(KNIGHT,Color(.77,.22,.055,.93),1.19)
 	_screen_mark = _mark(SCREEN,Color(.59,.32,.11,.92),1.18)
 	_king_mark = _mark(BLACK_KING,Color(.67,.12,.055,.90),1.10)
 	_fade_nodes.clear()
@@ -296,6 +307,7 @@ func _render(p: float) -> void:
 	_capture_line.visible = visual_p >= .15 and visual_p < .72
 	_grow_line(_threat_line,_smooth(.56,.75,visual_p))
 	_threat_line.visible = visual_p >= .56
+	_knight_mark.visible = visual_p >= .35 and visual_p < .69
 	_screen_mark.visible = visual_p >= .75
 	_king_mark.visible = visual_p >= .75
 	_render_text(visual_p)
@@ -414,15 +426,15 @@ func _render_text(p: float) -> void:
 	game.status.text = "入墨"
 	match stage:
 		0:
-			game.say("司律者","再一步，他就无处可逃。")
+			game.say("司律者","将军。")
 		1:
-			game.say("无名勇者","等一下。我还有这个。")
+			game.say("无名勇者","等一下。车底下，还有一面。")
 		2:
-			game.say("司律者","隔着一枚棋，也能吃。")
+			game.say("司律者","它借了你的马，越过去……")
 		3:
-			game.say("司律者","你的后，被拿走了。")
+			game.say("司律者","……吃掉了你的后。")
 		_:
-			game.say("司律者","他的王，也能做炮架。")
+			game.say("司律者","这回，它隔着白王，瞄准了你。")
 
 func _cleanup() -> void:
 	_release_actor_wave()

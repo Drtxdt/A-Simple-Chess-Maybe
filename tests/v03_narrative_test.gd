@@ -37,6 +37,7 @@ class CoachStub extends RefCounted:
 		hint_level = int(data.get("hint_level", 0))
 
 class ActorStub extends Node3D:
+	func set_impression(_show: bool) -> void: pass
 	var ghost_hand := false
 	var continue_visible := false
 	var motion: Tween

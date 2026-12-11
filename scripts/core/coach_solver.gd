@@ -26,9 +26,10 @@ func solve(state: BoardState, intent: Dictionary = {}, budget_ms: int = 1200) ->
 		result["outcome"] = outcome
 		return result
 	if state.turn != -1: return result
-	var line := _mate_in_one(state)
-	var mapped := _mapped(state,intent)
-	if line.is_empty() and not mapped.is_empty(): line = mapped
+	var line := _rook_line(state,intent)
+	if not line.is_empty(): result["source"] = "krk"
+	if line.is_empty(): line = _mate_in_one(state)
+	if line.is_empty(): line = _mapped(state,intent)
 	# A mapped promise is ready immediately. Unknown boards get a bounded search;
 	# its first two depths enumerate every legal black move, including sacrifices.
 	if line.is_empty():
@@ -53,6 +54,28 @@ static func free_suggestion(state: BoardState) -> Dictionary:
 	if ChessRules.evaluate_outcome(state) != "": return {}
 	return ChessAI.new().choose(state,2,false,12000)
 
+# The table picks only black's moves. Use the same white replies as the game,
+# validate every edge and stop on ANY terminal, including saved repetitions.
+# "distance" remains the number of actual black decisions vs this opponent.
+func _rook_line(state: BoardState,intent: Dictionary) -> Array:
+	if not RookGuide.can_finish(state): return []
+	var board := state.copy()
+	var line := []
+	var seen := {}
+	for ply in range(32):
+		var legal := ChessRules.legal_actions(board)
+		var outcome := ChessRules.evaluate_outcome(board,legal)
+		if outcome != "": return line if outcome == "black_win" else []
+		var key := ChessRules.position_key(board)
+		if seen.has(key): return []
+		seen[key] = true
+		var action := RookGuide.choose(board,legal) if board.turn == -1 else policy.choose(board,intent)
+		if action.is_empty() or not legal.has(action): return []
+		line.append(ChessRules.uci(action))
+		nodes += 1
+		board = ChessRules.apply_unchecked(board,action,true)
+	return []
+
 func _mate_in_one(state: BoardState) -> Array:
 	for action: Dictionary in ChessRules.legal_actions(state):
 		nodes += 1
@@ -64,6 +87,7 @@ func _mate_in_one(state: BoardState) -> Array:
 func _mapped(state: BoardState,intent: Dictionary) -> Array:
 	var part: Dictionary = policy.graph.variants.get(OpponentPolicy.variant(intent),policy.graph.variants.first)
 	var candidates: Array = part.black.get(ChessRules.position_key(state),[])
+	if candidates.is_empty(): candidates = OpeningFreedom.candidates(state)
 	var best: Array = []
 	var best_memory := -1
 	var opening := ChessRules.position_key(state) == ChessRules.position_key(Prologue.checkpoint())
@@ -142,6 +166,8 @@ static func _priority(state: BoardState,action: Dictionary) -> int:
 	return (2000 if ChessRules.in_check(after,1) else 0) + absi(state.cells[action.to])*30 + (10 if action.kind == "cannon" else 0)
 
 static func explain(state: BoardState,action: Dictionary) -> String:
+	var rook_lesson := RookGuide.explain(state,action)
+	if not rook_lesson.is_empty(): return rook_lesson
 	var after := ChessRules.apply_unchecked(state,action,true)
 	var king := after.cells.find(ChessRules.KING)
 	var attackers := ChessRules.attackers(after,king,-1)

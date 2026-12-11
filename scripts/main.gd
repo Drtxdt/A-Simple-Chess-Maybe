@@ -312,7 +312,8 @@ func position_modal_side() -> void:
 
 func archive_branch() -> void:
 	if board == null or move_log.is_empty() or phase != "battle": return
-	var record := EncounterMemory.make_record(Prologue.opening(),move_log,board,coach.intent)
+	var origin := OpeningFreedom.plain_opening() if narrative.is_ordinary() else Prologue.opening()
+	var record := EncounterMemory.make_record(origin,move_log,board,coach.intent)
 	if not record.is_empty(): profile.campaign["last_branch"] = record
 
 func show_main_menu() -> void:
@@ -541,12 +542,10 @@ func show_phase() -> void:
 			status.text = "落子的人"
 			say("老师","棋子不能决定自己怎么走。但下棋的人可以。")
 		"opening":
-			status.text = "两步将死"
-			say("司律者","用后将军。落点已经标出来了。")
-			view.marker(ChessRules.square("e4"),Color(.82,.68,.34,.9),true)
-			view.marker(ChessRules.square("h7"),Color(.65,.86,.68,.9),true)
+			status.text = "黑方先行"
+			say("司律者","我算到两步。陛下，您想怎么走？")
 		"battle":
-			status.text = "山河"
+			status.text = "厅堂" if narrative.is_ordinary() else "山河"
 			battle_line()
 			coach.ready_turn()
 		"mate_view":
@@ -580,7 +579,7 @@ func show_phase() -> void:
 		"practice_done":
 			show_modal("先例已明",lessons.item().success,[["换个摆法",func() -> void: start_practice(practice_index,1-lessons.variant)],["下一道",next_practice],["回到练习桌",show_practice_menu]])
 		"draw":
-			show_modal("和棋","谁也没有将死对方。再试试另一条路？",[["回到炮落下时",resume_at_counter],["回到标题",show_main_menu]])
+			show_modal("和棋","谁也没有将死对方。再试试另一条路？",[["再坐一盘",resume_at_counter],["回到标题",show_main_menu]])
 	if phase in ["verdict","epilogue","draw","revival","death_fail","practice_done","rematch_offer","repayment_done"]:
 		$UI/Root/Side.hide()
 		$UI/Root/Dialogue.hide()
@@ -596,6 +595,11 @@ func battle_line() -> void:
 	rewind_offered = false
 	if ChessRules.can_claim_draw(board):
 		say("司律者","这盘可以申请和棋了。按暂停就能封盘。")
+	elif board.cells.count(0) == 61 and board.cells.has(-ChessRules.ROOK) and RookGuide.distance(board) > 0:
+		say("司律者","车拦住一条线，王再靠近。按 H 看下一手。")
+	elif narrative.is_ordinary():
+		var note := OpeningFreedom.note(move_log)
+		say("司律者", note if not note.is_empty() else "白王还在。看看它能往哪里走。")
 	elif campaign_evasions == 0:
 		say("司律者","他拿白王当炮架。移开你的王，或再垫一枚棋。")
 	else:
@@ -608,12 +612,13 @@ func _refresh_controls() -> void:
 	next_button.visible = (phase in ["arrival","pawn_question","memory_end","death_intro","tutorial","practice","manifest","mate_view"] or (phase == "other_continue" and narrative.continue_started.size() >= 3) or rewind_offered) and not modal_open
 	next_button.disabled = busy and phase not in ["manifest","other_continue"]
 	next_button.text = ("回到目录" if not lessons.reference_return.is_empty() else "跳过教学") if phase == "tutorial" else ("重摆残局" if phase == "practice" else ("跳过演出" if phase == "manifest" else "继续 [Space]"))
-	if rewind_offered: next_button.text = "回到炮落下时"
+	if rewind_offered: next_button.text = return_label()
 	if phase == "death_intro": next_button.text = "坐下解局"
-	if phase == "mate_view": next_button.text = "继续 · 裁决"
+	if phase == "mate_view": next_button.text = "裁决"
 	if phase == "other_continue": next_button.text = "跳过演出"
-	hint_button.visible = phase in ["tutorial","opening","battle","practice","death"] and not modal_open
-	hint_button.disabled = busy or board == null or board.turn != -1
+	hint_button.visible = phase in ["tutorial","opening","battle","practice","death","manifest"] and not modal_open
+	hint_button.disabled = phase != "manifest" and (busy or board == null or board.turn != -1)
+	hint_button.text = ("接着看  H" if reveal.held else "定格  H") if phase == "manifest" else "提示    H"
 	relic_button.visible = can_borrow() and (phase == "practice" or selected >= 0 and board.cells[selected] == -ChessRules.ROOK)
 	relic_button.disabled = busy or board.turn != -1 or modal_open
 	relic_button.text = "改回走车" if use_relic else ("借炮一次" if phase == "battle" else "故乡之炮")
@@ -778,14 +783,18 @@ func perform(action: Dictionary) -> void:
 func _perform_action(action: Dictionary) -> void:
 	var move_generation := generation
 	var notation := ChessRules.uci(action)
-	if phase == "opening" and notation != "e4h7":
-		toast("司律者指向那一格。先完成这一步。")
-		return
-	var before := board.copy()
-	var result := ChessRules.apply_action(board,action)
+	# Only Qh7 triggers the counter. Every other legal choice commits to an
+	# orthodox game. Rebuild its untouched root so repetition never sees a power.
+	var plain := phase == "opening" and notation != "e4h7"
+	var before := OpeningFreedom.plain_opening() if plain else board.copy()
+	var result := ChessRules.apply_action(before,action)
 	if not result.ok:
 		toast(result.reason)
 		return
+	if plain:
+		board = before
+		narrative.recording_origin = before.to_dict()
+		narrative.recording_offset = 0
 	if phase == "battle": coach.before_move(action)
 	var memory: Dictionary = narrative.memory_for(action) if phase == "battle" and board.turn == 1 else {}
 	busy = true
@@ -807,8 +816,11 @@ func _perform_action(action: Dictionary) -> void:
 		await lessons.after_move(before,result.action,board)
 		return
 	if before_phase == "opening":
-		manifestation()
-		return
+		if not plain:
+			manifestation()
+			return
+		phase = "battle"
+		before_phase = phase
 	if before_phase == "death" and moving_side == -1:
 		puzzle_moves += 1
 	var outcome := ChessRules.evaluate_outcome(board)
@@ -846,7 +858,7 @@ func start_opponent() -> void:
 	if closing or busy or worker != null or board.turn != 1:
 		return
 	busy = true
-	say("无名勇者","……")
+	say("无名勇者","我的车……" if move_log == ["e4b7"] else "……")
 	_refresh_controls()
 	worker_kind = "opponent"
 	worker_generation = generation
@@ -859,6 +871,9 @@ func start_opponent() -> void:
 		return OpponentPolicy.new().choose(snapshot,intent) if novice else ChessAI.new().choose(snapshot,3,false,12000))
 
 func request_hint() -> void:
+	if phase == "manifest":
+		reveal.toggle_hold()
+		return
 	if phase == "battle":
 		coach.request_hint()
 		return
@@ -870,7 +885,9 @@ func request_hint() -> void:
 	var target := ""
 	match phase:
 		"tutorial": target = GameContent.TUTORIAL[lesson].move
-		"opening": target = "e4h7"
+		"opening":
+			target = "e4h7"
+			say("司律者","后去亮处能将军。也可以先吃他的车。")
 		"battle":
 			target = Prologue.suggestion(move_log,second_line)
 			if not target.is_empty() and ChessRules.find_action(board,target).is_empty(): target = ""
@@ -939,6 +956,9 @@ func finish_outcome(outcome: String) -> void:
 	queue_game_save()
 
 func verdict_line() -> String:
+	if narrative.is_ordinary():
+		if move_log[0] == "e4b7": return "他把那辆被吃掉的车翻了个面。底下刻着一个朱红的「炮」。"
+		return "他摊开手。掌心里还藏着一枚没来得及用的炮。"
 	return str(EncounterMemory.terminal_facts(board,move_log).line)
 
 func choose_verdict(fate: String) -> void:
@@ -993,6 +1013,9 @@ func offer_debt() -> void:
 func cancel_debt() -> void:
 	narrative.cancel_debt()
 
+func return_label() -> String:
+	return "回到第一手" if narrative.is_ordinary() else "回到炮落下时"
+
 func resume_at_counter() -> void:
 	if busy: return
 	if phase in NarrativeController.DEATH_PHASES:
@@ -1011,12 +1034,13 @@ func resume_at_counter() -> void:
 	var intent := coach.intent.duplicate(true)
 	coach.reset()
 	coach.intent = intent
-	board = Prologue.checkpoint()
-	move_log = Prologue.COUNTER.duplicate()
+	var plain := narrative.is_ordinary()
+	board = Prologue.opening() if plain else Prologue.checkpoint()
+	move_log = [] if plain else Prologue.COUNTER.duplicate()
 	narrative.reset_recording()
 	campaign_evasions = 0
-	phase = "battle"
-	set_theme("ink")
+	phase = "opening" if plain else "battle"
+	set_theme("hall" if plain else "ink")
 	view.present(board)
 	show_phase()
 	queue_game_save()
@@ -1069,6 +1093,8 @@ func toggle_relic() -> void:
 		view.rook_choice.hide()
 		update_piece_text(selected)
 		if selected_moves.is_empty(): toast("先解将，再借炮。" if ChessRules.in_check(board,-1) else "这里暂时走不了炮。")
+		elif use_relic and board.cells.count(0) == 61:
+			toast("只剩一辆车了。把它翻成炮，这局就和了。")
 	_refresh_controls()
 
 func update_piece_text(index: int) -> void:
@@ -1114,7 +1140,7 @@ func toggle_pause() -> void:
 			if phase in ["death_intro","death","death_fail"]:
 				options.append(["跳过残局 · 借一手",offer_debt])
 			elif phase in ["battle","draw","revival"]:
-				options.append(["回到炮落下时",resume_at_counter])
+				options.append([return_label(),resume_at_counter])
 			elif phase == "practice":
 				options.append(["回到练习桌",func() -> void: paused=false;get_tree().paused=false;show_practice_menu()])
 			elif phase in ["tutorial","opening","arrival","memory_end","memory_intro","pawn_question"]:

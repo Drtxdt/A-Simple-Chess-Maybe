@@ -71,8 +71,8 @@ func run() -> void:
 	actor.progress = .55
 	expect(actor.bookmark.visible,"Far-side continue is absent")
 	expect(actor.bookmark.position.y < .32,"Press feedback is absent")
-	expect(actor.get_node("ContinueProp/Word").text == "继续","Continue word differs from player verb")
-	expect(is_equal_approx(absf(actor.bookmark.rotation.y),PI),"Continue is not inverted toward the other seat")
+	expect(not actor.bookmark.has_node("Word") and actor.bookmark.get_node("Seal").visible,"Paper seal replaces floating button")
+	expect(actor.bookmark.position.z < .30 and actor.bookmark.find_children("*","Label3D",true,false).is_empty(),"No interface text on the score slip")
 	actor.cancel_performance()
 	actor.show_continue(true,true)
 	expect(not actor.get_node("MortalMantle").visible,"Executed opponent body reappears")

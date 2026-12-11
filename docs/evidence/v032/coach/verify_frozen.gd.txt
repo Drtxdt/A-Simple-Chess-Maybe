@@ -1,0 +1,22 @@
+extends SceneTree
+func _initialize() -> void:
+	var d: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://docs/evidence/v032/coach/frozen_256.json"))
+	var errors := []
+	var seen := {}
+	var original := 0
+	var policy := OpponentPolicy.new()
+	for item: Dictionary in d.cases:
+		var s := Prologue.checkpoint()
+		if item.moves.slice(0,2)!=Prologue.COUNTER or seen.has(item.id): errors.append(item.id)
+		seen[item.id]=true
+		for u: String in item.moves.slice(2):
+			var action := ChessRules.find_action(s,u)
+			if action.is_empty() or ChessRules.evaluate_outcome(s)!="":
+				errors.append(item.id)
+				break
+			if s.turn==1 and ChessRules.uci(policy.choose(s,d.intent))!=u: errors.append(item.id+" policy")
+			s=ChessRules.apply_action(s,action).state
+		if not SaveStore.same_state(s,BoardState.from_dict(item.state)) or s.turn!=-1 or ChessRules.evaluate_outcome(s)!="": errors.append(item.id)
+		original+=int(item.baseline=="in_place")
+	print(JSON.stringify({"fixtures":seen.size(),"baseline_in_place":original,"errors":errors}))
+	quit(0 if seen.size()==256 and original==6 and errors.is_empty() else 1)

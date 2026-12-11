@@ -52,8 +52,17 @@ static func inspect(state: BoardState, action: Dictionary) -> Dictionary:
 	var captured: int = state.cells[captured_square]
 	var guards := ChessRules.attackers(after, target, -moving_side)
 	var text := "棋影还没落定。"
-	if ChessRules.evaluate_outcome(after) == "black_win":
+	var outcome := ChessRules.evaluate_outcome(after)
+	if outcome == "black_win":
 		text = "将死：白王没有合法解围。由你落下这一手。"
+	elif outcome == "dead_position" and action.get("kind","") == "cannon":
+		text = "只剩王和一枚炮，落定就会和棋。"
+		if RookGuide.can_finish(state) and state.halfmove+RookGuide.distance(state) < 100:
+			text += "留着车还能将死。"
+	elif outcome == "stalemate":
+		text = "他没有被将军，却无处可走。这一步会和棋。"
+	elif outcome in ["dead_position","seventy_five","fivefold"]:
+		text = "这一步落定，棋局就会判和。"
 	elif not guards.is_empty() and absi(after.cells[target]) != ChessRules.KING:
 		text = "这里受%s%s控制。也可以先试一种应手。" % ["白" if after.cells[guards[0]] > 0 else "黑", GameContent.PIECE_NAMES[absi(after.cells[guards[0]])]]
 	elif ChessRules.in_check(after, -moving_side):
@@ -67,7 +76,7 @@ static func inspect(state: BoardState, action: Dictionary) -> Dictionary:
 		var ray := cannon_relation(after, index, king)
 		if not ray.is_empty(): rays.append(ray)
 	return {"legal": true, "state": after, "action": applied.action, "signature": signature(state),
-		"text": text, "guards": guards, "rays": rays, "captured": captured, "captured_square": captured_square,
+		"text": text, "outcome": outcome, "guards": guards, "rays": rays, "captured": captured, "captured_square": captured_square,
 		"final_piece": after.cells[target], "escapes_before": king_escapes(state, 1), "escapes_after": king_escapes(after, 1)}
 
 static func explain_loss(before: BoardState, after: BoardState, reply: Dictionary) -> Dictionary:

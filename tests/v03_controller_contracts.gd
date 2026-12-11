@@ -20,6 +20,8 @@ class LessonsHost extends RefCounted:
 	func open_library() -> void: opened += 1
 
 class DirectorHost extends Node:
+	var theme_name := "ink"
+	func return_label() -> String: return "回到落炮时刻"
 	var board := Prologue.checkpoint()
 	var phase := "battle"
 	var in_menu := false

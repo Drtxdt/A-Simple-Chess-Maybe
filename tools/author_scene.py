@@ -159,16 +159,20 @@ for name,values in {
         'tracks/0/keys':'{"times": PackedFloat32Array(0, 0.26, 0.72, 1), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": ['+', '.join(v(*q) for q in values)+']}'})
 library=s.resource('AnimationLibrary',{'_data':'{'+', '.join('&"'+name+'": '+clip for name,clip in clips.items())+'}'})
 s.node('AnimationPlayer','AnimationPlayer','.',{'libraries':'{&"": '+library+'}'})
-# The far-side bookmark uses the game's own typeface and literal action word.
-s.node('ContinueProp','Node3D','.',{'position':v(.90,.18,.25),'rotation':v(0,math.pi,0),'visible':'false'})
-box(s,'Backing','ContinueProp',(.88,.035,.45),(0,0,0),mat(s,'wood'))
-box(s,'Page','ContinueProp',(.84,.014,.41),(0,.028,0),mat(s,'page'))
+# A folded score slip with lines of play and a red wax impression.
+# Its near edge stays beyond the playable squares, including in overhead view.
+s.node('ContinueProp','Node3D','.',{'position':v(.80,.171,.25),'rotation':v(0,math.pi-.105,0),'visible':'false'})
+box(s,'BottomLeaf','ContinueProp',(.62,.009,.30),(0,0,0),mat(s,'page'),rot=(0,.048,0))
+box(s,'Page','ContinueProp',(.62,.01,.30),(0,.009,0),mat(s,'page'))
 for i in range(4):
-    box(s,'Stitch'+str(i),'ContinueProp',(.025,.012,.055),(-.32+i*.21,.041,.16),mat(s,'hair'))
-s.node('Word','Label3D','ContinueProp',{'text':'"继续"','font':s.external('assets/fonts/Reading.tres','FontVariation'),
-    'font_size':72,'pixel_size':.005,'position':v(0,.043,-.015),'rotation':v(-math.pi/2,0,0),
-    'modulate':c(.14,.12,.08),'outline_size':0,'no_depth_test':'false','double_sided':'false'})
-s.node('PressPoint','Marker3D','ContinueProp',{'position':v(0,.07,0)})
+    for j,n in enumerate([.138, .11]):
+        length=n*(1-.17*((i+j*2)%3))
+        box(s,f'Move{i}_{j}','ContinueProp',(length,.0018,.008),(-.255+.166*j+length*.5,.0155,-.09+.054*i),mat(s,'hair'))
+wax=s.resource('StandardMaterial3D',{'albedo_color':c(.52,.047,.019),'roughness':.73})
+cyl(s,'Seal','ContinueProp',.075,.011,.022,wax,.069,x=.192,z=.012,segments=13)
+cyl(s,'Stamp','ContinueProp',.057,.004,.028,wax,.062,x=.192,z=.012,segments=16)
+box(s,'Cut','ContinueProp',(.061,.001,.011),(.192,.031,.012),mat(s,'gold'),rot=(0,.55,0))
+s.node('PressPoint','Marker3D','ContinueProp',{'position':v(.192,.032,.012)})
 s.node('HiddenSeal',None,'RightArm/Hand',{'position':v(0,.035,-.09),'scale':v(.43,.43,.43),'visible':'false'},
        instance=s.external('scenes/pieces/white_7.tscn'))
 s.save('scenes/world/listener.tscn')

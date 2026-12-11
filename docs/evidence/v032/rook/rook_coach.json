@@ -1,0 +1,278 @@
+{
+  "checks": 892,
+  "failures": [],
+  "lines": [
+    {
+      "loan": 0,
+      "max_ms": 7,
+      "mode": "guided",
+      "moves": [
+        "e2e1",
+        "f4f3",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 1
+    },
+    {
+      "loan": 0,
+      "max_ms": 5,
+      "mode": "guided",
+      "moves": [
+        "e2e1",
+        "f4f3",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 2
+    },
+    {
+      "loan": 0,
+      "max_ms": 5,
+      "mode": "free",
+      "moves": [
+        "e2e1",
+        "f4f3",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 1
+    },
+    {
+      "loan": 0,
+      "max_ms": 4,
+      "mode": "free",
+      "moves": [
+        "e2e1",
+        "f4f3",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 2
+    },
+    {
+      "loan": 1,
+      "max_ms": 11,
+      "mode": "guided",
+      "moves": [
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d8d7",
+        "e1f1",
+        "d7d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 1
+    },
+    {
+      "loan": 1,
+      "max_ms": 10,
+      "mode": "guided",
+      "moves": [
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d8d7",
+        "e1f1",
+        "d7d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 2
+    },
+    {
+      "loan": 1,
+      "max_ms": 10,
+      "mode": "free",
+      "moves": [
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d8d7",
+        "e1f1",
+        "d7d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 1
+    },
+    {
+      "loan": 1,
+      "max_ms": 11,
+      "mode": "free",
+      "moves": [
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d8d7",
+        "e1f1",
+        "d7d1"
+      ],
+      "outcome": "black_win",
+      "turn": "w",
+      "visits": 2
+    },
+    {
+      "loan": 0,
+      "max_ms": 29,
+      "mode": "guided",
+      "moves": [
+        "d8d7",
+        "e2f2",
+        "d7e7",
+        "f2g2",
+        "e7e2",
+        "g2g1",
+        "f4g3",
+        "g1f1",
+        "e2e3",
+        "f1g1",
+        "e3e1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 1
+    },
+    {
+      "loan": 0,
+      "max_ms": 26,
+      "mode": "guided",
+      "moves": [
+        "d8d7",
+        "e2f2",
+        "d7e7",
+        "f2g2",
+        "e7e2",
+        "g2g1",
+        "f4g3",
+        "g1f1",
+        "e2e3",
+        "f1g1",
+        "e3e1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 2
+    },
+    {
+      "loan": 0,
+      "max_ms": 32,
+      "mode": "free",
+      "moves": [
+        "d8d7",
+        "e2f2",
+        "d7e7",
+        "f2g2",
+        "e7e2",
+        "g2g1",
+        "f4g3",
+        "g1f1",
+        "e2e3",
+        "f1g1",
+        "e3e1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 1
+    },
+    {
+      "loan": 0,
+      "max_ms": 25,
+      "mode": "free",
+      "moves": [
+        "d8d7",
+        "e2f2",
+        "d7e7",
+        "f2g2",
+        "e7e2",
+        "g2g1",
+        "f4g3",
+        "g1f1",
+        "e2e3",
+        "f1g1",
+        "e3e1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 2
+    },
+    {
+      "loan": 1,
+      "max_ms": 19,
+      "mode": "guided",
+      "moves": [
+        "d8d7",
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d7d8",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 1
+    },
+    {
+      "loan": 1,
+      "max_ms": 18,
+      "mode": "guided",
+      "moves": [
+        "d8d7",
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d7d8",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 2
+    },
+    {
+      "loan": 1,
+      "max_ms": 17,
+      "mode": "free",
+      "moves": [
+        "d8d7",
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d7d8",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 1
+    },
+    {
+      "loan": 1,
+      "max_ms": 18,
+      "mode": "free",
+      "moves": [
+        "d8d7",
+        "e2f1",
+        "f4f3",
+        "f1e1",
+        "d7d8",
+        "e1f1",
+        "d8d1"
+      ],
+      "outcome": "black_win",
+      "turn": "b",
+      "visits": 2
+    }
+  ]
+}

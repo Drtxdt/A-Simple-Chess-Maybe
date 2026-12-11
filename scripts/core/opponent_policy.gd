@@ -43,7 +43,12 @@ func choose(state: BoardState, intent: Dictionary = {}) -> Dictionary:
 				return replacement
 	var part: Dictionary = graph.variants.get(variant(intent), graph.variants.first)
 	var mapping: Dictionary = part.get("base_white", {}) if intent.get("mode", "guided") == "free" else part.white
-	var action := ChessRules.find_action(state, str(mapping.get(ChessRules.position_key(state), "")))
+	var code := str(mapping.get(ChessRules.position_key(state), ""))
+	if code.is_empty() and (state.cells.has(-ChessRules.QUEEN) or state.cells.has(ChessRules.ROOK)):
+		# The ink counter irreversibly removes the black queen and white rook.
+		# Ordinary opening replies use the same selector in play, preview and proof.
+		code = OpeningFreedom.reply(state, variant(intent) != "first")
+	var action := ChessRules.find_action(state, code)
 	if action.is_empty(): action = ChessAI.new().choose(state, 2, true, 12000)
 	answer_cache[key] = action.duplicate()
 	return action

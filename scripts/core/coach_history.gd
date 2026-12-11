@@ -105,13 +105,27 @@ static func from_dict(data: Dictionary) -> CoachHistory:
 	history.decision = maxi(0,int(data.get("decision",0)))
 	return history
 
+## The first recoverable decision is the actual board after the opening pair.
+## Only the canonical exchange grants a loan. Reject unverified openings.
+static func decision_origin(log: Array) -> BoardState:
+	if log.size() < 2: return null
+	if log.slice(0,2) == Prologue.COUNTER: return Prologue.checkpoint()
+	if not OpeningFreedom.is_plain(log): return null
+	var board := OpeningFreedom.plain_opening()
+	for code: Variant in log.slice(0,2):
+		if not code is String or ChessRules.evaluate_outcome(board) != "": return null
+		var action := ChessRules.find_action(board,code)
+		if action.is_empty(): return null
+		board = ChessRules.apply_unchecked(board,action,true)
+	return board
+
 static func _normalize(raw: Variant) -> Dictionary:
 	if not raw is Dictionary or not raw.get("state",{}) is Dictionary: return {}
 	var board := BoardState.from_dict(raw.get("state",{}))
 	if board == null or not raw.get("move_log",[]) is Array or not raw.get("intent",{}) is Dictionary: return {}
 	var log: Array = raw.get("move_log",[])
-	if log.size() < 2 or log.slice(0,2) != Prologue.COUNTER: return {}
-	var replayed := Prologue.checkpoint()
+	var replayed := decision_origin(log)
+	if replayed == null: return {}
 	for code: Variant in log.slice(2):
 		if not code is String or ChessRules.evaluate_outcome(replayed) != "": return {}
 		var action := ChessRules.find_action(replayed,code)

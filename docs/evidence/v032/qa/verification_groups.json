@@ -1,0 +1,338 @@
+[
+  {
+    "group": 0,
+    "test": "rules_test",
+    "passed": true,
+    "checks": 7280,
+    "exit": 0,
+    "seconds": 4.34
+  },
+  {
+    "group": 0,
+    "test": "content_test",
+    "passed": true,
+    "checks": null,
+    "exit": 0,
+    "seconds": 0.56
+  },
+  {
+    "group": 0,
+    "test": "endgame_test",
+    "passed": true,
+    "checks": 320,
+    "exit": 0,
+    "seconds": 0.96
+  },
+  {
+    "group": 0,
+    "test": "flow_test",
+    "passed": true,
+    "checks": 182,
+    "exit": 0,
+    "seconds": 63.23
+  },
+  {
+    "group": 0,
+    "test": "campaign_test",
+    "passed": true,
+    "checks": null,
+    "exit": 0,
+    "seconds": 11.13
+  },
+  {
+    "group": 0,
+    "test": "demo_test",
+    "passed": true,
+    "checks": 132,
+    "exit": 0,
+    "seconds": 25.82
+  },
+  {
+    "group": 0,
+    "test": "ai_loop_test",
+    "passed": true,
+    "checks": 16,
+    "exit": 0,
+    "seconds": 0.75
+  },
+  {
+    "group": 0,
+    "test": "ink_reversal_proof",
+    "passed": true,
+    "checks": null,
+    "exit": 0,
+    "seconds": 0.66
+  },
+  {
+    "group": 0,
+    "test": "routes_input_test",
+    "passed": true,
+    "checks": 106,
+    "exit": 0,
+    "seconds": 50.89
+  },
+  {
+    "group": 0,
+    "test": "presentation_test",
+    "passed": true,
+    "checks": 34,
+    "exit": 0,
+    "seconds": 4.92
+  },
+  {
+    "group": 1,
+    "test": "v03_narrative_flow",
+    "passed": true,
+    "checks": 872,
+    "exit": 0,
+    "seconds": 486.22
+  },
+  {
+    "group": 1,
+    "test": "v03_narrative_interruption",
+    "passed": true,
+    "checks": 17,
+    "exit": 0,
+    "seconds": 12.76
+  },
+  {
+    "group": 1,
+    "test": "v03_narrative_test",
+    "passed": true,
+    "checks": 195,
+    "exit": 0,
+    "seconds": 3.47
+  },
+  {
+    "group": 1,
+    "test": "v03_reveal_test",
+    "passed": true,
+    "checks": 265,
+    "exit": 0,
+    "seconds": 2.91
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_smoke",
+    "passed": true,
+    "checks": 25,
+    "exit": 0,
+    "seconds": 0.75
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_contracts",
+    "passed": true,
+    "checks": 16,
+    "exit": 0,
+    "seconds": 0.56
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_history",
+    "passed": true,
+    "checks": 49,
+    "exit": 0,
+    "seconds": 1.33
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_rematch",
+    "passed": true,
+    "checks": 60,
+    "exit": 0,
+    "seconds": 1.22
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_actual_memory",
+    "passed": true,
+    "checks": 120,
+    "exit": 0,
+    "seconds": 2.19
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_variety",
+    "passed": true,
+    "checks": null,
+    "exit": 0,
+    "seconds": 2.78
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_roots",
+    "passed": true,
+    "checks": 13,
+    "exit": 0,
+    "seconds": 1.67
+  },
+  {
+    "group": 2,
+    "test": "v03_save_queue_test",
+    "passed": true,
+    "checks": 47,
+    "exit": 0,
+    "seconds": 4.91
+  },
+  {
+    "group": 2,
+    "test": "v03_save_transaction_test",
+    "passed": true,
+    "checks": 43,
+    "exit": 0,
+    "seconds": 3.15
+  },
+  {
+    "group": 2,
+    "test": "v03_save_lifecycle_test",
+    "passed": true,
+    "checks": 38,
+    "exit": 0,
+    "seconds": 49.27
+  },
+  {
+    "group": 2,
+    "test": "v03_coach_session",
+    "passed": true,
+    "checks": 410,
+    "exit": 0,
+    "seconds": 12.57
+  },
+  {
+    "group": 2,
+    "test": "v03_lessons_test",
+    "passed": true,
+    "checks": 183,
+    "exit": 0,
+    "seconds": 0.5
+  },
+  {
+    "group": 2,
+    "test": "v03_lesson_flow",
+    "passed": true,
+    "checks": 56,
+    "exit": 0,
+    "seconds": 12.4
+  },
+  {
+    "group": 3,
+    "test": "v03_memory_test",
+    "passed": true,
+    "checks": 272,
+    "exit": 0,
+    "seconds": 1.01
+  },
+  {
+    "group": 3,
+    "test": "v03_memory_native_variant",
+    "passed": true,
+    "checks": 216,
+    "exit": 0,
+    "seconds": 1.17
+  },
+  {
+    "group": 3,
+    "test": "v03_persistence_test",
+    "passed": true,
+    "checks": 149,
+    "exit": 0,
+    "seconds": 0.7
+  },
+  {
+    "group": 3,
+    "test": "v03_narrative_preparation_test",
+    "passed": true,
+    "checks": 33,
+    "exit": 0,
+    "seconds": 4.47
+  },
+  {
+    "group": 3,
+    "test": "v03_controller_contracts",
+    "passed": true,
+    "checks": 53,
+    "exit": 0,
+    "seconds": 11.4
+  },
+  {
+    "group": 3,
+    "test": "v03_preview_test",
+    "passed": true,
+    "checks": 20,
+    "exit": 0,
+    "seconds": 0.51
+  },
+  {
+    "group": 3,
+    "test": "v03_slice_test",
+    "passed": true,
+    "checks": 27,
+    "exit": 0,
+    "seconds": 12.86
+  },
+  {
+    "group": 3,
+    "test": "camera_test",
+    "passed": true,
+    "checks": 529,
+    "exit": 0,
+    "seconds": 1.06
+  },
+  {
+    "group": 3,
+    "test": "ink_set_test",
+    "passed": true,
+    "checks": 218,
+    "exit": 0,
+    "seconds": 0.5
+  },
+  {
+    "group": 3,
+    "test": "rook_test",
+    "passed": true,
+    "checks": 7844,
+    "exit": 0,
+    "seconds": 1.32
+  },
+  {
+    "group": 3,
+    "test": "rook_input",
+    "passed": true,
+    "checks": 152,
+    "exit": 0,
+    "seconds": 2.88
+  },
+  {
+    "group": 3,
+    "test": "rook_branches",
+    "passed": true,
+    "checks": null,
+    "exit": 0,
+    "seconds": 0.76
+  },
+  {
+    "group": 3,
+    "test": "rook_coach_test",
+    "passed": true,
+    "checks": 892,
+    "exit": 0,
+    "seconds": 3.04
+  },
+  {
+    "group": 3,
+    "test": "opening_freedom_test",
+    "passed": true,
+    "checks": 5619,
+    "exit": 0,
+    "seconds": 3.24
+  },
+  {
+    "group": 3,
+    "test": "ordinary_input_test",
+    "passed": true,
+    "checks": 822,
+    "exit": 0,
+    "seconds": 43.89
+  }
+]

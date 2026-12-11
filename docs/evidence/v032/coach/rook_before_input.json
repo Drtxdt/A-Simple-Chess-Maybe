@@ -1,0 +1,70 @@
+{
+  "checks": 300,
+  "failures": [
+    "rook choice stole e8",
+    "rook choice stole c8",
+    "rook choice stole d7",
+    "rook choice stole e8",
+    "rook choice stole c8",
+    "rook choice stole d7",
+    "rook choice stole e8",
+    "rook choice stole c8",
+    "rook choice stole d7",
+    "rook choice stole e8",
+    "rook choice stole c8",
+    "rook choice stole d7",
+    "rook choice stole e8",
+    "rook choice stole c8",
+    "rook choice stole d7",
+    "rook choice stole e8",
+    "rook choice stole c8",
+    "rook choice stole d7",
+    "rook choice stole e8",
+    "rook choice stole c8",
+    "rook choice stole d7",
+    "true mate and inspection",
+    "rook choice stole d8",
+    "rook choice stole d8",
+    "rook choice stole d8",
+    "rook choice stole d8",
+    "rook choice stole d8",
+    "true mate and inspection"
+  ],
+  "views": [
+    {
+      "hints": [
+        "车守住这一列，挪到 d7 等他先动。",
+        "车守住这一列，挪到 d7 等他先动。",
+        "车守住这一列，挪到 d7 等他先动。",
+        "车守住这一列，挪到 d7 等他先动。",
+        "车守住这一列，挪到 d7 等他先动。",
+        "车守住这一列，挪到 d7 等他先动。",
+        "车守住这一列，挪到 d7 等他先动。"
+      ],
+      "moves": [],
+      "overhead": false,
+      "phase": "battle",
+      "warning": "只剩王和一枚炮，落定就会和棋。留着车还能将死。"
+    },
+    {
+      "hints": [
+        "车守住这一列，挪到 d7 等他先动。",
+        "让王走到 f3，帮车封住对方的退路。",
+        "车守住这一列，挪到 d8 等他先动。",
+        "车守住这一列，挪到 d8 等他先动。",
+        "车守住这一列，挪到 d8 等他先动。",
+        "车守住这一列，挪到 d8 等他先动。",
+        "车守住这一列，挪到 d8 等他先动。"
+      ],
+      "moves": [
+        "d8d7",
+        "e2f1",
+        "f4f3",
+        "f1e1"
+      ],
+      "overhead": true,
+      "phase": "battle",
+      "warning": "只剩王和一枚炮，落定就会和棋。留着车还能将死。"
+    }
+  ]
+}

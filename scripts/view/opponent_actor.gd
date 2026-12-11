@@ -91,6 +91,7 @@ func play_memory(kind: String, duration: float = 1.8) -> Tween:
 	return _start(kind,duration)
 
 func show_continue(show: bool, executed: bool = false) -> void:
+	if show and not bookmark.visible: set_impression(false)
 	bookmark.visible = show
 	if ghost_hand and not (show and executed):
 		for mesh in find_children("Mortal*","MeshInstance3D",true,false): mesh.visible = not _ghost_was_death
@@ -100,6 +101,10 @@ func show_continue(show: bool, executed: bool = false) -> void:
 	if ghost_hand:
 		_ghost_pose()
 		_set_reach_visible(false)
+
+func set_impression(visible_now: bool) -> void:
+	for part in ["Seal","Stamp","Cut"]:
+		bookmark.get_node(part).visible = visible_now
 
 func _start(kind: String, duration: float) -> Tween:
 	performance = kind
@@ -169,7 +174,8 @@ func _pose() -> void:
 		elif p < .73: target = to_point-Vector3(0,.035*sin((p-.43)/.3*PI),0)
 		else: target = to_point.lerp(rest,_smooth((p-.73)/.27))
 		grip = .23
-		bookmark.position = _pressed_origin-Vector3(0,.025*sin(clampf((p-.43)/.3,0.0,1.0)*PI),0)
+		set_impression(p >= .55)
+		bookmark.position = _pressed_origin-Vector3(0,.007*sin(clampf((p-.43)/.3,0.0,1.0)*PI),0)
 	elif performance == "conceal":
 		var hidden := to_global(Vector3(.36,1.01,.38))
 		target = rest.lerp(hidden,sin(p*PI)*.78)

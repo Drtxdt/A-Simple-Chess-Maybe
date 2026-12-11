@@ -75,7 +75,7 @@ func run() -> void:
 		var camera_before: Transform3D = game.camera.transform
 		check(reveal.start(),"Legal counter starts")
 		check(not reveal.start(),"Repeated start is ignored")
-		check(is_equal_approx(reveal.duration,4.0),"Normal clock lasts four seconds even in QA")
+		check(is_equal_approx(reveal.duration,9.0),"Full reveal has nine seconds to read both screens")
 		check(not reveal._actor_tween.is_running(),"Actor Tween is paused under the reveal clock")
 		for p: float in [0.0,.15,.35,.45,.50,.549999,.55,.60,.65,.75,.85,.95]:
 			reveal.seek(p)
@@ -130,20 +130,25 @@ func run() -> void:
 		reveal.skip()
 		check(reveal.commit_count == 1 and game.move_log == ["e4h7","b7h7c"],"Skip at %s applies exactly one real counter" % p)
 	setup(true)
-	check(reveal.start() and is_equal_approx(reveal.duration,1.2),"Reduced motion uses short stepped clock")
+	check(reveal.start() and is_equal_approx(reveal.duration,7.0),"Reduced motion preserves reading time")
 	var hand_before: Vector3 = reveal._actor.hand.global_position
-	reveal.tick(.65)
+	reveal.tick(3.84)
 	check(not reveal.committed and game.board.cells[RevealController.SOURCE] == ChessRules.ROOK,"Reduced motion still waits for 55%")
 	check(hand_before.is_equal_approx(reveal._actor.hand.global_position),"Reduced motion keeps hand stationary")
 	check(is_equal_approx(game.get_node("World/Board/Square_5_6").position.y,.25),"Reduced motion has no tile wave displacement")
-	reveal.tick(.55)
+	reveal.tick(3.16)
 	check(not reveal.active and reveal.commit_count == 1,"Reduced clock completes same legal counter")
 	setup()
 	reveal.start()
-	reveal.tick(2.19)
-	check(not reveal.committed,"Real delta ticks do not commit at 2.19 s")
+	reveal.tick(4.94)
+	check(not reveal.committed and reveal._knight_mark.visible,"Capture has not landed at 4.94 s")
+	reveal.toggle_hold()
+	var freeze := reveal.progress
+	reveal.tick(30.0)
+	check(freeze == reveal.progress and not reveal.committed,"Reading takes no moves or timeline time")
+	reveal.toggle_hold()
 	reveal.tick(.01)
-	check(reveal.committed,"Real delta ticks commit at 2.20 s")
+	check(reveal.committed,"Real delta ticks commit at 4.95 s")
 	game.paused = true
 	paused = true
 	game.show_modal("已暂停","",[["继续",game.toggle_pause]])
@@ -237,7 +242,7 @@ func test_actor_wave_coordinates() -> void:
 	check_actor_wave_released(actor,"repeated skip")
 	setup()
 	reveal.start()
-	reveal.tick(4.0)
+	reveal.tick(reveal.duration)
 	check_actor_wave_released(actor,"normal finish")
 
 func actor_wave_coordinate(mesh: MeshInstance3D,vertex: Vector3) -> Vector3:
