@@ -1,0 +1,58 @@
+[
+  {
+    "report": "goal_baseline.json",
+    "reference_sha256": "dc5072db1443827629077e0c4ed84d071b4575a553d6ec3989e7557c975a9d1e",
+    "local_sha256": "dc5072db1443827629077e0c4ed84d071b4575a553d6ec3989e7557c975a9d1e",
+    "identical_bytes": true,
+    "identical_json": true
+  },
+  {
+    "report": "rematch_proof.json",
+    "reference_sha256": "741537601df7ba1306e16efdd19b9c1d2f075a956b3abf07fb4b38faec1da056",
+    "local_sha256": "741537601df7ba1306e16efdd19b9c1d2f075a956b3abf07fb4b38faec1da056",
+    "identical_bytes": true,
+    "identical_json": true
+  },
+  {
+    "report": "detour_0.json",
+    "reference_sha256": "70d0c5cd36464f1d12c40dc97ed55c546521c5087ea08b1af5676d6f7ce650a8",
+    "local_sha256": "70d0c5cd36464f1d12c40dc97ed55c546521c5087ea08b1af5676d6f7ce650a8",
+    "identical_bytes": true,
+    "identical_json": true
+  },
+  {
+    "report": "detour_1.json",
+    "reference_sha256": "46caa97895ab2eb755eed7e344f1ace0d6809194d08261ba442363305471de4d",
+    "local_sha256": "46caa97895ab2eb755eed7e344f1ace0d6809194d08261ba442363305471de4d",
+    "identical_bytes": true,
+    "identical_json": true
+  },
+  {
+    "report": "detour_2.json",
+    "reference_sha256": "cb9fef745cbd72154f8c66fc23f63c668eeab0176afc718897e43c22f45ffb3f",
+    "local_sha256": "cb9fef745cbd72154f8c66fc23f63c668eeab0176afc718897e43c22f45ffb3f",
+    "identical_bytes": true,
+    "identical_json": true
+  },
+  {
+    "report": "detour_3.json",
+    "reference_sha256": "02e03f8583c403f57df3a3c61079b25175bcf72dfea1ef5a5f09844a124b4509",
+    "local_sha256": "02e03f8583c403f57df3a3c61079b25175bcf72dfea1ef5a5f09844a124b4509",
+    "identical_bytes": true,
+    "identical_json": true
+  },
+  {
+    "report": "detour_4.json",
+    "reference_sha256": "9834218b0fbf1726dd9149adc5193933505d2a0f93bdfb73b225aa4b7dd2c0a5",
+    "local_sha256": "9834218b0fbf1726dd9149adc5193933505d2a0f93bdfb73b225aa4b7dd2c0a5",
+    "identical_bytes": true,
+    "identical_json": true
+  },
+  {
+    "report": "detour_5.json",
+    "reference_sha256": "690c0953dfc2b16e3797078d85f5863a2e5f5256b59927b709e1059937965b93",
+    "local_sha256": "690c0953dfc2b16e3797078d85f5863a2e5f5256b59927b709e1059937965b93",
+    "identical_bytes": true,
+    "identical_json": true
+  }
+]

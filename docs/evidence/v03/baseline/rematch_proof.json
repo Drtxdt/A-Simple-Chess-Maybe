@@ -1,0 +1,85 @@
+{
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "positions": [
+    {
+      "all_defences": [
+        "g1a1",
+        "g1b1",
+        "g1c1",
+        "g1d1",
+        "g1e1",
+        "g1f1",
+        "g1h1"
+      ],
+      "fen": "8/5n2/3b4/7K/8/7k/7r/6C1 b - - 1 5",
+      "finish": "g2g5",
+      "new": "h2g2",
+      "old": {
+        "h2h1c": [
+          "h5g6"
+        ],
+        "h3g3": [
+          "h5g6"
+        ]
+      },
+      "prefix": "h2g3 h7g7 a2h2 e6h3 g3h3 g7g1"
+    },
+    {
+      "all_defences": [
+        "g1a1",
+        "g1b1",
+        "g1c1",
+        "g1d1",
+        "g1e1",
+        "g1f1",
+        "g1h1"
+      ],
+      "fen": "8/5n2/3b4/7K/8/7k/r7/6C1 b - - 1 5",
+      "finish": "g2g5",
+      "new": "a2g2",
+      "old": {
+        "a2h2c": [
+          "h5g6"
+        ]
+      },
+      "prefix": "f7h6 e6f7 h2h3 h7g7 h6f7 g7g1"
+    },
+    {
+      "all_defences": [
+        "e6c4",
+        "e6g4"
+      ],
+      "answers_per_defence": [
+        "f4g3",
+        "f4g5"
+      ],
+      "fen": "8/5n2/4B3/7C/c4b1K/8/6k1/8 w - - 2 5",
+      "prefix": "h2g2 h5h4 a2a4c h7h5 d6f4"
+    },
+    {
+      "all_defences": [
+        "e6c4",
+        "e6g4"
+      ],
+      "answers_per_defence": [
+        "b4e1",
+        "b4e7"
+      ],
+      "fen": "8/5n2/4B3/7C/cb5K/8/6k1/8 w - - 2 5",
+      "prefix": "h2g2 h5h4 a2a4c h7h5 d6b4"
+    },
+    {
+      "all_defences": [
+        "e6c4",
+        "e6g4",
+        "h4h3"
+      ],
+      "fen": "8/5n2/4B3/7C/c4b1K/8/8/6k1 w - - 2 5",
+      "prefix": "h2g1 h5h4 a2a4c h7h5 d6f4",
+      "tested_only": "h4h3 f7g5"
+    }
+  ],
+  "start": "Prologue.checkpoint()",
+  "verified_mate_sequences": 23
+}

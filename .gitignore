@@ -11,3 +11,4 @@ __pycache__/
 *.tmp
 tools/tablebase_cache/
 tools/fathom/
+CHESS_GOAL/

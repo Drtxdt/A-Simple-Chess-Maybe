@@ -1,0 +1,138 @@
+{
+  "counts": {
+    "extra": {
+      "black_win": 2,
+      "fallback": 30,
+      "fallback_capture": 1,
+      "nodes": 1,
+      "options": 32
+    },
+    "live": {
+      "black_win": 6,
+      "book": 8,
+      "fallback": 463,
+      "fallback_black_mate_in_one": 2,
+      "fallback_capture": 244,
+      "nodes": 12,
+      "options": 477,
+      "uses_loan": 116
+    }
+  },
+  "verified_rematch_mates": 23,
+  "detours": [
+    {
+      "case": 0,
+      "start": "h2g1 e6d7 a2h2",
+      "plies": 40,
+      "outcome": "unfinished",
+      "cut_off_at_cap": true,
+      "first_repeated_ply": -1,
+      "first_capture": {
+        "ply": 4,
+        "move": "h7h2",
+        "side": "white"
+      },
+      "first_old_rewind_entry_from_code": {
+        "ply": 18,
+        "black_decisions": 9,
+        "reason": "nine_black_decisions"
+      }
+    },
+    {
+      "case": 1,
+      "start": "h2g2 h5h4 a2b2",
+      "plies": 35,
+      "outcome": "black_win",
+      "cut_off_at_cap": false,
+      "first_repeated_ply": -1,
+      "first_capture": {
+        "ply": 4,
+        "move": "e6f7",
+        "side": "white"
+      },
+      "first_old_rewind_entry_from_code": {
+        "ply": 18,
+        "black_decisions": 9,
+        "reason": "nine_black_decisions"
+      }
+    },
+    {
+      "case": 2,
+      "start": "h2g3 h7g7 a2a3",
+      "plies": 25,
+      "outcome": "black_win",
+      "cut_off_at_cap": false,
+      "first_repeated_ply": -1,
+      "first_capture": {
+        "ply": 4,
+        "move": "e6f7",
+        "side": "white"
+      },
+      "first_old_rewind_entry_from_code": {
+        "ply": 18,
+        "black_decisions": 9,
+        "reason": "nine_black_decisions"
+      }
+    },
+    {
+      "case": 3,
+      "start": "f7h6 e6f7 a2b2",
+      "plies": 40,
+      "outcome": "unfinished",
+      "cut_off_at_cap": true,
+      "first_repeated_ply": -1,
+      "first_capture": {
+        "ply": 4,
+        "move": "h5h6",
+        "side": "white"
+      },
+      "first_old_rewind_entry_from_code": {
+        "ply": 18,
+        "black_decisions": 9,
+        "reason": "nine_black_decisions"
+      }
+    },
+    {
+      "case": 4,
+      "start": "h2g1 e6d7 a2a7 h5g4 f7h6 g4h3 g1f1",
+      "plies": 40,
+      "outcome": "unfinished",
+      "cut_off_at_cap": true,
+      "first_repeated_ply": -1,
+      "first_capture": {
+        "ply": 8,
+        "move": "h7a7",
+        "side": "white"
+      },
+      "first_old_rewind_entry_from_code": {
+        "ply": 18,
+        "black_decisions": 9,
+        "reason": "nine_black_decisions"
+      }
+    },
+    {
+      "case": 5,
+      "start": "h2g3 h7g7 a2h2 e6h3 h2g2",
+      "plies": 40,
+      "outcome": "unfinished",
+      "cut_off_at_cap": true,
+      "first_repeated_ply": -1,
+      "first_capture": {
+        "ply": 6,
+        "move": "h3g2",
+        "side": "white"
+      },
+      "first_old_rewind_entry_from_code": {
+        "ply": 18,
+        "black_decisions": 9,
+        "reason": "nine_black_decisions"
+      }
+    }
+  ],
+  "limits": [
+    "Historical core replay, no GUI interaction or human data.",
+    "Old rewind availability is reconstructed from 0.2 battle_line conditions.",
+    "The old rewind returns to the reveal; it is not a proven local recovery.",
+    "Capture count alone does not classify a move as an error."
+  ]
+}

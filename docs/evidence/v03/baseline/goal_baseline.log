@@ -1,0 +1,16 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+e4h7 b7h7c h2g3 h7g7 | 46 options | a2h2
+e4h7 b7h7c h2g3 h7g7 a2h2 e6h3 | 34 options | g3h3
+e4h7 b7h7c h2g3 h7g7 a2h2 e6h3 g3h3 g7g6 | 33 options | h2h1c
+e4h7 b7h7c h2g2 h5h4 | 44 options | a2a4c
+e4h7 b7h7c h2g2 h5h4 a2a4c h7h5 | 33 options | d6f4
+e4h7 b7h7c h2g2 h5h4 a2a4c h7h5 d6f4 e6c4 | 28 options | f4g3
+e4h7 b7h7c f7h6 e6f7 | 41 options | h2h3
+e4h7 b7h7c f7h6 e6f7 h2h3 h7g7 | 46 options | h6f7
+e4h7 b7h7c f7h6 e6f7 h2h3 h7g7 h6f7 g7g6 | 47 options | a2h2c
+e4h7 b7h7c h2g1 e6d7 | 47 options | a2a7
+e4h7 b7h7c h2g1 e6d7 a2a7 h5g4 | 40 options | f7h6
+e4h7 b7h7c h2g1 e6d7 a2a7 h5g4 f7h6 g4h3 | 38 options | a7h7c
+e4h7 b7h7c h2g2 h5h4 a2a4c h7h5 d6f4 e6g4 | 32 options | f4g3
+{ "live": { "nodes": 12, "options": 477, "fallback": 463, "fallback_capture": 244, "book": 8, "uses_loan": 116, "black_win": 6, "fallback_black_mate_in_one": 2 }, "extra": { "nodes": 1, "options": 32, "fallback": 30, "fallback_capture": 1, "black_win": 2 } }

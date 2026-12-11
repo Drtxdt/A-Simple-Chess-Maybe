@@ -1,0 +1,149 @@
+{
+  "baseline": "1223710ee4e79d5d8caf721a40f47a026df34c9f",
+  "fixture_sha256": "ba6d6cc85506d706c94f82b98eb36e98b86308109a74d0da8e6642770d3d922c",
+  "engine_sha256": "c8f0a6bc45a19b33541501e57f6f7cd972ab18453743266339d495cbbe846643",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "results": [
+    {
+      "name": "import",
+      "passed": true,
+      "seconds": 3.012,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--editor",
+        "--import",
+        "--quit"
+      ]
+    },
+    {
+      "name": "goal_baseline",
+      "passed": true,
+      "seconds": 23.889,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/goal_baseline.gd",
+        "--",
+        "--qa"
+      ]
+    },
+    {
+      "name": "rematch_proof",
+      "passed": true,
+      "seconds": 0.356,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/rematch_proof.gd",
+        "--",
+        "--qa"
+      ]
+    },
+    {
+      "name": "detour_0",
+      "passed": true,
+      "seconds": 20.631,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/detour_probe.gd",
+        "--",
+        "--qa",
+        "--case=0"
+      ]
+    },
+    {
+      "name": "detour_1",
+      "passed": true,
+      "seconds": 47.604,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/detour_probe.gd",
+        "--",
+        "--qa",
+        "--case=1"
+      ]
+    },
+    {
+      "name": "detour_2",
+      "passed": true,
+      "seconds": 22.854,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/detour_probe.gd",
+        "--",
+        "--qa",
+        "--case=2"
+      ]
+    },
+    {
+      "name": "detour_3",
+      "passed": true,
+      "seconds": 44.33,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/detour_probe.gd",
+        "--",
+        "--qa",
+        "--case=3"
+      ]
+    },
+    {
+      "name": "detour_4",
+      "passed": true,
+      "seconds": 41.884,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/detour_probe.gd",
+        "--",
+        "--qa",
+        "--case=4"
+      ]
+    },
+    {
+      "name": "detour_5",
+      "passed": true,
+      "seconds": 28.228,
+      "command": [
+        "Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "<isolated 0.2 fixture>",
+        "--script",
+        "tests/detour_probe.gd",
+        "--",
+        "--qa",
+        "--case=5"
+      ]
+    }
+  ],
+  "scope": "Historical 0.2 core only. Not current-policy acceptance or human playtesting."
+}
