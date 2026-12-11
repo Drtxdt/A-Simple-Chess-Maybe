@@ -1,0 +1,95 @@
+{
+  "checks": 91,
+  "failures": [],
+  "observations": [
+    {
+      "fate": "spare",
+      "id": "v02",
+      "ledger": {
+        "deaths": 2.0,
+        "debt_unlocked": true,
+        "debts": 1.0,
+        "failures": 1.0,
+        "repaid": 0,
+        "retries": 2.0,
+        "revivals": 1.0
+      },
+      "source": {
+        "from": "demo_02",
+        "history_trusted": false,
+        "source": "profile.json",
+        "source_sha256": "65e6bd867524449cab751d037b8c5f86a6a1146e484f067a453e23be06d262c4",
+        "source_version": 1,
+        "to": 4
+      },
+      "unlocked": true
+    },
+    {
+      "fate": "",
+      "id": "v031",
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "source": {
+        "from": "demo_03",
+        "history_trusted": true,
+        "source": "profile.json",
+        "source_sha256": "7fedeeb9568741ac4e53855c950dd575915ab5c3e66ec54d88904b97c91b3bef",
+        "source_version": 3,
+        "to": 4
+      },
+      "unlocked": false
+    },
+    {
+      "fate": "spare",
+      "id": "v032",
+      "ledger": {
+        "deaths": 2.0,
+        "debt_unlocked": true,
+        "debts": 1.0,
+        "failures": 1.0,
+        "repaid": 0.0,
+        "retries": 4.0,
+        "revivals": 1.0
+      },
+      "source": {
+        "from": "demo_03",
+        "history_trusted": false,
+        "source": "profile.json",
+        "source_sha256": "117584c37ba1f2950e1f4073ce4f77ce65cd088267d2f72aec36ec06c3639769",
+        "source_version": 3,
+        "to": 4
+      },
+      "unlocked": true
+    },
+    {
+      "fate": "",
+      "id": "v032_ordinary",
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "source": {
+        "from": "demo_03",
+        "history_trusted": false,
+        "source": "profile.json",
+        "source_sha256": "6e28c891d6b20301a828078250c680cb1e8837ffc9d1f64acc6b3db6a869c7b2",
+        "source_version": 3,
+        "to": 4
+      },
+      "unlocked": false
+    }
+  ],
+  "scope": "retained isolated 0.2/0.3.1/0.3.2 originals, full replay validation, migration priority/idempotence/faults"
+}

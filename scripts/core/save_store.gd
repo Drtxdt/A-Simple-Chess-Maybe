@@ -2,10 +2,11 @@ class_name SaveStore
 extends RefCounted
 ## Checksummed, atomic local saves. Migration never writes into the old slot.
 
-const VERSION := 3
+const VERSION := 4
 const LEGACY_VERSION := 1
+const PREVIOUS_VERSION := 3
 const MAX_HISTORY := 2048
-var root: String = "user://demo_03"
+var root: String = "user://demo_04"
 var recovered: bool = false
 var migrated: bool = false
 var diagnostic: String = ""
@@ -15,7 +16,7 @@ var _verified_envelope_hash := ""
 static var _verified_records: Dictionary = {}
 static var _record_cache_mutex := Mutex.new()
 
-func _init(directory: String = "user://demo_03") -> void:
+func _init(directory: String = "user://demo_04") -> void:
 	root = directory
 	DirAccess.make_dir_recursive_absolute(root)
 
@@ -40,6 +41,8 @@ static func valid_board(data: Dictionary) -> bool:
 	if not _integer(data.en_passant, -1, 63): return false
 	if not _integer(data.halfmove, 0, 1000000) or not _integer(data.fullmove, 1, 1000000): return false
 	if not _integer(data.white_relic, 0, 1) or not _integer(data.black_relic, 0, 1): return false
+	for key in ["white_ticket", "black_ticket"]:
+		if not _integer(data.get(key, 0), 0, 1): return false
 	if not data.get("repetition", {}) is Dictionary or not data.get("last_move", {}) is Dictionary: return false
 	for key: Variant in data.get("repetition", {}):
 		if not key is String or not _integer(data.repetition[key], 1, 1000000): return false
@@ -47,12 +50,12 @@ static func valid_board(data: Dictionary) -> bool:
 	if state == null: return false
 	if not state.repetition.has(ChessRules.position_key(state)): return false
 	if not state.last_move.is_empty():
-		if not _integer(state.last_move.get("from"), 0, 63) or not _integer(state.last_move.get("to"), 0, 63): return false
-		if state.last_move.from == state.last_move.to: return false
-		if not _integer(state.last_move.get("promotion", 0), 0, 5) or int(state.last_move.get("promotion", 0)) == 1: return false
-		if state.last_move.get("kind", "move") not in ["move", "cannon"]: return false
-		if not state.last_move.get("ep", false) is bool: return false
-		if state.last_move.has("castle") and int(state.last_move.castle) not in [0, 7, 56, 63]: return false
+		if not ChessRules.action_shape_valid(state.last_move): return false
+		if state.last_move.get("kind", "move") == "return_pawn":
+			var target := int(state.last_move.to)
+			if target < 8 or target >= 56 or state.cells[target] != -state.turn * ChessRules.PAWN: return false
+			if (state.white_ticket if state.turn == -1 else state.black_ticket) != 0: return false
+			if state.en_passant != -1 or state.halfmove != 0: return false
 	var white := state.cells.find(ChessRules.KING)
 	var black := state.cells.find(-ChessRules.KING)
 	if maxi(absi(white % 8 - black % 8), absi(white / 8 - black / 8)) <= 1: return false
@@ -71,13 +74,14 @@ static func fresh_profile() -> Dictionary:
 		"ledger": {"deaths": 0, "revivals": 0, "failures": 0, "debts": 0, "debt_unlocked": false, "retries": 0, "repaid": 0},
 		"settings": {"overhead": false, "reduced_motion": false, "fullscreen": false}, "session": {},
 		"guide": {"mode": "guided", "seen": [], "hint_levels": {}},
+		"chapter2": LostFoundCampaign.fresh_progress(),
 		"campaign": {"match_serial": 0, "current_match": {}, "first_victory": {}, "last_record": {},
 			"records": [], "settlements": {}, "loan_receipts": {}, "migration": {}}}
 
 static func _normalise(raw: Dictionary) -> Dictionary:
 	var result := raw.duplicate(true)
 	var defaults := fresh_profile()
-	for key in ["schema_version", "guide", "campaign"]:
+	for key in ["schema_version", "guide", "campaign", "chapter2"]:
 		if not result.has(key): result[key] = defaults[key]
 	if result.get("ledger") is Dictionary:
 		for key in defaults.ledger:
@@ -88,14 +92,20 @@ static func _normalise(raw: Dictionary) -> Dictionary:
 	if result.get("campaign") is Dictionary:
 		for key in defaults.campaign:
 			if not result.campaign.has(key): result.campaign[key] = defaults.campaign[key]
+	if result.get("chapter2") is Dictionary:
+		for key in defaults.chapter2:
+			if not result.chapter2.has(key): result.chapter2[key] = defaults.chapter2[key]
+	if result.get("session") is Dictionary and not result.session.is_empty():
+		if not result.session.has("chapter"): result.session.chapter = "courtesy"
 	result.schema_version = VERSION
 	return result
 
 static func _valid_profile(profile: Dictionary) -> bool:
 	var defaults := fresh_profile()
-	for key in ["tutorial_done", "relic", "fate", "practice", "ledger", "settings", "session", "guide", "campaign"]:
+	for key in ["tutorial_done", "relic", "fate", "practice", "ledger", "settings", "session", "guide", "campaign", "chapter2"]:
 		if not profile.has(key) or typeof(profile[key]) != typeof(defaults[key]): return false
 	if profile.fate not in ["", "execute", "spare", "release"]: return false
+	if not LostFoundCampaign.valid_progress(profile.chapter2): return false
 	for key in defaults.settings:
 		if not profile.settings.get(key) is bool: return false
 	for key in defaults.ledger:
@@ -125,10 +135,12 @@ static func _valid_profile(profile: Dictionary) -> bool:
 		if first.get("fate", "") not in ["", "execute", "spare", "release"] or not _valid_record(first.record): return false
 	var session: Dictionary = profile.session
 	if not session.is_empty():
+		if session.get("chapter", "courtesy") not in ["courtesy", "lost_found"]: return false
 		if not session.get("board") is Dictionary or not valid_board(session.board): return false
 		if not session.get("move_log", []) is Array or session.get("move_log", []).size() > MAX_HISTORY: return false
 		for move: Variant in session.get("move_log", []):
-			if not move is String or move.length() < 4 or move.length() > 6: return false
+			if not valid_notation(move): return false
+		if session.get("chapter", "courtesy") == "lost_found" and not LostFoundCampaign.valid_session(session): return false
 		if session.has("intent") and (not session.intent is Dictionary or not _valid_intent(session.intent)): return false
 		if session.has("coach_history"):
 			if not session.coach_history is Dictionary: return false
@@ -189,6 +201,18 @@ static func _valid_history(history: Dictionary) -> bool:
 		if not _valid_intent(entry.get("intent", {})) or not _integer(entry.get("decision", 0), 0, 1000000): return false
 	return true
 
+static func valid_notation(value: Variant) -> bool:
+	if not value is String: return false
+	var code: String = value
+	if code.length() == 4 and code.begins_with("P@"):
+		return code[2] in "abcdefgh" and code[3] in "234567"
+	if code.length() not in [4, 5]: return false
+	if code[0] not in "abcdefgh" or code[1] not in "12345678" or code[2] not in "abcdefgh" or code[3] not in "12345678": return false
+	return code.length() == 4 or code[4] in "nbrqc"
+
+static func valid_record(record: Dictionary) -> bool:
+	return not record.is_empty() and _valid_record(record)
+
 static func _valid_record(record: Dictionary) -> bool:
 	if record.is_empty(): return true
 	var fingerprint := JSON.stringify(record).sha256_text()
@@ -198,12 +222,15 @@ static func _valid_record(record: Dictionary) -> bool:
 	if cached: return true
 	if not record.get("states") is Array or not record.get("moves") is Array: return false
 	if not record.get("white_positions") is Array or not record.get("intent") is Dictionary or not record.get("facts") is Dictionary: return false
+	if record.get("version", "") not in ["courtesy-03", "lost-found-04"]: return false
 	if not _valid_intent(record.intent): return false
 	if record.get("outcome") not in ["", "black_win", "white_win", "stalemate", "dead_position", "seventy_five", "fivefold", "claimed_draw"]: return false
 	for item: Variant in record.white_positions:
 		if not item is Dictionary or not item.get("board") is Dictionary or not valid_board(item.board): return false
 		if not item.get("position_key") is String or not item.get("move") is String: return false
 	if record.moves.size() > MAX_HISTORY or record.states.size() != record.moves.size() + 1: return false
+	for move: Variant in record.moves:
+		if not valid_notation(move): return false
 	if not record.get("start") is Dictionary or not record.get("final") is Dictionary: return false
 	if not valid_board(record.start) or not valid_board(record.final): return false
 	for state: Variant in record.states:
@@ -211,6 +238,16 @@ static func _valid_record(record: Dictionary) -> bool:
 	var body := record.duplicate(true)
 	body.erase("hash")
 	if record.get("hash", "") != JSON.stringify(_parse(JSON.stringify(body))).sha256_text(): return false
+	# An unkeyed checksum proves byte integrity, not chess history. Recompute every
+	# state, ticket, white decision and terminal from the recorded origin and moves.
+	var rebuilt := EncounterMemory.make_record(BoardState.from_dict(record.start), record.moves, BoardState.from_dict(record.final), record.intent)
+	if rebuilt.is_empty(): return false
+	for key in ["start", "final", "states", "moves", "white_positions", "facts"]:
+		if JSON.stringify(_parse(JSON.stringify(record[key]))) != JSON.stringify(_parse(JSON.stringify(rebuilt[key]))): return false
+	if record.outcome == "claimed_draw":
+		if rebuilt.outcome != "" or not ChessRules.can_claim_draw(BoardState.from_dict(record.final)): return false
+	elif record.outcome != rebuilt.outcome: return false
+	if not LostFoundCampaign.valid_record_interactions(record): return false
 	_record_cache_mutex.lock()
 	_verified_records[fingerprint] = true
 	while _verified_records.size() > 128: _verified_records.erase(_verified_records.keys()[0])
@@ -219,18 +256,22 @@ static func _valid_record(record: Dictionary) -> bool:
 
 static func _decode(text: String) -> Dictionary:
 	var envelope: Variant = _parse(text)
-	if not envelope is Dictionary or int(envelope.get("version", 0)) not in [LEGACY_VERSION, VERSION]: return {}
+	if not envelope is Dictionary or not _integer(envelope.get("version"), 1, VERSION): return {}
+	if int(envelope.version) not in [LEGACY_VERSION, PREVIOUS_VERSION, VERSION]: return {}
 	if not envelope.get("body") is String: return {}
 	var body: String = envelope.body
 	if body.sha256_text() != envelope.get("sha256", ""): return {}
 	var raw: Variant = _parse(body)
 	if not raw is Dictionary or not raw.get("ledger") is Dictionary: return {}
+	if raw.has("schema_version") and (not _integer(raw.schema_version, 1, VERSION) or int(raw.schema_version) not in [LEGACY_VERSION, PREVIOUS_VERSION, VERSION]): return {}
+	if int(envelope.version) != LEGACY_VERSION and raw.get("schema_version", int(envelope.version)) != envelope.version: return {}
 	var profile := _normalise(raw)
 	return profile if _valid_profile(profile) else {}
 
 func load_profile() -> Dictionary:
 	recovered = false
 	diagnostic = ""
+	_verified_envelope_hash = ""
 	for name in ["profile.json", "profile.backup.json"]:
 		var path := root.path_join(name)
 		if not FileAccess.file_exists(path): continue
@@ -244,36 +285,49 @@ func load_profile() -> Dictionary:
 		diagnostic = "no_valid_profile"
 	return fresh_profile()
 
-func load_or_migrate(legacy_directory: String = "user://demo_02") -> Dictionary:
+func load_or_migrate(legacy_directory: String = "user://demo_03", older_directory: String = "user://demo_02") -> Dictionary:
 	migrated = false
-	for name in ["profile.json", "profile.backup.json", "migration.json"]:
-		if FileAccess.file_exists(root.path_join(name)): return load_profile()
-	for name in ["profile.json", "profile.backup.json"]:
-		var path := legacy_directory.path_join(name)
-		if not FileAccess.file_exists(path): continue
-		var original := FileAccess.get_file_as_string(path)
-		var profile := _decode(original)
-		if profile.is_empty(): continue
-		var audit := audit_session(profile.session)
-		if not profile.session.is_empty():
-			profile.session.history_trusted = audit.trusted
-			profile.session.history_reason = audit.reason
-			profile.session.coach_history = audit.history
-			profile.session.intent = {"mode": "free" if profile.guide.mode == "free" else "guided", "variant": "first", "seed": 0}
-		if profile.fate != "" and profile.campaign.first_victory.is_empty():
-			profile.campaign.first_victory = {"legacy": true, "fate": profile.fate, "match_id": "legacy-02", "record": {}}
-		profile.campaign.migration = {"from": "demo_02", "source": name, "source_sha256": original.sha256_text(), "history_trusted": audit.trusted}
-		if not save_profile(profile):
-			diagnostic = "migration_write_failed"
+	# A valid new primary or backup always wins, even if an old slot is newer.
+	# A stale marker/partial temporary file is never a committed migration.
+	var current := load_profile()
+	if _verified_envelope_hash != "" or recovered: return current
+	var visited: Array[String] = []
+	for directory in [legacy_directory, older_directory]:
+		if directory.is_empty() or directory == root or directory in visited: continue
+		visited.append(directory)
+		for name in ["profile.json", "profile.backup.json"]:
+			var path: String = directory.path_join(name)
+			if not FileAccess.file_exists(path): continue
+			var original := FileAccess.get_file_as_string(path)
+			var profile := _decode(original)
+			if profile.is_empty(): continue
+			var source_version := int(_parse(original).version)
+			var audit := audit_session(profile.session)
+			# 0.3 already owns a fixed intent, origin and verified history ring.
+			# Only schema 1 needs the historical reconstruction upgrade.
+			if source_version == LEGACY_VERSION and not profile.session.is_empty():
+				profile.session.history_trusted = audit.trusted
+				profile.session.history_reason = audit.reason
+				profile.session.coach_history = audit.history
+				profile.session.intent = {"mode": "free" if profile.guide.mode == "free" else "guided", "variant": "first", "seed": 0}
+			if profile.fate != "" and profile.campaign.first_victory.is_empty():
+				profile.campaign.first_victory = {"legacy": true, "fate": profile.fate, "match_id": "legacy-02", "record": {}}
+			var previous: Dictionary = profile.campaign.migration.duplicate(true)
+			profile.campaign.migration = {"from": "demo_02" if source_version == LEGACY_VERSION else "demo_03", "source": name,
+				"source_version": source_version, "source_sha256": original.sha256_text(), "history_trusted": audit.trusted, "to": VERSION}
+			if not previous.is_empty(): profile.campaign.migration.previous = previous
+			profile = LostFoundCampaign.unlock(profile)
+			if not save_profile(profile):
+				diagnostic = "migration_write_failed"
+				return current
+			var marker := FileAccess.open(root.path_join("migration.json"), FileAccess.WRITE)
+			if marker != null:
+				marker.store_string(JSON.stringify(profile.campaign.migration))
+				marker.flush()
+				marker.close()
+			migrated = true
+			recovered = name != "profile.json"
 			return profile
-		var marker := FileAccess.open(root.path_join("migration.json"), FileAccess.WRITE)
-		if marker != null:
-			marker.store_string(JSON.stringify(profile.campaign.migration))
-			marker.flush()
-			marker.close()
-		migrated = true
-		recovered = name != "profile.json"
-		return profile
 	return fresh_profile()
 
 static func audit_session(session: Dictionary) -> Dictionary:

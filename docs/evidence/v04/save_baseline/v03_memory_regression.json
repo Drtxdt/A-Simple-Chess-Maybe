@@ -1,0 +1,98 @@
+{
+  "checks": 272,
+  "failures": [],
+  "proofs": [
+    {
+      "finish": "g2g5",
+      "lock": "h2g2",
+      "prefix": "h2g3 h7g7 a2h2 e6h3 g3h3 g7g1",
+      "replies": [
+        "g1h1",
+        "g1f1",
+        "g1e1",
+        "g1d1",
+        "g1c1",
+        "g1b1",
+        "g1a1"
+      ]
+    },
+    {
+      "finish": "g2g5",
+      "lock": "a2g2",
+      "prefix": "f7h6 e6f7 h2h3 h7g7 h6f7 g7g1",
+      "replies": [
+        "g1h1",
+        "g1f1",
+        "g1e1",
+        "g1d1",
+        "g1c1",
+        "g1b1",
+        "g1a1"
+      ]
+    },
+    {
+      "finishes": [
+        "f4g3",
+        "f4g5"
+      ],
+      "prefix": "h2g2 h5h4 a2a4c h7h5 d6f4",
+      "replies": [
+        "e6g4",
+        "e6c4"
+      ]
+    },
+    {
+      "finishes": [
+        "b4e1",
+        "b4e7"
+      ],
+      "prefix": "h2g2 h5h4 a2a4c h7h5 d6b4",
+      "replies": [
+        "e6g4",
+        "e6c4"
+      ]
+    },
+    {
+      "black_decisions": 5,
+      "line": "h2g2 e6f5 a2b2c h5h4 b2b4 h7h5 d6f4 f5g4 f4g3",
+      "variant": "B"
+    },
+    {
+      "black_decisions": 4,
+      "counterexample": "a2h2c",
+      "line": "h2g1 h5h4 d6f4 e6b3 f7h6 h7h8 a2h2",
+      "variant": "D"
+    },
+    {
+      "line": [
+        "h2g3",
+        "h7g7",
+        "a2a4",
+        "g7g8",
+        "g3h2",
+        "e6d5",
+        "h2h3",
+        "g8f8",
+        "a4g4",
+        "f8g8",
+        "g4g5"
+      ],
+      "source": "ordinary_first_victory",
+      "variant": "A"
+    },
+    {
+      "line": [
+        "f7h6",
+        "e6d5",
+        "a2a5",
+        "h5h4",
+        "a5d5",
+        "h7g7",
+        "d6g3"
+      ],
+      "source": "ordinary_first_victory",
+      "variant": "D"
+    }
+  ],
+  "verified_mates": 23
+}
