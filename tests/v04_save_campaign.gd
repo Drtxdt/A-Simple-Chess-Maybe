@@ -195,6 +195,30 @@ func _initialize() -> void:
 	check(theirs.chapter2.memories.is_empty(), "Opponent-only return is not a claimed player event")
 	check(yours.chapter2.memories.size() == 1 and yours.chapter2.memories[0].kind == "player_returned_first", "Player-first use produces validated memory")
 	check(joined.chapter2.memories.size() == 1, "Two returns do not duplicate player memory")
+	var free_kept := commit_line(unlocked, "free", "free-kept", ["g7g6", "h2h3", "h4f2"])
+	check(free_kept.chapter2.memories.size() == 1 and free_kept.chapter2.memories[0].kind == "unused_ticket", "Actual independent fourth-game mate can keep the ticket")
+	check(BoardState.from_dict(free_kept.session.board).black_ticket == 1 and BoardState.from_dict(free_kept.session.board).white_ticket == 1, "Winning without returns preserves both finite reserves")
+	var free_used := commit_line(unlocked, "free", "free-used", ["P@e2", "g2g3", "h4h2"])
+	check(free_used.chapter2.memories.size() == 1 and free_used.chapter2.memories[0].kind == "player_returned_first", "Independent fourth-game return route records the actual player choice")
+	check(free_kept.chapter2.records[0].record.moves[0] != free_used.chapter2.records[0].record.moves[0], "Fourth-game witnessed wins do not share their first move")
+	var free_next := LostFoundCampaign.begin_match(free_kept, "free", LostFoundCampaign.fixture_origin("free"), "free-next").profile as Dictionary
+	check(LostFoundCampaign.memories_for(free_next, "free", LostFoundCampaign.fixture_origin("free")).any(func(event: Dictionary) -> bool: return event.kind == "unused_ticket"), "Next independent game sees validated prior unused-ticket memory")
+	var draw_origin := LostFoundCampaign.fixture_origin("free")
+	var draw_line: Array = ["g8h8", "g2g3", "h8g8", "g1g2", "g8h8", "g2g1", "h8g8", "g1g2", "g8h8", "g2g1", "h8g8", "g1g2"]
+	var draw_board := play(draw_origin, draw_line)
+	check(ChessRules.evaluate_outcome(draw_board) == "" and ChessRules.can_claim_draw(draw_board), "Fourth-game refusal can reach a real threefold claim without returning either pawn")
+	if ChessRules.can_claim_draw(draw_board):
+		var draw_profile := LostFoundCampaign.begin_match(unlocked, "free", draw_origin, "free-draw").profile as Dictionary
+		draw_profile = LostFoundCampaign.update_position(draw_profile, draw_board, draw_line).profile
+		check(not LostFoundCampaign.settle_match(draw_profile, draw_board, draw_line).accepted, "An available draw is never claimed implicitly")
+		var draw_settled := LostFoundCampaign.settle_match(draw_profile, draw_board, draw_line, true)
+		check(draw_settled.accepted and draw_settled.outcome == "claimed_draw", "Explicit legal draw has its own terminal settlement")
+		check(not draw_settled.profile.chapter2.completed.has("free") and draw_settled.profile.ledger == unlocked.ledger, "Accepted draw awards no false victory or debt repayment")
+		check(shared.save_profile(draw_settled.profile), "Claimed draw with tickets durably saves")
+		var draw_loaded := shared.load_profile()
+		check(draw_loaded.chapter2.settled.has("free-draw") and draw_loaded.chapter2.settled["free-draw"].outcome == "claimed_draw", "Claimed draw witness replays on load")
+		check(not LostFoundCampaign.settle_match(draw_loaded, draw_board, draw_line, true).accepted, "Reloaded draw settles only once")
+		proofs.append({"fixture": "free", "origin": draw_origin.to_dict(), "moves": draw_line, "final": draw_board.to_dict(), "outcome": "claimed_draw", "claimed": true})
 	var kept := LostFoundCampaign.keep_ticket(joined, "both-one")
 	check(kept.accepted and kept.profile.chapter2.kept_ticket and not joined.chapter2.kept_ticket, "Keeping paper is explicit and pure")
 	check(not LostFoundCampaign.keep_ticket(unlocked, "no-match").accepted, "Cannot keep an invented settlement")

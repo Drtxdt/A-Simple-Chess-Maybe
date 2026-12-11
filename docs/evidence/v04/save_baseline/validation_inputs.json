@@ -34,7 +34,7 @@
     {
       "script": "v04_save_campaign.gd",
       "report": "campaign_04.json",
-      "checks": 239
+      "checks": 328
     },
     {
       "script": "tests/v03_persistence_test.gd",
@@ -48,5 +48,31 @@
       "checks": 272,
       "verified_mates": 23
     }
-  ]
+  ],
+  "per_report_overrides": {
+    "campaign_04.json": {
+      "input_sha256": {
+        "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+        "scripts/core/chess_ai.gd": "fe91b2785635a871b30cfb167f9aa0931355890f28d66c909323d6b3e9001d9a",
+        "scripts/core/coach_history.gd": "70be6b5139a54e0a77cda011d4cba1272040bc3e957ae8f2e9faad7ab3ef2f78",
+        "scripts/core/coach_session.gd": "5f5eaff9789172b8dd2a68ece40acd1c04bbbfd49de0bfed772c70a7f0ed2a5a",
+        "scripts/core/coach_solver.gd": "4e4ed2071249d3c86ea118edbc4cbb648439173a055b3bb5b8a489d5eecea7e7",
+        "scripts/core/content.gd": "b0744d156bf98e7f5511a3346ddba226773ac6540fc25bcd3c444bcfbee547dc",
+        "scripts/core/encounter_memory.gd": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90",
+        "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+        "scripts/core/lesson_model.gd": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b",
+        "scripts/core/lost_found_campaign.gd": "dd5db536bc5b904d524bef7893aa47d1a65d738105be3c9a0a7126ec41c60242",
+        "scripts/core/lost_found_content.gd": "31660f24efbd040d92b71a39ba1d42b01f84d8852a817ef51131407efee432ad",
+        "scripts/core/move_preview.gd": "c2073bd7dcc28fbc32ba86733944d41b7b7322b915b0d030f9d69baebc71234a",
+        "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+        "scripts/core/opponent_policy.gd": "be04fcbeba4b13f9a08d68be8c1cd4e4201ee99ddb35b1506e9facc47132b9f9",
+        "scripts/core/prologue.gd": "926834eaa4891b0f066ebc668a00a35129b71cfbcce58c56c8ee042987d77ae3",
+        "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+        "scripts/core/rules.gd": "7ea5643ffd29b3cc179830f4868609b7046f24e6e05cafef9e6be68ca3e9610b",
+        "scripts/core/save_store.gd": "206641b63aa9b9e8804ff4b6e2018ecb7be7acc091c666aadd23cdabf3e4c008",
+        "v04_save_campaign.gd": "9cef73704688befe1790fd76a5785d03a7ae717b1cb8b1003b0092591bae524b"
+      },
+      "note": "Final fourth-game run adds free origin and two real wins plus explicit legal threefold draw. Other reports retain their original above inputs."
+    }
+  }
 }

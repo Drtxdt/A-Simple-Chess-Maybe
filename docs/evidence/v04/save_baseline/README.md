@@ -37,11 +37,13 @@ The root agent approved `chapter2.records` (at most 12 full records) and `chapte
 ## Executed checks
 
 - `migration_04.json`: 91 checks passed on the retained originals, migration priority, corrupt primary/backup, failed destination write, stale marker, idempotence and no implicit debt repayment.
-- `campaign_04.json`: 239 checks passed, including all three prescribed ticket lines, real non-knight promotion continuation, full return/ordinary-right persistence, duplicate settlement, forged history/event rejection, read-only evidence, touch receipts, undo and 14 settlements across the 12-record retention boundary.
+- `campaign_04.json`: 328 checks passed, including all three prescribed ticket lines, the independent fourth game's two different-first-move wins, its actual ticket-preserving threefold draw, real non-knight promotion continuation, full return/ordinary-right persistence, duplicate settlement, forged history/event rejection, read-only evidence, touch receipts, undo and 14 settlements across the 12-record retention boundary.
 - `v03_persistence_regression.json`: 149 old persistence checks passed. In the independent copy, only the obsolete literal schema-3 assertion was changed to `SaveStore.VERSION`.
 - `v03_memory_regression.json`: 272 old memory checks passed, including 23 real mating continuations.
 - `faults_04.json`: 12 independent processes passed (six forced kills and six clean exits). Every reload had the full pre-return or post-return board/ticket state, with unchanged debt and no premature memory/settlement. `presentation`/`paused` labels hold the accepted snapshot; this is storage fault evidence, not scene animation coverage.
 
 `validation_inputs.json` binds the isolated project's actual source/test bytes. `faults_04.json` separately records its copied input hashes, child command lines and slots. Root/other-agent edits made after a copy are not covered by it.
+
+The root-selected fourth origin is `6k1/5ppp/8/2b5/6nq/8/5PPP/r4NKB b - - 0 1`, both tickets 1 and both relics 0. Stored win witnesses are `g7g6 h2h3 h4f2` (both tickets retained) and `P@e2 g2g3 h4h2` (Black's ticket used). A separately witnessed no-return draw is `g8h8 g2g3 h8g8 g1g2`, then twice `g8h8 g2g1 h8g8 g1g2`. The final board has a real threefold claim but no automatic outcome; the test requires explicit claim, verifies the durable draw and rejects a second settlement. These witnesses do not claim every player move draws or wins.
 
 Source-only registration: `v04_save_migration.gd`, `v04_save_campaign.gd`. Run process faults explicitly with `D:/python/python.exe -X utf8 tests/v04_save_faults.py`; the child `v04_save_fault.gd` is not a standalone default test. All generated test profiles remain under `tests/runtime/` and must stay outside exported resources.

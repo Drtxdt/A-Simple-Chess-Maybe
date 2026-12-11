@@ -9,6 +9,7 @@ const ORIGINS := {
 	"theirs": ["7K/5k2/r7/7b/5n2/8/8/8 b - - 0 1", 1, 0],
 	"yours": ["8/8/8/3b4/2q3r1/8/2k2K2/8 b - - 0 1", 0, 1],
 	"both": ["7K/5k2/8/7c/4r3/8/8/8 b - - 0 1", 1, 1],
+	"free": ["6k1/5ppp/8/2b5/6nq/8/5PPP/r4NKB b - - 0 1", 1, 1],
 }
 
 static func fresh_progress() -> Dictionary:
