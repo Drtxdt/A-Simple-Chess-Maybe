@@ -1,0 +1,16 @@
+{
+  "accepted_new_game_while_pending": false,
+  "cases": [
+    {
+      "accepted_new_game_while_pending": false,
+      "case": "pending_choice",
+      "in_menu": true
+    }
+  ],
+  "checks": 16,
+  "context": {},
+  "failures": [],
+  "in_menu": true,
+  "phase": "lost_found",
+  "scope": "Actual end-modal callbacks and delayed real filesystem save; no native input or GPU claim"
+}

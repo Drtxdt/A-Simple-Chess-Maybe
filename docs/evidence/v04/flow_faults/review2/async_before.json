@@ -1,0 +1,11 @@
+{
+  "accepted_new_game_while_pending": true,
+  "checks": 8,
+  "context": {},
+  "failures": [
+    "Older keep-ticket callback cannot close a subsequently accepted new game"
+  ],
+  "in_menu": true,
+  "phase": "battle",
+  "scope": "Actual end-modal callbacks and delayed real filesystem save; no native input or GPU claim"
+}

@@ -1,0 +1,582 @@
+extends RefCounted
+## Chapter presentation. Tickets and settlements belong to core rules/campaign.
+const Campaign = preload("res://scripts/core/lost_found_campaign.gd")
+const Content = preload("res://scripts/core/lost_found_content.gd")
+var game: Node
+var context: Dictionary = {}
+var returning := false
+var cursor := 27
+var dragged := false
+var pending_touch := false
+var promotion_choices: Array = []
+var promotion_index := 0
+var inspection: Dictionary = {}
+var inspection_record: Dictionary = {}
+var inspection_ply := 0
+var inspection_trial: BoardState
+var inspection_source := -1
+var first_touch := ""
+var memory_observed: Dictionary = {}
+var transition_elapsed := 0.0
+var transition_held := false
+var transition_materials: Dictionary = {}
+var room: Node3D
+var panel: Control
+var actor: OpponentActor
+
+func _init(target: Node) -> void:
+	game = target
+	room = game.get_node("World/LostFound")
+	panel = game.get_node("UI/Root/LostFoundTools")
+	actor = game.get_node("World/Caretaker")
+	panel.get_node("Actions/Return").pressed.connect(select_return)
+	panel.get_node("Actions/Record").pressed.connect(open_record)
+	panel.get_node("Actions/Fork").pressed.connect(open_promotion_fork)
+	panel.get_node("Actions/Close").pressed.connect(close_record)
+	panel.get_node("Actions/Back").pressed.connect(func() -> void: record_step(-1))
+	panel.get_node("Actions/Forward").pressed.connect(func() -> void: record_step(1))
+	for i in range(4):
+		panel.get_node("Promotion/Choices/P"+str(i)).pressed.connect(func() -> void: commit_promotion(i))
+	panel.get_node("Promotion/Cancel").pressed.connect(cancel_promotion)
+	game.view.return_sources = {1:room.get_node("WhiteSlot"),-1:room.get_node("BlackSlot")}
+
+func active() -> bool:
+	return not context.is_empty() and not game.in_menu
+
+func eligible() -> bool:
+	var updated: Dictionary = Campaign.unlock(game.profile)
+	# unlock is a pure transformation and never awards a first-chapter verdict.
+	if updated.has("chapter2"): game.profile = updated
+	return bool(game.profile.get("chapter2",{}).get("unlocked",false))
+
+func reset() -> void:
+	clear_transition()
+	context.clear()
+	returning = false
+	dragged = false
+	pending_touch = false
+	promotion_choices.clear()
+	inspection.clear()
+	inspection_record.clear()
+	inspection_trial = null
+	room.hide()
+	actor.hide()
+	panel.hide()
+
+func restore(session: Dictionary) -> void:
+	reset()
+	if session.get("chapter","") == "lost_found":
+		context = session.get("chapter2",{}).duplicate(true)
+
+func augment_session(session: Dictionary) -> void:
+	if not context.is_empty():
+		session.chapter = "lost_found"
+		session.chapter2 = context.duplicate(true)
+	else: session.chapter = "courtesy"
+
+func history_meta() -> Dictionary:
+	return {"chapter":"lost_found","origin":context.get("origin",{}).duplicate(true),"origin_ply":0,"fixture":context.get("fixture","")}
+
+func enter() -> void:
+	if game.busy or not eligible(): return
+	game.generation += 1
+	game.coach.invalidate()
+	game.in_menu = false
+	game.paused = false
+	game.get_tree().paused = false
+	game.phase = "lost_found"
+	if game.profile.chapter2.get("visited",false):
+		context = {"stage":"catalog","fixture":"theirs"}
+		game.set_theme("counter")
+		game.show_phase()
+		return
+	context = {"stage":"pickup","fixture":"theirs"}
+	game.set_theme("hall")
+	game.captured_pawn.show()
+	game.captured_pawn.rotation.z = 0.0
+	game.show_phase()
+	# Entry is a view of the still-live first chapter. No partial match is saved.
+
+func pick_up() -> void:
+	if not active() or context.get("stage") != "pickup" or game.busy: return
+	game.busy = true
+	var epoch: int = game.generation
+	if not game.qa_mode:
+		var roll := game.get_node("World").create_tween()
+		roll.tween_property(game.captured_pawn,"rotation:z",PI,.75)
+		await roll.finished
+		if epoch != game.generation: return
+	game.busy = false
+	await start_fixture("theirs",true)
+
+func start_fixture(fixture: String, introduction: bool = false) -> void:
+	if game.busy or not eligible(): return
+	var origin := Content.state(fixture)
+	if origin == null: return
+	var id := "counter-%d-%d" % [Time.get_unix_time_from_system()*1000,Time.get_ticks_usec()]
+	var intent := {"mode":game.profile.guide.mode,"variant":"first","seed":1472,"chapter":"lost_found","fixture":fixture}
+	var result: Dictionary = Campaign.begin_match(game.profile,fixture,origin,id,intent)
+	if not result.get("accepted",false): return
+	game.generation += 1
+	game.coach.reset()
+	game.profile = result.profile
+	context = game.profile.session.chapter2.duplicate(true)
+	context.stage = "transition" if introduction and not game.qa_mode else ("introduction" if introduction else "playing")
+	game.coach.intent = intent
+	game.board = origin
+	game.move_log.clear()
+	game.phase = "lost_found" if introduction else "battle"
+	game.in_menu = false
+	game.paused = false
+	game.get_tree().paused = false
+	returning = false
+	promotion_choices.clear()
+	game.set_theme("counter")
+	game.view.present(game.board)
+	apply_memories()
+	if context.stage == "transition": prepare_transition()
+	game.show_phase()
+	await game.save_game_durable()
+
+func advance() -> void:
+	if not active(): return
+	if context.get("stage") == "transition":
+		finish_transition()
+		return
+	if game.busy: return
+	match str(context.get("stage","")):
+		"pickup": await pick_up()
+		"introduction":
+			context.stage = "playing"
+			game.phase = "battle"
+			game.show_phase()
+			game.queue_game_save()
+		"settled":
+			var fixture := str(context.fixture)
+			if fixture in ["theirs","yours"]: await start_fixture(Content.ORDER[Content.ORDER.find(fixture)+1])
+			else:
+				context.stage = "ending"
+				game.phase = "lost_found"
+				game.show_phase()
+				game.queue_game_save()
+
+func show_phase() -> void:
+	if not active(): return
+	game.get_node("World/Opponent").hide()
+	game.get_node("UI/Root/Header/Chapter").text = "第 二 章  ·  失 物 招 领"
+	if context.get("stage") == "catalog":
+		var options: Array = []
+		for fixture: String in Content.ORDER:
+			var chosen := fixture
+			options.append([str(Content.TITLES[fixture]),func()->void:start_fixture(chosen,true)])
+		options.append(["回到标题",game.show_main_menu])
+		game.show_modal("失物招领","这些旧局，还在原来的格子里。",options)
+	elif context.get("stage") == "pickup":
+		game.status.text = "桌边的一枚兵"
+		game.say("司律者","它滚过来了。底下有个缺口。")
+	elif context.get("stage") == "introduction":
+		game.status.text = "失物招领"
+		game.say("保管员","您先拿哪一半？")
+		var evidence := Campaign.ticket_record(game.profile)
+		if evidence.get("kind","") == "branch": game.say("保管员","怪了。这一步，您明明没下过。")
+	elif context.get("stage") == "transition":
+		game.status.text = "失物招领"
+		game.say("保管员","这张票……是您的？")
+		if transition_materials.is_empty(): prepare_transition()
+	elif game.phase == "battle":
+		game.status.text = str(Content.TITLES.get(context.fixture,"失物招领"))
+		game.say("保管员",Content.progress_text(game.board,str(context.fixture),game.move_log))
+		game.coach.ready_turn()
+	elif context.get("stage") == "settled":
+		var outcome := ChessRules.evaluate_outcome(game.board)
+		game.status.text = "将死" if outcome == "black_win" else "这一页，落定了"
+		game.say("保管员","这枚兵回来了。王却没有地方去了。" if outcome == "black_win" else "原物还在。要重摆，还是离席？")
+		if outcome != "black_win": game.show_modal("棋局已封存","",[["重摆这一局",retry],["回到标题",game.return_to_menu]])
+	elif context.get("stage") == "ending":
+		room.get_node("TicketLeft").position.x = -.12
+		room.get_node("TicketRight").position.x = .12
+		game.show_modal("失物招领","这张您留着。",[["收下半张票",func() -> void: finish_ticket(true)],["把兵放回去",func() -> void: finish_ticket(false)],["再下一盘",func() -> void: start_fixture("free")],["离开柜台",game.return_to_menu]])
+	refresh()
+
+func refresh() -> void:
+	if panel == null: return
+	var shown: bool = active() and game.theme_name == "counter"
+	panel.visible = shown and not game.paused and not game.modal_open
+	actor.visible = shown
+	room.visible = shown
+	if not active(): return
+	game.get_node("World/Opponent").hide()
+	var reading := not inspection.is_empty()
+	for name in ["Back","Forward","Close"]: panel.get_node("Actions/"+name).visible = reading
+	panel.get_node("Actions/Record").visible = not reading and promotion_choices.is_empty()
+	panel.get_node("Actions/Fork").visible = not reading and game.profile.chapter2.completed.get("yours",false) and game.phase == "lost_found" and not game.modal_open
+	panel.get_node("Actions/Return").visible = not reading and game.phase == "battle" and game.board.black_ticket > 0
+	panel.get_node("Actions/Return").disabled = game.busy or game.board.turn != -1
+	panel.get_node("Actions/Return").text = "放回槽中 [Esc]" if returning else "拿起黑兵 [R]"
+	panel.get_node("Promotion").visible = not promotion_choices.is_empty()
+	room.get_node("Promotion").visible = not promotion_choices.is_empty()
+	for side in [-1,1]:
+		var slot: Node3D = game.view.return_sources[side]
+		slot.get_node("Pawn").visible = ChessRules.ticket(game.board,side) > 0
+		slot.get_node("Used").visible = ChessRules.ticket(game.board,side) == 0
+		slot.get_node("Halo").visible = returning and side == -1
+	var stage := str(context.get("stage",""))
+	game.next_button.visible = stage in ["pickup","introduction","settled"] and not game.modal_open
+	game.next_button.disabled = game.busy
+	game.next_button.text = "捡起来 [Space]" if stage == "pickup" else ("落座 [Space]" if stage == "introduction" else "合上这一页 [Space]")
+	if stage == "introduction": game.hint_button.hide()
+	if stage == "transition":
+		game.next_button.show()
+		game.next_button.disabled = false
+		game.next_button.text = "跳过演出 [Space]"
+		game.hint_button.show()
+		game.hint_button.disabled = false
+		game.hint_button.text = "接着看 [H]" if transition_held else "定格 [H]"
+
+func prepare_transition() -> void:
+	clear_transition()
+	transition_elapsed = float(context.get("transition_progress",0.0))*(2.8 if game.profile.settings.reduced_motion else 5.4)
+	game.busy = true
+	for group: Node3D in [room,actor,game.view,game.get_node("World/PlayerHands")]:
+		for mesh: MeshInstance3D in group.find_children("*","MeshInstance3D",true,false):
+			if not mesh.material_override is ShaderMaterial: continue
+			transition_materials[mesh] = mesh.material_override
+			mesh.material_override = mesh.material_override.duplicate()
+			mesh.material_override.set_shader_parameter("archive_reveal",float(context.get("transition_progress",0.0)))
+
+func tick(delta: float) -> void:
+	if not active() or context.get("stage") != "transition" or game.paused or transition_held: return
+	transition_elapsed += delta
+	var progress := clampf(transition_elapsed/(2.8 if game.profile.settings.reduced_motion else 5.4),0.0,1.0)
+	context.transition_progress = progress
+	for mesh: MeshInstance3D in transition_materials:
+		if is_instance_valid(mesh): mesh.material_override.set_shader_parameter("archive_reveal",progress)
+	if progress >= 1.0: finish_transition()
+
+func clear_transition() -> void:
+	for mesh: MeshInstance3D in transition_materials:
+		if is_instance_valid(mesh): mesh.material_override = transition_materials[mesh]
+	transition_materials.clear()
+	transition_held = false
+
+func finish_transition() -> void:
+	if context.get("stage") != "transition": return
+	clear_transition()
+	context.stage = "introduction"
+	context.erase("transition_progress")
+	game.busy = false
+	game.show_phase()
+	game.queue_game_save()
+
+func select_return() -> void:
+	if not active() or game.phase != "battle" or game.busy or game.board.turn != -1: return
+	if returning:
+		cancel_return()
+		return
+	if game.board.black_ticket < 1:
+		game.toast("这张票已经用过了。")
+		return
+	game.clear_selection()
+	pending_touch = not game.coach.trial_mode
+	returning = true
+	var actions: Array = ChessRules.legal_actions(game.board).filter(func(a:Dictionary)->bool:return a.get("kind","") == "return_pawn")
+	game.view.highlight(-1,actions)
+	game.view.show_return_source(-1)
+	game.say("保管员","空格。第二排到第七排。放下，就用掉这张票。")
+	refresh()
+
+func cancel_return() -> void:
+	returning = false
+	dragged = false
+	pending_touch = false
+	game.clear_selection()
+	refresh()
+
+func select_square(square: int) -> bool:
+	if game.phase == "counter_inspect":
+		inspect_square(square)
+		return true
+	if active() and context.get("stage") == "settled" and context.get("fixture") == "both" and square >= 0 and game.board.cells[square] == ChessRules.PAWN:
+		game.view.highlight(-1,[])
+		game.view.marker(square,Color(.66,.49,.28),true)
+		game.say("保管员","它挡住了炮，也占了白王的退路。")
+		return true
+	if not returning or square < 0: return false
+	var why := ChessRules.return_rejection(game.board,square)
+	if not why.is_empty():
+		game.toast(why)
+		return true
+	var action := {"kind":"return_pawn","to":square}
+	returning = false
+	if game.coach.trial_mode: game.coach.preview_action(action)
+	else: game.perform(action)
+	return true
+
+func pick_node(node: Node3D, screen: Vector2, radius: float = .26) -> bool:
+	var center: Vector2 = game.camera.unproject_position(node.global_position+Vector3.UP*.08)
+	var edge: Vector2 = game.camera.unproject_position(node.global_position+Vector3(radius,.08,0))
+	return center.distance_to(screen) <= maxf(18.0,center.distance_to(edge))
+
+func pointer(event: InputEventMouseButton) -> bool:
+	if not active() or game.busy or game.modal_open or event.button_index != MOUSE_BUTTON_LEFT: return false
+	if context.get("stage") == "pickup" and event.pressed and pick_node(game.captured_pawn,event.position):
+		pick_up()
+		return true
+	if game.theme_name != "counter": return false
+	if context.get("stage") == "introduction" and event.pressed:
+		for pair in [["TicketLeft","black"],["TicketRight","white"]]:
+			if pick_node(room.get_node(pair[0]),event.position,.4):
+				first_touch = pair[1]
+				observe("black_ticket" if first_touch == "black" else "white_ticket")
+				game.say("保管员","您先拿的是黑的。给您放近些。" if first_touch == "black" else "白的在我这边。您拿着另一半。")
+				room.get_node("BlackSlot").position.z = .42 if first_touch == "black" else .05
+				return true
+	if event.pressed and pick_node(room.get_node("BlackSlot"),event.position):
+		select_return()
+		dragged = returning
+		return true
+	if not event.pressed and dragged:
+		dragged = false
+		var square: int = game.view.pick(game.camera,event.position)
+		if square >= 0: select_square(square)
+		return true
+	return false
+
+func observe(subject: String) -> void:
+	var result: Dictionary = Campaign.observe_interaction(game.profile,subject,game.board)
+	if not result.get("accepted",false): return
+	game.profile = result.profile
+	context = game.profile.session.chapter2.duplicate(true)
+	game.queue_game_save()
+
+func commit_touch(before: BoardState, action: Dictionary) -> void:
+	if pending_touch and action.get("kind","") == "return_pawn" and before.turn == -1:
+		# A cancelled pickup or a hypothetical trial cannot write real memory.
+		observe("black_pawn")
+	pending_touch = false
+
+func apply_memories() -> void:
+	room.get_node("BlackSlot").position.z = .05
+	var evidence := Campaign.ticket_record(game.profile)
+	for part in ["TicketLeft","TicketRight"]: room.get_node(part+"/Notch").visible = evidence.get("kind","") == "branch"
+	var memories: Array = Campaign.memories_for(game.profile,str(context.get("fixture","")),Content.state(str(context.get("fixture",""))))
+	for memory: Dictionary in memories:
+		if memory.get("kind","") == "player_touched_first" and memory.get("subject","") in ["black_pawn","black_ticket"]:
+			room.get_node("BlackSlot").position.z = .42
+		elif memory.get("kind","") == "unused_ticket": room.get_node("TicketLeft").rotation.y = -.12
+
+func remember_promotion(before: BoardState, action: Dictionary) -> void:
+	if int(action.get("promotion",0)) != ChessRules.QUEEN: return
+	var memories: Array = Campaign.memories_for(game.profile,str(context.fixture),Content.state(str(context.fixture)))
+	for memory: Dictionary in memories:
+		if memory.get("kind","") != "queen_left_f2" or memory.get("position_key","") != ChessRules.position_key(before): continue
+		memory_observed = {"kind":"queen_left_f2","position_key":ChessRules.position_key(before),"match_id":memory.match_id}
+		game.say("保管员","这次，也选它？")
+		if not game.qa_mode:
+			var motion := actor.play_memory("hesitate",.9 if game.profile.settings.reduced_motion else 1.8)
+			await motion.finished
+		return
+
+func key(event: InputEventKey) -> bool:
+	if not active() or not event.pressed or event.echo: return false
+	if not inspection.is_empty() and promotion_choices.is_empty():
+		if event.keycode == KEY_ESCAPE: close_record()
+		elif event.keycode == KEY_LEFT: record_step(-1)
+		elif event.keycode == KEY_RIGHT: record_step(1)
+		else: return false
+		return true
+	if not promotion_choices.is_empty():
+		if event.keycode == KEY_ESCAPE: cancel_promotion()
+		elif event.keycode in [KEY_LEFT,KEY_RIGHT]:
+			promotion_index = posmod(promotion_index+(1 if event.keycode == KEY_RIGHT else -1),4)
+			panel.get_node("Promotion/Choices/P"+str(promotion_index)).grab_focus()
+			promotion_explanation(promotion_index)
+		elif event.keycode in [KEY_ENTER,KEY_KP_ENTER]: commit_promotion(promotion_index)
+		else: return false
+		return true
+	if game.busy or game.modal_open: return false
+	if event.keycode == KEY_R and game.phase == "battle":
+		select_return()
+		return true
+	if returning:
+		if event.keycode == KEY_ESCAPE: cancel_return()
+		elif event.keycode in [KEY_LEFT,KEY_RIGHT,KEY_UP,KEY_DOWN]:
+			var offsets := {KEY_LEFT:1,KEY_RIGHT:-1,KEY_UP:-8,KEY_DOWN:8}
+			cursor = clampi(cursor+int(offsets[event.keycode]),0,63)
+			game.view.highlight(-1,ChessRules.legal_actions(game.board).filter(func(a:Dictionary)->bool:return a.get("kind","") == "return_pawn"),cursor)
+		elif event.keycode in [KEY_ENTER,KEY_KP_ENTER]: select_square(cursor)
+		else: return false
+		return true
+	return false
+
+func promotion(actions: Array) -> void:
+	promotion_choices = actions.duplicate(true)
+	promotion_choices.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return [5,4,3,2].find(int(a.promotion)) < [5,4,3,2].find(int(b.promotion)))
+	promotion_index = 0
+	game.coach.cancel_preview()
+	for i in range(4): panel.get_node("Promotion/Choices/P"+str(i)).text = "升"+str(GameContent.PIECE_NAMES[promotion_choices[i].promotion])
+	refresh()
+	panel.get_node("Promotion/Choices/P0").grab_focus()
+	promotion_explanation(0)
+
+func promotion_explanation(index: int) -> void:
+	var base: BoardState = inspection_trial if inspection_trial != null else game.board
+	var applied := ChessRules.apply_action(base,promotion_choices[index])
+	if not applied.ok: return
+	var escapes := MovePreview.king_escapes(applied.state,1)
+	panel.get_node("Promotion/Reason").text = "白王没有合法应手。" if ChessRules.evaluate_outcome(applied.state) == "black_win" else ("白王还能走到 "+", ".join(escapes.map(func(s:int)->String:return ChessRules.coord(s))) if not escapes.is_empty() else "白方仍能解围。")
+	game.view.show_preview(applied.state,promotion_choices[index],{"escapes_after":escapes})
+
+func commit_promotion(index: int) -> void:
+	if index < 0 or index >= promotion_choices.size() or game.busy: return
+	var action: Dictionary = promotion_choices[index].duplicate(true)
+	promotion_choices.clear()
+	game.view.clear_preview()
+	refresh()
+	if inspection_trial != null:
+		inspect_apply(action)
+		return
+	game.perform(action)
+
+func cancel_promotion() -> void:
+	promotion_choices.clear()
+	game.view.clear_preview()
+	game.clear_selection()
+	refresh()
+
+func after_move() -> void:
+	returning = false
+	dragged = false
+	var updated: Dictionary = Campaign.update_position(game.profile,game.board,game.move_log,"playing")
+	if updated.get("accepted",false): game.profile = updated.profile
+	if game.profile.session.has("chapter2"): context = game.profile.session.chapter2.duplicate(true)
+	refresh()
+
+func settle(claimed: bool = false) -> bool:
+	var epoch: int = game.generation
+	var updated: Dictionary = Campaign.update_position(game.profile,game.board,game.move_log,"playing")
+	if not updated.get("accepted",false): return false
+	var result: Dictionary = Campaign.settle_match(updated.profile,game.board,game.move_log,claimed)
+	if not result.get("accepted",false): return false
+	var previous: Dictionary = game.profile.duplicate(true)
+	game.profile = result.profile
+	context = game.profile.session.chapter2.duplicate(true)
+	context.stage = "settled"
+	game.phase = "lost_found"
+	game.busy = true
+	var saved: bool = await game.save_game_durable()
+	if epoch != game.generation: return false
+	game.busy = false
+	if not saved:
+		game.profile = previous
+		context = previous.session.chapter2.duplicate(true)
+		game.phase = "battle"
+		return false
+	game.show_phase()
+	return true
+
+func retry() -> void:
+	game.paused = false
+	game.get_tree().paused = false
+	start_fixture(str(context.fixture))
+
+func finish_ticket(keep: bool) -> void:
+	if keep:
+		var result: Dictionary = Campaign.keep_ticket(game.profile,str(context.get("match_id","")))
+		if not result.get("accepted",false): return
+		game.profile = result.profile
+	if await game.save_game_durable(): game.return_to_menu()
+
+func open_record() -> void:
+	if not active() or game.busy or not inspection.is_empty(): return
+	var ticket := Campaign.ticket_record(game.profile)
+	if ticket.is_empty():
+		game.toast("票上是空白。没有能对上的旧谱。")
+		return
+	inspection_record = ticket.record
+	inspection = {"phase":game.phase,"camera":game.camera.transform,"overhead":game.profile.settings.overhead,"selected":game.selected,"moves":game.selected_moves.duplicate(true),"stage":context.stage}
+	inspection_ply = 0
+	game.phase = "counter_inspect"
+	game.coach.invalidate()
+	returning = false
+	record_step(0)
+
+func open_promotion_fork() -> void:
+	if not active() or game.busy or not inspection.is_empty(): return
+	var records: Array = game.profile.chapter2.records
+	for i in range(records.size()-1,-1,-1):
+		var item: Dictionary = records[i]
+		if item.fixture != "yours" or not SaveStore.valid_record(item.record): continue
+		var record: Dictionary = item.record
+		for ply in range(record.moves.size()):
+			var state := BoardState.from_dict(record.states[ply])
+			var action := ChessRules.find_action(state,record.moves[ply])
+			if int(action.get("promotion",0)) == 0: continue
+			inspection = {"phase":game.phase,"camera":game.camera.transform,"overhead":game.profile.settings.overhead,"selected":game.selected,"moves":game.selected_moves.duplicate(true),"stage":context.stage}
+			inspection_record = record.duplicate(true)
+			inspection_ply = ply
+			inspection_trial = state.copy()
+			inspection_source = -1
+			game.phase = "counter_inspect"
+			game.coach.invalidate()
+			game.view.present(inspection_trial)
+			game.status.text = "另一半票 · 试摆"
+			game.say("保管员","那手还没落下。您可以换一种。")
+			refresh()
+			return
+
+func inspect_square(square: int) -> void:
+	if square < 0 or inspection_trial == null: return
+	if inspection_source >= 0:
+		var candidates: Array = ChessRules.legal_actions(inspection_trial).filter(func(a:Dictionary)->bool:return int(a.get("from",-1)) == inspection_source and a.to == square)
+		if candidates.size() == 1:
+			inspect_apply(candidates[0])
+			return
+		if candidates.size() > 1:
+			promotion(candidates)
+			return
+	if inspection_trial.cells[square]*inspection_trial.turn > 0:
+		inspection_source = square
+		game.view.highlight(square,ChessRules.legal_actions(inspection_trial).filter(func(a:Dictionary)->bool:return int(a.get("from",-1)) == square))
+
+func inspect_apply(action: Dictionary) -> void:
+	if inspection_trial == null: return
+	var result := ChessRules.apply_action(inspection_trial,action)
+	if not result.ok: return
+	inspection_trial = result.state
+	inspection_source = -1
+	game.view.present(inspection_trial)
+	game.say("试摆","白王无路可走。原结局仍留在另一半票上。" if ChessRules.evaluate_outcome(inspection_trial) == "black_win" else "现在也可以替白方走一步。原结局不变。")
+
+func record_step(delta: int) -> void:
+	if inspection.is_empty(): return
+	inspection_trial = null
+	inspection_source = -1
+	promotion_choices.clear()
+	inspection_ply = clampi(inspection_ply+delta,0,inspection_record.get("moves",[]).size())
+	var frame := EncounterMemory.replay(inspection_record,inspection_ply)
+	if not frame.get("ok",false): return
+	game.view.present(frame.state)
+	game.status.text = "两半票 · %d / %d" % [inspection_ply,inspection_record.moves.size()]
+	game.say("保管员","这道缺口，对得上。" if game.profile.campaign.get("last_branch",{}).get("hash","") == inspection_record.get("hash","") else "这是您第一次赢的那一页。")
+	refresh()
+
+func close_record() -> void:
+	if inspection.is_empty(): return
+	var previous := inspection.duplicate(true)
+	inspection.clear()
+	inspection_record.clear()
+	inspection_trial = null
+	inspection_source = -1
+	promotion_choices.clear()
+	game.phase = previous.phase
+	context.stage = previous.stage
+	if game.camera_tween and game.camera_tween.is_valid(): game.camera_tween.kill()
+	game.profile.settings.overhead = previous.overhead
+	game.camera.transform = previous.camera
+	game.view.present(game.board)
+	game.show_phase()
+	game.selected = int(previous.selected)
+	game.selected_moves = previous.moves
+	game.view.highlight(game.selected,game.selected_moves)
+	refresh()
