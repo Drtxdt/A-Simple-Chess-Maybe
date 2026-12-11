@@ -1,0 +1,17 @@
+{
+  "session": "camera_v031",
+  "exe_sha256": "bc65f6718387f05fa1c6a44fd86ef89b6709352436bd3617770bed9e881613c7",
+  "window_only": true,
+  "qa_flag": false,
+  "checks_observed": [
+    "Normal view to overhead with Tab",
+    "Square overhead board",
+    "Queen selected at e4",
+    "Queen dragged from e4 to h7",
+    "Normal ink reveal after legal drag",
+    "Overhead to normal view with Tab",
+    "Game window closed, process exit 0"
+  ],
+  "screenshots_inspected": 20,
+  "note": "Snapshots capture natural animation, not a frame-time benchmark. Initial title capture was refreshed after activating only the selected game window."
+}

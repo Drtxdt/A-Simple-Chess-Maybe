@@ -1,0 +1,53 @@
+[
+  {
+    "test": "rules_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 7280,
+    "seconds": 3.76,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/rules_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "content_test",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.31,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/content_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "endgame_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 320,
+    "seconds": 0.67,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/endgame_test.gd",
+      "--",
+      "--qa"
+    ]
+  }
+]

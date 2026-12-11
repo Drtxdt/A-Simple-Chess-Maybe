@@ -1,4 +1,14 @@
-# Progress · 0.3.0
+# Progress · 0.3.1
+
+## 0.3.1 camera correction
+
+User review found a projection pop and rectangular cells in the old 55-degree "overhead" view. The camera now keeps the same perspective lens, moves along a 0.65-second eased orbit and ends perpendicular to the board. Retargeting starts from the current pose; even a paused old Tween is cancelled before direct positioning. Reduced motion remains immediate.
+
+The identical camera regression against the actual prior bb46 EXE reproduces 24 failures: a 77.44 viewport-unit start jump, a 1.22077 width/height ratio, and stale paused motion. The new source passes all 529 camera assertions, with zero start jump and a 1.0000002 ratio. Three-world GPU captures are under `docs/evidence/v031/camera_gpu/`; they are scene fixtures, not claims of new human gameplay. Final source/package/native results belong to `docs/QA_v031.md`.
+
+Project constraints and EXE-first delivery are recorded in `AGENT.md`, referenced by `AGENTS.md`. `build.py --no-zip` retains the normal clean export and resource audit while skipping ZIP creation. Earlier 0.3 evidence and delivered files remain unchanged.
+
+Completed: all 35 default source calls, 439 actual exported-runtime checks, 529 embedded-pack camera checks and the 425-resource audit pass. Five window sizes pass 16,312 display assertions. Native input on the new `bc65f671…` EXE verifies Tab in both directions, overhead selection/drag, the subsequent ink reveal and clean exit. The final EXE is delivered directly without a new archive. See `docs/QA_v031.md` for hashes, before/after measurements and the precise scope of each evidence source.
 
 ## 0.3 production · final Windows delivery
 

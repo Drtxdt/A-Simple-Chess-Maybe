@@ -1,0 +1,28 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Starting the switch does not jump projected board points
+FAIL: Projection stays continuous at switch start
+FAIL: No isolated large movement during 60 Hz camera transition
+FAIL: animated endpoint: overhead squares have equal screen width and height
+FAIL: animated endpoint: square 7 picks correctly
+FAIL: animated endpoint: square 31 picks correctly
+FAIL: Rapid reversal starts from the current visible pose
+FAIL: retarget endpoint: overhead squares have equal screen width and height
+FAIL: retarget endpoint: square 7 picks correctly
+FAIL: retarget endpoint: square 31 picks correctly
+FAIL: An old paused Tween cannot overwrite a newly selected camera
+FAIL: pause endpoint: overhead squares have equal screen width and height
+FAIL: pause endpoint: square 0 picks correctly
+FAIL: pause endpoint: square 7 picks correctly
+FAIL: pause endpoint: square 12 picks correctly
+FAIL: pause endpoint: square 20 picks correctly
+FAIL: pause endpoint: square 23 picks correctly
+FAIL: pause endpoint: square 31 picks correctly
+FAIL: pause endpoint: square 35 picks correctly
+FAIL: pause endpoint: square 36 picks correctly
+FAIL: pause endpoint: square 41 picks correctly
+FAIL: pause endpoint: square 45 picks correctly
+FAIL: reduced motion endpoint: overhead squares have equal screen width and height
+FAIL: reduced motion endpoint: square 7 picks correctly
+FAIL: reduced motion endpoint: square 31 picks correctly
+{"captured":false,"checks":529,"failures":["Starting the switch does not jump projected board points","Projection stays continuous at switch start","No isolated large movement during 60 Hz camera transition","animated endpoint: overhead squares have equal screen width and height","animated endpoint: square 7 picks correctly","animated endpoint: square 31 picks correctly","Rapid reversal starts from the current visible pose","retarget endpoint: overhead squares have equal screen width and height","retarget endpoint: square 7 picks correctly","retarget endpoint: square 31 picks correctly","An old paused Tween cannot overwrite a newly selected camera","pause endpoint: overhead squares have equal screen width and height","pause endpoint: square 0 picks correctly","pause endpoint: square 7 picks correctly","pause endpoint: square 12 picks correctly","pause endpoint: square 20 picks correctly","pause endpoint: square 23 picks correctly","pause endpoint: square 31 picks correctly","pause endpoint: square 35 picks correctly","pause endpoint: square 36 picks correctly","pause endpoint: square 41 picks correctly","pause endpoint: square 45 picks correctly","reduced motion endpoint: overhead squares have equal screen width and height","reduced motion endpoint: square 7 picks correctly","reduced motion endpoint: square 31 picks correctly"],"measurements":[{"case":"start_transition","pixel_jump":77.4400100708008},{"case":"60hz_transition","largest_step_pixels":26.5947875976563},{"case":"animated endpoint","height":418.013336181641,"ratio":1.22077441943438,"width":510.299987792969},{"case":"retarget endpoint","height":418.013336181641,"ratio":1.22077441943438,"width":510.299987792969},{"case":"pause endpoint","height":266.727264404297,"ratio":1.91319019798243,"width":510.299987792969},{"case":"reduced motion endpoint","height":418.013336181641,"ratio":1.22077441943438,"width":510.299987792969}]}

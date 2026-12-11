@@ -1,0 +1,137 @@
+[
+  {
+    "label": "01_title",
+    "at": "2026-12-11T12:41:38.614Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "01_title",
+    "at": "2026-12-11T12:44:03.946Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "start_new_game",
+    "at": "2026-12-11T12:44:04.451Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "opening_dialogue_1",
+    "at": "2026-12-11T12:44:10.715Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "opening_dialogue_2",
+    "at": "2026-12-11T12:44:15.058Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "02_hall_seated",
+    "at": "2026-12-11T12:44:19.560Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "tab_to_overhead",
+    "at": "2026-12-11T12:44:26.364Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_0",
+    "at": "2026-12-11T12:44:26.463Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_1",
+    "at": "2026-12-11T12:44:26.635Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_2",
+    "at": "2026-12-11T12:44:26.810Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_3",
+    "at": "2026-12-11T12:44:26.986Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_4",
+    "at": "2026-12-11T12:44:27.165Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_5",
+    "at": "2026-12-11T12:44:27.331Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_6",
+    "at": "2026-12-11T12:44:27.521Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "03_hall_to_overhead_7",
+    "at": "2026-12-11T12:44:27.690Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "04_overhead_pick_queen",
+    "at": "2026-12-11T12:44:38.553Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "05_overhead_queen_drag",
+    "at": "2026-12-11T12:44:45.050Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "06_ink_overhead",
+    "at": "2026-12-11T12:44:54.879Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "tab_to_seated",
+    "at": "2026-12-11T12:44:59.751Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "07_ink_to_seated_0",
+    "at": "2026-12-11T12:45:00.141Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "07_ink_to_seated_1",
+    "at": "2026-12-11T12:45:00.321Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "07_ink_to_seated_2",
+    "at": "2026-12-11T12:45:00.495Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "07_ink_to_seated_3",
+    "at": "2026-12-11T12:45:00.657Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "07_ink_to_seated_4",
+    "at": "2026-12-11T12:45:00.835Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "07_ink_to_seated_5",
+    "at": "2026-12-11T12:45:00.996Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "07_ink_to_seated_6",
+    "at": "2026-12-11T12:45:01.173Z",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "label": "close_after_camera_and_overhead_drag_pass",
+    "at": "2026-12-11T12:45:09.711Z",
+    "screenshot": "screenshot-0"
+  }
+]

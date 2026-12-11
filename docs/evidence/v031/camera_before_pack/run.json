@@ -1,0 +1,41 @@
+{
+  "exit": 1,
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "test_sha256": "11a5f8c51072728fd0546d9c7ca6b700bc358464ca7eab6c4ccdb5c9eb49648c",
+  "checks": 529,
+  "failure_count": 24,
+  "measurements": [
+    {
+      "case": "start_transition",
+      "pixel_jump": 77.4400100708008
+    },
+    {
+      "case": "60hz_transition",
+      "largest_step_pixels": 26.5947875976563
+    },
+    {
+      "case": "animated endpoint",
+      "height": 418.013336181641,
+      "ratio": 1.22077441943438,
+      "width": 510.299987792969
+    },
+    {
+      "case": "retarget endpoint",
+      "height": 418.013336181641,
+      "ratio": 1.22077441943438,
+      "width": 510.299987792969
+    },
+    {
+      "case": "pause endpoint",
+      "height": 266.727264404297,
+      "ratio": 1.91319019798243,
+      "width": 510.299987792969
+    },
+    {
+      "case": "reduced motion endpoint",
+      "height": 418.013336181641,
+      "ratio": 1.22077441943438,
+      "width": 510.299987792969
+    }
+  ]
+}

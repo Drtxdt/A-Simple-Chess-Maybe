@@ -1,8 +1,8 @@
 # 一个简单的国际象棋……也许
 
-A Simple Chess ...Maybe　·　无声试玩版 0.3.0　·　第一章《最后的礼节》
+A Simple Chess ...Maybe　·　无声试玩版 0.3.1　·　第一章《最后的礼节》
 
-解压整个 Windows 包，运行 A-Simple-Chess-Maybe.exe。离线单机，无需安装或联网。仅提供 Windows x64 版本。
+直接运行 A-Simple-Chess-Maybe.exe。离线单机，无需安装或联网。仅提供 Windows x64 版本。
 
 ## 请坐
 

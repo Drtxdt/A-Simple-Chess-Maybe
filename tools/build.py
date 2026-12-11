@@ -6,6 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 LOCK=json.loads((ROOT/'tools/build-lock.json').read_text())
 parser=argparse.ArgumentParser()
 parser.add_argument('--milestone',default='',help='Optional local playable slice label, e.g. M1')
+parser.add_argument('--no-zip',action='store_true',help='Export the runnable EXE and metadata without creating a ZIP')
 args=parser.parse_args()
 if args.milestone and not re.fullmatch(r'[A-Za-z0-9_-]+',args.milestone):
     parser.error('Milestone must contain only letters, digits, underscores or hyphens')
@@ -78,8 +79,10 @@ manifest={'version':LOCK['version'],'milestone':args.milestone,'engine':LOCK['go
 manifest['source_files'].update({name:sha(STAGE/name) for name in ('project.godot','export_presets.cfg','icon.svg')})
 manifest['baseline']='1223710ee4e79d5d8caf721a40f47a026df34c9f'
 (DEST/'build.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
-archive=BUILD/(release_name+'.zip')
-with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
-    for file in DEST.rglob('*'):
-        if file.is_file():z.write(file,DEST.name+'/'+str(file.relative_to(DEST)))
-print(json.dumps({'exe':str(DEST/'A-Simple-Chess-Maybe.exe'),'zip':str(archive),'sha256':manifest['exe_sha256']},ensure_ascii=False))
+archive=None
+if not args.no_zip:
+    archive=BUILD/(release_name+'.zip')
+    with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+        for file in DEST.rglob('*'):
+            if file.is_file():z.write(file,DEST.name+'/'+str(file.relative_to(DEST)))
+print(json.dumps({'exe':str(DEST/'A-Simple-Chess-Maybe.exe'),'zip':str(archive) if archive else None,'sha256':manifest['exe_sha256']},ensure_ascii=False))

@@ -10,7 +10,7 @@ args=parser.parse_args()
 output=args.output.resolve() if args.output else root/f'builds/A-Simple-Chess-Maybe-{version}-Source.zip'
 output.parent.mkdir(parents=True,exist_ok=True)
 files=[]
-for name in ('project.godot','export_presets.cfg','icon.svg','README.md','AGENTS.md','GODOT_AI.md','.gitignore','.gitattributes'):
+for name in ('project.godot','export_presets.cfg','icon.svg','README.md','AGENT.md','AGENTS.md','GODOT_AI.md','.gitignore','.gitattributes'):
     files.append(root/name)
 for folder in ('assets','scenes','scripts','docs','tests','tools'):
     for file in (root/folder).rglob('*'):

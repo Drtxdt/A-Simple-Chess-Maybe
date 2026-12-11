@@ -320,7 +320,7 @@ func show_main_menu() -> void:
 	clear_selection()
 	set_theme("hall")
 	view.present(ChessRules.from_fen(ChessRules.OPENING_FEN))
-	if camera_tween and camera_tween.is_running(): camera_tween.kill()
+	if camera_tween and camera_tween.is_valid(): camera_tween.kill()
 	camera.projection = Camera3D.PROJECTION_PERSPECTIVE
 	camera.fov = 44.0
 	camera.h_offset = -.84
@@ -1180,16 +1180,32 @@ func toggle_camera() -> void:
 
 func apply_camera(animated: bool) -> void:
 	var overhead: bool = profile.settings.overhead
-	var pos := Vector3(0,5.2,3.64) if overhead else Vector3(0,3.2,3.85)
-	var rot := Vector3(deg_to_rad(-55.0),0,0) if overhead else Vector3(-.55,0,0)
-	camera.projection = Camera3D.PROJECTION_ORTHOGONAL if overhead else Camera3D.PROJECTION_PERSPECTIVE
-	camera.size = 3.2
+	var pos := Vector3(0,4.4,.1) if overhead else Vector3(0,3.2,3.85)
+	var rot := Vector3(-PI / 2.0,0,0) if overhead else Vector3(-.55,0,0)
+	# Keep one lens throughout the move. A perpendicular perspective camera
+	# projects every point on the flat board at equal depth, so cells are square.
+	# Switching to orthographic before moving used to pop the entire picture.
+	if camera_tween and camera_tween.is_valid(): camera_tween.kill()
+	camera_tween = null
+	camera.projection = Camera3D.PROJECTION_PERSPECTIVE
 	camera.fov = 44.0
-	if camera_tween and camera_tween.is_running(): camera_tween.kill()
 	if animated and not in_menu and not paused:
-		camera_tween = $World.create_tween().set_parallel(true).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
-		camera_tween.tween_property(camera,"position",pos,.48)
-		camera_tween.tween_property(camera,"rotation",rot,.48)
+		# Orbit around a smoothly moving board-plane focus, rather than moving
+		# the camera through a straight chord with an unrelated rotation.
+		var plane_y: float = $World.to_local(view.to_global(Vector3(0,BoardView.HEIGHT,0))).y
+		var start_rotation := camera.basis.get_rotation_quaternion()
+		var end_basis := Basis.from_euler(rot)
+		var end_rotation := end_basis.get_rotation_quaternion()
+		var start_distance := (camera.position.y-plane_y) / maxf(camera.basis.z.y,.001)
+		var end_distance := (pos.y-plane_y) / maxf(end_basis.z.y,.001)
+		var start_focus := camera.position-camera.basis.z*start_distance
+		var end_focus := pos-end_basis.z*end_distance
+		var pose := func(weight: float) -> void:
+			var orientation := Basis(start_rotation.slerp(end_rotation,weight))
+			var focus := start_focus.lerp(end_focus,weight)
+			camera.transform = Transform3D(orientation,focus+orientation.z*lerpf(start_distance,end_distance,weight))
+		camera_tween = $World.create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+		camera_tween.tween_method(pose,0.0,1.0,.65)
 	else:
 		camera.position = pos
 		camera.rotation = rot

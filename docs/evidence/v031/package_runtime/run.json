@@ -1,0 +1,42 @@
+{
+  "exe_sha256": "bc65f6718387f05fa1c6a44fd86ef89b6709352436bd3617770bed9e881613c7",
+  "test_sha256": "11a5f8c51072728fd0546d9c7ca6b700bc358464ca7eab6c4ccdb5c9eb49648c",
+  "rows": [
+    {
+      "name": "runtime",
+      "command": [
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.1-Windows\\A-Simple-Chess-Maybe.exe",
+        "--headless",
+        "--quit-after",
+        "1000000",
+        "--",
+        "--qa",
+        "--acceptance",
+        "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v031\\package_runtime\\acceptance.json"
+      ],
+      "exit": 0,
+      "passed": true,
+      "checks": 439,
+      "seconds": 45.264
+    },
+    {
+      "name": "camera",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.1-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\camera_test.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v031\\package_runtime"
+      ],
+      "exit": 0,
+      "passed": true,
+      "checks": 529,
+      "seconds": 0.589
+    }
+  ],
+  "zip_created": false
+}

@@ -1,6 +1,6 @@
 # The Last Courtesy · 最后的礼节
 
-Read `docs/IMPLEMENTATION.md` and `docs/PROGRESS.md` before changes. This is an independent Godot 4.7.2 project. Work only here; PleaseRegenerate is a tooling reference.
+Read `AGENT.md`, `docs/IMPLEMENTATION.md` and `docs/PROGRESS.md` before changes. `AGENT.md` records the current project constraints and delivery preferences. This is an independent Godot 4.7.2 project. Work only here; PleaseRegenerate is a tooling reference.
 
 - No music, sound effects, or voice in the prologue. Prompts are short Chinese lines; teach by play.
 - Both kings always exist. Only checkmate awards a battle victory; every ability must respect king safety.
