@@ -1,0 +1,294 @@
+{
+  "status": "M5WaveFixed final exported EXE full-motion sample",
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "source_report_sha256": "3ad00344d8c35f98e73a6db3cd5bb2cddd7cac25a014088c49055106b2c95693",
+  "checks": 457,
+  "failures": [],
+  "machine": {
+    "cpu": "Intel Core i9-13900HX",
+    "cpu_provenance": "Parent operator machine record",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "engine": "4.7.2-stable (official)",
+    "renderer": "Vulkan 1.4.341 Forward+ (raw log)",
+    "window": "(1920, 1080)",
+    "window_metadata": [
+      {
+        "dpi": 144,
+        "client_pixels": [
+          1920,
+          1080
+        ]
+      }
+    ],
+    "render_target_metadata": "(2304.0, 1296.0)",
+    "render_target_limit": "ViewportTexture.get_size metadata differs from PNG/get_image dimensions; not independently proven internal resolution.",
+    "conditions": "Parent reports all other Godot processes closed; two Sky window observations and one activation without input during sample. No parallel test workloads.",
+    "os_scaling_percent": 150
+  },
+  "sampling": {
+    "type": "process_frame wall-clock intervals, not isolated GPU timings",
+    "screenshot_readback_and_png_save_excluded": true,
+    "startup_precedes_main_sample": true,
+    "aggregate_frames": 44128,
+    "aggregate_seconds": 191.04788899999977,
+    "quantile_method": "Sorted N//2 upper median; floor(N*p) clamped to N-1 for p95/p99",
+    "raw_frame_arrays_retained": false,
+    "fps_independently_recomputed": true,
+    "scope_limit": "One machine / DPI / run; cannot guarantee every frame at 60 FPS or minimum-spec performance."
+  },
+  "performance": {
+    "death": {
+      "fps": 230.7194361998,
+      "frames": 1158,
+      "max_ms": 54.972,
+      "median_ms": 4.159,
+      "p95_ms": 4.364,
+      "p99_ms": 12.371,
+      "sample_seconds": 5.019083
+    },
+    "free_loss_1": {
+      "fps": 238.982485313293,
+      "frames": 15909,
+      "max_ms": 57.177,
+      "median_ms": 4.165,
+      "p95_ms": 4.37,
+      "p99_ms": 4.728,
+      "sample_seconds": 66.5697320000005
+    },
+    "free_loss_2": {
+      "fps": 238.406118893424,
+      "frames": 16865,
+      "max_ms": 61.364,
+      "median_ms": 4.164,
+      "p95_ms": 4.371,
+      "p99_ms": 5.316,
+      "sample_seconds": 70.7406339999993
+    },
+    "guided_recovery": {
+      "fps": 235.470594168004,
+      "frames": 2246,
+      "max_ms": 60.963,
+      "median_ms": 4.165,
+      "p95_ms": 4.398,
+      "p99_ms": 5.151,
+      "sample_seconds": 9.53834599999998
+    },
+    "ink_steady": {
+      "fps": 240.481503593708,
+      "frames": 1210,
+      "max_ms": 8.311,
+      "median_ms": 4.164,
+      "p95_ms": 4.391,
+      "p99_ms": 4.53,
+      "sample_seconds": 5.031572
+    },
+    "other_continue": {
+      "fps": 236.442621489882,
+      "frames": 1048,
+      "max_ms": 60.832,
+      "median_ms": 4.171,
+      "p95_ms": 4.387,
+      "p99_ms": 5.045,
+      "sample_seconds": 4.432365
+    },
+    "practice": {
+      "fps": 235.866515889081,
+      "frames": 924,
+      "max_ms": 22.167,
+      "median_ms": 4.16,
+      "p95_ms": 4.395,
+      "p99_ms": 8.245,
+      "sample_seconds": 3.91747
+    },
+    "rematch": {
+      "fps": 236.502723875732,
+      "frames": 2917,
+      "max_ms": 69.822,
+      "median_ms": 4.164,
+      "p95_ms": 4.396,
+      "p99_ms": 4.759,
+      "sample_seconds": 12.333896
+    },
+    "reveal": {
+      "fps": 135.040145582087,
+      "frames": 1778,
+      "max_ms": 40.151,
+      "median_ms": 7.826,
+      "p95_ms": 9.076,
+      "p99_ms": 10.868,
+      "sample_seconds": 13.166455
+    },
+    "teaching": {
+      "fps": 244.690550252065,
+      "frames": 73,
+      "max_ms": 6.069,
+      "median_ms": 4.151,
+      "p95_ms": 4.448,
+      "p99_ms": 6.069,
+      "sample_seconds": 0.298336
+    }
+  },
+  "coach": {
+    "jobs": 21,
+    "timeout_jobs": 1,
+    "latency": {
+      "n": 21,
+      "median_ms": 49,
+      "p95_ms": 115,
+      "p99_ms": 1228,
+      "max_ms": 1228
+    },
+    "non_timeout_latency": {
+      "n": 20,
+      "median_ms": 49,
+      "p95_ms": 115,
+      "p99_ms": 115,
+      "max_ms": 115
+    },
+    "worker": {
+      "n": 21,
+      "median_ms": 45,
+      "p95_ms": 113,
+      "p99_ms": 1227,
+      "max_ms": 1227
+    },
+    "search": {
+      "n": 21,
+      "median_ms": 41,
+      "p95_ms": 101,
+      "p99_ms": 1201,
+      "max_ms": 1201
+    },
+    "timeouts": [
+      {
+        "latency_ms": 1228,
+        "ms": 1227,
+        "search_ms": 1201,
+        "timeout": true
+      }
+    ],
+    "metric_scope": "Fresh accepted proof jobs only; 256-record cap not reached. Worker latency is not main-thread frame time. Raw metrics do not include per-job proof status/line.",
+    "fallback_scope": "Code review of unchanged production coach confirms unresolved results are not certified lines, explicit recovery is offered, unpromised legal suggestion only follows refusal. This is code behavior plus separate runtime recovery checks, not a missing field invented in the job log."
+  },
+  "history": {
+    "retained_jobs": 64,
+    "record_cap": 64,
+    "stale_discarded": 60,
+    "fresh_accepted": 4,
+    "stale_accepted": 0,
+    "worker": {
+      "n": 64,
+      "median_ms": 563,
+      "p95_ms": 862,
+      "p99_ms": 878,
+      "max_ms": 878
+    },
+    "accepted_worker_ms": [
+      869,
+      769,
+      859,
+      778
+    ],
+    "scope": "Last 64 retained jobs, not complete total; epoch/position/mode guards are production checks."
+  },
+  "startup": {
+    "ms": 2570.535,
+    "phases": [
+      {
+        "ms": 1113.459,
+        "world": "hall"
+      },
+      {
+        "ms": 90.914,
+        "world": "ink"
+      },
+      {
+        "ms": 98.633,
+        "world": "death"
+      }
+    ],
+    "rendered": true
+  },
+  "frame_outliers": [
+    {
+      "at_ms": 11241.935,
+      "busy": true,
+      "from_phase": "battle",
+      "ms": 60.963,
+      "pending_save": false,
+      "plies": 3,
+      "stage": "guided_recovery",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 26043.512,
+      "busy": false,
+      "from_phase": "other_continue",
+      "ms": 60.832,
+      "pending_save": true,
+      "plies": 9,
+      "stage": "other_continue",
+      "to_phase": "rematch_offer"
+    },
+    {
+      "at_ms": 38963.368,
+      "busy": false,
+      "from_phase": "other_continue",
+      "ms": 69.822,
+      "pending_save": true,
+      "plies": 9,
+      "stage": "rematch",
+      "to_phase": "rematch_offer"
+    },
+    {
+      "at_ms": 45193.547,
+      "busy": true,
+      "from_phase": "battle",
+      "ms": 57.177,
+      "pending_save": true,
+      "plies": 5,
+      "stage": "free_loss_1",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 111301.424,
+      "busy": false,
+      "from_phase": "battle",
+      "ms": 54.972,
+      "pending_save": false,
+      "plies": 4,
+      "stage": "death",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 112097.761,
+      "busy": true,
+      "from_phase": "battle",
+      "ms": 40.151,
+      "pending_save": true,
+      "plies": 1,
+      "stage": "reveal",
+      "to_phase": "opening"
+    },
+    {
+      "at_ms": 118448.5,
+      "busy": true,
+      "from_phase": "battle",
+      "ms": 61.364,
+      "pending_save": true,
+      "plies": 5,
+      "stage": "free_loss_2",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 190131.819,
+      "busy": false,
+      "from_phase": "battle",
+      "ms": 53.888,
+      "pending_save": false,
+      "plies": 4,
+      "stage": "death",
+      "to_phase": "battle"
+    }
+  ]
+}

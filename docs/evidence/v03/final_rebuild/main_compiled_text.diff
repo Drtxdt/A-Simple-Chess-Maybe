@@ -1,0 +1,1422 @@
+--- reference/main.tscn
++++ rebuilt/main.tscn
+@@ -1,30 +1,30 @@
+ [gd_scene format=3]
+ 
+-[ext_resource type="Script" path="res://scripts/main.gd" id="1_6omvj"]
+-[ext_resource type="Material" path="res://assets/materials/stone.tres" id="2_54kyq"]
+-[ext_resource type="Material" path="res://assets/materials/gold.tres" id="3_7ce4m"]
+-[ext_resource type="Material" path="res://assets/materials/wood.tres" id="4_g4gkd"]
+-[ext_resource type="Material" path="res://assets/materials/page.tres" id="5_1lk80"]
+-[ext_resource type="Material" path="res://assets/materials/robe.tres" id="6_rdyqn"]
+-[ext_resource type="Material" path="res://assets/materials/dark.tres" id="7_ey3cx"]
+-[ext_resource type="PackedScene" path="res://scenes/world/board.tscn" id="8_b3ows"]
+-[ext_resource type="PackedScene" path="res://scenes/world/listener.tscn" id="9_8qbpb"]
+-[ext_resource type="PackedScene" path="res://scenes/pieces/white_1.tscn" id="10_svnu5"]
+-[ext_resource type="PackedScene" path="res://scenes/pieces/white_7.tscn" id="11_wjxpi"]
+-[ext_resource type="Material" path="res://assets/materials/black.tres" id="12_sjq3o"]
+-[ext_resource type="Shader" path="res://assets/shaders/mountains.gdshader" id="13_rmtfq"]
+-[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Distant.obj" id="14_g1i7g"]
+-[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Middle.obj" id="15_xg70t"]
+-[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Foothills.obj" id="16_ow4wt"]
+-[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Shore0.obj" id="17_0br0t"]
+-[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Bank0.obj" id="18_3qqhp"]
+-[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Shore1.obj" id="19_bp1em"]
+-[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Bank1.obj" id="20_mphbo"]
+-[ext_resource type="Shader" path="res://assets/shaders/water.gdshader" id="21_arkcj"]
+-[ext_resource type="FontVariation" path="res://assets/fonts/Reading.tres" id="22_uopfh"]
+-[ext_resource type="Shader" path="res://assets/shaders/edge.gdshader" id="23_2a2tc"]
+-[ext_resource type="FontVariation" path="res://assets/fonts/Display.tres" id="24_imgl0"]
+-[ext_resource type="PackedScene" path="res://scenes/ui/coach_table.tscn" id="25_x4lqt"]
++[ext_resource type="Script" path="res://scripts/main.gd" id="1_nyes0"]
++[ext_resource type="Material" path="res://assets/materials/stone.tres" id="2_go33h"]
++[ext_resource type="Material" path="res://assets/materials/gold.tres" id="3_b1trl"]
++[ext_resource type="Material" path="res://assets/materials/wood.tres" id="4_xbi8w"]
++[ext_resource type="Material" path="res://assets/materials/page.tres" id="5_eqc46"]
++[ext_resource type="Material" path="res://assets/materials/robe.tres" id="6_e8dg7"]
++[ext_resource type="Material" path="res://assets/materials/dark.tres" id="7_3hyhj"]
++[ext_resource type="PackedScene" path="res://scenes/world/board.tscn" id="8_8xman"]
++[ext_resource type="PackedScene" path="res://scenes/world/listener.tscn" id="9_sq3vg"]
++[ext_resource type="PackedScene" path="res://scenes/pieces/white_1.tscn" id="10_tquwa"]
++[ext_resource type="PackedScene" path="res://scenes/pieces/white_7.tscn" id="11_c1e62"]
++[ext_resource type="Material" path="res://assets/materials/black.tres" id="12_15y3x"]
++[ext_resource type="Shader" path="res://assets/shaders/mountains.gdshader" id="13_62yc6"]
++[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Distant.obj" id="14_dlluq"]
++[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Middle.obj" id="15_gykm6"]
++[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Foothills.obj" id="16_0ujb8"]
++[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Shore0.obj" id="17_cmuaw"]
++[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Bank0.obj" id="18_r35ny"]
++[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Shore1.obj" id="19_so3b7"]
++[ext_resource type="ArrayMesh" path="res://assets/models/scroll_Bank1.obj" id="20_fiuiw"]
++[ext_resource type="Shader" path="res://assets/shaders/water.gdshader" id="21_q1rjd"]
++[ext_resource type="FontVariation" path="res://assets/fonts/Reading.tres" id="22_2iibr"]
++[ext_resource type="Shader" path="res://assets/shaders/edge.gdshader" id="23_1mb78"]
++[ext_resource type="FontVariation" path="res://assets/fonts/Display.tres" id="24_mln7m"]
++[ext_resource type="PackedScene" path="res://scenes/ui/coach_table.tscn" id="25_f2tg1"]
+ 
+ [sub_resource type="Environment" id="R1"]
+ background_mode = 1
+@@ -455,7 +455,7 @@
+ 
+ [sub_resource type="ShaderMaterial" id="R119"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 4.0
+ 
+ [sub_resource type="PlaneMesh" id="R120"]
+@@ -463,42 +463,42 @@
+ 
+ [sub_resource type="ShaderMaterial" id="R121"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 3.0
+ 
+ [sub_resource type="ShaderMaterial" id="R122"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 2.0
+ 
+ [sub_resource type="ShaderMaterial" id="R123"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 1.0
+ 
+ [sub_resource type="ShaderMaterial" id="R124"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 0.63
+ 
+ [sub_resource type="ShaderMaterial" id="R125"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 0.0
+ 
+ [sub_resource type="ShaderMaterial" id="R126"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 0.63
+ 
+ [sub_resource type="ShaderMaterial" id="R127"]
+ render_priority = 0
+-shader = ExtResource("13_rmtfq")
++shader = ExtResource("13_62yc6")
+ shader_parameter/layer = 0.0
+ 
+ [sub_resource type="ShaderMaterial" id="R128"]
+ render_priority = 0
+-shader = ExtResource("21_arkcj")
++shader = ExtResource("21_q1rjd")
+ shader_parameter/clock = null
+ shader_parameter/touch_age = null
+ shader_parameter/touch_point = null
+@@ -532,7 +532,7 @@
+ border_color = Color(0.55, 0.4, 0.21, 1)
+ 
+ [sub_resource type="Theme" id="R134"]
+-default_font = ExtResource("22_uopfh")
++default_font = ExtResource("22_2iibr")
+ default_font_size = 21
+ Button/colors/font_color = Color(0.85, 0.82, 0.73, 1)
+ Button/colors/font_disabled_color = Color(0.38, 0.38, 0.36, 1)
+@@ -548,713 +548,713 @@
+ VBoxContainer/constants/separation = 12
+ 
+ [sub_resource type="ShaderMaterial" id="R135"]
+-shader = ExtResource("23_2a2tc")
++shader = ExtResource("23_1mb78")
+ shader_parameter/paper = null
+ 
+ [sub_resource type="StyleBoxEmpty" id="R130"]
+ 
+-[node name="Main" type="Node3D" unique_id=2064866948]
++[node name="Main" type="Node3D" unique_id=1655137079]
+ process_mode = 3
+-script = ExtResource("1_6omvj")
+-
+-[node name="World" type="Node3D" parent="." unique_id=1175229960]
++script = ExtResource("1_nyes0")
++
++[node name="World" type="Node3D" parent="." unique_id=1317250814]
+ process_mode = 1
+ 
+-[node name="Environment" type="WorldEnvironment" parent="World" unique_id=796412527]
++[node name="Environment" type="WorldEnvironment" parent="World" unique_id=972171718]
+ environment = SubResource("R1")
+ 
+-[node name="Camera" type="Camera3D" parent="World" unique_id=1632383949]
++[node name="Camera" type="Camera3D" parent="World" unique_id=1772700880]
+ transform = Transform3D(1, 0, 0, 0, 0.8525245, 0.52268726, 0, -0.52268726, 0.8525245, 0, 3.2, 3.85)
+ current = true
+ fov = 44.0
+ near = 0.08
+ far = 80.0
+ 
+-[node name="Key" type="OmniLight3D" parent="World" unique_id=312163818]
++[node name="Key" type="OmniLight3D" parent="World" unique_id=2056482225]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 3.5, 1.3)
+ light_color = Color(1, 0.69, 0.37, 1)
+ light_energy = 3.4
+ shadow_enabled = true
+ omni_range = 10.0
+ 
+-[node name="Fill" type="OmniLight3D" parent="World" unique_id=1698006010]
++[node name="Fill" type="OmniLight3D" parent="World" unique_id=1322137358]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 3, -0.5)
+ light_color = Color(0.51, 0.65, 0.83, 1)
+ light_energy = 1.5
+ omni_range = 9.0
+ 
+-[node name="Rim" type="SpotLight3D" parent="World" unique_id=627769161]
++[node name="Rim" type="SpotLight3D" parent="World" unique_id=1586078378]
+ transform = Transform3D(-1, -1.4314713e-06, 2.0923758e-06, 0, 0.8253356, 0.5646425, -2.5351817e-06, 0.5646425, -0.8253356, 0, 5, -4)
+ light_color = Color(0.95, 0.68, 0.36, 1)
+ light_energy = 4.0
+ spot_range = 12.0
+ spot_angle = 46.0
+ 
+-[node name="Hall" type="Node3D" parent="World" unique_id=1580667056]
+-
+-[node name="Floor" type="MeshInstance3D" parent="World/Hall" unique_id=1918575323]
++[node name="Hall" type="Node3D" parent="World" unique_id=933115570]
++
++[node name="Floor" type="MeshInstance3D" parent="World/Hall" unique_id=400952320]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R2")
+ 
+-[node name="BackWall" type="MeshInstance3D" parent="World/Hall" unique_id=891622031]
++[node name="BackWall" type="MeshInstance3D" parent="World/Hall" unique_id=513021130]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -8)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R3")
+ 
+-[node name="Pillar-7" type="MeshInstance3D" parent="World/Hall" unique_id=527081012]
++[node name="Pillar-7" type="MeshInstance3D" parent="World/Hall" unique_id=17593767]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 2, -5.7)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R4")
+ 
+-[node name="Capital-7" type="MeshInstance3D" parent="World/Hall" unique_id=1487057685]
++[node name="Capital-7" type="MeshInstance3D" parent="World/Hall" unique_id=1601364583]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 5.1, -5.7)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R5")
+ 
+-[node name="Pillar-4" type="MeshInstance3D" parent="World/Hall" unique_id=1413746605]
++[node name="Pillar-4" type="MeshInstance3D" parent="World/Hall" unique_id=109836519]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2, -5.7)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R6")
+ 
+-[node name="Capital-4" type="MeshInstance3D" parent="World/Hall" unique_id=504266267]
++[node name="Capital-4" type="MeshInstance3D" parent="World/Hall" unique_id=229474589]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 5.1, -5.7)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R7")
+ 
+-[node name="Pillar4" type="MeshInstance3D" parent="World/Hall" unique_id=2062252560]
++[node name="Pillar4" type="MeshInstance3D" parent="World/Hall" unique_id=141701239]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2, -5.7)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R8")
+ 
+-[node name="Capital4" type="MeshInstance3D" parent="World/Hall" unique_id=1613943837]
++[node name="Capital4" type="MeshInstance3D" parent="World/Hall" unique_id=134202910]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 5.1, -5.7)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R9")
+ 
+-[node name="Pillar7" type="MeshInstance3D" parent="World/Hall" unique_id=1379705157]
++[node name="Pillar7" type="MeshInstance3D" parent="World/Hall" unique_id=742158981]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 2, -5.7)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R10")
+ 
+-[node name="Capital7" type="MeshInstance3D" parent="World/Hall" unique_id=703954705]
++[node name="Capital7" type="MeshInstance3D" parent="World/Hall" unique_id=1715879192]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 5.1, -5.7)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R11")
+ 
+-[node name="Vault-6_-1_0" type="MeshInstance3D" parent="World/Hall" unique_id=284542977]
++[node name="Vault-6_-1_0" type="MeshInstance3D" parent="World/Hall" unique_id=78658818]
+ transform = Transform3D(0.9876883, 0.15643482, 0, -0.15643482, 0.9876883, 0, 0, 0, 1, -4.2402, 6.27045, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R12")
+ 
+-[node name="Vault-6_-1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1882200698]
++[node name="Vault-6_-1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1992502804]
+ transform = Transform3D(0.891006, 0.4539915, 0, -0.4539915, 0.891006, 0, 0, 0, 1, -3.55582, 6.03842, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R13")
+ 
+-[node name="Vault-6_-1_2" type="MeshInstance3D" parent="World/Hall" unique_id=1623018058]
++[node name="Vault-6_-1_2" type="MeshInstance3D" parent="World/Hall" unique_id=79160810]
+ transform = Transform3D(0.7071055, 0.7071081, 0, -0.7071081, 0.7071055, 0, 0, 0, 1, -2.97365, 5.59706, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R14")
+ 
+-[node name="Vault-6_-1_3" type="MeshInstance3D" parent="World/Hall" unique_id=226160709]
++[node name="Vault-6_-1_3" type="MeshInstance3D" parent="World/Hall" unique_id=325890527]
+ transform = Transform3D(0.4539882, 0.8910077, 0, -0.8910077, 0.4539882, 0, 0, 0, 1, -2.55068, 4.98958, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R15")
+ 
+-[node name="Vault-6_-1_4" type="MeshInstance3D" parent="World/Hall" unique_id=1065233208]
++[node name="Vault-6_-1_4" type="MeshInstance3D" parent="World/Hall" unique_id=485916304]
+ transform = Transform3D(0.15643118, 0.98768884, 0, -0.98768884, 0.15643118, 0, 0, 0, 1, -2.32832, 4.27544, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R16")
+ 
+-[node name="Vault-6_1_0" type="MeshInstance3D" parent="World/Hall" unique_id=629400906]
++[node name="Vault-6_1_0" type="MeshInstance3D" parent="World/Hall" unique_id=1532469566]
+ transform = Transform3D(0.9876883, -0.15643482, 0, 0.15643482, 0.9876883, 0, 0, 0, 1, 4.2402, 6.27045, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R17")
+ 
+-[node name="Vault-6_1_1" type="MeshInstance3D" parent="World/Hall" unique_id=554314008]
++[node name="Vault-6_1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1693571180]
+ transform = Transform3D(0.891006, -0.4539915, 0, 0.4539915, 0.891006, 0, 0, 0, 1, 3.55582, 6.03842, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R18")
+ 
+-[node name="Vault-6_1_2" type="MeshInstance3D" parent="World/Hall" unique_id=164237094]
++[node name="Vault-6_1_2" type="MeshInstance3D" parent="World/Hall" unique_id=797876684]
+ transform = Transform3D(0.7071055, -0.7071081, 0, 0.7071081, 0.7071055, 0, 0, 0, 1, 2.97365, 5.59706, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R19")
+ 
+-[node name="Vault-6_1_3" type="MeshInstance3D" parent="World/Hall" unique_id=1187054642]
++[node name="Vault-6_1_3" type="MeshInstance3D" parent="World/Hall" unique_id=127242580]
+ transform = Transform3D(0.4539882, -0.8910077, 0, 0.8910077, 0.4539882, 0, 0, 0, 1, 2.55068, 4.98958, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R20")
+ 
+-[node name="Vault-6_1_4" type="MeshInstance3D" parent="World/Hall" unique_id=1455408795]
++[node name="Vault-6_1_4" type="MeshInstance3D" parent="World/Hall" unique_id=1756697252]
+ transform = Transform3D(0.15643118, -0.98768884, 0, 0.98768884, 0.15643118, 0, 0, 0, 1, 2.32832, 4.27544, -6)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R21")
+ 
+-[node name="Vault-3_-1_0" type="MeshInstance3D" parent="World/Hall" unique_id=776736450]
++[node name="Vault-3_-1_0" type="MeshInstance3D" parent="World/Hall" unique_id=1234048517]
+ transform = Transform3D(0.9876883, 0.15643482, 0, -0.15643482, 0.9876883, 0, 0, 0, 1, -4.2402, 6.27045, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R22")
+ 
+-[node name="Vault-3_-1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1212027290]
++[node name="Vault-3_-1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1907382752]
+ transform = Transform3D(0.891006, 0.4539915, 0, -0.4539915, 0.891006, 0, 0, 0, 1, -3.55582, 6.03842, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R23")
+ 
+-[node name="Vault-3_-1_2" type="MeshInstance3D" parent="World/Hall" unique_id=953188565]
++[node name="Vault-3_-1_2" type="MeshInstance3D" parent="World/Hall" unique_id=952184553]
+ transform = Transform3D(0.7071055, 0.7071081, 0, -0.7071081, 0.7071055, 0, 0, 0, 1, -2.97365, 5.59706, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R24")
+ 
+-[node name="Vault-3_-1_3" type="MeshInstance3D" parent="World/Hall" unique_id=977629016]
++[node name="Vault-3_-1_3" type="MeshInstance3D" parent="World/Hall" unique_id=199605552]
+ transform = Transform3D(0.4539882, 0.8910077, 0, -0.8910077, 0.4539882, 0, 0, 0, 1, -2.55068, 4.98958, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R25")
+ 
+-[node name="Vault-3_-1_4" type="MeshInstance3D" parent="World/Hall" unique_id=432140993]
++[node name="Vault-3_-1_4" type="MeshInstance3D" parent="World/Hall" unique_id=528329441]
+ transform = Transform3D(0.15643118, 0.98768884, 0, -0.98768884, 0.15643118, 0, 0, 0, 1, -2.32832, 4.27544, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R26")
+ 
+-[node name="Vault-3_1_0" type="MeshInstance3D" parent="World/Hall" unique_id=1245055078]
++[node name="Vault-3_1_0" type="MeshInstance3D" parent="World/Hall" unique_id=979707280]
+ transform = Transform3D(0.9876883, -0.15643482, 0, 0.15643482, 0.9876883, 0, 0, 0, 1, 4.2402, 6.27045, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R27")
+ 
+-[node name="Vault-3_1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1404326719]
++[node name="Vault-3_1_1" type="MeshInstance3D" parent="World/Hall" unique_id=842337040]
+ transform = Transform3D(0.891006, -0.4539915, 0, 0.4539915, 0.891006, 0, 0, 0, 1, 3.55582, 6.03842, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R28")
+ 
+-[node name="Vault-3_1_2" type="MeshInstance3D" parent="World/Hall" unique_id=197468543]
++[node name="Vault-3_1_2" type="MeshInstance3D" parent="World/Hall" unique_id=741593672]
+ transform = Transform3D(0.7071055, -0.7071081, 0, 0.7071081, 0.7071055, 0, 0, 0, 1, 2.97365, 5.59706, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R29")
+ 
+-[node name="Vault-3_1_3" type="MeshInstance3D" parent="World/Hall" unique_id=618125114]
++[node name="Vault-3_1_3" type="MeshInstance3D" parent="World/Hall" unique_id=969200944]
+ transform = Transform3D(0.4539882, -0.8910077, 0, 0.8910077, 0.4539882, 0, 0, 0, 1, 2.55068, 4.98958, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R30")
+ 
+-[node name="Vault-3_1_4" type="MeshInstance3D" parent="World/Hall" unique_id=367493783]
++[node name="Vault-3_1_4" type="MeshInstance3D" parent="World/Hall" unique_id=763349824]
+ transform = Transform3D(0.15643118, -0.98768884, 0, 0.98768884, 0.15643118, 0, 0, 0, 1, 2.32832, 4.27544, -3)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R31")
+ 
+-[node name="Vault0_-1_0" type="MeshInstance3D" parent="World/Hall" unique_id=1803616055]
++[node name="Vault0_-1_0" type="MeshInstance3D" parent="World/Hall" unique_id=1548925550]
+ transform = Transform3D(0.9876883, 0.15643482, 0, -0.15643482, 0.9876883, 0, 0, 0, 1, -4.2402, 6.27045, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R32")
+ 
+-[node name="Vault0_-1_1" type="MeshInstance3D" parent="World/Hall" unique_id=2086361197]
++[node name="Vault0_-1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1661322411]
+ transform = Transform3D(0.891006, 0.4539915, 0, -0.4539915, 0.891006, 0, 0, 0, 1, -3.55582, 6.03842, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R33")
+ 
+-[node name="Vault0_-1_2" type="MeshInstance3D" parent="World/Hall" unique_id=1756776728]
++[node name="Vault0_-1_2" type="MeshInstance3D" parent="World/Hall" unique_id=619204291]
+ transform = Transform3D(0.7071055, 0.7071081, 0, -0.7071081, 0.7071055, 0, 0, 0, 1, -2.97365, 5.59706, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R34")
+ 
+-[node name="Vault0_-1_3" type="MeshInstance3D" parent="World/Hall" unique_id=411691756]
++[node name="Vault0_-1_3" type="MeshInstance3D" parent="World/Hall" unique_id=265383711]
+ transform = Transform3D(0.4539882, 0.8910077, 0, -0.8910077, 0.4539882, 0, 0, 0, 1, -2.55068, 4.98958, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R35")
+ 
+-[node name="Vault0_-1_4" type="MeshInstance3D" parent="World/Hall" unique_id=881561874]
++[node name="Vault0_-1_4" type="MeshInstance3D" parent="World/Hall" unique_id=1894347115]
+ transform = Transform3D(0.15643118, 0.98768884, 0, -0.98768884, 0.15643118, 0, 0, 0, 1, -2.32832, 4.27544, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R36")
+ 
+-[node name="Vault0_1_0" type="MeshInstance3D" parent="World/Hall" unique_id=1168928022]
++[node name="Vault0_1_0" type="MeshInstance3D" parent="World/Hall" unique_id=984558436]
+ transform = Transform3D(0.9876883, -0.15643482, 0, 0.15643482, 0.9876883, 0, 0, 0, 1, 4.2402, 6.27045, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R37")
+ 
+-[node name="Vault0_1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1864085783]
++[node name="Vault0_1_1" type="MeshInstance3D" parent="World/Hall" unique_id=1761219062]
+ transform = Transform3D(0.891006, -0.4539915, 0, 0.4539915, 0.891006, 0, 0, 0, 1, 3.55582, 6.03842, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R38")
+ 
+-[node name="Vault0_1_2" type="MeshInstance3D" parent="World/Hall" unique_id=336291445]
++[node name="Vault0_1_2" type="MeshInstance3D" parent="World/Hall" unique_id=735556708]
+ transform = Transform3D(0.7071055, -0.7071081, 0, 0.7071081, 0.7071055, 0, 0, 0, 1, 2.97365, 5.59706, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R39")
+ 
+-[node name="Vault0_1_3" type="MeshInstance3D" parent="World/Hall" unique_id=957985380]
++[node name="Vault0_1_3" type="MeshInstance3D" parent="World/Hall" unique_id=1818430336]
+ transform = Transform3D(0.4539882, -0.8910077, 0, 0.8910077, 0.4539882, 0, 0, 0, 1, 2.55068, 4.98958, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R40")
+ 
+-[node name="Vault0_1_4" type="MeshInstance3D" parent="World/Hall" unique_id=1264610560]
++[node name="Vault0_1_4" type="MeshInstance3D" parent="World/Hall" unique_id=1487568324]
+ transform = Transform3D(0.15643118, -0.98768884, 0, 0.98768884, 0.15643118, 0, 0, 0, 1, 2.32832, 4.27544, 0)
+-material_override = ExtResource("2_54kyq")
++material_override = ExtResource("2_go33h")
+ mesh = SubResource("R41")
+ 
+-[node name="MemoryRoom" type="Node3D" parent="World" unique_id=15738872]
++[node name="MemoryRoom" type="Node3D" parent="World" unique_id=1366233551]
+ visible = false
+ 
+-[node name="Wall" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=3061927]
++[node name="Wall" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=643746138]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -6.5)
+ material_override = SubResource("R42")
+ mesh = SubResource("R44")
+ 
+-[node name="Floor" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1645567004]
++[node name="Floor" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=892704554]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.8, -1)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R45")
+ 
+-[node name="Window" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1658402199]
++[node name="Window" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1407977460]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 2.5, -6.31)
+ material_override = SubResource("R43")
+ mesh = SubResource("R46")
+ 
+-[node name="Mullion-5.2" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1219068368]
++[node name="Mullion-5.2" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=2120890415]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2, 2.5, -6.2)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R47")
+ 
+-[node name="Mullion-3.8" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1855060509]
++[node name="Mullion-3.8" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1316877413]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 2.5, -6.2)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R48")
+ 
+-[node name="Mullion-2.4" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1740863347]
++[node name="Mullion-2.4" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1515482761]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 2.5, -6.2)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R49")
+ 
+-[node name="Transom0.7" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=479132263]
++[node name="Transom0.7" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=842857054]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 0.7, -6.2)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R50")
+ 
+-[node name="Transom2.5" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=837860234]
++[node name="Transom2.5" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=322143728]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 2.5, -6.2)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R51")
+ 
+-[node name="Transom4.3" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=970538085]
++[node name="Transom4.3" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=288830428]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 4.3, -6.2)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R52")
+ 
+-[node name="Timber-7" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1260761663]
++[node name="Timber-7" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1022187660]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 2, -6.25)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R53")
+ 
+-[node name="Timber0" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1300085626]
++[node name="Timber0" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=444493838]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -6.25)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R54")
+ 
+-[node name="Timber7" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1852680015]
++[node name="Timber7" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=208102959]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 2, -6.25)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R55")
+ 
+-[node name="PictureFrame" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1554355970]
++[node name="PictureFrame" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1611867605]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 2.5, -6.2)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R56")
+ 
+-[node name="Picture" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=351510227]
++[node name="Picture" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1449368545]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 2.5, -6.1)
+-material_override = ExtResource("5_1lk80")
++material_override = ExtResource("5_eqc46")
+ mesh = SubResource("R57")
+ 
+-[node name="PortraitHead" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=2029481236]
++[node name="PortraitHead" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1217577772]
+ transform = Transform3D(1, 0, 0, 0, 1.2, 0, 0, 0, 0.09, 2.2, 2.82, -6.01)
+-material_override = ExtResource("6_rdyqn")
++material_override = ExtResource("6_e8dg7")
+ mesh = SubResource("R58")
+ 
+-[node name="PortraitBody" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1139395960]
++[node name="PortraitBody" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1694191949]
+ transform = Transform3D(0.85, 0, 0, 0, 1, 0, 0, 0, 0.04, 2.2, 2.16, -6.01)
+-material_override = ExtResource("6_rdyqn")
++material_override = ExtResource("6_e8dg7")
+ mesh = SubResource("R59")
+ 
+-[node name="Shelf" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=546417230]
++[node name="Shelf" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=971444454]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 1, -5.9)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R60")
+ 
+-[node name="OldBook0" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=201661025]
++[node name="OldBook0" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=892227647]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 1.35, -5.95)
+-material_override = ExtResource("7_ey3cx")
++material_override = ExtResource("7_3hyhj")
+ mesh = SubResource("R61")
+ 
+-[node name="OldBook1" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=550708128]
++[node name="OldBook1" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=809911798]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.02, 1.35, -5.95)
+-material_override = ExtResource("6_rdyqn")
++material_override = ExtResource("6_e8dg7")
+ mesh = SubResource("R62")
+ 
+-[node name="OldBook2" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1020976410]
++[node name="OldBook2" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=2101417183]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24, 1.35, -5.95)
+-material_override = ExtResource("7_ey3cx")
++material_override = ExtResource("7_3hyhj")
+ mesh = SubResource("R63")
+ 
+-[node name="OldBook3" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1430913266]
++[node name="OldBook3" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=887816113]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.46, 1.35, -5.95)
+-material_override = ExtResource("6_rdyqn")
++material_override = ExtResource("6_e8dg7")
+ mesh = SubResource("R64")
+ 
+-[node name="OldBook4" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=168003364]
++[node name="OldBook4" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=543922158]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.68, 1.35, -5.95)
+-material_override = ExtResource("7_ey3cx")
++material_override = ExtResource("7_3hyhj")
+ mesh = SubResource("R65")
+ 
+-[node name="OldBook5" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1018478685]
++[node name="OldBook5" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=1246571413]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 1.35, -5.95)
+-material_override = ExtResource("6_rdyqn")
++material_override = ExtResource("6_e8dg7")
+ mesh = SubResource("R66")
+ 
+-[node name="OldBook6" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=741839079]
++[node name="OldBook6" type="MeshInstance3D" parent="World/MemoryRoom" unique_id=323810268]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.12, 1.35, -5.95)
+-material_override = ExtResource("7_ey3cx")
++material_override = ExtResource("7_3hyhj")
+ mesh = SubResource("R67")
+ 
+-[node name="Table" type="MeshInstance3D" parent="World" unique_id=984758521]
++[node name="Table" type="MeshInstance3D" parent="World" unique_id=776905695]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 0, -0.04, 0.104)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R68")
+ 
+-[node name="TableLeg-2.65_-2.25" type="MeshInstance3D" parent="World" unique_id=2095473299]
++[node name="TableLeg-2.65_-2.25" type="MeshInstance3D" parent="World" unique_id=1911747884]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.378, -1.04, -1.17)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R69")
+ 
+-[node name="TableLeg-2.65_2.6" type="MeshInstance3D" parent="World" unique_id=1749753411]
++[node name="TableLeg-2.65_2.6" type="MeshInstance3D" parent="World" unique_id=1069097402]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.378, -1.04, 1.352)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R70")
+ 
+-[node name="TableLeg2.65_-2.25" type="MeshInstance3D" parent="World" unique_id=2137302190]
++[node name="TableLeg2.65_-2.25" type="MeshInstance3D" parent="World" unique_id=1199350631]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.378, -1.04, -1.17)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R71")
+ 
+-[node name="TableLeg2.65_2.6" type="MeshInstance3D" parent="World" unique_id=1175297996]
++[node name="TableLeg2.65_2.6" type="MeshInstance3D" parent="World" unique_id=217530940]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.378, -1.04, 1.352)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R72")
+ 
+-[node name="TableEdge-3.0" type="MeshInstance3D" parent="World" unique_id=935302062]
++[node name="TableEdge-3.0" type="MeshInstance3D" parent="World" unique_id=267077000]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.56, 0.09, 0.104)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R73")
+ 
+-[node name="TableEdge3.0" type="MeshInstance3D" parent="World" unique_id=372005432]
++[node name="TableEdge3.0" type="MeshInstance3D" parent="World" unique_id=1686519219]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.56, 0.09, 0.104)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R74")
+ 
+-[node name="Board" parent="World" unique_id=1677770291 instance=ExtResource("8_b3ows")]
++[node name="Board" parent="World" unique_id=1082334223 instance=ExtResource("8_8xman")]
+ transform = Transform3D(0.48, 0, 0, 0, 0.48, 0, 0, 0, 0.48, 0, 0, 0)
+ 
+-[node name="Opponent" parent="World" unique_id=805677647 instance=ExtResource("9_8qbpb")]
++[node name="Opponent" parent="World" unique_id=554086515 instance=ExtResource("9_sq3vg")]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, -1.65)
+ 
+-[node name="ChairBack" type="MeshInstance3D" parent="World" unique_id=1620911250]
++[node name="ChairBack" type="MeshInstance3D" parent="World" unique_id=347527856]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 0, 1.1, -2.028)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R75")
+ 
+-[node name="ChairCrest" type="MeshInstance3D" parent="World" unique_id=1328061199]
++[node name="ChairCrest" type="MeshInstance3D" parent="World" unique_id=198723595]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 0, 2.6, -2.028)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R76")
+ 
+-[node name="ChairPost-0.63" type="MeshInstance3D" parent="World" unique_id=1082586820]
++[node name="ChairPost-0.63" type="MeshInstance3D" parent="World" unique_id=820823017]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -0.3276, 1, -2.028)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R77")
+ 
+-[node name="ChairPost0.63" type="MeshInstance3D" parent="World" unique_id=1276427113]
++[node name="ChairPost0.63" type="MeshInstance3D" parent="World" unique_id=150606546]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 0.3276, 1, -2.028)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R78")
+ 
+-[node name="Holder-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=927580575]
++[node name="Holder-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=2082252150]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.43, 0.12, -0.728)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R79")
+ 
+-[node name="Stem-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=1433775854]
++[node name="Stem-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=1385231854]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.43, 0.32, -0.728)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R80")
+ 
+-[node name="Wax-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=2061695146]
++[node name="Wax-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=1886912925]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.43, 0.77, -0.728)
+-material_override = ExtResource("5_1lk80")
++material_override = ExtResource("5_eqc46")
+ mesh = SubResource("R81")
+ 
+-[node name="Flame-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=600024146]
++[node name="Flame-2.75-1.4" type="MeshInstance3D" parent="World" unique_id=854729269]
+ transform = Transform3D(0.416, 0, 0, 0, 2.3, 0, 0, 0, 0.416, -1.43, 1.1, -0.728)
+ material_override = SubResource("R82")
+ mesh = SubResource("R83")
+ 
+-[node name="CandleLight-2.75-1.4" type="OmniLight3D" parent="World" unique_id=1834993533]
++[node name="CandleLight-2.75-1.4" type="OmniLight3D" parent="World" unique_id=1964293964]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.43, 1.2, -0.728)
+ light_color = Color(1, 0.52, 0.18, 1)
+ light_energy = 0.7
+ omni_range = 3.0
+ 
+-[node name="Holder2.75-1.4" type="MeshInstance3D" parent="World" unique_id=1591927196]
++[node name="Holder2.75-1.4" type="MeshInstance3D" parent="World" unique_id=655330788]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.43, 0.12, -0.728)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R84")
+ 
+-[node name="Stem2.75-1.4" type="MeshInstance3D" parent="World" unique_id=2125126456]
++[node name="Stem2.75-1.4" type="MeshInstance3D" parent="World" unique_id=1321349614]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.43, 0.32, -0.728)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R85")
+ 
+-[node name="Wax2.75-1.4" type="MeshInstance3D" parent="World" unique_id=493340589]
++[node name="Wax2.75-1.4" type="MeshInstance3D" parent="World" unique_id=308978419]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.43, 0.77, -0.728)
+-material_override = ExtResource("5_1lk80")
++material_override = ExtResource("5_eqc46")
+ mesh = SubResource("R86")
+ 
+-[node name="Flame2.75-1.4" type="MeshInstance3D" parent="World" unique_id=245047445]
++[node name="Flame2.75-1.4" type="MeshInstance3D" parent="World" unique_id=1569928493]
+ transform = Transform3D(0.416, 0, 0, 0, 2.3, 0, 0, 0, 0.416, 1.43, 1.1, -0.728)
+ material_override = SubResource("R87")
+ mesh = SubResource("R88")
+ 
+-[node name="CandleLight2.75-1.4" type="OmniLight3D" parent="World" unique_id=1236561717]
++[node name="CandleLight2.75-1.4" type="OmniLight3D" parent="World" unique_id=517377702]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.43, 1.2, -0.728)
+ light_color = Color(1, 0.52, 0.18, 1)
+ light_energy = 0.7
+ omni_range = 3.0
+ 
+-[node name="Holder-2.71.8" type="MeshInstance3D" parent="World" unique_id=2061429008]
++[node name="Holder-2.71.8" type="MeshInstance3D" parent="World" unique_id=794583298]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.404, 0.12, 0.936)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R89")
+ 
+-[node name="Stem-2.71.8" type="MeshInstance3D" parent="World" unique_id=143995863]
++[node name="Stem-2.71.8" type="MeshInstance3D" parent="World" unique_id=477014311]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.404, 0.32, 0.936)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R90")
+ 
+-[node name="Wax-2.71.8" type="MeshInstance3D" parent="World" unique_id=1228300472]
++[node name="Wax-2.71.8" type="MeshInstance3D" parent="World" unique_id=1759888708]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.404, 0.77, 0.936)
+-material_override = ExtResource("5_1lk80")
++material_override = ExtResource("5_eqc46")
+ mesh = SubResource("R91")
+ 
+-[node name="Flame-2.71.8" type="MeshInstance3D" parent="World" unique_id=878750064]
++[node name="Flame-2.71.8" type="MeshInstance3D" parent="World" unique_id=3826576]
+ transform = Transform3D(0.416, 0, 0, 0, 2.3, 0, 0, 0, 0.416, -1.404, 1.1, 0.936)
+ material_override = SubResource("R92")
+ mesh = SubResource("R93")
+ 
+-[node name="CandleLight-2.71.8" type="OmniLight3D" parent="World" unique_id=495785165]
++[node name="CandleLight-2.71.8" type="OmniLight3D" parent="World" unique_id=974163966]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, -1.404, 1.2, 0.936)
+ light_color = Color(1, 0.52, 0.18, 1)
+ light_energy = 0.7
+ omni_range = 3.0
+ 
+-[node name="ContractCover" type="MeshInstance3D" parent="World" unique_id=1924428742]
++[node name="ContractCover" type="MeshInstance3D" parent="World" unique_id=97453286]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.16, 0.338)
+-material_override = ExtResource("7_ey3cx")
++material_override = ExtResource("7_3hyhj")
+ mesh = SubResource("R94")
+ 
+-[node name="ContractPages" type="MeshInstance3D" parent="World" unique_id=1356553925]
++[node name="ContractPages" type="MeshInstance3D" parent="World" unique_id=732932086]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.23, 0.338)
+-material_override = ExtResource("5_1lk80")
++material_override = ExtResource("5_eqc46")
+ mesh = SubResource("R95")
+ 
+-[node name="ScriptLine0" type="MeshInstance3D" parent="World" unique_id=1059221295]
++[node name="ScriptLine0" type="MeshInstance3D" parent="World" unique_id=1132759829]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.255, 0.1456)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R96")
+ 
+-[node name="ScriptLine1" type="MeshInstance3D" parent="World" unique_id=1201689162]
++[node name="ScriptLine1" type="MeshInstance3D" parent="World" unique_id=647931376]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.255, 0.1976)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R97")
+ 
+-[node name="ScriptLine2" type="MeshInstance3D" parent="World" unique_id=1737571148]
++[node name="ScriptLine2" type="MeshInstance3D" parent="World" unique_id=217037396]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.255, 0.2496)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R98")
+ 
+-[node name="ScriptLine3" type="MeshInstance3D" parent="World" unique_id=495830996]
++[node name="ScriptLine3" type="MeshInstance3D" parent="World" unique_id=821265277]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.255, 0.3016)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R99")
+ 
+-[node name="ScriptLine4" type="MeshInstance3D" parent="World" unique_id=1580637368]
++[node name="ScriptLine4" type="MeshInstance3D" parent="World" unique_id=2030790318]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.255, 0.3536)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R100")
+ 
+-[node name="ScriptLine5" type="MeshInstance3D" parent="World" unique_id=987636842]
++[node name="ScriptLine5" type="MeshInstance3D" parent="World" unique_id=415549157]
+ transform = Transform3D(0.51416093, 0, -0.077707835, 0, 1, 0, 0.077707835, 0, 0.51416093, 1.326, 0.255, 0.4056)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R101")
+ 
+-[node name="Seal" type="MeshInstance3D" parent="World" unique_id=73343213]
++[node name="Seal" type="MeshInstance3D" parent="World" unique_id=773914468]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 1.352, 0.267, 0.5408)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R102")
+ 
+-[node name="CapturedPawn" parent="World" unique_id=254804878 instance=ExtResource("10_svnu5")]
++[node name="CapturedPawn" parent="World" unique_id=876721003 instance=ExtResource("10_tquwa")]
+ transform = Transform3D(0.13909942, -0.9635582, 0, 0.50105023, 0.26749888, 0, 0, 0, 0.52, -1.378, 0.12, 0.104)
+ 
+-[node name="Relic" parent="World" unique_id=159874303 instance=ExtResource("11_wjxpi")]
++[node name="Relic" parent="World" unique_id=2096433931 instance=ExtResource("11_c1e62")]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0.13, 1.9)
+ visible = false
+ 
+-[node name="PlayerHands" type="Node3D" parent="World" unique_id=82845901]
++[node name="PlayerHands" type="Node3D" parent="World" unique_id=268520590]
+ transform = Transform3D(0.52, 0, 0, 0, 1, 0, 0, 0, 0.52, 0, 0, 0)
+ 
+-[node name="Left" type="Node3D" parent="World/PlayerHands" unique_id=1885289446]
++[node name="Left" type="Node3D" parent="World/PlayerHands" unique_id=118719073]
+ transform = Transform3D(0.97589743, 0, 0.21822962, 0, 1, 0, -0.21822962, 0, 0.97589743, -2.55, 0.21, 2.6)
+ 
+-[node name="Cuff" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1741645039]
++[node name="Cuff" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1906964337]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.35)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R103")
+ 
+-[node name="Trim" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1853140195]
++[node name="Trim" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1198433632]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0.14)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R104")
+ 
+-[node name="Palm" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=218033972]
++[node name="Palm" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1330499389]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.02)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R105")
+ 
+-[node name="Finger0" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1385312337]
++[node name="Finger0" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1643257481]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, -0.129, 0, -0.2895)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R106")
+ 
+-[node name="Finger1" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1890931589]
++[node name="Finger1" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=638471446]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, -0.043, 0, -0.3165)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R107")
+ 
+-[node name="Finger2" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1771956407]
++[node name="Finger2" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=1163027161]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, 0.043, 0, -0.3165)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R108")
+ 
+-[node name="Finger3" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=236004908]
++[node name="Finger3" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=999587514]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, 0.129, 0, -0.2895)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R109")
+ 
+-[node name="Thumb" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=284527894]
++[node name="Thumb" type="MeshInstance3D" parent="World/PlayerHands/Left" unique_id=768777664]
+ transform = Transform3D(0.9286646, 0, 0.37092048, 0, 1, 0, -0.37092048, 0, 0.9286646, 0.24, 0, -0.02)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R110")
+ 
+-[node name="Right" type="Node3D" parent="World/PlayerHands" unique_id=1604707352]
++[node name="Right" type="Node3D" parent="World/PlayerHands" unique_id=1867747429]
+ transform = Transform3D(0.97589743, 0, -0.21822962, 0, 1, 0, 0.21822962, 0, 0.97589743, 2.55, 0.21, 2.6)
+ 
+-[node name="Cuff" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=818595712]
++[node name="Cuff" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1384764527]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.35)
+-material_override = ExtResource("4_g4gkd")
++material_override = ExtResource("4_xbi8w")
+ mesh = SubResource("R111")
+ 
+-[node name="Trim" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=760965056]
++[node name="Trim" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=711113563]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0.14)
+-material_override = ExtResource("3_7ce4m")
++material_override = ExtResource("3_b1trl")
+ mesh = SubResource("R112")
+ 
+-[node name="Palm" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1056570943]
++[node name="Palm" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1329792689]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.02)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R113")
+ 
+-[node name="Finger0" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1574555952]
++[node name="Finger0" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1398565550]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, -0.129, 0, -0.2895)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R114")
+ 
+-[node name="Finger1" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1631930703]
++[node name="Finger1" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1425057658]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, -0.043, 0, -0.3165)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R115")
+ 
+-[node name="Finger2" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=745420180]
++[node name="Finger2" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1269941143]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, 0.043, 0, -0.3165)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R116")
+ 
+-[node name="Finger3" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=1686373861]
++[node name="Finger3" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=415230219]
+ transform = Transform3D(1, 0, 0, 0, 0.997551, -0.06994285, 0, 0.06994285, 0.997551, 0.129, 0, -0.2895)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R117")
+ 
+-[node name="Thumb" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=752766624]
++[node name="Thumb" type="MeshInstance3D" parent="World/PlayerHands/Right" unique_id=385172655]
+ transform = Transform3D(0.9286646, 0, -0.37092048, 0, 1, 0, 0.37092048, 0, 0.9286646, -0.24, 0, -0.02)
+-material_override = ExtResource("12_sjq3o")
++material_override = ExtResource("12_15y3x")
+ mesh = SubResource("R118")
+ 
+-[node name="InkWorld" type="Node3D" parent="World" unique_id=1356984607]
++[node name="InkWorld" type="Node3D" parent="World" unique_id=632811773]
+ visible = false
+ 
+-[node name="Lake" type="MeshInstance3D" parent="World/InkWorld" unique_id=2095524441]
++[node name="Lake" type="MeshInstance3D" parent="World/InkWorld" unique_id=1089115809]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.32, 0)
+ material_override = SubResource("R119")
+ mesh = SubResource("R120")
+ 
+-[node name="Distant" type="MeshInstance3D" parent="World/InkWorld" unique_id=726105641]
++[node name="Distant" type="MeshInstance3D" parent="World/InkWorld" unique_id=943527830]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -15)
+ material_override = SubResource("R121")
+ cast_shadow = 0
+-mesh = ExtResource("14_g1i7g")
+-
+-[node name="Middle" type="MeshInstance3D" parent="World/InkWorld" unique_id=747880064]
++mesh = ExtResource("14_dlluq")
++
++[node name="Middle" type="MeshInstance3D" parent="World/InkWorld" unique_id=1845467887]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
+ material_override = SubResource("R122")
+ cast_shadow = 0
+-mesh = ExtResource("15_xg70t")
+-
+-[node name="Foothills" type="MeshInstance3D" parent="World/InkWorld" unique_id=1355203268]
++mesh = ExtResource("15_gykm6")
++
++[node name="Foothills" type="MeshInstance3D" parent="World/InkWorld" unique_id=1784964988]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.45)
+ material_override = SubResource("R123")
+ cast_shadow = 0
+-mesh = ExtResource("16_ow4wt")
+-
+-[node name="Shore0" type="MeshInstance3D" parent="World/InkWorld" unique_id=1228450244]
++mesh = ExtResource("16_0ujb8")
++
++[node name="Shore0" type="MeshInstance3D" parent="World/InkWorld" unique_id=202307601]
+ transform = Transform3D(0.07771785, 0, -0.9969754, 0, 1, 0, 0.9969754, 0, 0.07771785, -6.1, 0, -1)
+ material_override = SubResource("R124")
+ cast_shadow = 0
+-mesh = ExtResource("17_0br0t")
+-
+-[node name="Bank0" type="MeshInstance3D" parent="World/InkWorld" unique_id=404983527]
++mesh = ExtResource("17_cmuaw")
++
++[node name="Bank0" type="MeshInstance3D" parent="World/InkWorld" unique_id=1634588604]
+ transform = Transform3D(0.09067161, 0, -0.99588084, 0, 1, 0, 0.99588084, 0, 0.09067161, -4.48, 0, 0.65)
+ material_override = SubResource("R125")
+ cast_shadow = 0
+-mesh = ExtResource("18_3qqhp")
+-
+-[node name="Shore1" type="MeshInstance3D" parent="World/InkWorld" unique_id=129950752]
++mesh = ExtResource("18_r35ny")
++
++[node name="Shore1" type="MeshInstance3D" parent="World/InkWorld" unique_id=1026494323]
+ transform = Transform3D(0.07771785, 0, 0.9969754, 0, 1, 0, -0.9969754, 0, 0.07771785, 6.1, 0, -1)
+ material_override = SubResource("R126")
+ cast_shadow = 0
+-mesh = ExtResource("19_bp1em")
+-
+-[node name="Bank1" type="MeshInstance3D" parent="World/InkWorld" unique_id=1033155848]
++mesh = ExtResource("19_so3b7")
++
++[node name="Bank1" type="MeshInstance3D" parent="World/InkWorld" unique_id=844209137]
+ transform = Transform3D(0.09067161, 0, 0.99588084, 0, 1, 0, -0.99588084, 0, 0.09067161, 4.48, 0, 0.65)
+ material_override = SubResource("R127")
+ cast_shadow = 0
+-mesh = ExtResource("20_mphbo")
+-
+-[node name="Water" type="MeshInstance3D" parent="World" unique_id=737996126]
++mesh = ExtResource("20_fiuiw")
++
++[node name="Water" type="MeshInstance3D" parent="World" unique_id=838550119]
+ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7, 0)
+ visible = false
+ material_override = SubResource("R128")
+ mesh = SubResource("R129")
+ 
+-[node name="UI" type="CanvasLayer" parent="." unique_id=893112943]
++[node name="UI" type="CanvasLayer" parent="." unique_id=698876704]
+ process_mode = 3
+ 
+-[node name="Root" type="Control" parent="UI" unique_id=977583054]
++[node name="Root" type="Control" parent="UI" unique_id=1544845670]
+ layout_mode = 3
+ anchors_preset = 15
+ anchor_right = 1.0
+@@ -1264,33 +1264,33 @@
+ mouse_filter = 2
+ theme = SubResource("R134")
+ 
+-[node name="Edge" type="ColorRect" parent="UI/Root" unique_id=38574586]
++[node name="Edge" type="ColorRect" parent="UI/Root" unique_id=1122896661]
+ material = SubResource("R135")
+ layout_mode = 0
+ anchor_right = 1.0
+ anchor_bottom = 1.0
+ mouse_filter = 2
+ 
+-[node name="Header" type="VBoxContainer" parent="UI/Root" unique_id=1111764749]
++[node name="Header" type="VBoxContainer" parent="UI/Root" unique_id=1603189870]
+ layout_mode = 0
+ offset_left = 44.0
+ offset_top = 28.0
+ offset_right = 415.0
+ offset_bottom = 112.0
+ 
+-[node name="Chapter" type="Label" parent="UI/Root/Header" unique_id=1590380514]
++[node name="Chapter" type="Label" parent="UI/Root/Header" unique_id=1324681742]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.69, 0.54, 0.32, 1)
+ theme_override_font_sizes/font_size = 18
+ text = "第 1472 场觐见"
+ 
+-[node name="Status" type="Label" parent="UI/Root/Header" unique_id=1847299000]
+-layout_mode = 2
+-theme_override_fonts/font = ExtResource("24_imgl0")
++[node name="Status" type="Label" parent="UI/Root/Header" unique_id=2069901030]
++layout_mode = 2
++theme_override_fonts/font = ExtResource("24_mln7m")
+ theme_override_font_sizes/font_size = 30
+ text = "请入席"
+ 
+-[node name="TopActions" type="HBoxContainer" parent="UI/Root" unique_id=1972078293]
++[node name="TopActions" type="HBoxContainer" parent="UI/Root" unique_id=1035555119]
+ layout_mode = 0
+ anchor_left = 1.0
+ anchor_right = 1.0
+@@ -1299,17 +1299,17 @@
+ offset_right = -40.0
+ offset_bottom = 78.0
+ 
+-[node name="View" type="Button" parent="UI/Root/TopActions" unique_id=18835433]
++[node name="View" type="Button" parent="UI/Root/TopActions" unique_id=2120465805]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ text = "俯视 [Tab]"
+ 
+-[node name="Pause" type="Button" parent="UI/Root/TopActions" unique_id=1221821318]
++[node name="Pause" type="Button" parent="UI/Root/TopActions" unique_id=47849264]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ text = "暂停 [Esc]"
+ 
+-[node name="Side" type="PanelContainer" parent="UI/Root" unique_id=1677375680]
++[node name="Side" type="PanelContainer" parent="UI/Root" unique_id=1219397649]
+ layout_mode = 0
+ anchor_left = 1.0
+ anchor_right = 1.0
+@@ -1319,45 +1319,45 @@
+ offset_bottom = 506.0
+ theme_override_styles/panel = SubResource("R130")
+ 
+-[node name="Stack" type="VBoxContainer" parent="UI/Root/Side" unique_id=401225151]
+-layout_mode = 2
+-
+-[node name="Eyebrow" type="Label" parent="UI/Root/Side/Stack" unique_id=1688452281]
++[node name="Stack" type="VBoxContainer" parent="UI/Root/Side" unique_id=171601709]
++layout_mode = 2
++
++[node name="Eyebrow" type="Label" parent="UI/Root/Side/Stack" unique_id=1507378164]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.67, 0.53, 0.31, 1)
+ theme_override_font_sizes/font_size = 18
+ text = "黑方执子"
+ 
+-[node name="Piece" type="Label" parent="UI/Root/Side/Stack" unique_id=1277363112]
+-layout_mode = 2
+-theme_override_fonts/font = ExtResource("24_imgl0")
++[node name="Piece" type="Label" parent="UI/Root/Side/Stack" unique_id=1711067067]
++layout_mode = 2
++theme_override_fonts/font = ExtResource("24_mln7m")
+ theme_override_font_sizes/font_size = 28
+ text = "轮到你了"
+ 
+-[node name="Rule" type="Label" parent="UI/Root/Side/Stack" unique_id=1740160858]
++[node name="Rule" type="Label" parent="UI/Root/Side/Stack" unique_id=1453389554]
+ custom_minimum_size = Vector2(220, 56)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 21
+ text = "拿起一枚黑棋。"
+ autowrap_mode = 3
+ 
+-[node name="Threat" type="Label" parent="UI/Root/Side/Stack" unique_id=972858582]
++[node name="Threat" type="Label" parent="UI/Root/Side/Stack" unique_id=1003808782]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.95, 0.54, 0.34, 1)
+ theme_override_font_sizes/font_size = 18
+ autowrap_mode = 3
+ 
+-[node name="Rules" type="Button" parent="UI/Root/Side/Stack" unique_id=1580744200]
++[node name="Rules" type="Button" parent="UI/Root/Side/Stack" unique_id=1928690362]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ text = "查看棋规"
+ 
+-[node name="Relic" type="Button" parent="UI/Root/Side/Stack" unique_id=702254285]
++[node name="Relic" type="Button" parent="UI/Root/Side/Stack" unique_id=1944288802]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ text = "故乡之炮"
+ 
+-[node name="Dialogue" type="PanelContainer" parent="UI/Root" unique_id=1582336002]
++[node name="Dialogue" type="PanelContainer" parent="UI/Root" unique_id=1626103919]
+ layout_mode = 0
+ anchor_top = 1.0
+ anchor_bottom = 1.0
+@@ -1368,24 +1368,24 @@
+ mouse_filter = 2
+ theme_override_styles/panel = SubResource("R130")
+ 
+-[node name="Stack" type="VBoxContainer" parent="UI/Root/Dialogue" unique_id=2119828113]
++[node name="Stack" type="VBoxContainer" parent="UI/Root/Dialogue" unique_id=229862491]
+ layout_mode = 2
+ mouse_filter = 2
+ 
+-[node name="Speaker" type="Label" parent="UI/Root/Dialogue/Stack" unique_id=1258318963]
++[node name="Speaker" type="Label" parent="UI/Root/Dialogue/Stack" unique_id=767766576]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.72, 0.55, 0.29, 1)
+ theme_override_font_sizes/font_size = 19
+ text = "司律者"
+ 
+-[node name="Line" type="Label" parent="UI/Root/Dialogue/Stack" unique_id=1497902085]
+-layout_mode = 2
+-theme_override_fonts/font = ExtResource("24_imgl0")
++[node name="Line" type="Label" parent="UI/Root/Dialogue/Stack" unique_id=1815031062]
++layout_mode = 2
++theme_override_fonts/font = ExtResource("24_mln7m")
+ theme_override_font_sizes/font_size = 23
+ text = "陛下，请入席。"
+ autowrap_mode = 3
+ 
+-[node name="BottomActions" type="VBoxContainer" parent="UI/Root" unique_id=1290783873]
++[node name="BottomActions" type="VBoxContainer" parent="UI/Root" unique_id=491622002]
+ layout_mode = 0
+ anchor_left = 1.0
+ anchor_top = 1.0
+@@ -1396,17 +1396,17 @@
+ offset_right = -40.0
+ offset_bottom = -32.0
+ 
+-[node name="Hint" type="Button" parent="UI/Root/BottomActions" unique_id=467746801]
++[node name="Hint" type="Button" parent="UI/Root/BottomActions" unique_id=1028361038]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ text = "提示    H"
+ 
+-[node name="Next" type="Button" parent="UI/Root/BottomActions" unique_id=282927929]
++[node name="Next" type="Button" parent="UI/Root/BottomActions" unique_id=1261396255]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ text = "继续 [Space]"
+ 
+-[node name="Toast" type="Label" parent="UI/Root" unique_id=382807232]
++[node name="Toast" type="Label" parent="UI/Root" unique_id=110801646]
+ layout_mode = 0
+ anchor_left = 0.5
+ anchor_right = 0.5
+@@ -1419,16 +1419,16 @@
+ theme_override_font_sizes/font_size = 23
+ horizontal_alignment = 1
+ 
+-[node name="CoachTable" parent="UI/Root" unique_id=677750053 instance=ExtResource("25_x4lqt")]
++[node name="CoachTable" parent="UI/Root" unique_id=94023242 instance=ExtResource("25_f2tg1")]
+ layout_mode = 1
+ 
+-[node name="Scrim" type="ColorRect" parent="UI/Root" unique_id=117222252]
++[node name="Scrim" type="ColorRect" parent="UI/Root" unique_id=1585831884]
+ layout_mode = 0
+ anchor_right = 1.0
+ anchor_bottom = 1.0
+ color = Color(0.009, 0.013, 0.018, 0.6)
+ 
+-[node name="TitleMark" type="PanelContainer" parent="UI/Root" unique_id=2125127082]
++[node name="TitleMark" type="PanelContainer" parent="UI/Root" unique_id=1272954846]
+ layout_mode = 0
+ offset_left = 108.0
+ offset_top = 139.0
+@@ -1437,33 +1437,33 @@
+ mouse_filter = 2
+ theme_override_styles/panel = SubResource("R130")
+ 
+-[node name="Lines" type="VBoxContainer" parent="UI/Root/TitleMark" unique_id=369510752]
++[node name="Lines" type="VBoxContainer" parent="UI/Root/TitleMark" unique_id=134931728]
+ layout_mode = 2
+ mouse_filter = 2
+ theme_override_constants/separation = 2
+ 
+-[node name="Name" type="Label" parent="UI/Root/TitleMark/Lines" unique_id=1552074372]
++[node name="Name" type="Label" parent="UI/Root/TitleMark/Lines" unique_id=945456666]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.956, 0.893, 0.764, 1)
+-theme_override_fonts/font = ExtResource("24_imgl0")
++theme_override_fonts/font = ExtResource("24_mln7m")
+ theme_override_font_sizes/font_size = 55
+ text = "一个简单的国际象棋"
+ 
+-[node name="Doubt" type="Label" parent="UI/Root/TitleMark/Lines" unique_id=1970617768]
++[node name="Doubt" type="Label" parent="UI/Root/TitleMark/Lines" unique_id=1019111161]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.875, 0.618, 0.315, 1)
+-theme_override_fonts/font = ExtResource("24_imgl0")
++theme_override_fonts/font = ExtResource("24_mln7m")
+ theme_override_font_sizes/font_size = 68
+ text = "……也许"
+ 
+-[node name="Original" type="Label" parent="UI/Root/TitleMark/Lines" unique_id=1696012737]
++[node name="Original" type="Label" parent="UI/Root/TitleMark/Lines" unique_id=1559534454]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.813, 0.746, 0.629, 1)
+-theme_override_fonts/font = ExtResource("24_imgl0")
++theme_override_fonts/font = ExtResource("24_mln7m")
+ theme_override_font_sizes/font_size = 28
+ text = "A Simple Chess ...Maybe"
+ 
+-[node name="Modal" type="PanelContainer" parent="UI/Root" unique_id=2050288307]
++[node name="Modal" type="PanelContainer" parent="UI/Root" unique_id=1776271761]
+ layout_mode = 0
+ anchor_left = 0.5
+ anchor_top = 0.5
+@@ -1474,64 +1474,64 @@
+ offset_right = 280.0
+ offset_bottom = 265.0
+ 
+-[node name="Stack" type="VBoxContainer" parent="UI/Root/Modal" unique_id=842900787]
+-layout_mode = 2
+-
+-[node name="Kicker" type="Label" parent="UI/Root/Modal/Stack" unique_id=48341683]
++[node name="Stack" type="VBoxContainer" parent="UI/Root/Modal" unique_id=15059661]
++layout_mode = 2
++
++[node name="Kicker" type="Label" parent="UI/Root/Modal/Stack" unique_id=619362649]
+ layout_mode = 2
+ theme_override_colors/font_color = Color(0.73, 0.56, 0.3, 1)
+ theme_override_font_sizes/font_size = 18
+ text = "序 章"
+ 
+-[node name="Title" type="Label" parent="UI/Root/Modal/Stack" unique_id=496074842]
+-layout_mode = 2
+-theme_override_fonts/font = ExtResource("24_imgl0")
++[node name="Title" type="Label" parent="UI/Root/Modal/Stack" unique_id=1048948898]
++layout_mode = 2
++theme_override_fonts/font = ExtResource("24_mln7m")
+ theme_override_font_sizes/font_size = 37
+ text = "一个简单的国际象棋……也许"
+ 
+-[node name="Body" type="Label" parent="UI/Root/Modal/Stack" unique_id=1200141955]
++[node name="Body" type="Label" parent="UI/Root/Modal/Stack" unique_id=1288378149]
+ custom_minimum_size = Vector2(470, 48)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 21
+ text = "烛火还亮着。"
+ autowrap_mode = 3
+ 
+-[node name="Choice0" type="Button" parent="UI/Root/Modal/Stack" unique_id=894557144]
++[node name="Choice0" type="Button" parent="UI/Root/Modal/Stack" unique_id=1539006511]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 23
+ text = "继续"
+ alignment = 0
+ 
+-[node name="Choice1" type="Button" parent="UI/Root/Modal/Stack" unique_id=1344834783]
++[node name="Choice1" type="Button" parent="UI/Root/Modal/Stack" unique_id=1162107310]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 23
+ text = "继续"
+ alignment = 0
+ 
+-[node name="Choice2" type="Button" parent="UI/Root/Modal/Stack" unique_id=670746780]
++[node name="Choice2" type="Button" parent="UI/Root/Modal/Stack" unique_id=334028716]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 23
+ text = "继续"
+ alignment = 0
+ 
+-[node name="Choice3" type="Button" parent="UI/Root/Modal/Stack" unique_id=615085413]
++[node name="Choice3" type="Button" parent="UI/Root/Modal/Stack" unique_id=1259353708]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 23
+ text = "继续"
+ alignment = 0
+ 
+-[node name="Choice4" type="Button" parent="UI/Root/Modal/Stack" unique_id=746670815]
++[node name="Choice4" type="Button" parent="UI/Root/Modal/Stack" unique_id=1950816268]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 23
+ text = "继续"
+ alignment = 0
+ 
+-[node name="Choice5" type="Button" parent="UI/Root/Modal/Stack" unique_id=23934967]
++[node name="Choice5" type="Button" parent="UI/Root/Modal/Stack" unique_id=557874018]
+ custom_minimum_size = Vector2(0, 48)
+ layout_mode = 2
+ theme_override_font_sizes/font_size = 23

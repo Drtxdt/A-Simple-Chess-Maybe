@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python",
+    "-X",
+    "utf8",
+    "tools/build.py"
+  ],
+  "cwd": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\20261211_181911\\A-Simple-Chess-Maybe",
+  "started_utc": "2026-12-11T10:20:17.181617+00:00",
+  "seconds": 21.874867300000915,
+  "exit": 0,
+  "godot_exe": "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+  "godot_templates": "C:\\Users\\dell\\AppData\\Roaming\\Godot\\export_templates\\4.7.2.stable",
+  "no_api_key": true,
+  "fresh_extraction": true
+}

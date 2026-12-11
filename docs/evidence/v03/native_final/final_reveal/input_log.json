@@ -1,0 +1,122 @@
+[
+  {
+    "at": "2026-12-11T11:14:17.233Z",
+    "label": "00_title",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:21.965Z",
+    "label": "fresh_begin",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:27.550Z",
+    "label": "intro_continue",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:36.617Z",
+    "label": "traveller_continue",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:43.780Z",
+    "label": "skip_tutorial_for_continuous_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:50.624Z",
+    "label": "key_Tab_switch_overhead",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:51.215Z",
+    "label": "01_Tab_overhead",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:56.472Z",
+    "label": "key_Tab_return_seated",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:14:57.067Z",
+    "label": "02_Tab_seated_before_reveal",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:24.299Z",
+    "label": "actual_drag_Qh7_start_continuous_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:24.683Z",
+    "label": "continuous_00",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:25.019Z",
+    "label": "continuous_01",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:25.345Z",
+    "label": "continuous_02",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:25.684Z",
+    "label": "continuous_03",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:26.012Z",
+    "label": "continuous_04",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:26.351Z",
+    "label": "continuous_05",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:26.683Z",
+    "label": "continuous_06",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:27.019Z",
+    "label": "continuous_07",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:27.357Z",
+    "label": "continuous_08",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:27.686Z",
+    "label": "continuous_09",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:28.006Z",
+    "label": "continuous_10",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:28.353Z",
+    "label": "continuous_11",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:52.051Z",
+    "label": "continuous_12_final_battle",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:15:58.214Z",
+    "label": "close_after_continuous_reveal",
+    "screenshot": "screenshot-0"
+  }
+]

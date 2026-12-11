@@ -1,0 +1,26 @@
+[
+  {
+    "size": "1024x576",
+    "case_count": 23,
+    "same_cases": true,
+    "changes": []
+  },
+  {
+    "size": "1280x720",
+    "case_count": 23,
+    "same_cases": true,
+    "changes": []
+  },
+  {
+    "size": "1920x1080",
+    "case_count": 23,
+    "same_cases": true,
+    "changes": []
+  },
+  {
+    "size": "2560x1440",
+    "case_count": 23,
+    "same_cases": true,
+    "changes": []
+  }
+]

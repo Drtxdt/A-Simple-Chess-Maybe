@@ -1,0 +1,176 @@
+[gd_scene format=3]
+
+[node name="CoachTable" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Tools" type="HBoxContainer" parent="."]
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -310.0
+offset_right = -30.0
+offset_top = -86.0
+offset_bottom = -35.0
+
+[node name="Trial" type="Button" parent="Tools"]
+text = "试摆"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Box" type="Button" parent="Tools"]
+text = "棋盒"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Recovery" type="VBoxContainer" parent="."]
+visible = false
+offset_left = 44.0
+offset_top = 170.0
+offset_right = 310.0
+offset_bottom = 355.0
+
+[node name="Reason" type="Label" parent="Recovery"]
+text = "有一处可以重新想想。"
+autowrap_mode = 3
+custom_minimum_size = Vector2(240, 50)
+mouse_filter = 2
+
+[node name="Review" type="Button" parent="Recovery"]
+text = "看看刚才那一步"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Dismiss" type="Button" parent="Recovery"]
+text = "我想继续下"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Preview" type="VBoxContainer" parent="."]
+visible = false
+offset_left = 44.0
+offset_top = 200.0
+offset_right = 310.0
+offset_bottom = 500.0
+
+[node name="Title" type="Label" parent="Preview"]
+text = "试摆 · 不计入棋谱"
+mouse_filter = 2
+
+[node name="Reason" type="Label" parent="Preview"]
+text = "棋影还没落定。"
+autowrap_mode = 3
+custom_minimum_size = Vector2(245, 86)
+mouse_filter = 2
+
+[node name="Reply" type="Button" parent="Preview"]
+text = "看看一种应手"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Commit" type="Button" parent="Preview"]
+text = "就走这一手"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Cancel" type="Button" parent="Preview"]
+text = "拿回手里"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Hint" type="VBoxContainer" parent="."]
+visible = false
+offset_left = 44.0
+offset_top = 160.0
+offset_right = 310.0
+offset_bottom = 360.0
+
+[node name="Level" type="Label" parent="Hint"]
+text = "提示 · 1 / 3"
+mouse_filter = 2
+
+[node name="Reason" type="Label" parent="Hint"]
+text = "先看清眼前这条线。"
+autowrap_mode = 3
+custom_minimum_size = Vector2(245, 70)
+mouse_filter = 2
+
+[node name="More" type="Button" parent="Hint"]
+text = "再给一点线索"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Direct" type="Button" parent="Hint"]
+text = "直接指给我看"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Recover" type="Button" parent="Hint"]
+text = "回看有办法的那一手"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Free" type="Button" parent="Hint"]
+text = "继续下，给个走法"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Replay" type="HBoxContainer" parent="."]
+visible = false
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -290.0
+offset_right = 290.0
+offset_top = -90.0
+offset_bottom = -30.0
+
+[node name="Back" type="Button" parent="Replay"]
+text = "上一手"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Forward" type="Button" parent="Replay"]
+text = "下一手"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Trial" type="Button" parent="Replay"]
+text = "从这里试摆"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Close" type="Button" parent="Replay"]
+text = "回到原局"
+custom_minimum_size = Vector2(0, 46)
+alignment = 0
+
+[node name="Loading" type="ColorRect" parent="."]
+visible = false
+z_index = 100
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.949, 0.92, 0.82, 1)
+mouse_filter = 0
+
+[node name="Center" type="CenterContainer" parent="Loading"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="Loading/Center"]
+text = "入席"
+theme_override_colors/font_color = Color(0.16, 0.15, 0.115, 1)
+theme_override_font_sizes/font_size = 32

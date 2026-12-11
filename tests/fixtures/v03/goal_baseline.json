@@ -1,0 +1,4175 @@
+{
+  "counts": {
+    "extra": {
+      "black_win": 2,
+      "fallback": 30,
+      "fallback_capture": 1,
+      "nodes": 1,
+      "options": 32
+    },
+    "live": {
+      "black_win": 6,
+      "book": 8,
+      "fallback": 463,
+      "fallback_black_mate_in_one": 2,
+      "fallback_capture": 244,
+      "nodes": 12,
+      "options": 477,
+      "uses_loan": 116
+    }
+  },
+  "decisions": [
+    {
+      "charge": 1,
+      "fen": "8/5nC1/3bB3/7K/8/6k1/r7/8 b - - 2 3",
+      "group": "live",
+      "hint": "a2h2",
+      "moves": "e4h7 b7h7c h2g3 h7g7",
+      "options": [
+        {
+          "after": "",
+          "black": "a2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "e6g4"
+        },
+        {
+          "after": "",
+          "black": "a2h2",
+          "kind": "book",
+          "takes": false,
+          "white": "e6h3"
+        },
+        {
+          "after": "",
+          "black": "a2a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2g2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7h7"
+        },
+        {
+          "after": "",
+          "black": "a2h2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a4c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "g3f3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "g3g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "g3h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "g3f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "g3f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g6"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/5nC1/3b4/7K/8/6kB/7r/8 b - - 4 4",
+      "group": "live",
+      "hint": "g3h3",
+      "moves": "e4h7 b7h7c h2g3 h7g7 a2h2 e6h3",
+      "options": [
+        {
+          "after": "",
+          "black": "h2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h3g2"
+        },
+        {
+          "after": "",
+          "black": "h2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3e6"
+        },
+        {
+          "after": "",
+          "black": "h2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3f5"
+        },
+        {
+          "after": "",
+          "black": "h2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3f5"
+        },
+        {
+          "after": "",
+          "black": "h2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3f5"
+        },
+        {
+          "after": "",
+          "black": "h2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3e6"
+        },
+        {
+          "after": "",
+          "black": "h2a2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3f5"
+        },
+        {
+          "after": "",
+          "black": "h2h3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "h2h1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g4"
+        },
+        {
+          "after": "",
+          "black": "h2g2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h3g2"
+        },
+        {
+          "after": "",
+          "black": "h2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3e6"
+        },
+        {
+          "after": "",
+          "black": "h2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3e6"
+        },
+        {
+          "after": "",
+          "black": "h2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3e6"
+        },
+        {
+          "after": "",
+          "black": "h2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3g4"
+        },
+        {
+          "after": "",
+          "black": "h2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3d7"
+        },
+        {
+          "after": "",
+          "black": "h2a2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3g4"
+        },
+        {
+          "after": "",
+          "black": "h2h1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3g4"
+        },
+        {
+          "after": "",
+          "black": "g3h3",
+          "kind": "book",
+          "takes": false,
+          "white": "g7g6"
+        },
+        {
+          "after": "",
+          "black": "g3f3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g4"
+        },
+        {
+          "after": "",
+          "black": "g3f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g4"
+        },
+        {
+          "after": "",
+          "black": "g3f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g7e7"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g8"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g8"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g4"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g7c7"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g4"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g4"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7d7"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5h6"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/5n2/3b2C1/7K/8/7k/7r/8 b - - 1 5",
+      "group": "live",
+      "hint": "h2h1c",
+      "moves": "e4h7 b7h7c h2g3 h7g7 a2h2 e6h3 g3h3 g7g6",
+      "options": [
+        {
+          "after": "",
+          "black": "h2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "h2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "h2a2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2h1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2g2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "h2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "h2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "h2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "h2a2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "black": "h2h1c",
+          "kind": "black_win"
+        },
+        {
+          "black": "h3g3",
+          "kind": "black_win"
+        },
+        {
+          "after": "",
+          "black": "h3g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g4"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g5"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5g5"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/5n1C/3bB3/8/7K/8/r5k1/8 b - - 2 3",
+      "group": "live",
+      "hint": "a2a4c",
+      "moves": "e4h7 b7h7c h2g2 h5h4",
+      "options": [
+        {
+          "after": "",
+          "black": "a2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "e6h3"
+        },
+        {
+          "after": "",
+          "black": "a2a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h4h5"
+        },
+        {
+          "after": "",
+          "black": "a2a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a4c",
+          "kind": "book",
+          "takes": false,
+          "white": "h7h5"
+        },
+        {
+          "after": "",
+          "black": "a2a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a2a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "g2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "g2g1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "g2f3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "g2f1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7e7"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h4g4"
+        },
+        {
+          "after": "",
+          "black": "d6h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h4g5"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        }
+      ]
+    },
+    {
+      "charge": 0,
+      "fen": "8/5n2/3bB3/7C/c6K/8/6k1/8 b - - 1 4",
+      "group": "live",
+      "hint": "d6f4",
+      "moves": "e4h7 b7h7c h2g2 h5h4 a2a4c h7h5",
+      "options": [
+        {
+          "after": "",
+          "black": "g2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "g2g1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "g2f3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "g2f1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4c4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6c4"
+        },
+        {
+          "after": "",
+          "black": "a4d4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "a4e4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "a4f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4g4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h4g4"
+        },
+        {
+          "after": "",
+          "black": "a4a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "a4a2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6a2"
+        },
+        {
+          "after": "",
+          "black": "a4a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h4g4"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "kind": "book",
+          "takes": false,
+          "white": "e6c4"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h4g4"
+        },
+        {
+          "after": "",
+          "black": "d6h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": true,
+          "kind": "fallback",
+          "takes": false,
+          "white": "e6c4"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "e6f7"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h4g4"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "e6d5"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h4g5"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "e6d5"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "e6d5"
+        }
+      ]
+    },
+    {
+      "charge": 0,
+      "fen": "8/5n2/8/7C/c1B2b1K/8/6k1/8 b - - 3 5",
+      "group": "live",
+      "hint": "f4g3",
+      "moves": "e4h7 b7h7c h2g2 h5h4 a2a4c h7h5 d6f4 e6c4",
+      "options": [
+        {
+          "after": "",
+          "black": "g2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5c5"
+        },
+        {
+          "after": "",
+          "black": "g2g1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "g2f3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5c5"
+        },
+        {
+          "after": "",
+          "black": "a4b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5c5"
+        },
+        {
+          "after": "",
+          "black": "a4a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "a4a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4a6"
+        },
+        {
+          "after": "",
+          "black": "a4a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "a4a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "a4a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "a4a2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4a2"
+        },
+        {
+          "after": "",
+          "black": "a4a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "black": "f4g5",
+          "kind": "black_win"
+        },
+        {
+          "after": "",
+          "black": "f4h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "black": "f4g3",
+          "kind": "black_win"
+        },
+        {
+          "after": "",
+          "black": "f4h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f4e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f4d6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f4c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f4b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f4e3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f4d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f4c1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "c4f7"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h4g4"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5b5"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5h8"
+        },
+        {
+          "after": "",
+          "black": "f7d6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/5B1C/3b3n/7K/8/8/r6k/8 b - - 2 3",
+      "group": "live",
+      "hint": "h2h3",
+      "moves": "e4h7 b7h7c f7h6 e6f7",
+      "options": [
+        {
+          "after": "",
+          "black": "a2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2g2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a4c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "f7c4"
+        },
+        {
+          "after": "",
+          "black": "a2a7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "h2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h2h3",
+          "kind": "book",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "h2h1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h2g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h2g1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/5BC1/3b3n/7K/8/7k/r7/8 b - - 4 4",
+      "group": "live",
+      "hint": "h6f7",
+      "moves": "e4h7 b7h7c f7h6 e6f7 h2h3 h7g7",
+      "options": [
+        {
+          "after": "",
+          "black": "a2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "f7d5"
+        },
+        {
+          "after": "",
+          "black": "a2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "f7e6"
+        },
+        {
+          "after": "",
+          "black": "a2h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2g2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2h2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a4c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7h7"
+        },
+        {
+          "after": "",
+          "black": "a2a7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g7a7"
+        },
+        {
+          "after": "",
+          "black": "a2a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "a2a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "h3g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h3h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h3g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7h7"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h6g8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h6f7",
+          "kind": "book",
+          "takes": false,
+          "white": "g7g6"
+        },
+        {
+          "after": "",
+          "black": "h6g4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "f7a2"
+        },
+        {
+          "after": "",
+          "black": "h6f5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g7g5"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/5n2/3b2C1/7K/8/7k/r7/8 b - - 1 5",
+      "group": "live",
+      "hint": "a2h2c",
+      "moves": "e4h7 b7h7c f7h6 e6f7 h2h3 h7g7 h6f7 g7g6",
+      "options": [
+        {
+          "after": "",
+          "black": "a2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2a5",
+          "black_mate_in_one": true,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g5"
+        },
+        {
+          "after": "",
+          "black": "a2a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g6a6"
+        },
+        {
+          "after": "",
+          "black": "a2a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "a2a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "a2a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "a2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2g2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "black": "a2h2c",
+          "kind": "black_win"
+        },
+        {
+          "after": "",
+          "black": "a2a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2a4c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "a2a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g6a6"
+        },
+        {
+          "after": "",
+          "black": "a2a7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "a2a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "a2a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "h3g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "h3h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "h3g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6g4"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "d6h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6c6"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6e6"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6f6"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6h6"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5g5"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g6h6"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/3B1n1C/3b4/7K/8/8/r7/6k1 b - - 2 3",
+      "group": "live",
+      "hint": "a2a7",
+      "moves": "e4h7 b7h7c h2g1 e6d7",
+      "options": [
+        {
+          "after": "",
+          "black": "g1f1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7b5"
+        },
+        {
+          "after": "",
+          "black": "g1g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "g1f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "a2b2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "a2c2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7g4"
+        },
+        {
+          "after": "",
+          "black": "a2e2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "a2g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "a2h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7h2"
+        },
+        {
+          "after": "",
+          "black": "a2a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "a2a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "d7a4"
+        },
+        {
+          "after": "",
+          "black": "a2a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a2a7",
+          "kind": "book",
+          "takes": false,
+          "white": "h5g4"
+        },
+        {
+          "after": "",
+          "black": "a2a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g4"
+        },
+        {
+          "after": "",
+          "black": "a2a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "a2b2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7g4"
+        },
+        {
+          "after": "",
+          "black": "a2c2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a2d2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7c6"
+        },
+        {
+          "after": "",
+          "black": "a2e2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "a2f2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a2g2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "a2h2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7h2"
+        },
+        {
+          "after": "",
+          "black": "a2a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7g4"
+        },
+        {
+          "after": "",
+          "black": "a2a4c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "d7a4"
+        },
+        {
+          "after": "",
+          "black": "a2a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7c6"
+        },
+        {
+          "after": "",
+          "black": "a2a7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5h4"
+        },
+        {
+          "after": "",
+          "black": "a2a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "a2a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7e7"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7b5"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "d6h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7b5"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7h6"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5g6"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5g5"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h5h6"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7f5"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/r2B1n1C/3b4/8/6K1/8/8/6k1 b - - 4 4",
+      "group": "live",
+      "hint": "f7h6",
+      "moves": "e4h7 b7h7c h2g1 e6d7 a2a7 h5g4",
+      "options": [
+        {
+          "after": "",
+          "black": "g1h1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7c6"
+        },
+        {
+          "after": "",
+          "black": "g1f1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7b5"
+        },
+        {
+          "after": "",
+          "black": "g1g2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "g1h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h5"
+        },
+        {
+          "after": "",
+          "black": "g1f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g4f4"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "g4g3"
+        },
+        {
+          "after": "",
+          "black": "d6h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7b7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7d7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7d7"
+        },
+        {
+          "after": "",
+          "black": "a7a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7h4"
+        },
+        {
+          "after": "",
+          "black": "a7a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "d7a4"
+        },
+        {
+          "after": "",
+          "black": "a7a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "a7b7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h5"
+        },
+        {
+          "after": "",
+          "black": "a7c7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h5"
+        },
+        {
+          "after": "",
+          "black": "a7a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "a7a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "a7a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a4c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "d7a4"
+        },
+        {
+          "after": "",
+          "black": "a7a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h5"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "kind": "book",
+          "takes": false,
+          "white": "g4h3"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4g5"
+        }
+      ]
+    },
+    {
+      "charge": 1,
+      "fen": "8/r2B3C/3b3n/8/8/7K/8/6k1 b - - 6 5",
+      "group": "live",
+      "hint": "a7h7c",
+      "moves": "e4h7 b7h7c h2g1 e6d7 a2a7 h5g4 f7h6 g4h3",
+      "options": [
+        {
+          "after": "",
+          "black": "g1h1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "g1f1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "g1f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6e7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3g3"
+        },
+        {
+          "after": "",
+          "black": "d6f8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6f4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6g3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7c7"
+        },
+        {
+          "after": "",
+          "black": "d6b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6c5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "d6a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "h6g8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "h6f7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7h5"
+        },
+        {
+          "after": "",
+          "black": "h6g4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "h6f5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7a7"
+        },
+        {
+          "after": "",
+          "black": "a7b7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7b7"
+        },
+        {
+          "after": "",
+          "black": "a7c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7c7"
+        },
+        {
+          "after": "",
+          "black": "a7d7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3h4"
+        },
+        {
+          "after": "",
+          "black": "a7a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3h4"
+        },
+        {
+          "after": "",
+          "black": "a7a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e8"
+        },
+        {
+          "after": "",
+          "black": "a7a4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "d7a4"
+        },
+        {
+          "after": "",
+          "black": "a7a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3h4"
+        },
+        {
+          "after": "",
+          "black": "a7a2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h3h4"
+        },
+        {
+          "after": "",
+          "black": "a7a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "a7b7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h7b7"
+        },
+        {
+          "after": "",
+          "black": "a7c7c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7c6"
+        },
+        {
+          "black": "a7h7c",
+          "kind": "black_win"
+        },
+        {
+          "after": "",
+          "black": "a7a8c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        },
+        {
+          "after": "",
+          "black": "a7a6c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h7g7"
+        },
+        {
+          "after": "",
+          "black": "a7a5c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7c6"
+        },
+        {
+          "after": "",
+          "black": "a7a4c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "d7a4"
+        },
+        {
+          "after": "",
+          "black": "a7a3c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7c6"
+        },
+        {
+          "after": "",
+          "black": "a7a2c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7c6"
+        },
+        {
+          "after": "",
+          "black": "a7a1c",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "d7e6"
+        }
+      ]
+    },
+    {
+      "charge": 0,
+      "fen": "8/5n2/8/7C/c4bBK/8/6k1/8 b - - 3 5",
+      "group": "extra",
+      "hint": "f4g3",
+      "moves": "e4h7 b7h7c h2g2 h5h4 a2a4c h7h5 d6f4 e6g4",
+      "options": [
+        {
+          "after": "",
+          "black": "g2f2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "g2g1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "g2f1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "a4b4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "a4c4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "a4d4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "a4e4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "a4g4",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": true,
+          "white": "h4g4"
+        },
+        {
+          "after": "",
+          "black": "a4a5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h3"
+        },
+        {
+          "after": "",
+          "black": "a4a6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h3"
+        },
+        {
+          "after": "",
+          "black": "a4a7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5c5"
+        },
+        {
+          "after": "",
+          "black": "a4a8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5c5"
+        },
+        {
+          "after": "",
+          "black": "a4a3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "a4a2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "a4a1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "black": "f4g5",
+          "kind": "black_win"
+        },
+        {
+          "after": "",
+          "black": "f4h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4e6"
+        },
+        {
+          "black": "f4g3",
+          "kind": "black_win"
+        },
+        {
+          "after": "",
+          "black": "f4h2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "f4e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h3"
+        },
+        {
+          "after": "",
+          "black": "f4d6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "f4c7",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "f4b8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h3"
+        },
+        {
+          "after": "",
+          "black": "f4e3",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4f5"
+        },
+        {
+          "after": "",
+          "black": "f4d2",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4e6"
+        },
+        {
+          "after": "",
+          "black": "f4c1",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "g4h3"
+        },
+        {
+          "after": "",
+          "black": "f7h8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "f7d8",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5c5"
+        },
+        {
+          "after": "",
+          "black": "f7g5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5h8"
+        },
+        {
+          "after": "",
+          "black": "f7h6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5d5"
+        },
+        {
+          "after": "",
+          "black": "f7e5",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5f5"
+        },
+        {
+          "after": "",
+          "black": "f7d6",
+          "black_mate_in_one": false,
+          "kind": "fallback",
+          "takes": false,
+          "white": "h5c5"
+        }
+      ]
+    }
+  ],
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "method": "0.2 after the first evasion. All black legal actions including conversion. live = unique prefixes of first four lines, extra = additional prefix of fifth line. Actual 0.2 white policy. Frequencies are NOT player probabilities."
+}

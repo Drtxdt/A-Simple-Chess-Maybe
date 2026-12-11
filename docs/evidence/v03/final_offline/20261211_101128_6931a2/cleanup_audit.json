@@ -1,0 +1,10 @@
+{
+  "checked_items": 19,
+  "package_sid": "S-1-15-2-4267208659-2048944684-2782450363-3892583039-1139087493-2081121485-557791367",
+  "remaining_sid_ace_paths": [],
+  "bin_acl_matches_original": false,
+  "data_acl_matches_original": false,
+  "bin_access_entries_identical": true,
+  "data_access_entries_identical": true,
+  "sddl_difference": "Windows sets D:AI (auto-inherited flag) after applying the original DACL; every access-control entry is byte-for-byte identical and the temporary package SID is absent."
+}

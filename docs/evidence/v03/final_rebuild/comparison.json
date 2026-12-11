@@ -1,0 +1,228 @@
+{
+  "source_file_count_reference": 221,
+  "source_file_count_rebuilt": 221,
+  "production_source_differences": {},
+  "reference_exe_sha256": "f0b1d44567f653d6348a448d20d315c87634fcb2e8296bfecb6e325a2b2ab2ba",
+  "rebuilt_exe_sha256": "18eb9d33b759d08b751db93a9d2ea4e00d8068a8d7871b5715e049251fa4d651",
+  "binary_identical": false,
+  "reference_exe_bytes": 136176600,
+  "reference_pe_timestamp": 1786930838,
+  "reference_footer_hex": "cc6d9c010000000047445043",
+  "rebuilt_exe_bytes": 136176744,
+  "rebuilt_pe_timestamp": 1786930838,
+  "rebuilt_footer_hex": "5c6e9c010000000047445043",
+  "embedded_file_counts": {
+    "reference": 428,
+    "rebuilt": 428
+  },
+  "embedded_differences": {
+    "res://.godot/exported/133200997/export-00c9c0974dec1e26cbe60297a3b30762-black_5.scn": {
+      "reference": "0563999645d5cfae051ba6c640df2257403d1bdb072488d0cc31991a69e05ed8",
+      "rebuilt": "b7567510e367c528487c8f115ff8820847efb0714024d0892360078c90cebf68"
+    },
+    "res://.godot/exported/133200997/export-06319c5386358555ef0ecb729eb86fb4-black_4.scn": {
+      "reference": "c092f55e1cc85fe351c1b1002a3d60714d88315105ab982646858b343872bb95",
+      "rebuilt": "8941ba5c4c799d80e514ecfeec08fc342c6353216be7ee0e3501237df1a45534"
+    },
+    "res://.godot/exported/133200997/export-0e80b4c4c5bba60e51334ef8c57600cf-black_5.scn": {
+      "reference": "5cdef6e31b264fb53edcf80f3161e3714139fbc4a2ccc194d4a242c10100fb32",
+      "rebuilt": "f7b8952fa0c86495e003ef7412f2873768825df96262b42e25a47c31cf28a6ac"
+    },
+    "res://.godot/exported/133200997/export-10a7312f21e647a6cab76649ad002a83-black_6.scn": {
+      "reference": "d513274576779cdbe8f9fcb6efdb5837ac577bb44ffb4c7ece01292a039d0edd",
+      "rebuilt": "98be47d2db0f0112ff3a91a2b96c0083feea9ad8e05d9c789377cc5b8212332e"
+    },
+    "res://.godot/exported/133200997/export-1115336321964212d70d2450315769e8-listener.scn": {
+      "reference": "a76723e58a6118fe01fc81302ab35098dc5981abe5053dac2f7797be8b7d5e06",
+      "rebuilt": "de43bdf213ecebadf5e10e7830cff25283623c5ff731ea1d561dd555994fccb7"
+    },
+    "res://.godot/exported/133200997/export-15f42a614b9ab6926a423dc60de33280-white_1.scn": {
+      "reference": "ad890df84be432c5d5341cd29407873adb03570e1a5496732c8c53441fa1fe1a",
+      "rebuilt": "c556305530b71049e1255eb6cf55a2c6c79842d5f93573fcab09a5b91b0068d6"
+    },
+    "res://.godot/exported/133200997/export-1993f3382b8372e6ab5587b9b03db53c-black_4.scn": {
+      "reference": "eb49984018477c039c71305ae328e3ae20120807c5bdb2812c2d34ef5f899e66",
+      "rebuilt": "c942f52d4053f6104a5669acbc7933f330ef927381ba039a59091de95e686834"
+    },
+    "res://.godot/exported/133200997/export-1b549fc607f479720d1b468267a716a6-black_2.scn": {
+      "reference": "2365344c7692af72f9b944424dc67b6351649cbff1a206fa9a8d0d682bce0f92",
+      "rebuilt": "5b8ca567661c9129ba979f58c8b6e154f8b0fa8a8589b7f6fef32129b1951099"
+    },
+    "res://.godot/exported/133200997/export-1be8a76286680e8deeffab3f7d0e217d-editor_settings-4.7.res": {
+      "reference": "f57af4a7918f3f1b17d4aca71e28d085f2fc1729b946bca8276ee534b60e4f5a",
+      "rebuilt": "d71c3ac45165fb8e0ea67f8183af9a1425eb05b3030916d3f888f0585effca63"
+    },
+    "res://.godot/exported/133200997/export-27c5dfab1847040fba89e9e4c6a403bd-white_1.scn": {
+      "reference": "8bd7bc21152b482fd9fae97aec83b27496acbe4d3dbd1602148a159816816a63",
+      "rebuilt": "e0a204a7e217210830ef080a4122b60875fb39cf8a38e4034a4ee706c017bced"
+    },
+    "res://.godot/exported/133200997/export-280f83f9382cb8267ea6a0afa9ada702-black_5.scn": {
+      "reference": "6d2e694787e0f4b637b73d20c22bda015406bdfc4464d9663e15ddad7f892619",
+      "rebuilt": "5e0a3d01703a51d8ca62f4d5900033937b8204e883c78a5a3241c51ee6d8429b"
+    },
+    "res://.godot/exported/133200997/export-28247d7ee889d04c1ddd2dc47df22971-rook_choice.scn": {
+      "reference": "d0b27ba2c2c8563cc52865496273f252c95f5801b133adc71166f45473239a81",
+      "rebuilt": "ba04e14932d53bb04675e4853f7302cc9aa0046a129b5ddfc1a8f4f55615431a"
+    },
+    "res://.godot/exported/133200997/export-29bbdea9e01fd8e1f835f6c802662d35-burst.scn": {
+      "reference": "015d2800a646bcf1bcbf4ab5c2cc8b9cfc818ff66c2d21a6f4926c5dde97465b",
+      "rebuilt": "c4747d245952ec0013fe2417ad83edeb654f5231f261cea33fe8a53381524eea"
+    },
+    "res://.godot/exported/133200997/export-2c3b902a3bf33eb8058639b3c3261beb-black_2.scn": {
+      "reference": "c14ded0d5f485035174db35914d33722e80abd836e4842659e7bd35e7248fdef",
+      "rebuilt": "f3c2b012a81f8823189b2e6fc5b433b543a012d2cf72dd75b9aa536da477b46b"
+    },
+    "res://.godot/exported/133200997/export-3633236b2487a2b50a9630578a0d83ae-white_2.scn": {
+      "reference": "07ba0027d01b66e6697d3db4a350b97ca0f45fa9d0763f17e022f7a3f9ed11f7",
+      "rebuilt": "2537acf525a407d2e7ddd3a201608ccad1f51f98e2046a1d2d6135c54db97cde"
+    },
+    "res://.godot/exported/133200997/export-38c0054afe950844661f4c2eee6c3f20-black_6.scn": {
+      "reference": "e1a2f563c1ffeec518199f49bcd00962837a3b52675e02a9d2dccfe00619b096",
+      "rebuilt": "985ef56d201102f250ecc347b4166f09156fe0138485e65bc88fcc994e1ebbd8"
+    },
+    "res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn": {
+      "reference": "2df9db88d5d18461a7aa0c478fa8709a818791dc04360e83cd6c7913bdb8f328",
+      "rebuilt": "37ac7bca9e6dceaf023cf437e3a60d447e104c9c764fd9a1ac5fcc57d3044d3f"
+    },
+    "res://.godot/exported/133200997/export-3e0c74445f07ca9660e4478d74904462-white_5.scn": {
+      "reference": "f5df69c59d15b9198d3d121f8cb06d14d2d18efa8ac1760eab05552bfe70d193",
+      "rebuilt": "705af80fea7789b6b6fed54f1bb9e296bc9c03de523ba71db82bca5756b94107"
+    },
+    "res://.godot/exported/133200997/export-46a98770350ef8bf0cacdb1326c209dc-marker.scn": {
+      "reference": "4d49a545c32ef1dd8de830c97ff37be25579adb3198ef75c0f0bec7f7898994a",
+      "rebuilt": "d66e39521918659063c4a1bfe73d3147203fd775351573fbdc150ddf73edd50f"
+    },
+    "res://.godot/exported/133200997/export-4aa2bccc6a60bb538fed8fb1fac663f9-white_6.scn": {
+      "reference": "22f8cb3f16e78d8d1ece6293107eac1d6695612c5de73953dfb9f9e68880b0a2",
+      "rebuilt": "214cf9a869a55e8a693a390998013a88ad5adf6fec08f8e12d34bc84f1260d22"
+    },
+    "res://.godot/exported/133200997/export-589268fb5e8c127039d384145ad0b2ca-white_7.scn": {
+      "reference": "c29114f966d0e80bc4ce496ce0a237461b6176d69dc929b00f22dfb2b0fac664",
+      "rebuilt": "c9c2f0aa17d68260ea6a0e471496c708a08228964e6b8361536f944ac06f8534"
+    },
+    "res://.godot/exported/133200997/export-61e36f8fe8ccdfa1e9bd6b74e253cd64-white_6.scn": {
+      "reference": "ca24bd8ef47ae2f883d603b0ded4c4e33e28f2f8a5d6d51f7955944ea0a11e86",
+      "rebuilt": "03e840019396941ab3787c6cba5055e68ede67fb22b1f4319610346040ef8053"
+    },
+    "res://.godot/exported/133200997/export-670742d92dbdeebc066c41174061f26d-white_4.scn": {
+      "reference": "52c2882b3ceefddef602743a8b9376e633c17f49c30ce33da176650e8e718822",
+      "rebuilt": "0967afb3400d36e4871f8c30c0345cd57106338f435d1904cd2e5671fbbc44c3"
+    },
+    "res://.godot/exported/133200997/export-6b647d97229b299b29a74f254d6c9de4-white_2.scn": {
+      "reference": "39458602bb486d16aa55262707509bbdc224f4c8ea860ae2249f6d3f09557fd8",
+      "rebuilt": "c594c7926036d6a63fbbd557d4be347428d33b402fd65e34aa28001147d5ff89"
+    },
+    "res://.godot/exported/133200997/export-6e003181cd0becc02dd925bcc2bf1870-black_3.scn": {
+      "reference": "0ee130ec87f4508afc4c4484c4022080f2aa95c4cf6c11075b61bd32f6ce7d26",
+      "rebuilt": "2a14f0ae6f677ab27b60749658c4b6ae19f3e27b9be90f5b920ebb24140b7c20"
+    },
+    "res://.godot/exported/133200997/export-71e335fc0599df99bc1eb82a07502849-black_1.scn": {
+      "reference": "4cdc951a427463c56c76a9613105442afc1fee713a82f43517e0951daf37ff0f",
+      "rebuilt": "dc7ce2d903944f1de5788032300f42211e12443aa8e530dbd432197a64fa6ea4"
+    },
+    "res://.godot/exported/133200997/export-726ffded7db68ea5e19a2de8c3b9f10e-white_4.scn": {
+      "reference": "5dcc54e2f0e9e728a7d70739839ff45cb575521ada592c297bfbe8d276eaaa0d",
+      "rebuilt": "959973c3485b0304fbd4c8661ac514ce5a07c413bb9e2aacd3858f394a20f679"
+    },
+    "res://.godot/exported/133200997/export-73bf7ba8befe809755e8ed754d3898d1-white_5.scn": {
+      "reference": "c9ea41f057d2e0e307e353db6adf5bc2e20967f2ff0ce16c7f814a1f48478114",
+      "rebuilt": "06921c7de9b2dd7f5d18ad7cbe42ed8f580a1fb94481c52b0ff8f233ff17bee8"
+    },
+    "res://.godot/exported/133200997/export-812923e8547f4762b6ccc1c03e008b08-black_1.scn": {
+      "reference": "7990a6c5c0410b040bf55d63b7fe728d9ecfd66ad2d627f3ad89745a02564544",
+      "rebuilt": "15b403c96bda5114d3bb28515a2d1f4b684c822212fc79e801160fdba65918a2"
+    },
+    "res://.godot/exported/133200997/export-84e81d02c213322cd6ed7aee0e8ce602-white_4.scn": {
+      "reference": "660b280d3394bc4ef121e9c8222286f52cf10839e409c71fb57cb38841fdaee8",
+      "rebuilt": "5c2da35a3c066a2724f8e32f9795c66a215d56ead8c633677cb4c914b8039fa9"
+    },
+    "res://.godot/exported/133200997/export-87ac1f0ae57861c9111fc327912f76ba-white_3.scn": {
+      "reference": "0290f77b6f1eec3464a03fa7f63378524dbdfde9528bac8891b110bb8dcfd20c",
+      "rebuilt": "6a27c9ed9b47dc6f19cdc85b62ca42fcd2c2e84f4ff1932ffe10a80266768ccd"
+    },
+    "res://.godot/exported/133200997/export-8ba5bfd9d6aae9aa45738f2d6e310ce5-black_7.scn": {
+      "reference": "3e482dd72a7899da19bec48a33f8028f3a6c193e33b67a030ef917de99f0eff4",
+      "rebuilt": "1592b3f31ecb2100a5e4eb2d6d7e9e0fa6b0a9eabd7c466ed0304d24462d8cbf"
+    },
+    "res://.godot/exported/133200997/export-8cd1835387b13364dc3ca9a3dbda37d0-black_7.scn": {
+      "reference": "7ea45ed1736f74bc0a4f4a5d6b5943b19e680d7ab31eb0f7499f04822a772e49",
+      "rebuilt": "c6b3ba4fe80db39ca2f547fa0392683a110dcec8cd9cf26674dec35a3b131ef6"
+    },
+    "res://.godot/exported/133200997/export-90acfa474e272c752da11853e8bb678f-white_7.scn": {
+      "reference": "faccfaf321059f91a3cf486382e021856cdb96c76d1029732b5c34426c328aca",
+      "rebuilt": "5e494d9fbdb7001d99e22ff5e9fb2371fff611aaa2f86265a91efae7df2676a3"
+    },
+    "res://.godot/exported/133200997/export-9165a41bef8946fe0dd0563715a4a218-black_1.scn": {
+      "reference": "176a6db7c60527fbf13590de33abd048d31ee9af1982245c36033b1fbb0c6d18",
+      "rebuilt": "8e8a8ae50db7b57ef79ae520720677dcb0e06927084eb291e875a8fec80722e2"
+    },
+    "res://.godot/exported/133200997/export-9391b15161812c5a128adc08f85b43e9-board.scn": {
+      "reference": "a1d250471d8017028cc6e6f24d5ffab7285b396cfa2d0c465ef0ecc4b12ecffe",
+      "rebuilt": "8fd9b3df03478524699e0550b6ddb8d979c41157d85d36905e54ec3b15e7483f"
+    },
+    "res://.godot/exported/133200997/export-9da80cd5738769526fa27e8d67fe5807-black_3.scn": {
+      "reference": "36ab5e16e1df4d6033f89b5ff5e7491843fd9fa8bddf754f2504007849862eed",
+      "rebuilt": "df7499cb071f210c1c9a1834ebeb3b5f89aa2b1712888a33f205e567f29308dd"
+    },
+    "res://.godot/exported/133200997/export-9eb9385a0de9b5d007d8821ebd1f7c06-white_3.scn": {
+      "reference": "77c51ad7a4f5309ac8c21efa7fc4b6d606a17f0d6b6f951a3d043a9f8a487fe6",
+      "rebuilt": "58cd32b594bb87f1ff7612b9f337e2c4112cb303fca13eb7f4897242bccd92f2"
+    },
+    "res://.godot/exported/133200997/export-9f7a1f0ac8292f9073296ec227bd62b4-black_4.scn": {
+      "reference": "3875246b99206f0363cbe9c0956b8dd4dfbfa2a3ec64274dafc9782edfa460f0",
+      "rebuilt": "d2d301cc3f34563b85c59a7b98c522d00eb6dac87132f2a5f2942ee5ec111301"
+    },
+    "res://.godot/exported/133200997/export-9fa27932c776ee927d2899046286e195-black_3.scn": {
+      "reference": "20c648dd03aec38fee49427bbf36e1963d269ee5a7862db892fe10302fd4d067",
+      "rebuilt": "44c5e9f43a9138a9f585cde0787948cb652ba4494704187c7a3794fd179988d8"
+    },
+    "res://.godot/exported/133200997/export-a222cac6c55a90f93a62b40e6eac2eca-white_7.scn": {
+      "reference": "1160bbdc70ae746442c9b1d6f77e441fc2cc6b2435bca9d071ff63e105038feb",
+      "rebuilt": "5082dfca175d620c6c75992104570a23db09dcbd56df2ca9054b718779bd491a"
+    },
+    "res://.godot/exported/133200997/export-a9da0a58224f077aee69df28ede6ab22-black_6.scn": {
+      "reference": "1e78c906834a527bab772807e8e06470ebbe185e7942634e3efd3162405db02b",
+      "rebuilt": "cba65b66259f69d63dde2385e747aa0cb22b5fc766241056db767e704ff76d33"
+    },
+    "res://.godot/exported/133200997/export-bb122552784eb442daf5ebbb391e072e-white_6.scn": {
+      "reference": "a8dded87a3cc8cd45fbc9b62c6d4e206eba691be8a8f94c39caf00c921617abf",
+      "rebuilt": "c8b65295196b296d7777fe07bb4cdd747fa36c712450efb9130bf6d15df4495f"
+    },
+    "res://.godot/exported/133200997/export-bee7ef2530914d05fd7897349b22f611-black_7.scn": {
+      "reference": "8bc1435cc2b6356b6f6140867bd0e129a25e2051322359ad7f51be1a69744b69",
+      "rebuilt": "a62e03563694c7a3aaaa462f62ff684f4361bfd2953c598dd1775ce5e3c9ffce"
+    },
+    "res://.godot/exported/133200997/export-c16be0c5ec663c2889054f4a5e992a30-black_2.scn": {
+      "reference": "0b936e023522a6d3af5c8aca14690b33b3f7cda700a40e38786902678caeb1ab",
+      "rebuilt": "d8a036a5e27b2169ad8918851dfdd13697739912e65dde4ebd1a3d3156cb1afa"
+    },
+    "res://.godot/exported/133200997/export-cad12619d883fd14213c737de3d5a040-coach_table.scn": {
+      "reference": "c27df1d03473aa0a70adbd8f2ea97d6fb8d502cb6d23514f571ca46d0d3bb6ed",
+      "rebuilt": "8dae03e0637118b7830b1885b1ccce9d6833d4a921736d716f3040e5a3b51478"
+    },
+    "res://.godot/exported/133200997/export-cd5bdfc9a07183ea1045e603310794d3-white_5.scn": {
+      "reference": "01de4e4cdee4afd541e92081e4fe1ebf022d2a5d82ca51d001f41f604c3d3f71",
+      "rebuilt": "fdfa0c76b7d29690a5e53de9eaffbfcc2fa85f8339c5423514979d9d8ccd72d0"
+    },
+    "res://.godot/exported/133200997/export-cd98c68a37b784ef669ee1c253d564ff-brush.scn": {
+      "reference": "f42cbc5d437a305a1dd3937ed4475432ca30eae9002b6d5f4a3866a0bd470296",
+      "rebuilt": "b4d9ed6cddf1c34b15588776035e64efe1f1c9090aed9e9fd7e60f4ec7294535"
+    },
+    "res://.godot/exported/133200997/export-cdd661ffc770b6b7d095f498e8cf471c-white_3.scn": {
+      "reference": "7d65c0253433d5f9fd41251df0a4dc14d4dce74162fc171f189ce3cf6adfb3d9",
+      "rebuilt": "2c6296cd490e09e4e4e150fc680345ebf1daf23cfa2a0a5101864d8ba1e1c98a"
+    },
+    "res://.godot/exported/133200997/export-de7fa6da7dec0d96a36ab484b62bd1cb-white_1.scn": {
+      "reference": "b1c540b7b39f8125a8d71404a467f5bb01cb3dcd6081788f924bb4a9458d286e",
+      "rebuilt": "8133b29abd30dd17eb6358a0248ebfa739b6fe2b393746e2f61502b56558fab7"
+    },
+    "res://.godot/exported/133200997/export-e22ad46a99efbb283d4766c2f8148b73-line.scn": {
+      "reference": "4bbe58734cfdbf03456bfa42f8430dc91c5dbae24babb38c341511b824c3a96b",
+      "rebuilt": "48b8d2a692c9cd7059c00bbda22c767d528d6e772b0e10cb7746be9eee3c8653"
+    },
+    "res://.godot/exported/133200997/export-f23be7656cd10c2d5f02a392e454a800-white_2.scn": {
+      "reference": "a057a389db3ed2fc1b082b08a06936fa69319c632d993439a30ba1f9c6215855",
+      "rebuilt": "fca8f5b51003e333f79628a55e6314baad3b2d062ce9c5f2dec81c3f7c3efe6d"
+    }
+  }
+}

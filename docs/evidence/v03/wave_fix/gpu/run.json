@@ -1,0 +1,20 @@
+{
+  "command": [
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+    "--path",
+    "E:\\my_code\\Creative\\chess",
+    "--position",
+    "12000,12000",
+    "--resolution",
+    "1920x1080",
+    "--script",
+    "res://tests/v03_reveal_test.gd",
+    "--",
+    "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\wave_fix\\gpu",
+    "--reveal-capture"
+  ],
+  "exit": 0,
+  "seconds": 16.239634037017822,
+  "window_mode": "offscreen SW_SHOWNOACTIVATE; test root.unfocusable=true",
+  "scope": "source GPU deterministic seek keyframes, not native input or performance measurement"
+}

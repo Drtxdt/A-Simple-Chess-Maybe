@@ -1,0 +1,144 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU
+
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+DISPLAY FAIL: hall_seated Projection picks the actual square {"blockers":[],"kind":"edge","picked":20,"pixel":"(774.4992, 475.7888)","square":"e1"}
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+DISPLAY FAIL: death_seated Projection picks the actual square {"blockers":[],"kind":"edge","picked":20,"pixel":"(774.4992, 475.7888)","square":"e1"}
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+SCRIPT ERROR: Invalid call. Nonexistent function 'get_rendered_font_size' in base 'Label'.
+   at: inspect_ui (res://scripts/qa/display_matrix.gd:84)
+   GDScript backtrace (most recent call first):
+       [0] inspect_ui (res://scripts/qa/display_matrix.gd:84)
+       [1] record (res://scripts/qa/display_matrix.gd:118)
+       [2] frames (res://scripts/qa/display_matrix.gd:31)
+Display matrix checks: 894; failures: 2

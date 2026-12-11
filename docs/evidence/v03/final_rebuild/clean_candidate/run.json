@@ -1,0 +1,17 @@
+{
+  "command": [
+    "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5Clean1-Windows\\A-Simple-Chess-Maybe.exe",
+    "--headless",
+    "--log-file",
+    "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\clean_candidate\\game.log",
+    "--",
+    "--qa",
+    "--acceptance",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\clean_candidate\\acceptance.json"
+  ],
+  "seconds": 49.18904260000272,
+  "exit": 0,
+  "completed": true,
+  "checks": 439,
+  "failures": []
+}

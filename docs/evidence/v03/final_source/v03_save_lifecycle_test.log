@@ -1,0 +1,14 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SAVE_LIFECYCLE opening complete
+SAVE_LIFECYCLE paused_opening complete
+SAVE_LIFECYCLE death_win complete
+SAVE_LIFECYCLE tutorial complete
+SAVE_LIFECYCLE promotion_black complete
+SAVE_LIFECYCLE promotion_white complete
+SAVE_LIFECYCLE settlement complete
+SAVE_LIFECYCLE settlement_prepare complete
+SAVE_LIFECYCLE verdict complete
+SAVE_LIFECYCLE loan complete
+SAVE_LIFECYCLE loan_return complete
+{"before":false,"cases":11,"checks":38,"failures":[]}

@@ -1,0 +1,12 @@
+{
+  "engine_or_exe": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows\\A-Simple-Chess-Maybe.exe",
+  "binary_sha256": "f0b1d44567f653d6348a448d20d315c87634fcb2e8296bfecb6e325a2b2ab2ba",
+  "stage": "E:\\my_code\\Creative\\chess\\tests\\runtime\\display_matrix\\20261211_180018\\project",
+  "requested_sizes": [
+    "1024x576",
+    "1280x720",
+    "1920x1080",
+    "2560x1440"
+  ],
+  "scope": "Offscreen native GPU fixtures, no real mouse/keyboard input or OS scaling changes"
+}

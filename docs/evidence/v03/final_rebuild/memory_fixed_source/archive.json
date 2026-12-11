@@ -1,0 +1,10 @@
+{
+  "source_archive": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\memory_fixed_20261211_184929_806131\\temporary-source.zip",
+  "source_archive_sha256": "9f31be2938882d519ef99183fb3ae8ff5fdde47c2fa2ce6fe59c5ebd81d62188",
+  "files_verified": 1606,
+  "extracted_root": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\memory_fixed_20261211_184929_806131\\A-Simple-Chess-Maybe",
+  "guarded_parent": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格",
+  "reference_exe": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5MemoryFixed-Windows\\A-Simple-Chess-Maybe.exe",
+  "reference_exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "scope": "Clean production snapshot after native memory fix; later final docs may be repackaged"
+}

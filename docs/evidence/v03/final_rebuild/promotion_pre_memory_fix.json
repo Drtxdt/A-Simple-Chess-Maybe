@@ -1,0 +1,30 @@
+{
+  "completed": true,
+  "created_local": "2026-12-11T18:39:36.4634993+08:00",
+  "guard_root": "E:\\my_code\\Creative\\chess\\builds",
+  "source_candidate": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5Clean1-Windows",
+  "canonical_directory": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows",
+  "canonical_zip": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows.zip",
+  "previous_directory": "E:\\my_code\\Creative\\chess\\builds\\previous_exports\\preclean_20261211_183933_6574439",
+  "previous_exe_sha256": "f0b1d44567f653d6348a448d20d315c87634fcb2e8296bfecb6e325a2b2ab2ba",
+  "previous_zip_sha256": "88b7fabeb68122e4115edcb614dc4c5fb1c8b8e5eaaf6b316a93e18a232df5bc",
+  "candidate_exe_sha256": "fe8f957a2ddfb501d0b3210e2760fefc85f3c3a6670fc8464b73224f8954276e",
+  "canonical_exe_sha256": "fe8f957a2ddfb501d0b3210e2760fefc85f3c3a6670fc8464b73224f8954276e",
+  "zip_embedded_exe_sha256": "fe8f957a2ddfb501d0b3210e2760fefc85f3c3a6670fc8464b73224f8954276e",
+  "canonical_zip_sha256": "2b8d40628d808c294482fedd2921792226fa98ceeec8f1ca6058735fc5f4e9f8",
+  "canonical_exe_bytes": 132885808,
+  "canonical_zip_bytes": 56446327,
+  "archive_members": [
+    "A-Simple-Chess-Maybe-0.3.0-Windows/A-Simple-Chess-Maybe.exe",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/build.json",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/开始前读我.md",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/ASSET-CREDITS.md",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/FATHOM-LICENSE.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/GODOT-LICENSE.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/GODOT-THIRD-PARTY.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/OFL.txt"
+  ],
+  "reexported": false,
+  "metadata_change": "build.json milestone cleared; other package files copied from validated candidate",
+  "scope": "Candidate accepted by clean resource audit, actual EXE headless and zero-capability AppContainer. Native/GPU evidence is recorded separately."
+}

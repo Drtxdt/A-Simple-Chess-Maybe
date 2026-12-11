@@ -74,6 +74,6 @@ static func explanation(state: BoardState, source: int, target: int) -> Dictiona
 		if absi(state.cells[source]) == ChessRules.KING:
 			line = "%s 的白%s守着 %s。" % [ChessRules.coord(cause),name,ChessRules.coord(target)]
 			if name == "王":
-				line += "两王不能相邻。"
+				line = "这枚炮，白王护着。" if absi(state.cells[target]) == ChessRules.CANNON else "白王护着这里。两王不能相邻。"
 		return {"from":cause,"to":king,"text":line}
 	return {}

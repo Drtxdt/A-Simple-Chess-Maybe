@@ -1,0 +1,19 @@
+{
+  "command": [
+    "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\wave_fixed_20261211_193344_225134\\A-Simple-Chess-Maybe\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows\\A-Simple-Chess-Maybe.exe",
+    "--headless",
+    "--log-file",
+    "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\wave_source\\game.log",
+    "--",
+    "--qa",
+    "--acceptance",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\wave_source\\acceptance.json"
+  ],
+  "seconds": 47.12586739999824,
+  "exit": 0,
+  "exe_sha256": "1430a2ae36aa676c8ca3562a87610b6ee0526f43c2a61e2a1639ff3c3a913345",
+  "completed": true,
+  "checks": 439,
+  "failures": [],
+  "scope": "actual rebuilt EXE headless; parallel CPU validation, no performance claim"
+}

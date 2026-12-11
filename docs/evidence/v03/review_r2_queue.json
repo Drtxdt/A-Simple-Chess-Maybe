@@ -1,0 +1,49 @@
+{
+	"failures": [],
+	"mode": "production queue_game_save and asynchronous flush, frame signal active throughout",
+	"records": 8,
+	"rows": [
+		{
+			"durable_ms": 576.145,
+			"frame_max_ms": 27.254,
+			"frame_median_ms": 6.901,
+			"frame_p95_ms": 6.925,
+			"frames": 84,
+			"submit_ms": 1.236
+		},
+		{
+			"durable_ms": 341.877,
+			"frame_max_ms": 12.369,
+			"frame_median_ms": 6.903,
+			"frame_p95_ms": 6.929,
+			"frames": 52,
+			"submit_ms": 1.172
+		},
+		{
+			"durable_ms": 331.142,
+			"frame_max_ms": 11.493,
+			"frame_median_ms": 6.899,
+			"frame_p95_ms": 6.928,
+			"frames": 51,
+			"submit_ms": 1.134
+		},
+		{
+			"durable_ms": 335.537,
+			"frame_max_ms": 14.226,
+			"frame_median_ms": 6.901,
+			"frame_p95_ms": 6.919,
+			"frames": 51,
+			"submit_ms": 1.312
+		},
+		{
+			"durable_ms": 329.216,
+			"frame_max_ms": 15.156,
+			"frame_median_ms": 6.9,
+			"frame_p95_ms": 6.92,
+			"frames": 50,
+			"submit_ms": 1.289
+		}
+	],
+	"source": "E:/my_code/Creative/chess/tests/runtime/review_r2_after/appdata/TheLastCourtesy/tests/flow/profile.json",
+	"source_bytes": 8172831
+}

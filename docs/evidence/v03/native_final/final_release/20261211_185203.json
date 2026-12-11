@@ -1,0 +1,51 @@
+{
+  "session": "final_release",
+  "exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "requested_resolution": "1280x720",
+  "monitors": [
+    {
+      "device": "\\\\.\\DISPLAY1",
+      "pixels": [
+        0,
+        0,
+        2560,
+        1600
+      ],
+      "work_pixels": [
+        0,
+        0,
+        2560,
+        1528
+      ],
+      "primary": true,
+      "effective_dpi": [
+        144,
+        144
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "dpi": 144,
+      "client_pixels": [
+        1280,
+        720
+      ],
+      "window_pixels": [
+        69,
+        35,
+        1371,
+        811
+      ],
+      "elapsed_seconds": 0.734
+    }
+  ],
+  "driver": "Actual production EXE with no QA flag. Input is supplied separately by Computer Use or a person.",
+  "offline_enforcement": "Not provided by this launcher; any separate network isolation must be recorded.",
+  "exit_code": 0,
+  "elapsed_seconds": 890.429,
+  "profile_sha256": {
+    "appdata/TheLastCourtesy/demo_03/profile.backup.json": "fb9440b41705fa0074bae456587d0a96cfb018fddf814c2efbeec3fc975fb737",
+    "appdata/TheLastCourtesy/demo_03/profile.json": "45aab8323edbfd9fcd64a565569f46885ac5276493a7a170873bb48ef786ea30"
+  }
+}

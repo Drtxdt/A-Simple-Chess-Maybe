@@ -1,0 +1,23 @@
+{
+  "command": [
+    "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\20261211_181911\\A-Simple-Chess-Maybe\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows\\A-Simple-Chess-Maybe.exe",
+    "--headless",
+    "--log-file",
+    "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\game.log",
+    "--",
+    "--qa",
+    "--acceptance",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\acceptance.json"
+  ],
+  "cwd": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\20261211_181911\\A-Simple-Chess-Maybe\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows",
+  "started_utc": "2026-12-11T10:22:23.606414+00:00",
+  "seconds": 47.9197548000011,
+  "exit": 0,
+  "exe_sha256": "18eb9d33b759d08b751db93a9d2ea4e00d8068a8d7871b5715e049251fa4d651",
+  "completed": true,
+  "checks": 439,
+  "failures": [],
+  "source_or_package": "export",
+  "no_api_key": true,
+  "gpu": false
+}

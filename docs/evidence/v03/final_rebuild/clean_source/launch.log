@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ACCEPTANCE loss 1 ply 4
+ACCEPTANCE loss 1 ply 24
+ACCEPTANCE loss 1 ply 44
+ACCEPTANCE loss 1 ply 64
+ACCEPTANCE loss 1 ply 84
+ACCEPTANCE loss 2 ply 4
+ACCEPTANCE loss 2 ply 24
+ACCEPTANCE loss 2 ply 44
+ACCEPTANCE loss 2 ply 64
+ACCEPTANCE loss 2 ply 84
+{"checks":439,"completed":true,"failures":[],"report":"E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\clean_source\\acceptance.json","screenshots":0}

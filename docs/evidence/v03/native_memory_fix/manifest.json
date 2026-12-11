@@ -1,0 +1,13 @@
+{
+  "scope": "before/after native branch-changing memory regression; related reports from targeted source runs",
+  "sources": {
+    "scripts/core/encounter_memory.gd": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90",
+    "tests/v03_memory_native_variant.gd": "a0467cb9b0a8b7533eed03cc807de0eebba67fd829c40576a5bfea06dd6001e1",
+    "scripts/core/opponent_policy.gd": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+  },
+  "before_memory_sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac",
+  "after_memory_sha256": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90",
+  "native_profile_sha256": "96ba7b6a145c631a976010d94592062f8691ab200196ac0fc90be8fb5cc898a4",
+  "command": "Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/v03_memory_native_variant.gd -- --qa"
+}

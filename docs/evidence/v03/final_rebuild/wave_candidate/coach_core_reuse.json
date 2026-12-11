@@ -1,0 +1,17 @@
+{
+  "scope": "Earlier full14 509/256 run remains applicable to exactly unchanged11 pure-coach source files; no claim of new full rerun",
+  "matches": true,
+  "source_sha256": {
+    "scripts/core/board_state.gd": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6",
+    "scripts/core/rules.gd": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366",
+    "scripts/core/chess_ai.gd": "cf390561410519038f88cb814f4959d01f1ab6722e1d312853ff79eb22bdb5cd",
+    "scripts/core/endgame_guide.gd": "fe6cc127a5f51900b231a981f8480b8f71cb22226ba83d561ff7147a711f1cae",
+    "scripts/core/prologue.gd": "926834eaa4891b0f066ebc668a00a35129b71cfbcce58c56c8ee042987d77ae3",
+    "scripts/core/opponent_policy.gd": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01",
+    "scripts/core/coach_solver.gd": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632",
+    "scripts/core/coach_history.gd": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "scripts/core/save_store.gd": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982",
+    "scripts/core/encounter_memory.gd": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "checks": 43,
+  "failures": [],
+  "scope": "real asynchronous filesystem-failure campaign transactions with rules-derived fixture records"
+}

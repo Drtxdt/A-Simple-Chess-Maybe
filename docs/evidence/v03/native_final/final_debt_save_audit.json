@@ -1,0 +1,133 @@
+{
+  "body_sha256": "81304e725324cc8b2195ede17d38f6c724527ab0c9029b540fd98863b1d6bc57",
+  "checks": 84,
+  "code_sha256": {
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "scripts/core/board_state.gd": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6",
+    "scripts/core/coach_history.gd": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503",
+    "scripts/core/coach_solver.gd": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632",
+    "scripts/core/encounter_memory.gd": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90",
+    "scripts/core/opponent_policy.gd": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01",
+    "scripts/core/rules.gd": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366",
+    "scripts/core/save_store.gd": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982",
+    "tools/audit_native_save.gd": "13b7567f82a92c8bdc0a8f7ba4e07f0e4d60a495eec12911dc0956cd6b2c5707"
+  },
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "passed": true,
+  "profile_path": "res://tests/runtime/native_final/final_debt/appdata/TheLastCourtesy/demo_03/profile.json",
+  "profile_sha256": "96ba7b6a145c631a976010d94592062f8691ab200196ac0fc90be8fb5cc898a4",
+  "scenario": "final_debt",
+  "scope": "Read-only native save: actual recorded rules, hashes and accounting; not a retroactive certification of an old build's variant selection. No game instance, save write, invented move or new settlement.",
+  "source_unchanged": true,
+  "summary": {
+    "confirmed_receipts": 1,
+    "current_match_id": "table-000004",
+    "current_settled": true,
+    "current_variant": "D",
+    "discarded_history_entries": 0,
+    "first_fate": "execute",
+    "first_victory_id": "table-000002",
+    "history_entries_replayed": 6,
+    "history_proofs_checked": 6,
+    "ledger": {
+      "deaths": 1.0,
+      "debt_unlocked": true,
+      "debts": 0.0,
+      "failures": 0.0,
+      "repaid": 1.0,
+      "retries": 1.0,
+      "revivals": 0.0
+    },
+    "permanent_relic": true,
+    "phase": "mate_view",
+    "replayed_records": [
+      {
+        "hash": "0e1331ed4f6e91c31c1d21997936696d79c635ff95b5973f1b6711acfc25c081",
+        "label": "record-1",
+        "mode": "free",
+        "moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g2",
+          "h5h4",
+          "g2g1",
+          "e6a2",
+          "d6g3",
+          "h4g3",
+          "f7h8",
+          "a2c4",
+          "h8g6",
+          "h7d7",
+          "g6e5",
+          "d7g7",
+          "g1h1",
+          "c4b5",
+          "e5f7",
+          "b5c6"
+        ],
+        "outcome": "white_win",
+        "plies": 18,
+        "variant": "first"
+      },
+      {
+        "hash": "e1adf9c2380aa802faabbb6406f4834d48a795f7694a14474e430c37ada7c39d",
+        "label": "record-2",
+        "mode": "guided",
+        "moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g2",
+          "h5h4",
+          "a2a5",
+          "e6g4",
+          "d6g3"
+        ],
+        "outcome": "black_win",
+        "plies": 7,
+        "variant": "first"
+      },
+      {
+        "hash": "f5dcfebcc414067788e9902cce82b2a842e0f9ee488ee704384edea886a3dff2",
+        "label": "record-3",
+        "mode": "guided",
+        "moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g3",
+          "h7g7",
+          "a2h2",
+          "e6h3",
+          "g3h3",
+          "g7g6",
+          "h3g3"
+        ],
+        "outcome": "black_win",
+        "plies": 9,
+        "variant": "B"
+      },
+      {
+        "hash": "20be059bf540ec042033241bf696822d4a58b10b0d37bccfd3fc7a2078fa68e9",
+        "label": "record-4",
+        "mode": "guided",
+        "moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g3",
+          "h7g7",
+          "a2h2",
+          "e6h3",
+          "g3h3",
+          "g7g6",
+          "h3g3"
+        ],
+        "outcome": "black_win",
+        "plies": 9,
+        "variant": "D"
+      }
+    ],
+    "retained_last_branch": false,
+    "settlements": 4,
+    "tutorial_done": true
+  }
+}

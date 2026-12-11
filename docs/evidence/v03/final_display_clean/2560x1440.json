@@ -1,0 +1,4602 @@
+{
+	"actual_window": "(2560, 1440)",
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"cases": [
+		{
+			"case": "title",
+			"fen": "8/1R3n2/3bB3/7K/4q3/8/r6k/8 b - - 0 1",
+			"fixture": true,
+			"ui": {
+				"minimum_logical_font_size": 23,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 55,
+						"node": "TitleMark/Lines/Name",
+						"rect": "[P: (108.0, 139.0), S: (700.0, 80.0)]",
+						"text": "一个简单的国际象棋"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 68,
+						"node": "TitleMark/Lines/Doubt",
+						"rect": "[P: (108.0, 221.0), S: (700.0, 99.0)]",
+						"text": "……也许"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "TitleMark/Lines/Original",
+						"rect": "[P: (108.0, 322.0), S: (700.0, 42.0)]",
+						"text": "A Simple Chess ...Maybe"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice0",
+						"rect": "[P: (95.0, 460.0), S: (570.0, 48.0)]",
+						"text": "开始觐见"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice1",
+						"rect": "[P: (95.0, 520.0), S: (570.0, 48.0)]",
+						"text": "设置"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice2",
+						"rect": "[P: (95.0, 580.0), S: (570.0, 48.0)]",
+						"text": "离席"
+					}
+				]
+			}
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+			"case": "hall_seated",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"points": [
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 0,
+					"pixel": "(978.5057, 475.7888)",
+					"square": "a1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 1,
+					"pixel": "(927.5041, 475.7888)",
+					"square": "b1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 2,
+					"pixel": "(876.5024, 475.7888)",
+					"square": "c1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 3,
+					"pixel": "(825.5008, 475.7888)",
+					"square": "d1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 4,
+					"pixel": "(774.4992, 475.7888)",
+					"square": "e1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 5,
+					"pixel": "(723.4976, 475.7888)",
+					"square": "f1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 6,
+					"pixel": "(672.4959, 475.7888)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 7,
+					"pixel": "(621.4943, 475.7888)",
+					"square": "h1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 8,
+					"pixel": "(985.7573, 504.5773)",
+					"square": "a2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 15,
+					"pixel": "(614.2427, 504.5773)",
+					"square": "h2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 16,
+					"pixel": "(993.623, 535.8038)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 23,
+					"pixel": "(606.377, 535.8038)",
+					"square": "h3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 24,
+					"pixel": "(1002.184, 569.7918)",
+					"square": "a4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 31,
+					"pixel": "(597.8157, 569.7918)",
+					"square": "h4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 32,
+					"pixel": "(1011.538, 606.9245)",
+					"square": "a5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 39,
+					"pixel": "(588.4622, 606.9245)",
+					"square": "h5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 40,
+					"pixel": "(1021.799, 647.6595)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 47,
+					"pixel": "(578.2014, 647.6595)",
+					"square": "h6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 48,
+					"pixel": "(1033.106, 692.5477)",
+					"square": "a7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 55,
+					"pixel": "(566.8944, 692.5477)",
+					"square": "h7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 56,
+					"pixel": "(1045.627, 742.2585)",
+					"square": "a8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 57,
+					"pixel": "(975.4481, 742.2585)",
+					"square": "b8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 58,
+					"pixel": "(905.2689, 742.2585)",
+					"square": "c8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 59,
+					"pixel": "(835.0896, 742.2585)",
+					"square": "d8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 60,
+					"pixel": "(764.9104, 742.2585)",
+					"square": "e8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 61,
+					"pixel": "(694.7311, 742.2585)",
+					"square": "f8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 62,
+					"pixel": "(624.5519, 742.2585)",
+					"square": "g8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 63,
+					"pixel": "(554.3726, 742.2585)",
+					"square": "h8"
+				},
+				{
+					"blockers": [],
+					"kind": "body_1",
+					"picked": 16,
+					"pixel": "(995.8132, 516.225)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_2",
+					"picked": 17,
+					"pixel": "(940.647, 506.4582)",
+					"square": "b3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_3",
+					"picked": 18,
+					"pixel": "(884.4651, 504.855)",
+					"square": "c3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_4",
+					"picked": 19,
+					"pixel": "(828.0334, 512.4653)",
+					"square": "d3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_5",
+					"picked": 20,
+					"pixel": "(771.8538, 505.4038)",
+					"square": "e3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_6",
+					"picked": 21,
+					"pixel": "(715.3226, 500.4256)",
+					"square": "f3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_7",
+					"picked": 22,
+					"pixel": "(661.119, 528.5595)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-1",
+					"picked": 40,
+					"pixel": "(1024.677, 626.6464)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-2",
+					"picked": 41,
+					"pixel": "(961.5121, 616.1382)",
+					"square": "b6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-3",
+					"picked": 42,
+					"pixel": "(897.0087, 614.4117)",
+					"square": "c6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-4",
+					"picked": 43,
+					"pixel": "(832.1759, 622.6033)",
+					"square": "d6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-5",
+					"picked": 44,
+					"pixel": "(767.6754, 615.0027)",
+					"square": "e6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-6",
+					"picked": 45,
+					"pixel": "(702.7111, 609.639)",
+					"square": "f6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-7",
+					"picked": 46,
+					"pixel": "(640.8124, 639.8926)",
+					"square": "g6"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g2",
+					"picked": 14,
+					"pixel": "(667.3162, 504.5773)",
+					"square": "g2"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g3",
+					"picked": 22,
+					"pixel": "(661.6979, 535.8038)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g1",
+					"picked": 6,
+					"pixel": "(672.4959, 475.7888)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_f7h6",
+					"picked": 47,
+					"pixel": "(578.2014, 647.6595)",
+					"square": "h6"
+				}
+			],
+			"projection": 0,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (0.0, 5.2, 3.64)]",
+			"case": "hall_overhead",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"points": [
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 0,
+					"pixel": "(1055.15, 220.3351)",
+					"square": "a1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 1,
+					"pixel": "(982.25, 220.3351)",
+					"square": "b1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 2,
+					"pixel": "(909.35, 220.3351)",
+					"square": "c1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 3,
+					"pixel": "(836.45, 220.3351)",
+					"square": "d1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 4,
+					"pixel": "(763.55, 220.3351)",
+					"square": "e1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 5,
+					"pixel": "(690.65, 220.3351)",
+					"square": "f1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 6,
+					"pixel": "(617.75, 220.3351)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 7,
+					"pixel": "(544.85, 220.3351)",
+					"square": "h1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 8,
+					"pixel": "(1055.15, 280.0513)",
+					"square": "a2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 15,
+					"pixel": "(544.85, 280.0513)",
+					"square": "h2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 16,
+					"pixel": "(1055.15, 339.7675)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 23,
+					"pixel": "(544.85, 339.7675)",
+					"square": "h3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 24,
+					"pixel": "(1055.15, 399.4837)",
+					"square": "a4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 31,
+					"pixel": "(544.85, 399.4837)",
+					"square": "h4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 32,
+					"pixel": "(1055.15, 459.1998)",
+					"square": "a5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 39,
+					"pixel": "(544.85, 459.1998)",
+					"square": "h5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 40,
+					"pixel": "(1055.15, 518.916)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 47,
+					"pixel": "(544.85, 518.916)",
+					"square": "h6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 48,
+					"pixel": "(1055.15, 578.6323)",
+					"square": "a7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 55,
+					"pixel": "(544.85, 578.6323)",
+					"square": "h7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 56,
+					"pixel": "(1055.15, 638.3484)",
+					"square": "a8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 57,
+					"pixel": "(982.25, 638.3484)",
+					"square": "b8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 58,
+					"pixel": "(909.35, 638.3484)",
+					"square": "c8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 59,
+					"pixel": "(836.45, 638.3484)",
+					"square": "d8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 60,
+					"pixel": "(763.55, 638.3484)",
+					"square": "e8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 61,
+					"pixel": "(690.65, 638.3484)",
+					"square": "f8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 62,
+					"pixel": "(617.75, 638.3484)",
+					"square": "g8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 63,
+					"pixel": "(544.85, 638.3484)",
+					"square": "h8"
+				},
+				{
+					"blockers": [],
+					"kind": "body_1",
+					"picked": 16,
+					"pixel": "(1055.15, 321.7524)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_2",
+					"picked": 17,
+					"pixel": "(982.25, 312.9154)",
+					"square": "b3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_3",
+					"picked": 18,
+					"pixel": "(909.35, 311.4743)",
+					"square": "c3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_4",
+					"picked": 19,
+					"pixel": "(836.45, 318.3389)",
+					"square": "d3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_5",
+					"picked": 20,
+					"pixel": "(763.55, 311.9673)",
+					"square": "e3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_6",
+					"picked": 21,
+					"pixel": "(690.65, 307.506)",
+					"square": "f3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_7",
+					"picked": 22,
+					"pixel": "(617.75, 333.0544)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-1",
+					"picked": 40,
+					"pixel": "(1055.15, 500.9009)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-2",
+					"picked": 41,
+					"pixel": "(982.25, 492.0639)",
+					"square": "b6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-3",
+					"picked": 42,
+					"pixel": "(909.35, 490.6228)",
+					"square": "c6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-4",
+					"picked": 43,
+					"pixel": "(836.45, 497.4874)",
+					"square": "d6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-5",
+					"picked": 44,
+					"pixel": "(763.55, 491.1158)",
+					"square": "e6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-6",
+					"picked": 45,
+					"pixel": "(690.65, 486.6545)",
+					"square": "f6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-7",
+					"picked": 46,
+					"pixel": "(617.75, 512.2029)",
+					"square": "g6"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g2",
+					"picked": 14,
+					"pixel": "(617.75, 280.0513)",
+					"square": "g2"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g3",
+					"picked": 22,
+					"pixel": "(617.75, 339.7675)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g1",
+					"picked": 6,
+					"pixel": "(617.75, 220.3351)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_f7h6",
+					"picked": 47,
+					"pixel": "(544.85, 518.916)",
+					"square": "h6"
+				}
+			],
+			"projection": 1,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+			"case": "ink_seated",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"points": [
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 0,
+					"pixel": "(978.5057, 475.7888)",
+					"square": "a1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 1,
+					"pixel": "(927.5041, 475.7888)",
+					"square": "b1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 2,
+					"pixel": "(876.5024, 475.7888)",
+					"square": "c1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 3,
+					"pixel": "(825.5008, 475.7888)",
+					"square": "d1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 4,
+					"pixel": "(774.4992, 475.7888)",
+					"square": "e1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 5,
+					"pixel": "(723.4976, 475.7888)",
+					"square": "f1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 6,
+					"pixel": "(672.4959, 475.7888)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 7,
+					"pixel": "(621.4943, 475.7888)",
+					"square": "h1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 8,
+					"pixel": "(985.7573, 504.5773)",
+					"square": "a2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 15,
+					"pixel": "(614.2427, 504.5773)",
+					"square": "h2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 16,
+					"pixel": "(993.623, 535.8038)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 23,
+					"pixel": "(606.377, 535.8038)",
+					"square": "h3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 24,
+					"pixel": "(1002.184, 569.7918)",
+					"square": "a4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 31,
+					"pixel": "(597.8157, 569.7918)",
+					"square": "h4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 32,
+					"pixel": "(1011.538, 606.9245)",
+					"square": "a5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 39,
+					"pixel": "(588.4622, 606.9245)",
+					"square": "h5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 40,
+					"pixel": "(1021.799, 647.6595)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 47,
+					"pixel": "(578.2014, 647.6595)",
+					"square": "h6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 48,
+					"pixel": "(1033.106, 692.5477)",
+					"square": "a7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 55,
+					"pixel": "(566.8944, 692.5477)",
+					"square": "h7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 56,
+					"pixel": "(1045.627, 742.2585)",
+					"square": "a8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 57,
+					"pixel": "(975.4481, 742.2585)",
+					"square": "b8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 58,
+					"pixel": "(905.2689, 742.2585)",
+					"square": "c8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 59,
+					"pixel": "(835.0896, 742.2585)",
+					"square": "d8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 60,
+					"pixel": "(764.9104, 742.2585)",
+					"square": "e8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 61,
+					"pixel": "(694.7311, 742.2585)",
+					"square": "f8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 62,
+					"pixel": "(624.5519, 742.2585)",
+					"square": "g8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 63,
+					"pixel": "(554.3726, 742.2585)",
+					"square": "h8"
+				},
+				{
+					"blockers": [],
+					"kind": "body_1",
+					"picked": 16,
+					"pixel": "(995.0781, 522.7968)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_2",
+					"picked": 17,
+					"pixel": "(939.7585, 517.5778)",
+					"square": "b3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_3",
+					"picked": 18,
+					"pixel": "(883.9051, 516.535)",
+					"square": "c3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_4",
+					"picked": 19,
+					"pixel": "(827.9246, 519.2706)",
+					"square": "d3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_5",
+					"picked": 20,
+					"pixel": "(771.9951, 514.2485)",
+					"square": "e3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_6",
+					"picked": 21,
+					"pixel": "(715.9323, 513.1436)",
+					"square": "f3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_7",
+					"picked": 22,
+					"pixel": "(661.119, 528.5595)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-1",
+					"picked": 40,
+					"pixel": "(1023.71, 633.7074)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-2",
+					"picked": 41,
+					"pixel": "(960.3416, 628.1006)",
+					"square": "b6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-3",
+					"picked": 42,
+					"pixel": "(896.2708, 626.9797)",
+					"square": "c6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-4",
+					"picked": 43,
+					"pixel": "(832.0327, 629.9197)",
+					"square": "d6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-5",
+					"picked": 44,
+					"pixel": "(767.8616, 624.5213)",
+					"square": "e6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-6",
+					"picked": 45,
+					"pixel": "(703.5151, 623.333)",
+					"square": "f6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-7",
+					"picked": 46,
+					"pixel": "(640.8124, 639.8926)",
+					"square": "g6"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g2",
+					"picked": 14,
+					"pixel": "(667.3162, 504.5773)",
+					"square": "g2"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g3",
+					"picked": 22,
+					"pixel": "(661.6979, 535.8038)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g1",
+					"picked": 6,
+					"pixel": "(672.4959, 475.7888)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_f7h6",
+					"picked": 47,
+					"pixel": "(578.2014, 647.6595)",
+					"square": "h6"
+				}
+			],
+			"projection": 0,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (0.0, 5.2, 3.64)]",
+			"case": "ink_overhead",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"points": [
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 0,
+					"pixel": "(1055.15, 220.3351)",
+					"square": "a1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 1,
+					"pixel": "(982.25, 220.3351)",
+					"square": "b1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 2,
+					"pixel": "(909.35, 220.3351)",
+					"square": "c1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 3,
+					"pixel": "(836.45, 220.3351)",
+					"square": "d1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 4,
+					"pixel": "(763.55, 220.3351)",
+					"square": "e1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 5,
+					"pixel": "(690.65, 220.3351)",
+					"square": "f1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 6,
+					"pixel": "(617.75, 220.3351)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 7,
+					"pixel": "(544.85, 220.3351)",
+					"square": "h1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 8,
+					"pixel": "(1055.15, 280.0513)",
+					"square": "a2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 15,
+					"pixel": "(544.85, 280.0513)",
+					"square": "h2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 16,
+					"pixel": "(1055.15, 339.7675)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 23,
+					"pixel": "(544.85, 339.7675)",
+					"square": "h3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 24,
+					"pixel": "(1055.15, 399.4837)",
+					"square": "a4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 31,
+					"pixel": "(544.85, 399.4837)",
+					"square": "h4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 32,
+					"pixel": "(1055.15, 459.1998)",
+					"square": "a5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 39,
+					"pixel": "(544.85, 459.1998)",
+					"square": "h5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 40,
+					"pixel": "(1055.15, 518.916)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 47,
+					"pixel": "(544.85, 518.916)",
+					"square": "h6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 48,
+					"pixel": "(1055.15, 578.6323)",
+					"square": "a7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 55,
+					"pixel": "(544.85, 578.6323)",
+					"square": "h7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 56,
+					"pixel": "(1055.15, 638.3484)",
+					"square": "a8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 57,
+					"pixel": "(982.25, 638.3484)",
+					"square": "b8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 58,
+					"pixel": "(909.35, 638.3484)",
+					"square": "c8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 59,
+					"pixel": "(836.45, 638.3484)",
+					"square": "d8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 60,
+					"pixel": "(763.55, 638.3484)",
+					"square": "e8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 61,
+					"pixel": "(690.65, 638.3484)",
+					"square": "f8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 62,
+					"pixel": "(617.75, 638.3484)",
+					"square": "g8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 63,
+					"pixel": "(544.85, 638.3484)",
+					"square": "h8"
+				},
+				{
+					"blockers": [],
+					"kind": "body_1",
+					"picked": 16,
+					"pixel": "(1055.15, 327.7542)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_2",
+					"picked": 17,
+					"pixel": "(982.25, 322.9842)",
+					"square": "b3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_3",
+					"picked": 18,
+					"pixel": "(909.35, 322.0345)",
+					"square": "c3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_4",
+					"picked": 19,
+					"pixel": "(836.45, 324.5282)",
+					"square": "d3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_5",
+					"picked": 20,
+					"pixel": "(763.55, 319.9561)",
+					"square": "e3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_6",
+					"picked": 21,
+					"pixel": "(690.65, 318.9538)",
+					"square": "f3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_7",
+					"picked": 22,
+					"pixel": "(617.75, 333.0544)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-1",
+					"picked": 40,
+					"pixel": "(1055.15, 506.9027)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-2",
+					"picked": 41,
+					"pixel": "(982.25, 502.1327)",
+					"square": "b6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-3",
+					"picked": 42,
+					"pixel": "(909.35, 501.183)",
+					"square": "c6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-4",
+					"picked": 43,
+					"pixel": "(836.45, 503.6767)",
+					"square": "d6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-5",
+					"picked": 44,
+					"pixel": "(763.55, 499.1046)",
+					"square": "e6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-6",
+					"picked": 45,
+					"pixel": "(690.65, 498.1023)",
+					"square": "f6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-7",
+					"picked": 46,
+					"pixel": "(617.75, 512.2029)",
+					"square": "g6"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g2",
+					"picked": 14,
+					"pixel": "(617.75, 280.0513)",
+					"square": "g2"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g3",
+					"picked": 22,
+					"pixel": "(617.75, 339.7675)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g1",
+					"picked": 6,
+					"pixel": "(617.75, 220.3351)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_f7h6",
+					"picked": 47,
+					"pixel": "(544.85, 518.916)",
+					"square": "h6"
+				}
+			],
+			"projection": 1,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+			"case": "death_seated",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"points": [
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 0,
+					"pixel": "(978.5057, 475.7888)",
+					"square": "a1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 1,
+					"pixel": "(927.5041, 475.7888)",
+					"square": "b1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 2,
+					"pixel": "(876.5024, 475.7888)",
+					"square": "c1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 3,
+					"pixel": "(825.5008, 475.7888)",
+					"square": "d1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 4,
+					"pixel": "(774.4992, 475.7888)",
+					"square": "e1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 5,
+					"pixel": "(723.4976, 475.7888)",
+					"square": "f1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 6,
+					"pixel": "(672.4959, 475.7888)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 7,
+					"pixel": "(621.4943, 475.7888)",
+					"square": "h1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 8,
+					"pixel": "(985.7573, 504.5773)",
+					"square": "a2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 15,
+					"pixel": "(614.2427, 504.5773)",
+					"square": "h2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 16,
+					"pixel": "(993.623, 535.8038)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 23,
+					"pixel": "(606.377, 535.8038)",
+					"square": "h3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 24,
+					"pixel": "(1002.184, 569.7918)",
+					"square": "a4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 31,
+					"pixel": "(597.8157, 569.7918)",
+					"square": "h4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 32,
+					"pixel": "(1011.538, 606.9245)",
+					"square": "a5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 39,
+					"pixel": "(588.4622, 606.9245)",
+					"square": "h5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 40,
+					"pixel": "(1021.799, 647.6595)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 47,
+					"pixel": "(578.2014, 647.6595)",
+					"square": "h6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 48,
+					"pixel": "(1033.106, 692.5477)",
+					"square": "a7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 55,
+					"pixel": "(566.8944, 692.5477)",
+					"square": "h7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 56,
+					"pixel": "(1045.627, 742.2585)",
+					"square": "a8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 57,
+					"pixel": "(975.4481, 742.2585)",
+					"square": "b8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 58,
+					"pixel": "(905.2689, 742.2585)",
+					"square": "c8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 59,
+					"pixel": "(835.0896, 742.2585)",
+					"square": "d8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 60,
+					"pixel": "(764.9104, 742.2585)",
+					"square": "e8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 61,
+					"pixel": "(694.7311, 742.2585)",
+					"square": "f8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 62,
+					"pixel": "(624.5519, 742.2585)",
+					"square": "g8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 63,
+					"pixel": "(554.3726, 742.2585)",
+					"square": "h8"
+				},
+				{
+					"blockers": [],
+					"kind": "body_1",
+					"picked": 16,
+					"pixel": "(995.5153, 518.8887)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_2",
+					"picked": 17,
+					"pixel": "(940.6537, 506.3739)",
+					"square": "b3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_3",
+					"picked": 18,
+					"pixel": "(884.4003, 506.2053)",
+					"square": "c3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_4",
+					"picked": 19,
+					"pixel": "(828.0013, 514.4724)",
+					"square": "d3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_5",
+					"picked": 20,
+					"pixel": "(771.8288, 503.8409)",
+					"square": "e3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_6",
+					"picked": 21,
+					"pixel": "(715.2534, 498.9814)",
+					"square": "f3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_7",
+					"picked": 22,
+					"pixel": "(661.119, 528.5595)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-1",
+					"picked": 40,
+					"pixel": "(1024.285, 629.5093)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-2",
+					"picked": 41,
+					"pixel": "(961.521, 616.0474)",
+					"square": "b6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-3",
+					"picked": 42,
+					"pixel": "(896.9233, 615.8659)",
+					"square": "c6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-4",
+					"picked": 43,
+					"pixel": "(832.1337, 624.7621)",
+					"square": "d6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-5",
+					"picked": 44,
+					"pixel": "(767.6424, 613.3194)",
+					"square": "e6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-6",
+					"picked": 45,
+					"pixel": "(702.6197, 608.0822)",
+					"square": "f6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-7",
+					"picked": 46,
+					"pixel": "(640.8124, 639.8926)",
+					"square": "g6"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g2",
+					"picked": 14,
+					"pixel": "(667.3162, 504.5773)",
+					"square": "g2"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g3",
+					"picked": 22,
+					"pixel": "(661.6979, 535.8038)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g1",
+					"picked": 6,
+					"pixel": "(672.4959, 475.7888)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_f7h6",
+					"picked": 47,
+					"pixel": "(578.2014, 647.6595)",
+					"square": "h6"
+				}
+			],
+			"projection": 0,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (0.0, 5.2, 3.64)]",
+			"case": "death_overhead",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"points": [
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 0,
+					"pixel": "(1055.15, 220.3351)",
+					"square": "a1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 1,
+					"pixel": "(982.25, 220.3351)",
+					"square": "b1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 2,
+					"pixel": "(909.35, 220.3351)",
+					"square": "c1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 3,
+					"pixel": "(836.45, 220.3351)",
+					"square": "d1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 4,
+					"pixel": "(763.55, 220.3351)",
+					"square": "e1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 5,
+					"pixel": "(690.65, 220.3351)",
+					"square": "f1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 6,
+					"pixel": "(617.75, 220.3351)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 7,
+					"pixel": "(544.85, 220.3351)",
+					"square": "h1"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 8,
+					"pixel": "(1055.15, 280.0513)",
+					"square": "a2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 15,
+					"pixel": "(544.85, 280.0513)",
+					"square": "h2"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 16,
+					"pixel": "(1055.15, 339.7675)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 23,
+					"pixel": "(544.85, 339.7675)",
+					"square": "h3"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 24,
+					"pixel": "(1055.15, 399.4837)",
+					"square": "a4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 31,
+					"pixel": "(544.85, 399.4837)",
+					"square": "h4"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 32,
+					"pixel": "(1055.15, 459.1998)",
+					"square": "a5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 39,
+					"pixel": "(544.85, 459.1998)",
+					"square": "h5"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 40,
+					"pixel": "(1055.15, 518.916)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 47,
+					"pixel": "(544.85, 518.916)",
+					"square": "h6"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 48,
+					"pixel": "(1055.15, 578.6323)",
+					"square": "a7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 55,
+					"pixel": "(544.85, 578.6323)",
+					"square": "h7"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 56,
+					"pixel": "(1055.15, 638.3484)",
+					"square": "a8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 57,
+					"pixel": "(982.25, 638.3484)",
+					"square": "b8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 58,
+					"pixel": "(909.35, 638.3484)",
+					"square": "c8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 59,
+					"pixel": "(836.45, 638.3484)",
+					"square": "d8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 60,
+					"pixel": "(763.55, 638.3484)",
+					"square": "e8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 61,
+					"pixel": "(690.65, 638.3484)",
+					"square": "f8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 62,
+					"pixel": "(617.75, 638.3484)",
+					"square": "g8"
+				},
+				{
+					"blockers": [],
+					"kind": "edge",
+					"picked": 63,
+					"pixel": "(544.85, 638.3484)",
+					"square": "h8"
+				},
+				{
+					"blockers": [],
+					"kind": "body_1",
+					"picked": 16,
+					"pixel": "(1055.15, 324.1797)",
+					"square": "a3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_2",
+					"picked": 17,
+					"pixel": "(982.25, 312.8395)",
+					"square": "b3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_3",
+					"picked": 18,
+					"pixel": "(909.35, 312.6879)",
+					"square": "c3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_4",
+					"picked": 19,
+					"pixel": "(836.45, 320.1594)",
+					"square": "d3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_5",
+					"picked": 20,
+					"pixel": "(763.55, 310.564)",
+					"square": "e3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_6",
+					"picked": 21,
+					"pixel": "(690.65, 306.2164)",
+					"square": "f3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_7",
+					"picked": 22,
+					"pixel": "(617.75, 333.0544)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-1",
+					"picked": 40,
+					"pixel": "(1055.15, 503.3282)",
+					"square": "a6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-2",
+					"picked": 41,
+					"pixel": "(982.25, 491.988)",
+					"square": "b6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-3",
+					"picked": 42,
+					"pixel": "(909.35, 491.8364)",
+					"square": "c6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-4",
+					"picked": 43,
+					"pixel": "(836.45, 499.3079)",
+					"square": "d6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-5",
+					"picked": 44,
+					"pixel": "(763.55, 489.7125)",
+					"square": "e6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-6",
+					"picked": 45,
+					"pixel": "(690.65, 485.3649)",
+					"square": "f6"
+				},
+				{
+					"blockers": [],
+					"kind": "body_-7",
+					"picked": 46,
+					"pixel": "(617.75, 512.2029)",
+					"square": "g6"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g2",
+					"picked": 14,
+					"pixel": "(617.75, 280.0513)",
+					"square": "g2"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g3",
+					"picked": 22,
+					"pixel": "(617.75, 339.7675)",
+					"square": "g3"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_h2g1",
+					"picked": 6,
+					"pixel": "(617.75, 220.3351)",
+					"square": "g1"
+				},
+				{
+					"blockers": [],
+					"kind": "legal_f7h6",
+					"picked": 47,
+					"pixel": "(544.85, 518.916)",
+					"square": "h6"
+				}
+			],
+			"projection": 1,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"case": "hint1_seated",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Level",
+						"rect": "[P: (44.0, 160.0), S: (266.0, 26.0)]",
+						"text": "提示 · 1 / 3"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Reason",
+						"rect": "[P: (44.0, 198.0), S: (266.0, 70.0)]",
+						"text": "先让王离开这条线。你仍然有反击。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/More",
+						"rect": "[P: (44.0, 280.0), S: (266.0, 46.0)]",
+						"text": "再给一点线索"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Direct",
+						"rect": "[P: (44.0, 338.0), S: (266.0, 46.0)]",
+						"text": "直接指给我看"
+					}
+				]
+			}
+		},
+		{
+			"case": "hint2_seated",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Level",
+						"rect": "[P: (44.0, 160.0), S: (266.0, 26.0)]",
+						"text": "提示 · 2 / 3"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Reason",
+						"rect": "[P: (44.0, 198.0), S: (266.0, 70.0)]",
+						"text": "先让王离开这条线。你仍然有反击。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/More",
+						"rect": "[P: (44.0, 280.0), S: (266.0, 46.0)]",
+						"text": "再给一点线索"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Direct",
+						"rect": "[P: (44.0, 338.0), S: (266.0, 46.0)]",
+						"text": "直接指给我看"
+					}
+				]
+			}
+		},
+		{
+			"case": "hint3_seated",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Level",
+						"rect": "[P: (44.0, 160.0), S: (266.0, 26.0)]",
+						"text": "提示 · 3 / 3"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Reason",
+						"rect": "[P: (44.0, 198.0), S: (266.0, 70.0)]",
+						"text": "拿起亮着的棋，落到棋影。"
+					}
+				]
+			}
+		},
+		{
+			"case": "recovery_seated",
+			"fen": "8/3B1n2/3b4/7K/8/8/7C/6k1 b - - 0 4",
+			"fixture": true,
+			"scope": "Verified historical diagram; no recovery confirmed",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Modal/Stack/Kicker",
+						"rect": "[P: (65.0, 218.0), S: (370.0, 22.0)]",
+						"text": "山 河"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Modal/Stack/Title",
+						"rect": "[P: (65.0, 252.0), S: (370.0, 42.0)]",
+						"text": "回到还有办法的那一手"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Modal/Stack/Body",
+						"rect": "[P: (65.0, 306.0), S: (370.0, 48.0)]",
+						"text": "回看 3 次落子之前。 找回：车、王。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice0",
+						"rect": "[P: (65.0, 366.0), S: (370.0, 48.0)]",
+						"text": "确认回看 3 手"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice1",
+						"rect": "[P: (65.0, 426.0), S: (370.0, 48.0)]",
+						"text": "我想继续下"
+					}
+				]
+			}
+		},
+		{
+			"case": "receipt_seated",
+			"fen": "7K/8/5kq1/8/8/8/8/8 b - - 0 1",
+			"fixture": true,
+			"scope": "Display-only death context; receipt prepared but never signed",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "无岸"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rules",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 48.0)]",
+						"text": "查看棋规"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "死神"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "赢了就回去。赶时间的话，按一下暂停。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Modal/Stack/Kicker",
+						"rect": "[P: (552.0, 228.0), S: (496.0, 22.0)]",
+						"text": "无 岸"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 37,
+						"node": "Modal/Stack/Title",
+						"rect": "[P: (552.0, 262.0), S: (496.0, 54.0)]",
+						"text": "死神"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Modal/Stack/Body",
+						"rect": "[P: (552.0, 328.0), S: (496.0, 48.0)]",
+						"text": "这个字，一直是我借给你的。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice0",
+						"rect": "[P: (552.0, 388.0), S: (496.0, 48.0)]",
+						"text": "回到炮落下时 · 欠一盘"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice1",
+						"rect": "[P: (552.0, 448.0), S: (496.0, 48.0)]",
+						"text": "留在这里"
+					}
+				]
+			}
+		},
+		{
+			"case": "practice_feedback_seated",
+			"fen": "3Q3K/8/8/3b4/8/8/3r1nR1/k7 b - - 0 1",
+			"fixture": true,
+			"scope": "Production model answer and feedback UI; no progress awarded",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "桌边 · 故乡之炮 · 换一面"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rules",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 48.0)]",
+						"text": "查看棋规"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Relic",
+						"rect": "[P: (1323.0, 421.0), S: (242.0, 48.0)]",
+						"text": "故乡之炮"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "横着、竖着都可以。隔一枚棋拿掉白方的大子。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Modal/Stack/Kicker",
+						"rect": "[P: (65.0, 218.0), S: (370.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Modal/Stack/Title",
+						"rect": "[P: (65.0, 252.0), S: (370.0, 42.0)]",
+						"text": "再看这一手"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Modal/Stack/Body",
+						"rect": "[P: (65.0, 306.0), S: (370.0, 55.0)]",
+						"text": "车走了过去，仍然是车。试着翻到底座的另一面。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice0",
+						"rect": "[P: (65.0, 373.0), S: (370.0, 48.0)]",
+						"text": "重新摆一次"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice1",
+						"rect": "[P: (65.0, 433.0), S: (370.0, 48.0)]",
+						"text": "看看关系"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice2",
+						"rect": "[P: (65.0, 493.0), S: (370.0, 48.0)]",
+						"text": "回到目录"
+					}
+				]
+			}
+		},
+		{
+			"capture_legal": false,
+			"case": "protected_cannon_seated",
+			"fen": "8/8/8/4k3/3C4/4K3/8/8 b - - 0 1",
+			"fixture": true,
+			"scope": "Paired rule diagrams, not actual encounter completion",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "你的王"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rule",
+						"rect": "[P: (1323.0, 293.0), S: (242.0, 56.0)]",
+						"text": "走一格；不能进入受攻击的格子。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "规则图示"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "这枚炮，白王护着。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Toast",
+						"rect": "[P: (480.0, 32.0), S: (640.0, 62.0)]",
+						"text": "这枚炮，白王护着。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"capture_legal": true,
+			"case": "unprotected_cannon_seated",
+			"fen": "8/8/8/4k3/3C4/8/8/K7 b - - 0 1",
+			"fixture": true,
+			"scope": "Paired rule diagrams, not actual encounter completion",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "俯视 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "你的王"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rule",
+						"rect": "[P: (1323.0, 293.0), S: (242.0, 56.0)]",
+						"text": "走一格；不能进入受攻击的格子。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "规则图示"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "移开白王后，这一口合法。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"case": "hint1_overhead",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Level",
+						"rect": "[P: (44.0, 160.0), S: (266.0, 26.0)]",
+						"text": "提示 · 1 / 3"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Reason",
+						"rect": "[P: (44.0, 198.0), S: (266.0, 70.0)]",
+						"text": "先让王离开这条线。你仍然有反击。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/More",
+						"rect": "[P: (44.0, 280.0), S: (266.0, 46.0)]",
+						"text": "再给一点线索"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Direct",
+						"rect": "[P: (44.0, 338.0), S: (266.0, 46.0)]",
+						"text": "直接指给我看"
+					}
+				]
+			}
+		},
+		{
+			"case": "hint2_overhead",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Level",
+						"rect": "[P: (44.0, 160.0), S: (266.0, 26.0)]",
+						"text": "提示 · 2 / 3"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Reason",
+						"rect": "[P: (44.0, 198.0), S: (266.0, 70.0)]",
+						"text": "先让王离开这条线。你仍然有反击。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/More",
+						"rect": "[P: (44.0, 280.0), S: (266.0, 46.0)]",
+						"text": "再给一点线索"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Direct",
+						"rect": "[P: (44.0, 338.0), S: (266.0, 46.0)]",
+						"text": "直接指给我看"
+					}
+				]
+			}
+		},
+		{
+			"case": "hint3_overhead",
+			"fen": "8/5n1C/3bB3/7K/8/8/r6k/8 b - - 0 2",
+			"fixture": true,
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Level",
+						"rect": "[P: (44.0, 160.0), S: (266.0, 26.0)]",
+						"text": "提示 · 3 / 3"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Hint/Reason",
+						"rect": "[P: (44.0, 198.0), S: (266.0, 70.0)]",
+						"text": "拿起亮着的棋，落到棋影。"
+					}
+				]
+			}
+		},
+		{
+			"case": "recovery_overhead",
+			"fen": "8/3B1n2/3b4/7K/8/8/7C/6k1 b - - 0 4",
+			"fixture": true,
+			"scope": "Verified historical diagram; no recovery confirmed",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Threat",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 22.0)]",
+						"text": "将军 · 先解围"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "他拿白王当炮架。移开你的王，或再垫一枚棋。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Modal/Stack/Kicker",
+						"rect": "[P: (65.0, 218.0), S: (370.0, 22.0)]",
+						"text": "山 河"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Modal/Stack/Title",
+						"rect": "[P: (65.0, 252.0), S: (370.0, 42.0)]",
+						"text": "回到还有办法的那一手"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Modal/Stack/Body",
+						"rect": "[P: (65.0, 306.0), S: (370.0, 48.0)]",
+						"text": "回看 3 次落子之前。 找回：车、王。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice0",
+						"rect": "[P: (65.0, 366.0), S: (370.0, 48.0)]",
+						"text": "确认回看 3 手"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice1",
+						"rect": "[P: (65.0, 426.0), S: (370.0, 48.0)]",
+						"text": "我想继续下"
+					}
+				]
+			}
+		},
+		{
+			"case": "receipt_overhead",
+			"fen": "7K/8/5kq1/8/8/8/8/8 b - - 0 1",
+			"fixture": true,
+			"scope": "Display-only death context; receipt prepared but never signed",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "无岸"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rules",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 48.0)]",
+						"text": "查看棋规"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "死神"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "赢了就回去。赶时间的话，按一下暂停。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Modal/Stack/Kicker",
+						"rect": "[P: (552.0, 228.0), S: (496.0, 22.0)]",
+						"text": "无 岸"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 37,
+						"node": "Modal/Stack/Title",
+						"rect": "[P: (552.0, 262.0), S: (496.0, 54.0)]",
+						"text": "死神"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Modal/Stack/Body",
+						"rect": "[P: (552.0, 328.0), S: (496.0, 48.0)]",
+						"text": "这个字，一直是我借给你的。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice0",
+						"rect": "[P: (552.0, 388.0), S: (496.0, 48.0)]",
+						"text": "回到炮落下时 · 欠一盘"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice1",
+						"rect": "[P: (552.0, 448.0), S: (496.0, 48.0)]",
+						"text": "留在这里"
+					}
+				]
+			}
+		},
+		{
+			"case": "practice_feedback_overhead",
+			"fen": "3Q3K/8/8/3b4/8/8/3r1nR1/k7 b - - 0 1",
+			"fixture": true,
+			"scope": "Production model answer and feedback UI; no progress awarded",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "桌边 · 故乡之炮 · 换一面"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "轮到你了"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rules",
+						"rect": "[P: (1323.0, 361.0), S: (242.0, 48.0)]",
+						"text": "查看棋规"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Relic",
+						"rect": "[P: (1323.0, 421.0), S: (242.0, 48.0)]",
+						"text": "故乡之炮"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "司律者"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "横着、竖着都可以。隔一枚棋拿掉白方的大子。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Modal/Stack/Kicker",
+						"rect": "[P: (65.0, 218.0), S: (370.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Modal/Stack/Title",
+						"rect": "[P: (65.0, 252.0), S: (370.0, 42.0)]",
+						"text": "再看这一手"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Modal/Stack/Body",
+						"rect": "[P: (65.0, 306.0), S: (370.0, 55.0)]",
+						"text": "车走了过去，仍然是车。试着翻到底座的另一面。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice0",
+						"rect": "[P: (65.0, 373.0), S: (370.0, 48.0)]",
+						"text": "重新摆一次"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice1",
+						"rect": "[P: (65.0, 433.0), S: (370.0, 48.0)]",
+						"text": "看看关系"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Modal/Stack/Choice2",
+						"rect": "[P: (65.0, 493.0), S: (370.0, 48.0)]",
+						"text": "回到目录"
+					}
+				]
+			}
+		},
+		{
+			"capture_legal": false,
+			"case": "protected_cannon_overhead",
+			"fen": "8/8/8/4k3/3C4/4K3/8/8 b - - 0 1",
+			"fixture": true,
+			"scope": "Paired rule diagrams, not actual encounter completion",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "你的王"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rule",
+						"rect": "[P: (1323.0, 293.0), S: (242.0, 56.0)]",
+						"text": "走一格；不能进入受攻击的格子。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "规则图示"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "这枚炮，白王护着。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 23,
+						"node": "Toast",
+						"rect": "[P: (480.0, 32.0), S: (640.0, 62.0)]",
+						"text": "这枚炮，白王护着。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		},
+		{
+			"capture_legal": true,
+			"case": "unprotected_cannon_overhead",
+			"fen": "8/8/8/4k3/3C4/8/8/K7 b - - 0 1",
+			"fixture": true,
+			"scope": "Paired rule diagrams, not actual encounter completion",
+			"ui": {
+				"minimum_logical_font_size": 18,
+				"stretch_transform": "[X: (1.6, 0.0), Y: (0.0, 1.6), O: (0.0, 0.0)]",
+				"strings": [
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Header/Chapter",
+						"rect": "[P: (44.0, 28.0), S: (371.0, 22.0)]",
+						"text": "第 1472 场觐见"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 30,
+						"node": "Header/Status",
+						"rect": "[P: (44.0, 62.0), S: (371.0, 44.0)]",
+						"text": "山河"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/View",
+						"rect": "[P: (1280.0, 30.0), S: (132.0, 48.0)]",
+						"text": "入席 [Tab]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "TopActions/Pause",
+						"rect": "[P: (1424.0, 30.0), S: (129.0, 48.0)]",
+						"text": "暂停 [Esc]"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 18,
+						"node": "Side/Stack/Eyebrow",
+						"rect": "[P: (1323.0, 205.0), S: (242.0, 22.0)]",
+						"text": "黑方执子"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 28,
+						"node": "Side/Stack/Piece",
+						"rect": "[P: (1323.0, 239.0), S: (242.0, 42.0)]",
+						"text": "你的王"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "Side/Stack/Rule",
+						"rect": "[P: (1323.0, 293.0), S: (242.0, 56.0)]",
+						"text": "走一格；不能进入受攻击的格子。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 19,
+						"node": "Dialogue/Stack/Speaker",
+						"rect": "[P: (55.0, 781.0), S: (1111.0, 23.0)]",
+						"text": "规则图示"
+					},
+					{
+						"font": "res://assets/fonts/Display.tres",
+						"font_size": 23,
+						"node": "Dialogue/Stack/Line",
+						"rect": "[P: (55.0, 816.0), S: (1111.0, 34.0)]",
+						"text": "移开白王后，这一口合法。"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "BottomActions/Hint",
+						"rect": "[P: (1290.0, 745.0), S: (270.0, 48.0)]",
+						"text": "提示    H"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Trial",
+						"rect": "[P: (1290.0, 814.0), S: (76.0, 51.0)]",
+						"text": "试摆"
+					},
+					{
+						"font": "res://assets/fonts/Reading.tres",
+						"font_size": 21,
+						"node": "CoachTable/Tools/Box",
+						"rect": "[P: (1378.0, 814.0), S: (76.0, 51.0)]",
+						"text": "棋盒"
+					}
+				]
+			}
+		}
+	],
+	"checks": 3290,
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"render_pixels": "(2560, 1440)",
+	"requested": "(2560, 1440)",
+	"scope": "Offscreen GPU display/geometry fixtures, no native input or campaign completion",
+	"screen_dpi": 144,
+	"screen_scale": 1.0,
+	"screen_size": "(2560, 1600)",
+	"screenshots": [
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_title.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hall_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hall_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_ink_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_ink_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_death_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_death_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hint1_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hint2_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hint3_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_recovery_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_receipt_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_practice_feedback_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_protected_cannon_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_unprotected_cannon_seated.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hint1_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hint2_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_hint3_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_recovery_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_receipt_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_practice_feedback_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_protected_cannon_overhead.png"
+		},
+		{
+			"actual_pixels": "(2560, 1440)",
+			"file": "2560x1440_unprotected_cannon_overhead.png"
+		}
+	],
+	"unique_visible_characters": [
+		"一",
+		"个",
+		"简",
+		"单",
+		"的",
+		"国",
+		"际",
+		"象",
+		"棋",
+		"…",
+		"也",
+		"许",
+		"A",
+		"S",
+		"i",
+		"m",
+		"p",
+		"l",
+		"e",
+		"C",
+		"h",
+		"s",
+		".",
+		"M",
+		"a",
+		"y",
+		"b",
+		"开",
+		"始",
+		"觐",
+		"见",
+		"设",
+		"置",
+		"离",
+		"席",
+		"第",
+		"1",
+		"4",
+		"7",
+		"2",
+		"场",
+		"山",
+		"河",
+		"俯",
+		"视",
+		"[",
+		"T",
+		"]",
+		"暂",
+		"停",
+		"E",
+		"c",
+		"黑",
+		"方",
+		"执",
+		"子",
+		"轮",
+		"到",
+		"你",
+		"了",
+		"将",
+		"军",
+		"·",
+		"先",
+		"解",
+		"围",
+		"司",
+		"律",
+		"者",
+		"他",
+		"拿",
+		"白",
+		"王",
+		"当",
+		"炮",
+		"架",
+		"。",
+		"移",
+		"，",
+		"或",
+		"再",
+		"垫",
+		"枚",
+		"提",
+		"示",
+		"H",
+		"试",
+		"摆",
+		"盒",
+		"入",
+		"/",
+		"3",
+		"让",
+		"这",
+		"条",
+		"线",
+		"仍",
+		"然",
+		"有",
+		"反",
+		"击",
+		"给",
+		"点",
+		"索",
+		"直",
+		"接",
+		"指",
+		"我",
+		"看",
+		"起",
+		"亮",
+		"着",
+		"落",
+		"影",
+		"回",
+		"还",
+		"办",
+		"法",
+		"那",
+		"手",
+		"次",
+		"之",
+		"前",
+		"找",
+		"：",
+		"车",
+		"、",
+		"确",
+		"认",
+		"想",
+		"继",
+		"续",
+		"下",
+		"无",
+		"岸",
+		"查",
+		"规",
+		"死",
+		"神",
+		"赢",
+		"就",
+		"去",
+		"赶",
+		"时",
+		"间",
+		"话",
+		"按",
+		"字",
+		"是",
+		"借",
+		"欠",
+		"盘",
+		"留",
+		"在",
+		"里",
+		"桌",
+		"边",
+		"故",
+		"乡",
+		"换",
+		"面",
+		"横",
+		"竖",
+		"都",
+		"可",
+		"以",
+		"隔",
+		"掉",
+		"大",
+		"走",
+		"过",
+		"翻",
+		"底",
+		"座",
+		"另",
+		"重",
+		"新",
+		"关",
+		"系",
+		"目",
+		"录",
+		"格",
+		"；",
+		"不",
+		"能",
+		"进",
+		"受",
+		"攻",
+		"则",
+		"图",
+		"护",
+		"后",
+		"口",
+		"合"
+	],
+	"viewport": "[P: (0.0, 0.0), S: (1600.0, 900.0)]",
+	"viewport_texture_reported_size": "(4096.0, 2304.0)"
+}

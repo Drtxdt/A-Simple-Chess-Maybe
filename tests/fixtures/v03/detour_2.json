@@ -1,0 +1,239 @@
+{
+  "case": 2,
+  "engine": "4.7.2-stable (official)",
+  "first_repeated_ply": -1,
+  "moves": [
+    "e4h7",
+    "b7h7c",
+    "h2g3",
+    "h7g7",
+    "a2a3",
+    "e6f7",
+    "a3a5",
+    "h5h6",
+    "d6f8",
+    "h6h7",
+    "f8g7",
+    "h7g7",
+    "a5a7",
+    "g7h8",
+    "a7f7",
+    "h8g8",
+    "f7f5",
+    "g8g7",
+    "g3f4",
+    "g7g6",
+    "f4e5",
+    "g6g7",
+    "e5e6",
+    "g7h8",
+    "e6f7",
+    "h8h7",
+    "f5h5"
+  ],
+  "outcome": "black_win",
+  "ply_cap": 40,
+  "start": "h2g3 h7g7 a2a3",
+  "trail": [
+    {
+      "black_turns": 1,
+      "charge": 1,
+      "fen": "8/5n1C/3bB3/7K/8/6k1/r7/8 w - - 1 3",
+      "move": "h2g3",
+      "ply": 1,
+      "visits": 1
+    },
+    {
+      "black_turns": 1,
+      "charge": 1,
+      "fen": "8/5nC1/3bB3/7K/8/6k1/r7/8 b - - 2 3",
+      "move": "h7g7",
+      "ply": 2,
+      "visits": 1
+    },
+    {
+      "black_turns": 2,
+      "charge": 1,
+      "fen": "8/5nC1/3bB3/7K/8/r5k1/8/8 w - - 3 4",
+      "move": "a2a3",
+      "ply": 3,
+      "visits": 1
+    },
+    {
+      "black_turns": 2,
+      "charge": 1,
+      "fen": "8/5BC1/3b4/7K/8/r5k1/8/8 b - - 0 4",
+      "move": "e6f7",
+      "ply": 4,
+      "visits": 1
+    },
+    {
+      "black_turns": 3,
+      "charge": 1,
+      "fen": "8/5BC1/3b4/r6K/8/6k1/8/8 w - - 1 5",
+      "move": "a3a5",
+      "ply": 5,
+      "visits": 1
+    },
+    {
+      "black_turns": 3,
+      "charge": 1,
+      "fen": "8/5BC1/3b3K/r7/8/6k1/8/8 b - - 2 5",
+      "move": "h5h6",
+      "ply": 6,
+      "visits": 1
+    },
+    {
+      "black_turns": 4,
+      "charge": 1,
+      "fen": "5b2/5BC1/7K/r7/8/6k1/8/8 w - - 3 6",
+      "move": "d6f8",
+      "ply": 7,
+      "visits": 1
+    },
+    {
+      "black_turns": 4,
+      "charge": 1,
+      "fen": "5b2/5BCK/8/r7/8/6k1/8/8 b - - 4 6",
+      "move": "h6h7",
+      "ply": 8,
+      "visits": 1
+    },
+    {
+      "black_turns": 5,
+      "charge": 1,
+      "fen": "8/5BbK/8/r7/8/6k1/8/8 w - - 0 7",
+      "move": "f8g7",
+      "ply": 9,
+      "visits": 1
+    },
+    {
+      "black_turns": 5,
+      "charge": 1,
+      "fen": "8/5BK1/8/r7/8/6k1/8/8 b - - 0 7",
+      "move": "h7g7",
+      "ply": 10,
+      "visits": 1
+    },
+    {
+      "black_turns": 6,
+      "charge": 1,
+      "fen": "8/r4BK1/8/8/8/6k1/8/8 w - - 1 8",
+      "move": "a5a7",
+      "ply": 11,
+      "visits": 1
+    },
+    {
+      "black_turns": 6,
+      "charge": 1,
+      "fen": "7K/r4B2/8/8/8/6k1/8/8 b - - 2 8",
+      "move": "g7h8",
+      "ply": 12,
+      "visits": 1
+    },
+    {
+      "black_turns": 7,
+      "charge": 1,
+      "fen": "7K/5r2/8/8/8/6k1/8/8 w - - 0 9",
+      "move": "a7f7",
+      "ply": 13,
+      "visits": 1
+    },
+    {
+      "black_turns": 7,
+      "charge": 1,
+      "fen": "6K1/5r2/8/8/8/6k1/8/8 b - - 1 9",
+      "move": "h8g8",
+      "ply": 14,
+      "visits": 1
+    },
+    {
+      "black_turns": 8,
+      "charge": 1,
+      "fen": "6K1/8/8/5r2/8/6k1/8/8 w - - 2 10",
+      "move": "f7f5",
+      "ply": 15,
+      "visits": 1
+    },
+    {
+      "black_turns": 8,
+      "charge": 1,
+      "fen": "8/6K1/8/5r2/8/6k1/8/8 b - - 3 10",
+      "move": "g8g7",
+      "ply": 16,
+      "visits": 1
+    },
+    {
+      "black_turns": 9,
+      "charge": 1,
+      "fen": "8/6K1/8/5r2/5k2/8/8/8 w - - 4 11",
+      "move": "g3f4",
+      "ply": 17,
+      "visits": 1
+    },
+    {
+      "black_turns": 9,
+      "charge": 1,
+      "fen": "8/8/6K1/5r2/5k2/8/8/8 b - - 5 11",
+      "move": "g7g6",
+      "ply": 18,
+      "visits": 1
+    },
+    {
+      "black_turns": 10,
+      "charge": 1,
+      "fen": "8/8/6K1/4kr2/8/8/8/8 w - - 6 12",
+      "move": "f4e5",
+      "ply": 19,
+      "visits": 1
+    },
+    {
+      "black_turns": 10,
+      "charge": 1,
+      "fen": "8/6K1/8/4kr2/8/8/8/8 b - - 7 12",
+      "move": "g6g7",
+      "ply": 20,
+      "visits": 1
+    },
+    {
+      "black_turns": 11,
+      "charge": 1,
+      "fen": "8/6K1/4k3/5r2/8/8/8/8 w - - 8 13",
+      "move": "e5e6",
+      "ply": 21,
+      "visits": 1
+    },
+    {
+      "black_turns": 11,
+      "charge": 1,
+      "fen": "7K/8/4k3/5r2/8/8/8/8 b - - 9 13",
+      "move": "g7h8",
+      "ply": 22,
+      "visits": 1
+    },
+    {
+      "black_turns": 12,
+      "charge": 1,
+      "fen": "7K/5k2/8/5r2/8/8/8/8 w - - 10 14",
+      "move": "e6f7",
+      "ply": 23,
+      "visits": 1
+    },
+    {
+      "black_turns": 12,
+      "charge": 1,
+      "fen": "8/5k1K/8/5r2/8/8/8/8 b - - 11 14",
+      "move": "h8h7",
+      "ply": 24,
+      "visits": 1
+    },
+    {
+      "black_turns": 13,
+      "charge": 1,
+      "fen": "8/5k1K/8/7r/8/8/8/8 w - - 12 15",
+      "move": "f5h5",
+      "ply": 25,
+      "visits": 1
+    }
+  ]
+}

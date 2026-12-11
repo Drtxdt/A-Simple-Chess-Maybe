@@ -1,0 +1,61 @@
+{
+  "method": "Uninterrupted production animation after actual native Qh7 drag; no QA, seek or pause.",
+  "frames": [
+    {
+      "file": "reveal_00.jpg",
+      "after_drag_ms": 110
+    },
+    {
+      "file": "reveal_01.jpg",
+      "after_drag_ms": 445
+    },
+    {
+      "file": "reveal_02.jpg",
+      "after_drag_ms": 784
+    },
+    {
+      "file": "reveal_03.jpg",
+      "after_drag_ms": 1121
+    },
+    {
+      "file": "reveal_04.jpg",
+      "after_drag_ms": 1463
+    },
+    {
+      "file": "reveal_05.jpg",
+      "after_drag_ms": 1804
+    },
+    {
+      "file": "reveal_06.jpg",
+      "after_drag_ms": 2157
+    },
+    {
+      "file": "reveal_07.jpg",
+      "after_drag_ms": 2492
+    },
+    {
+      "file": "reveal_08.jpg",
+      "after_drag_ms": 2835
+    },
+    {
+      "file": "reveal_09.jpg",
+      "after_drag_ms": 3165
+    },
+    {
+      "file": "reveal_10.jpg",
+      "after_drag_ms": 3511
+    },
+    {
+      "file": "reveal_11.jpg",
+      "after_drag_ms": 3848
+    },
+    {
+      "file": "reveal_12.jpg",
+      "after_drag_ms": 4216
+    },
+    {
+      "file": "reveal_13.jpg",
+      "after_drag_ms": 4553
+    }
+  ]
+}

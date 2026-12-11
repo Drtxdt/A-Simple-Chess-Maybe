@@ -1,0 +1,312 @@
+{
+  "scope": "Original native production EXE observations. Gallery references source image files directly; no compositing, retiming or image edits.",
+  "exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "launch": "20261211_191358.json",
+  "exit_code": 0,
+  "native_client_pixels": [
+    1280,
+    720
+  ],
+  "windows_dpi": 144,
+  "source_image_count": 16,
+  "visually_inspected_image_count": 15,
+  "input_events": 24,
+  "capture_method": "Real native Qh7 drag, no QA flags or seek; sequential window observations of uninterrupted production animation.",
+  "encoding_note": "Original filenames end in .png, but Computer Use image bytes are JPEG/JFIF. Names and original bytes are retained, not transcoded.",
+  "timing_note": "after_drag_ms are measured observation times, not animation percentages or a frame-time benchmark. Frames 00-11 are sequential captures; frame 12 is a later final-state observation with a 23698 ms gap.",
+  "continuous_frames": [
+    {
+      "file": "continuous_00.png",
+      "after_drag_ms": 384
+    },
+    {
+      "file": "continuous_01.png",
+      "after_drag_ms": 721
+    },
+    {
+      "file": "continuous_02.png",
+      "after_drag_ms": 1046
+    },
+    {
+      "file": "continuous_03.png",
+      "after_drag_ms": 1386
+    },
+    {
+      "file": "continuous_04.png",
+      "after_drag_ms": 1713
+    },
+    {
+      "file": "continuous_05.png",
+      "after_drag_ms": 2052
+    },
+    {
+      "file": "continuous_06.png",
+      "after_drag_ms": 2385
+    },
+    {
+      "file": "continuous_07.png",
+      "after_drag_ms": 2720
+    },
+    {
+      "file": "continuous_08.png",
+      "after_drag_ms": 3058
+    },
+    {
+      "file": "continuous_09.png",
+      "after_drag_ms": 3388
+    },
+    {
+      "file": "continuous_10.png",
+      "after_drag_ms": 3708
+    },
+    {
+      "file": "continuous_11.png",
+      "after_drag_ms": 4054
+    },
+    {
+      "file": "continuous_12_final_battle.png",
+      "after_drag_ms": 27752
+    }
+  ],
+  "sources": [
+    {
+      "file": "00_title.png",
+      "bytes": 48074,
+      "sha256": "ab5c321209561099d1e0e0637e126d8ef0e2d9d6a84f1c19b95a07311325fa5b",
+      "mtime_ns": 1796987657231956600,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": false
+    },
+    {
+      "file": "01_Tab_overhead.png",
+      "bytes": 52559,
+      "sha256": "2de0b428ab51a5e5a66081b9f802dc212ba93718c33bfaa58fea80261da69fb3",
+      "mtime_ns": 1796987691214606500,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "02_Tab_seated_before_reveal.png",
+      "bytes": 52372,
+      "sha256": "6ce602c4bde7c39216f684301066a3826b1ce6b3cb9b881524e2072241325e57",
+      "mtime_ns": 1796987697066659700,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "20261211_191358.json",
+      "bytes": 1275,
+      "sha256": "5302d60636ec0a007d370bb55318c59c24ccca93481db6181080a9fd719c1903",
+      "mtime_ns": 1796987759136874600
+    },
+    {
+      "file": "20261211_191358.log",
+      "bytes": 165,
+      "sha256": "f63924b328c61fae74817baac113545545c97429d9a320175b022a696e138034",
+      "mtime_ns": 1796987640853605800
+    },
+    {
+      "file": "continuous_00.png",
+      "bytes": 51946,
+      "sha256": "4a307e258782451de08419de3b1f68c2b75482d0a99c6b537f7c577864becf9e",
+      "mtime_ns": 1796987724683778300,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_01.png",
+      "bytes": 50425,
+      "sha256": "a63df2d2c728fe2480636244d35f418748c40e2983aaaa4cceea7a86b9286789",
+      "mtime_ns": 1796987725020305000,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_02.png",
+      "bytes": 50363,
+      "sha256": "8e64ca6939369233e0844d1ffdd35e25d3ab6e76373335aa0bc8ef45717ae414",
+      "mtime_ns": 1796987725344868300,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_03.png",
+      "bytes": 55093,
+      "sha256": "a8d263de111877deac7f3f294579f0928ce322cb24d9f96008ba5fa623008713",
+      "mtime_ns": 1796987725684911500,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_04.png",
+      "bytes": 56989,
+      "sha256": "45e09907f31672d497352fd87c13387ab630d92bc8d2d02d829ad07e1ecc63d0",
+      "mtime_ns": 1796987726012362900,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_05.png",
+      "bytes": 55986,
+      "sha256": "ea0c31b3b72a63eaaa959f29e413c32986cb5c47769717dbf51f9b903fe15fba",
+      "mtime_ns": 1796987726351694500,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_06.png",
+      "bytes": 49283,
+      "sha256": "2a80df56a2aab89c328793cdd6fec6451c8f092d87cf816f7dc4cdea5bf39317",
+      "mtime_ns": 1796987726683640600,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_07.png",
+      "bytes": 50064,
+      "sha256": "e9e452129db0de0ad84b91a54d88ffdc6d1e21d36793fe55286895cc93b75f12",
+      "mtime_ns": 1796987727019395000,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_08.png",
+      "bytes": 49856,
+      "sha256": "ced068e7c420f331bfa041699c4f4669be2cdb78e54a99a373fc2c1f1cff0842",
+      "mtime_ns": 1796987727357711500,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_09.png",
+      "bytes": 50187,
+      "sha256": "6a08045ab3e1ba89bf9151528497b0e4e3f077d37e8582e18a25e69f2ad685fd",
+      "mtime_ns": 1796987727686717100,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_10.png",
+      "bytes": 50393,
+      "sha256": "9c5c494ecf3e522b00a5d9455a9453110e878ea9ad2dfe4dfaa2df61b524fb7c",
+      "mtime_ns": 1796987728006374000,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_11.png",
+      "bytes": 49258,
+      "sha256": "8b00e2c8e6ea0fba3d646dc87b7b01d2bd96883a1f1b6d77c58059f8805cded9",
+      "mtime_ns": 1796987728352831700,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_12_final_battle.png",
+      "bytes": 50853,
+      "sha256": "acf94333b68450acd68bd067d6f2066dec5558622f7822a4da195628a3bbd0d6",
+      "mtime_ns": 1796987752050977400,
+      "image_pixels": [
+        856,
+        511
+      ],
+      "encoded_format": "JPEG",
+      "filename_extension": ".png",
+      "visually_inspected": true
+    },
+    {
+      "file": "continuous_timing.json",
+      "bytes": 1148,
+      "sha256": "91639525ba640fda9aa83114905d28c926b6b3b2c06ac53d326862f72a611610",
+      "mtime_ns": 1796987752051978000
+    },
+    {
+      "file": "input_log.json",
+      "bytes": 2754,
+      "sha256": "5707989d77f28c774f1706fcf28163d5c62766fbac46d90564c4468a597d0bf1",
+      "mtime_ns": 1796987758215836000
+    }
+  ],
+  "limits": [
+    "No exact animation percentage is inferred.",
+    "No external network isolation is asserted by the launcher.",
+    "These observations do not replace GPU frame-time profiling."
+  ],
+  "status": "candidate_visual_issue_reproduced",
+  "visual_followup": "caa4 candidate gameplay and persistence checks passed in final_release. Continuous reveal exposed actor material reverting during hand motion; rendering repair and a new-package native rerun are pending. This evidence is retained as the original pre-fix observation."
+}

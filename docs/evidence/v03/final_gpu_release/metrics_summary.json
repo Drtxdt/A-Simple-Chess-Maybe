@@ -1,0 +1,257 @@
+{
+  "status": "pre-wave-fix candidate; runtime checks pass, continuous actor material regression confirmed",
+  "exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "source_report_sha256": "5f6ecd669a554b1f68c692c33c2b939f6e4a68764af7448812116f5dba53a411",
+  "checks": 457,
+  "failures": [],
+  "machine": {
+    "cpu": "Intel Core i9-13900HX",
+    "cpu_source": "root run record",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "dpi": 144,
+    "client_pixels": [
+      1920,
+      1080
+    ],
+    "reported_render_target_metadata": "(2304.0, 1296.0)",
+    "metadata_is_not_proven_internal_image_resolution": true
+  },
+  "sampling": {
+    "kind": "process_frame wall interval",
+    "screenshot_readback_excluded": true,
+    "raw_frame_array_available": false,
+    "total_frames": 44089,
+    "total_seconds": 191.022078,
+    "quantile": "upper median / floor(N*p) clamped",
+    "all_frames_60fps": false
+  },
+  "performance": {
+    "death": {
+      "fps": 230.971701154698,
+      "frames": 1152,
+      "max_ms": 55.965,
+      "median_ms": 4.164,
+      "p95_ms": 4.389,
+      "p99_ms": 13.621,
+      "sample_seconds": 4.987624
+    },
+    "free_loss_1": {
+      "fps": 238.876211190181,
+      "frames": 15904,
+      "max_ms": 58.153,
+      "median_ms": 4.165,
+      "p95_ms": 4.369,
+      "p99_ms": 4.799,
+      "sample_seconds": 66.5784170000002
+    },
+    "free_loss_2": {
+      "fps": 238.563465298434,
+      "frames": 16871,
+      "max_ms": 64.285,
+      "median_ms": 4.164,
+      "p95_ms": 4.374,
+      "p99_ms": 5.231,
+      "sample_seconds": 70.7191269999998
+    },
+    "guided_recovery": {
+      "fps": 235.104250091598,
+      "frames": 2251,
+      "max_ms": 59.011,
+      "median_ms": 4.165,
+      "p95_ms": 4.398,
+      "p99_ms": 6.402,
+      "sample_seconds": 9.57447599999998
+    },
+    "ink_steady": {
+      "fps": 240.717158529415,
+      "frames": 1213,
+      "max_ms": 6.463,
+      "median_ms": 4.162,
+      "p95_ms": 4.382,
+      "p99_ms": 4.505,
+      "sample_seconds": 5.039109
+    },
+    "other_continue": {
+      "fps": 235.932841986681,
+      "frames": 1048,
+      "max_ms": 70.926,
+      "median_ms": 4.165,
+      "p95_ms": 4.38,
+      "p99_ms": 4.553,
+      "sample_seconds": 4.441942
+    },
+    "practice": {
+      "fps": 235.104821816299,
+      "frames": 922,
+      "max_ms": 23.588,
+      "median_ms": 4.172,
+      "p95_ms": 4.364,
+      "p99_ms": 8.968,
+      "sample_seconds": 3.921655
+    },
+    "rematch": {
+      "fps": 236.85713270496,
+      "frames": 2913,
+      "max_ms": 61.688,
+      "median_ms": 4.164,
+      "p95_ms": 4.389,
+      "p99_ms": 4.888,
+      "sample_seconds": 12.298553
+    },
+    "reveal": {
+      "fps": 135.461944244746,
+      "frames": 1781,
+      "max_ms": 39.647,
+      "median_ms": 7.843,
+      "p95_ms": 9.091,
+      "p99_ms": 10.215,
+      "sample_seconds": 13.147604
+    },
+    "teaching": {
+      "fps": 108.428394207373,
+      "frames": 34,
+      "max_ms": 24.65,
+      "median_ms": 8.578,
+      "p95_ms": 24.453,
+      "p99_ms": 24.65,
+      "sample_seconds": 0.313571
+    }
+  },
+  "coach": {
+    "count": 22,
+    "timeouts": 1,
+    "latency_ms": {
+      "count": 22,
+      "median": 49,
+      "p95": 143,
+      "p99": 1231,
+      "max": 1231
+    },
+    "non_timeout_latency_ms": {
+      "count": 21,
+      "median": 48,
+      "p95": 112,
+      "p99": 143,
+      "max": 143
+    },
+    "worker_ms": {
+      "count": 22,
+      "median": 46,
+      "p95": 140,
+      "p99": 1229,
+      "max": 1229
+    },
+    "search_ms": {
+      "count": 22,
+      "median": 42,
+      "p95": 128,
+      "p99": 1200,
+      "max": 1200
+    }
+  },
+  "history": {
+    "retained_records": 64,
+    "record_cap": 64,
+    "stale_discarded": 60,
+    "accepted": 4,
+    "stale_accepted": 0,
+    "work_ms": {
+      "count": 64,
+      "median": 563,
+      "p95": 860,
+      "p99": 876,
+      "max": 876
+    },
+    "not_lifetime_job_count": true
+  },
+  "startup": {
+    "ms": 4145.463,
+    "phases": [
+      {
+        "ms": 1283.088,
+        "world": "hall"
+      },
+      {
+        "ms": 171.091,
+        "world": "ink"
+      },
+      {
+        "ms": 1086.897,
+        "world": "death"
+      }
+    ],
+    "rendered": true
+  },
+  "frame_outliers": [
+    {
+      "at_ms": 11368.912,
+      "busy": true,
+      "from_phase": "battle",
+      "ms": 59.011,
+      "pending_save": false,
+      "plies": 3,
+      "stage": "guided_recovery",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 26198.359,
+      "busy": false,
+      "from_phase": "other_continue",
+      "ms": 70.926,
+      "pending_save": true,
+      "plies": 9,
+      "stage": "other_continue",
+      "to_phase": "rematch_offer"
+    },
+    {
+      "at_ms": 39091.437,
+      "busy": false,
+      "from_phase": "other_continue",
+      "ms": 61.688,
+      "pending_save": true,
+      "plies": 9,
+      "stage": "rematch",
+      "to_phase": "rematch_offer"
+    },
+    {
+      "at_ms": 45303.45,
+      "busy": true,
+      "from_phase": "battle",
+      "ms": 58.153,
+      "pending_save": true,
+      "plies": 5,
+      "stage": "free_loss_1",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 111401.299,
+      "busy": false,
+      "from_phase": "battle",
+      "ms": 55.965,
+      "pending_save": false,
+      "plies": 4,
+      "stage": "death",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 118542.031,
+      "busy": true,
+      "from_phase": "battle",
+      "ms": 64.285,
+      "pending_save": true,
+      "plies": 5,
+      "stage": "free_loss_2",
+      "to_phase": "battle"
+    },
+    {
+      "at_ms": 190208.454,
+      "busy": false,
+      "from_phase": "battle",
+      "ms": 52.274,
+      "pending_save": false,
+      "plies": 4,
+      "stage": "death",
+      "to_phase": "battle"
+    }
+  ]
+}

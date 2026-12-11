@@ -1,0 +1,75 @@
+{
+  "checked_at": "2026-12-11T19:33:53.650687+08:00",
+  "prior_full_report": "../coach/coach_verification_source.json",
+  "all_11_unchanged": true,
+  "new_full_run": false,
+  "reused_scope": "Same pure rules/policy/history/memory/save/coach graph as the 14-group full run with 509 single, 256 double and 814 independent replay records. Excludes actor/reveal GPU, native input, new package identity and performance.",
+  "files": [
+    {
+      "path": "scripts/core/board_state.gd",
+      "recorded_sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6",
+      "current_sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/rules.gd",
+      "recorded_sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366",
+      "current_sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/chess_ai.gd",
+      "recorded_sha256": "cf390561410519038f88cb814f4959d01f1ab6722e1d312853ff79eb22bdb5cd",
+      "current_sha256": "cf390561410519038f88cb814f4959d01f1ab6722e1d312853ff79eb22bdb5cd",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/endgame_guide.gd",
+      "recorded_sha256": "fe6cc127a5f51900b231a981f8480b8f71cb22226ba83d561ff7147a711f1cae",
+      "current_sha256": "fe6cc127a5f51900b231a981f8480b8f71cb22226ba83d561ff7147a711f1cae",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/prologue.gd",
+      "recorded_sha256": "926834eaa4891b0f066ebc668a00a35129b71cfbcce58c56c8ee042987d77ae3",
+      "current_sha256": "926834eaa4891b0f066ebc668a00a35129b71cfbcce58c56c8ee042987d77ae3",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/opponent_policy.gd",
+      "recorded_sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01",
+      "current_sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/coach_solver.gd",
+      "recorded_sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632",
+      "current_sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/coach_history.gd",
+      "recorded_sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503",
+      "current_sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503",
+      "unchanged": true
+    },
+    {
+      "path": "assets/data/coach_graph.json",
+      "recorded_sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+      "current_sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/save_store.gd",
+      "recorded_sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982",
+      "current_sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/core/encounter_memory.gd",
+      "recorded_sha256": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90",
+      "current_sha256": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90",
+      "unchanged": true
+    }
+  ]
+}

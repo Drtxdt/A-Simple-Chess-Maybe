@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "case": "opening",
+      "expected_pre_fix_failure": true,
+      "saved_moves": [
+        "e4h7"
+      ],
+      "saved_phase": "opening",
+      "saved_turn": 1.0
+    }
+  ],
+  "checks": 3,
+  "failures": [],
+  "scope": "actual_main_close_and_restart; death entries use a verified production-prefix save"
+}

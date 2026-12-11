@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Accepted legal action c4e2 in tutorial
+FAIL: Accepted legal action g6g7 in tutorial
+FAIL: Accepted legal action a2a6 in tutorial
+FAIL: Accepted legal action c2f5 in tutorial
+FAIL: Accepted legal action b1c3 in tutorial
+FAIL: Accepted legal action d6e5 in tutorial
+FAIL: All eight playable lessons finish
+FAIL: Tutorial returns to original encounter
+FAIL: Scripted opening starts
+
+HARNESS TIMEOUT after 120 seconds

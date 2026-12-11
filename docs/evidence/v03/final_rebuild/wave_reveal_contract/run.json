@@ -1,0 +1,20 @@
+{
+  "command": [
+    "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+    "--headless",
+    "--main-pack",
+    "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5WaveFixed-Windows\\A-Simple-Chess-Maybe.exe",
+    "--script",
+    "E:\\my_code\\Creative\\chess\\tests\\v03_reveal_test.gd",
+    "--",
+    "--qa",
+    "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\wave_reveal_contract"
+  ],
+  "cwd": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5WaveFixed-Windows",
+  "seconds": 3.057901399999537,
+  "exit": 0,
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "external_test_sha256": "0aa75f3a03224cf66deb6cb3f8b924dc4e120042e6f37598412d6881abd4d7f8",
+  "engine_sha256": "c8f0a6bc45a19b33541501e57f6f7cd972ab18453743266339d495cbbe846643",
+  "scope": "Pinned console engine loads actual embedded pack; external frozen reveal test; headless, no GPU/native claim"
+}

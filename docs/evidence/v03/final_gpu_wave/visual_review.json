@@ -1,0 +1,232 @@
+{
+  "status": "Final bb46 run, all 18 original PNGs directly reviewed; no new blocking defect found",
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "all_18_reviewed": true,
+  "images_unchanged": true,
+  "review_date": "2026-12-11",
+  "continuous_wave_scope": "These 3 mid-reveal PNGs do not establish temporal monotonicity. Rest-space regression and 26 seek frames are in ../wave_fix; final native continuous reveal_00..13 are in ../native_final/final_wave and reviewed separately by root.",
+  "remaining_limits": [
+    "Hall ledger slight outer-edge/rank-label overlap, no piece-center obstruction.",
+    "Mate helper trailing punctuation wraps alone.",
+    "Death black-piece contrast and novice recognition need human testing.",
+    "Single machine/DPI; no claim of complete human acceptance."
+  ],
+  "images": [
+    {
+      "file": "01_title.png",
+      "sha256": "6cd5e28988677db086efa8178eb83458f344d6c8b623d73e34a5d7c8a180575e",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "arrival",
+      "ply": 0,
+      "directly_reviewed": true,
+      "observation": "标题、中英混排与三个菜单完整；棋盘和普通棋形可见。"
+    },
+    {
+      "file": "02_hall.png",
+      "sha256": "5f06b300b7be482259e8e653f90c0394b9fe7ee2d4feb29aa514cf422f6ea4c6",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "arrival",
+      "ply": 0,
+      "directly_reviewed": true,
+      "observation": "厅堂人物静坐、棋盘与对话完整；契约只压到右侧外缘/行标。"
+    },
+    {
+      "file": "03_memory.png",
+      "sha256": "cbf30cac8e53822e741e638aa8c097ee12daee12a409b05c4f47de42199df781",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "tutorial",
+      "ply": 0,
+      "directly_reviewed": true,
+      "observation": "教学三子局面、王/车轮廓和操作提示清楚。"
+    },
+    {
+      "file": "04_reveal.png",
+      "sha256": "4b98374cb616493e5186a8a09c77ba4b73ea1e89f5c7f2befe26798108b5fd7b",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "manifest",
+      "ply": 1,
+      "directly_reviewed": true,
+      "observation": "真实4秒演出中间帧：手持炮、混合波锋、仍为红衣金帽；不能凭单帧证明整个材质序列单向。"
+    },
+    {
+      "file": "05_ink.png",
+      "sha256": "06f3a3d0de41333b82627c830131e45efdb2b849252670bd06e7102cdf823fea",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "battle",
+      "ply": 2,
+      "directly_reviewed": true,
+      "observation": "水墨棋具、炮架因果线、双方王与玩家操作区均可读。"
+    },
+    {
+      "file": "06_overhead.png",
+      "sha256": "3919cba895e632212fdd14d50ebd19f93ce8fd503427f43eeace8a4bd21a324e",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "battle",
+      "ply": 2,
+      "directly_reviewed": true,
+      "observation": "俯视棋盘完整，两色棋身、坐标与炮线可读；人物在盘外。"
+    },
+    {
+      "file": "07_small_window.png",
+      "sha256": "500629d617f9b14e2cb58cb5559726c7aa9bee5fbf2447f62816e627daa55722",
+      "pixels": [
+        1024,
+        576
+      ],
+      "phase": "battle",
+      "ply": 2,
+      "directly_reviewed": true,
+      "observation": "真实1024×576，文字和按钮未裁切；字号较小，真人舒适性未测。"
+    },
+    {
+      "file": "08_trial.png",
+      "sha256": "a1331c5ceaad62e3aafc02bc0d6d887cdf0976bae3a8e5fff9da4b77252fb2fc",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "battle",
+      "ply": 4,
+      "directly_reviewed": true,
+      "observation": "试摆炮影、被吃车的解释及三项操作完整；说明不写入棋谱。"
+    },
+    {
+      "file": "09_local_recovery.png",
+      "sha256": "9285db5426e57990bcb0204adfe2c1858864725c30666d6ea3d8d5fe1fec4f29",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "battle",
+      "ply": 6,
+      "directly_reviewed": true,
+      "observation": "恢复确认框与找回车的棋影可见，选择不超边界。"
+    },
+    {
+      "file": "10_mate_inspection.png",
+      "sha256": "7698da52aa049504c5f475242d7d2adbd8776bf048548e2c3990d50d5a9b9ab0",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "mate_view",
+      "ply": 9,
+      "directly_reviewed": true,
+      "observation": "将死因果线、逃格圈与查看操作可见；右侧说明句号单独换行，记录为排版余项。"
+    },
+    {
+      "file": "11_verdict.png",
+      "sha256": "d210394265744c38caee9b0910dc49f0cd5815660f840c78209af8a261ac4ffc",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "verdict",
+      "ply": 9,
+      "directly_reviewed": true,
+      "observation": "三个裁决选项完整，无裁切。"
+    },
+    {
+      "file": "12_rematch_offer.png",
+      "sha256": "2b7001ef4df4bdb1507212dd30ff87d126e3a33b2dfcb1ffdd5e882abbe1a976",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "rematch_offer",
+      "ply": 9,
+      "directly_reviewed": true,
+      "observation": "对手继续后的再坐一盘界面完整；此图本身不是倒置按钮动作帧。"
+    },
+    {
+      "file": "13_rematch_mate.png",
+      "sha256": "b8a9adddd06e894552c57b3fccc5da2b0077b9d3c1836e6f2cdb58d03a8852e8",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "mate_view",
+      "ply": 9,
+      "directly_reviewed": true,
+      "observation": "新局真实将死局面与检查入口可见；句号单独换行余项同上。"
+    },
+    {
+      "file": "04_reveal_loss_1.png",
+      "sha256": "6ab2ee8aa4b2dfca7e476d3bbacb853c13eaf092f8126908b91e6d91980f2c5e",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "manifest",
+      "ply": 1,
+      "directly_reviewed": true,
+      "observation": "另一实际对局的演出中间帧和既得炮遗物可见；不替代连续波锋证据。"
+    },
+    {
+      "file": "14_death.png",
+      "sha256": "b3e189283f4c8f0c699d41c0f1efd4b9e2152f150151af0c9384461c88e410e2",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "death_intro",
+      "ply": 84,
+      "directly_reviewed": true,
+      "observation": "死神、骨手、残局和入口可见；黑棋偏暗，轮廓有蓝色边缘，人类识别率待测。"
+    },
+    {
+      "file": "15_debt_receipt.png",
+      "sha256": "3cd57251965e56d420c550ac191c4f946f446e24961c866ba366ba75b2ec2f08",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "death_fail",
+      "ply": 85,
+      "directly_reviewed": true,
+      "observation": "借据选择/拒绝两个按钮、长标题均完整。"
+    },
+    {
+      "file": "04_reveal_loss_2.png",
+      "sha256": "4cf5c5c162114bce369cec9256690ad556ff6ef64238ee5a63bc6fe795f77400",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "manifest",
+      "ply": 1,
+      "directly_reviewed": true,
+      "observation": "第二次实际落败流程的演出中间帧；非终局注入图示。"
+    },
+    {
+      "file": "16_practice.png",
+      "sha256": "848a255d7d2fae1d604944fd52d06736c845ee7a4312fb0bf03de3b5a53ba7e0",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "phase": "practice_done",
+      "ply": 1,
+      "directly_reviewed": true,
+      "observation": "练习成功反馈与三项后续选择完整。"
+    }
+  ]
+}

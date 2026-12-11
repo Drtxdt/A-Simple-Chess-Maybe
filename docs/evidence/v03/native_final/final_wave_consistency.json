@@ -1,0 +1,366 @@
+{
+  "passed": true,
+  "checks": 88,
+  "failures": [],
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "scope": "Read-only final_wave/final_wave_skip envelopes, recorded native input and close/resume consistency. Actual terminal legality comes from final_wave_save_audit.json. Skip board is compared to that already verified checkpoint; no second game process or invented terminal is used.",
+  "source_paths": {
+    "main": "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.json",
+    "backup": "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.backup.json",
+    "before_close": "tests/runtime/native_final/final_wave/profile_before_close.json",
+    "after_resume": "tests/runtime/native_final/final_wave/profile_after_resume.json",
+    "skip_main": "tests/runtime/native_final/final_wave_skip/appdata/TheLastCourtesy/demo_03/profile.json",
+    "skip_backup": "tests/runtime/native_final/final_wave_skip/appdata/TheLastCourtesy/demo_03/profile.backup.json"
+  },
+  "source_before": {
+    "main": {
+      "sha256": "295d6fabcf069ff2bc868c4c84feb1a714f300859fb0da56a924caa5764d2385",
+      "bytes": 221181,
+      "mtime_ns": 1796989951099943500
+    },
+    "backup": {
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "bytes": 201810,
+      "mtime_ns": 1796989951101950700
+    },
+    "before_close": {
+      "sha256": "af337797baca915ab492a508309e6f6e15b64936916e37c6dc562447cc3d1eee",
+      "bytes": 199219,
+      "mtime_ns": 1796989901808866200
+    },
+    "after_resume": {
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "bytes": 201810,
+      "mtime_ns": 1796989944931252600
+    },
+    "skip_main": {
+      "sha256": "6a9fe5b928c11e64d412eff4c1de374b354e3247ea6a68daf59407ec3476baf3",
+      "bytes": 10087,
+      "mtime_ns": 1796990024682704700
+    },
+    "skip_backup": {
+      "sha256": "fd449e8fa71d9c656ac01b76523bcd92ad0e167efe4e87a950fd8f6ba455b529",
+      "bytes": 6189,
+      "mtime_ns": 1796990024683211300
+    }
+  },
+  "source_after": {
+    "main": {
+      "sha256": "295d6fabcf069ff2bc868c4c84feb1a714f300859fb0da56a924caa5764d2385",
+      "bytes": 221181,
+      "mtime_ns": 1796989951099943500
+    },
+    "backup": {
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "bytes": 201810,
+      "mtime_ns": 1796989951101950700
+    },
+    "before_close": {
+      "sha256": "af337797baca915ab492a508309e6f6e15b64936916e37c6dc562447cc3d1eee",
+      "bytes": 199219,
+      "mtime_ns": 1796989901808866200
+    },
+    "after_resume": {
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "bytes": 201810,
+      "mtime_ns": 1796989944931252600
+    },
+    "skip_main": {
+      "sha256": "6a9fe5b928c11e64d412eff4c1de374b354e3247ea6a68daf59407ec3476baf3",
+      "bytes": 10087,
+      "mtime_ns": 1796990024682704700
+    },
+    "skip_backup": {
+      "sha256": "fd449e8fa71d9c656ac01b76523bcd92ad0e167efe4e87a950fd8f6ba455b529",
+      "bytes": 6189,
+      "mtime_ns": 1796990024683211300
+    }
+  },
+  "read_only": true,
+  "core_session_and_permanent_fields_equal": true,
+  "pre_close_to_after_resume_changes": [
+    "/session/coach/samples/1/distance",
+    "/session/coach_history/nearest_anchor/decision",
+    "/session/coach_history/nearest_anchor/meta/evasions",
+    "/session/coach_history/nearest_anchor/move_log/length",
+    "/session/coach_history/nearest_anchor/proof/distance",
+    "/session/coach_history/nearest_anchor/proof/elapsed_ms",
+    "/session/coach_history/nearest_anchor/proof/job_ms",
+    "/session/coach_history/nearest_anchor/proof/line/length",
+    "/session/coach_history/nearest_anchor/proof/line/0",
+    "/session/coach_history/nearest_anchor/proof/line/1",
+    "/session/coach_history/nearest_anchor/proof/line/2",
+    "/session/coach_history/nearest_anchor/proof/line/3",
+    "/session/coach_history/nearest_anchor/proof/line/4",
+    "/session/coach_history/nearest_anchor/proof/move/from",
+    "/session/coach_history/nearest_anchor/proof/move/to",
+    "/session/coach_history/nearest_anchor/proof/nodes",
+    "/session/coach_history/nearest_anchor/proof/reason",
+    "/session/coach_history/nearest_anchor/proof/signature",
+    "/session/coach_history/nearest_anchor/signature",
+    "/session/coach_history/nearest_anchor/state/cells/6",
+    "/session/coach_history/nearest_anchor/state/cells/15",
+    "/session/coach_history/nearest_anchor/state/cells/31",
+    "/session/coach_history/nearest_anchor/state/cells/39",
+    "/session/coach_history/nearest_anchor/state/fullmove",
+    "/session/coach_history/nearest_anchor/state/halfmove",
+    "/session/coach_history/nearest_anchor/state/last_move/from",
+    "/session/coach_history/nearest_anchor/state/last_move/kind",
+    "/session/coach_history/nearest_anchor/state/last_move/to",
+    "/session/coach_history/nearest_anchor/state/repetition/{key_sha256:79c1b4fec39ae3fb}",
+    "/session/coach_history/nearest_anchor/state/repetition/{key_sha256:d51154576f362b58}",
+    "/session/coach_history/snapshots/1/proof/distance",
+    "/session/coach_history/snapshots/1/proof/elapsed_ms",
+    "/session/coach_history/snapshots/1/proof/fallback_move",
+    "/session/coach_history/snapshots/1/proof/job_ms",
+    "/session/coach_history/snapshots/1/proof/line",
+    "/session/coach_history/snapshots/1/proof/move",
+    "/session/coach_history/snapshots/1/proof/nodes",
+    "/session/coach_history/snapshots/1/proof/reason",
+    "/session/coach_history/snapshots/1/proof/signature",
+    "/session/coach_history/snapshots/1/proof/status",
+    "/session/coach_history/snapshots/1/proof/timed_out"
+  ],
+  "after_resume_to_second_close_changes": [
+    "/guide/hint_levels/d6bc00b47a09c1d73b56e9ce79b03847095f415170e46d6e708158ca69da5810",
+    "/session/coach_history/checkpoint/proof/elapsed_ms",
+    "/session/coach_history/checkpoint/proof/fallback_move",
+    "/session/coach_history/checkpoint/proof/job_ms",
+    "/session/coach_history/checkpoint/proof/line/0",
+    "/session/coach_history/checkpoint/proof/line/1",
+    "/session/coach_history/checkpoint/proof/line/2",
+    "/session/coach_history/checkpoint/proof/line/3",
+    "/session/coach_history/checkpoint/proof/line/4",
+    "/session/coach_history/checkpoint/proof/line/5",
+    "/session/coach_history/checkpoint/proof/line/6",
+    "/session/coach_history/checkpoint/proof/move/from",
+    "/session/coach_history/checkpoint/proof/move/to",
+    "/session/coach_history/checkpoint/proof/nodes",
+    "/session/coach_history/checkpoint/proof/reason",
+    "/session/coach_history/checkpoint/proof/source",
+    "/session/coach_history/nearest_anchor/proof/elapsed_ms",
+    "/session/coach_history/nearest_anchor/proof/job_ms",
+    "/session/coach_history/snapshots/0/proof/elapsed_ms",
+    "/session/coach_history/snapshots/0/proof/fallback_move",
+    "/session/coach_history/snapshots/0/proof/job_ms",
+    "/session/coach_history/snapshots/0/proof/line/0",
+    "/session/coach_history/snapshots/0/proof/line/1",
+    "/session/coach_history/snapshots/0/proof/line/2",
+    "/session/coach_history/snapshots/0/proof/line/3",
+    "/session/coach_history/snapshots/0/proof/line/4",
+    "/session/coach_history/snapshots/0/proof/line/5",
+    "/session/coach_history/snapshots/0/proof/line/6",
+    "/session/coach_history/snapshots/0/proof/move/from",
+    "/session/coach_history/snapshots/0/proof/move/to",
+    "/session/coach_history/snapshots/0/proof/nodes",
+    "/session/coach_history/snapshots/0/proof/reason",
+    "/session/coach_history/snapshots/0/proof/source",
+    "/session/coach_history/snapshots/1/proof/elapsed_ms",
+    "/session/coach_history/snapshots/1/proof/job_ms",
+    "/session/lesson"
+  ],
+  "difference_note": "Asynchronous coaching can advance the proven anchor before closing. Restart rebuilds proof metadata, initializes a zero-level hint entry and normalizes the already-completed tutorial cursor from 8 to final lesson index 7. The game remains in battle with tutorial_done true. Actual board, rule rights, recorded moves, fixed intent, settlements and ledger remain equal; files are not claimed byte-identical.",
+  "completed_tutorial_cursor_normalization": {
+    "field": "profile.session.lesson",
+    "before_close": 8,
+    "after_resume_snapshot": 8,
+    "second_close": 7,
+    "tutorial_done_values": [
+      true,
+      true,
+      true
+    ],
+    "phase_values": [
+      "battle",
+      "battle",
+      "battle"
+    ],
+    "implementation": "scripts/main.gd:395 clamps the loaded legacy cursor to 0..GameContent.TUTORIAL.size()-1; _capture_session at line 446 serializes it. The completed eight-lesson input sequence is independently checked."
+  },
+  "ledger": {
+    "deaths": 1.0,
+    "debt_unlocked": true,
+    "debts": 0.0,
+    "failures": 0.0,
+    "repaid": 1.0,
+    "retries": 4.0,
+    "revivals": 0.0
+  },
+  "first_fate": "execute",
+  "permanent_relic": true,
+  "records": [
+    {
+      "hash": "0e1331ed4f6e91c31c1d21997936696d79c635ff95b5973f1b6711acfc25c081",
+      "outcome": "white_win",
+      "variant": "first",
+      "plies": 18
+    },
+    {
+      "hash": "e1adf9c2380aa802faabbb6406f4834d48a795f7694a14474e430c37ada7c39d",
+      "outcome": "black_win",
+      "variant": "first",
+      "plies": 7
+    },
+    {
+      "hash": "f5dcfebcc414067788e9902cce82b2a842e0f9ee488ee704384edea886a3dff2",
+      "outcome": "black_win",
+      "variant": "B",
+      "plies": 9
+    },
+    {
+      "hash": "9da8aefbdf83b8a2080412a2c338728ecaf5f47884ed6bdffee728745349265e",
+      "outcome": "black_win",
+      "variant": "A",
+      "plies": 11
+    }
+  ],
+  "actual_memory": {
+    "prior_record_hash": "f5dcfebcc414067788e9902cce82b2a842e0f9ee488ee704384edea886a3dff2",
+    "record_hash": "9da8aefbdf83b8a2080412a2c338728ecaf5f47884ed6bdffee728745349265e",
+    "actual_score": [
+      "e4h7",
+      "b7h7c",
+      "h2g3",
+      "h7g7",
+      "a2h2",
+      "e6h3",
+      "g3h3",
+      "g7g1",
+      "h2g2",
+      "g1a1",
+      "g2g5"
+    ],
+    "cancelled_trial_absent": true
+  },
+  "current_match": {
+    "id": "table-000005",
+    "settled": false,
+    "moves": [
+      "e4h7",
+      "b7h7c",
+      "h2g1",
+      "h5h4"
+    ]
+  },
+  "native_main": {
+    "input_events": 148,
+    "images": 62,
+    "eight_lesson_input_labels": [
+      "full_eight_lessons_begin",
+      "lesson1_king_e5f5",
+      "lesson2_bishop_c4e2_blocks_check",
+      "lesson3_queen_g6g7_true_mate",
+      "lesson4_rook_a2a6_capture",
+      "lesson5_bishop_c2f5_capture",
+      "lesson6_knight_b1c3_jump_capture",
+      "lesson7_queen_d4h4_capture",
+      "lesson8_pawn_d6e5_capture",
+      "return_from_eight_lessons_to_opening"
+    ]
+  },
+  "native_skip": {
+    "input_events": 7,
+    "images": 3,
+    "phase": "battle",
+    "moves": [
+      "e4h7",
+      "b7h7c"
+    ],
+    "board_matches_verified_checkpoint": true
+  },
+  "limits": [
+    "Input labels and images evidence earlier interactive recoveries; the final save retains only the latest discarded branch, not every earlier discarded attempt.",
+    "Snapshots are sequential observations, not every rendered frame or a GPU performance sample.",
+    "No human novice success-rate claim or unmeasured DPI claim is made."
+  ],
+  "checked_conditions": [
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.json: v3 envelope",
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.json: exact body SHA256",
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.backup.json: v3 envelope",
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.backup.json: exact body SHA256",
+    "tests/runtime/native_final/final_wave/profile_before_close.json: v3 envelope",
+    "tests/runtime/native_final/final_wave/profile_before_close.json: exact body SHA256",
+    "tests/runtime/native_final/final_wave/profile_after_resume.json: v3 envelope",
+    "tests/runtime/native_final/final_wave/profile_after_resume.json: exact body SHA256",
+    "tests/runtime/native_final/final_wave_skip/appdata/TheLastCourtesy/demo_03/profile.json: v3 envelope",
+    "tests/runtime/native_final/final_wave_skip/appdata/TheLastCourtesy/demo_03/profile.json: exact body SHA256",
+    "tests/runtime/native_final/final_wave_skip/appdata/TheLastCourtesy/demo_03/profile.backup.json: v3 envelope",
+    "tests/runtime/native_final/final_wave_skip/appdata/TheLastCourtesy/demo_03/profile.backup.json: exact body SHA256",
+    "main first launch: exact bb46 executable",
+    "main first launch: actual clean close",
+    "main first launch: measured client size and DPI",
+    "main restart: exact bb46 executable",
+    "main restart: actual clean close",
+    "main restart: measured client size and DPI",
+    "independent skip launch: exact bb46 executable",
+    "independent skip launch: actual clean close",
+    "independent skip launch: measured client size and DPI",
+    "First launch preserves the recorded pre-close snapshot hash",
+    "After-resume snapshot equals the exact first-close primary bytes",
+    "Second close preserves the first-close primary as its backup",
+    "Current primary is the exact second-close snapshot",
+    "Skip primary matches its closed launch record",
+    "80 production-rule and settlement checks belong to this exact main snapshot",
+    "Headless read-only audit preserved all four main source files",
+    "pre-close to after-resume: unchanged session/board",
+    "pre-close to after-resume: unchanged session/move_log",
+    "pre-close to after-resume: unchanged session/intent",
+    "pre-close to after-resume: unchanged session/phase",
+    "pre-close to after-resume: unchanged session/theme",
+    "pre-close to after-resume: unchanged session/narrative",
+    "pre-close to after-resume: unchanged campaign",
+    "pre-close to after-resume: unchanged ledger",
+    "pre-close to after-resume: unchanged fate",
+    "pre-close to after-resume: unchanged relic",
+    "pre-close to after-resume: unchanged settings",
+    "pre-close to after-resume: unchanged tutorial_done",
+    "pre-close to after-resume: unchanged practice",
+    "after-resume to second-close: unchanged session/board",
+    "after-resume to second-close: unchanged session/move_log",
+    "after-resume to second-close: unchanged session/intent",
+    "after-resume to second-close: unchanged session/phase",
+    "after-resume to second-close: unchanged session/theme",
+    "after-resume to second-close: unchanged session/narrative",
+    "after-resume to second-close: unchanged campaign",
+    "after-resume to second-close: unchanged ledger",
+    "after-resume to second-close: unchanged fate",
+    "after-resume to second-close: unchanged relic",
+    "after-resume to second-close: unchanged settings",
+    "after-resume to second-close: unchanged tutorial_done",
+    "after-resume to second-close: unchanged practice",
+    "First close changes only asynchronous coaching state and its verified anchor",
+    "Second close changes only rebuilt coaching/hint data and the inactive lesson cursor",
+    "Completed tutorial cursor normalizes from 8 to final lesson index 7 without restarting teaching",
+    "Restart-created hint bookkeeping does not advance a hint level",
+    "Only four actual terminal games are settled",
+    "One real loss and three real wins retain their outcomes",
+    "Actual terminal scores have 18, 7, 9 and 11 plies",
+    "Actual alternate B defeat selects memory variant A",
+    "Remembered game records the real g1 retreat and ordinary-rook mate",
+    "Cancelled old-mate trial and escape preview are absent from the remembered game",
+    "Exactly one fixed change refers to the actual preceding defeat",
+    "Remembered old retreat belongs to the actual losing position",
+    "New retreat uses that same valid position",
+    "Memory performance is associated once with the correct previous record",
+    "First execution reward survives later spare and release verdicts",
+    "One real death and receipt cause exactly one repayment and zero remaining debt",
+    "The following live match remains unsettled",
+    "Fourth live game restores the actual h2g1 and h5h4 continuation",
+    "Latest explicitly discarded evasion is nonterminal and unrewarded",
+    "Cancelling the receipt preserves the recorded original save SHA",
+    "Main native input actually completes all eight lessons in order",
+    "Main native input exercises all four first evasions",
+    "Native rook error, explicit restoration and all hint tiers remain in input order",
+    "Native input connects Continue, repayment, memory, cancelled trial, mate, readonly drag and restart",
+    "Independent skipped-teaching route reaches the real opening counter",
+    "Skip board exactly matches the checkpoint already replay-verified by the main audit",
+    "Skipped-teaching route creates no invented outcome or settlement",
+    "Skipped-teaching route creates no death, loan or repayment",
+    "Separate native input records the skip path rather than a completed lesson run",
+    "All 65 original native observations remain present",
+    "reveal_ observation count is exact",
+    "continue_ observation count is exact",
+    "memory_ observation count is exact",
+    "Read-only comparison preserves all six source hashes, sizes and mtimes"
+  ]
+}

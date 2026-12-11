@@ -1,0 +1,110 @@
+{
+  "status": "pre-wave-fix candidate",
+  "exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "hash_algorithm": "sha256",
+  "excludes": [
+    "manifest.json"
+  ],
+  "files": {
+    "01_title.png": {
+      "bytes": 425661,
+      "sha256": "6cd5e28988677db086efa8178eb83458f344d6c8b623d73e34a5d7c8a180575e"
+    },
+    "02_hall.png": {
+      "bytes": 561013,
+      "sha256": "5f06b300b7be482259e8e653f90c0394b9fe7ee2d4feb29aa514cf422f6ea4c6"
+    },
+    "03_memory.png": {
+      "bytes": 543235,
+      "sha256": "cbf30cac8e53822e741e638aa8c097ee12daee12a409b05c4f47de42199df781"
+    },
+    "04_reveal.png": {
+      "bytes": 891627,
+      "sha256": "20a7812bfe3517f2c8908907082c09967a303b58be4f1623ea736f952723c8ae"
+    },
+    "04_reveal_loss_1.png": {
+      "bytes": 901002,
+      "sha256": "26001b8bdf833b4fa03c66e2475946d90d7e3c0b0154779ae480e2bb115e7587"
+    },
+    "04_reveal_loss_2.png": {
+      "bytes": 901142,
+      "sha256": "762f8cc0ba21c84e12fe196517574ad50b3c2edb93d691a87ca228d99714e63d"
+    },
+    "05_ink.png": {
+      "bytes": 717467,
+      "sha256": "9a701bdb1d7d957487f0ffced3bd10e19ddd833f5624a44a28cf9442eae604ae"
+    },
+    "06_overhead.png": {
+      "bytes": 481667,
+      "sha256": "3919cba895e632212fdd14d50ebd19f93ce8fd503427f43eeace8a4bd21a324e"
+    },
+    "07_small_window.png": {
+      "bytes": 281827,
+      "sha256": "500629d617f9b14e2cb58cb5559726c7aa9bee5fbf2447f62816e627daa55722"
+    },
+    "08_trial.png": {
+      "bytes": 776751,
+      "sha256": "a1331c5ceaad62e3aafc02bc0d6d887cdf0976bae3a8e5fff9da4b77252fb2fc"
+    },
+    "09_local_recovery.png": {
+      "bytes": 557155,
+      "sha256": "9285db5426e57990bcb0204adfe2c1858864725c30666d6ea3d8d5fe1fec4f29"
+    },
+    "10_mate_inspection.png": {
+      "bytes": 726960,
+      "sha256": "bb6a362534b0895af2a6d5d7aa37793fc8ad06a0a21b05b5dd8ebc41a1f38c3c"
+    },
+    "11_verdict.png": {
+      "bytes": 372784,
+      "sha256": "d210394265744c38caee9b0910dc49f0cd5815660f840c78209af8a261ac4ffc"
+    },
+    "12_rematch_offer.png": {
+      "bytes": 373983,
+      "sha256": "2b7001ef4df4bdb1507212dd30ff87d126e3a33b2dfcb1ffdd5e882abbe1a976"
+    },
+    "13_rematch_mate.png": {
+      "bytes": 721444,
+      "sha256": "231e03f0ca7cba745d8ab39e67fbf886f42fe8d97e4e35125d65398ee279e743"
+    },
+    "14_death.png": {
+      "bytes": 421942,
+      "sha256": "0db631107a44f44bf809f2dab53a4b32622624e9d257b7c7ae28909d6254b79b"
+    },
+    "15_debt_receipt.png": {
+      "bytes": 182991,
+      "sha256": "d8ef49128d5ea0102c6cc39118be0d7934ca3cbbf17f5a944dc9c1331f16dd5d"
+    },
+    "16_practice.png": {
+      "bytes": 368557,
+      "sha256": "f0f4121394a319d5b43d0ebc465ae6781713280a25dd4d53993996c55ed0e3e7"
+    },
+    "gallery.html": {
+      "bytes": 8188,
+      "sha256": "0b66449983cd577077f3514e128a5c2bc6e83f2e28619bfbae5cb374d20fb63f"
+    },
+    "metrics_summary.json": {
+      "bytes": 5987,
+      "sha256": "32b5034fb254991b56eaa56fb4793e1c4246c912539f587195639de37464e3db"
+    },
+    "README.md": {
+      "bytes": 7601,
+      "sha256": "496dbe27ae4643b6f82bac13caf24067cd568c4bd1c94360bb2351d1c58d47f2"
+    },
+    "release_acceptance.json": {
+      "bytes": 31870,
+      "sha256": "5f6ecd669a554b1f68c692c33c2b939f6e4a68764af7448812116f5dba53a411"
+    },
+    "release_capture.log": {
+      "bytes": 592,
+      "sha256": "2da88c2e36102f409101acf4a6519f11cc5348f51abd4e254e66ec085e423c31"
+    },
+    "userdata_snapshot.json": {
+      "bytes": 25077,
+      "sha256": "085431125b88226057adfd27f5b36beab12faef247eabfdb636d42b8eabe7413"
+    },
+    "visual_review.json": {
+      "bytes": 7251,
+      "sha256": "d7bceb2fe995318f76f743af7e7ffb63b72dd7159e55e04fb3a1e90108b0a2f5"
+    }
+  }
+}

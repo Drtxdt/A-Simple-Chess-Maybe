@@ -1,0 +1,742 @@
+[
+  {
+    "at": "2026-12-11T11:33:40.864Z",
+    "label": "01_fresh_title.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:34:25.564Z",
+    "label": "fresh_begin",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:34:31.518Z",
+    "label": "intro_continue",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:34:37.526Z",
+    "label": "open_tutorial_choice",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:34:43.526Z",
+    "label": "full_eight_lessons_begin",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:34:44.061Z",
+    "label": "02_full_lessons_begin.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:34:49.978Z",
+    "label": "key_Tab_lessons_overhead",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:02.319Z",
+    "label": "lesson1_king_e5f5",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:07.592Z",
+    "label": "lesson1_next",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:20.102Z",
+    "label": "lesson2_bishop_c4e2_blocks_check",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:26.479Z",
+    "label": "lesson2_next",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:33.833Z",
+    "label": "lesson3_queen_g6g7_true_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:39.801Z",
+    "label": "lesson3_next",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:47.102Z",
+    "label": "lesson4_rook_a2a6_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:52.820Z",
+    "label": "lesson4_next",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:35:59.324Z",
+    "label": "lesson5_bishop_c2f5_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:05.135Z",
+    "label": "lesson5_next",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:13.868Z",
+    "label": "lesson6_knight_b1c3_jump_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:19.424Z",
+    "label": "lesson6_next",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:28.699Z",
+    "label": "lesson7_queen_d4h4_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:35.522Z",
+    "label": "lesson7_next",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:44.631Z",
+    "label": "lesson8_pawn_d6e5_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:45.273Z",
+    "label": "03_all_eight_lessons_completed.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:50.891Z",
+    "label": "return_from_eight_lessons_to_opening",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:36:57.335Z",
+    "label": "lesson_outro_continue",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:03.205Z",
+    "label": "key_Tab_to_seated_for_reveal",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:03.747Z",
+    "label": "04_before_real_reveal.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:12.448Z",
+    "label": "drag_queen_outside_client_to_own_titlebar_no_move",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:18.500Z",
+    "label": "right_click_cancel_outside_drag",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:37.971Z",
+    "label": "actual_Qh7_continuous_wave_fixed",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:38.082Z",
+    "label": "reveal_00.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:38.417Z",
+    "label": "reveal_01.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:38.756Z",
+    "label": "reveal_02.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:39.094Z",
+    "label": "reveal_03.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:39.436Z",
+    "label": "reveal_04.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:39.776Z",
+    "label": "reveal_05.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:40.130Z",
+    "label": "reveal_06.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:40.465Z",
+    "label": "reveal_07.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:40.808Z",
+    "label": "reveal_08.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:41.138Z",
+    "label": "reveal_09.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:41.483Z",
+    "label": "reveal_10.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:41.821Z",
+    "label": "reveal_11.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:42.189Z",
+    "label": "reveal_12.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:42.525Z",
+    "label": "reveal_13.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:57.665Z",
+    "label": "key_Tab_battle_overhead",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:37:58.211Z",
+    "label": "05_reveal_completed_overhead.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:17.997Z",
+    "label": "evasion_h2g1",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:19.788Z",
+    "label": "06_h2g1_actual_reply.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:25.854Z",
+    "label": "enable_trial_before_rook_error",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:38.144Z",
+    "label": "trial_a2h2_bad_rook",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:43.997Z",
+    "label": "trial_predicts_h7h2_capture",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:44.449Z",
+    "label": "07_trial_rook_capture_preview.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:50.908Z",
+    "label": "commit_bad_a2h2_from_trial",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:53.017Z",
+    "label": "08_actual_rook_lost.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:38:59.924Z",
+    "label": "open_chessbox_after_rook_loss",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:39:10.990Z",
+    "label": "request_exact_one_turn_recovery",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:39:19.161Z",
+    "label": "confirm_recover_exact_one_turn",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:39:19.685Z",
+    "label": "09_one_turn_restored_rook.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:39:34.147Z",
+    "label": "H_level1_after_recovery",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:39:39.901Z",
+    "label": "H_level2_after_recovery",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:39:45.578Z",
+    "label": "H_level3_after_recovery",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:39:46.060Z",
+    "label": "10_third_hint_ghost.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:40:14.591Z",
+    "label": "minimize_game_for_focus_loss",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:40:20.839Z",
+    "label": "11_focus_loss_pause.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:40:26.006Z",
+    "label": "explicit_checkpoint_for_other_evasions",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:40:51.198Z",
+    "label": "evasion_f7h6",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:40:52.992Z",
+    "label": "12_f7h6_actual_reply.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:40:58.566Z",
+    "label": "Esc_checkpoint_menu_after_knight",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:41:06.982Z",
+    "label": "checkpoint_reset_after_f7h6",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:41:21.272Z",
+    "label": "evasion_h2g3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:41:23.063Z",
+    "label": "13_h2g3_actual_reply.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:41:31.333Z",
+    "label": "pause_after_h2g3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:41:37.526Z",
+    "label": "checkpoint_reset_before_loss_route",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:41:49.218Z",
+    "label": "open_box_to_choose_free_play",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:41:54.714Z",
+    "label": "choose_free_mode",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:42:03.172Z",
+    "label": "evasion_h2g2_loss_route",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:42:04.966Z",
+    "label": "14_h2g2_actual_reply.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:42:14.034Z",
+    "label": "loss_g2g1",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:42:23.446Z",
+    "label": "loss_d6g3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:42:31.690Z",
+    "label": "loss_f7h8",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:42:42.947Z",
+    "label": "loss_h8g6",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:42:54.246Z",
+    "label": "loss_g6e5",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:05.152Z",
+    "label": "loss_g1h1",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:13.264Z",
+    "label": "loss_e5f7_white_b5c6_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:15.881Z",
+    "label": "15_real_loss_death.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:25.678Z",
+    "label": "16_death_room.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:41.807Z",
+    "label": "death_pause_for_receipt",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:47.265Z",
+    "label": "open_debt_receipt",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:47.452Z",
+    "label": "17_receipt_confirmation.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:43:55.412Z",
+    "label": "cancel_receipt_stay",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:02.573Z",
+    "label": "reopen_death_pause",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:08.680Z",
+    "label": "reopen_receipt_confirmation",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:14.771Z",
+    "label": "confirm_one_debt_restore_known_anchor",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:16.389Z",
+    "label": "18_borrow_restored_anchor.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:22.745Z",
+    "label": "open_box_after_borrow",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:29.445Z",
+    "label": "enable_coach_after_borrow",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:36.937Z",
+    "label": "first_win_ordinary_rook_a2a5",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:47.513Z",
+    "label": "first_win_ordinary_bishop_d6g3_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:49.702Z",
+    "label": "19_ordinary_first_checkmate.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:58.637Z",
+    "label": "inspect_mated_white_king",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:44:58.719Z",
+    "label": "20_mate_king_inspection.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:04.472Z",
+    "label": "first_win_open_verdict",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:21.363Z",
+    "label": "first_verdict_execute",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:21.802Z",
+    "label": "continue_00.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:22.249Z",
+    "label": "continue_01.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:22.707Z",
+    "label": "continue_02.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:23.148Z",
+    "label": "continue_03.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:23.585Z",
+    "label": "continue_04.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:24.039Z",
+    "label": "continue_05.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:24.481Z",
+    "label": "continue_06.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:45:24.912Z",
+    "label": "continue_07.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:48:38.625Z",
+    "label": "21_repayment_start.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:48:48.712Z",
+    "label": "repayment_h2g3_h7g7",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:48:56.721Z",
+    "label": "repayment_a2h2_e6h3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:04.332Z",
+    "label": "repayment_g3h3_g7g6",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:12.846Z",
+    "label": "22_repayment_real_mate.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:18.079Z",
+    "label": "repayment_verdict_open",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:25.191Z",
+    "label": "23_repayment_spare_hub.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:31.132Z",
+    "label": "24_repayment_settled.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:37.702Z",
+    "label": "memory_third_match_begin",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:44.715Z",
+    "label": "memory_h2g3_h7g7",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:49:58.220Z",
+    "label": "memory_a2h2_e6h3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:05.380Z",
+    "label": "memory_g3h3_input",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:05.885Z",
+    "label": "memory_00.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:06.375Z",
+    "label": "memory_01.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:06.869Z",
+    "label": "memory_02.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:07.382Z",
+    "label": "memory_03.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:07.867Z",
+    "label": "memory_04.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:08.341Z",
+    "label": "memory_05.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:15.442Z",
+    "label": "memory_trial_enabled",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:21.035Z",
+    "label": "25_old_mate_only_check_preview.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:26.043Z",
+    "label": "26_old_mate_king_escape_preview.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:32.040Z",
+    "label": "memory_trial_cancelled",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:37.061Z",
+    "label": "memory_trial_off",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:43.952Z",
+    "label": "27_rook_h2g2_reply_g1a1.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:51.866Z",
+    "label": "28_ordinary_rook_real_mate.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:50:58.708Z",
+    "label": "third_verdict_open",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:08.439Z",
+    "label": "29_third_release_hub.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:13.459Z",
+    "label": "third_hub_ready",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:18.208Z",
+    "label": "30_readonly_replay_open.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:23.441Z",
+    "label": "31_readonly_drag_does_not_move.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:28.298Z",
+    "label": "readonly_return_original",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:33.770Z",
+    "label": "fourth_match_begin",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:41.805Z",
+    "label": "32_before_close_ongoing.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:51:55.594Z",
+    "label": "native_game_closed",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:52:17.379Z",
+    "label": "33_restart_title.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:52:24.929Z",
+    "label": "34_restart_same_board.jpg",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T11:52:31.078Z",
+    "label": "native_restart_closed",
+    "screenshot": "screenshot-0"
+  }
+]

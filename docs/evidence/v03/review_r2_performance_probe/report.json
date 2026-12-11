@@ -1,0 +1,328 @@
+{
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"completed": true,
+	"events": [
+		{
+			"at_ms": 202.343,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 11.661
+		},
+		{
+			"at_ms": 214.011,
+			"method": "Main.set_theme",
+			"ms": 0.523,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 214.626,
+			"method": "Main.set_theme",
+			"ms": 0.328,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 214.995,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.129
+		},
+		{
+			"at_ms": 268.331,
+			"method": "Main.set_theme",
+			"ms": 0.547,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 268.882,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.191
+		},
+		{
+			"at_ms": 269.446,
+			"method": "Main.set_theme",
+			"ms": 0.498,
+			"phase": "opening",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 269.946,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.131
+		},
+		{
+			"at_ms": 1664.49,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 1.307
+		},
+		{
+			"at_ms": 1670.717,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.559
+		},
+		{
+			"at_ms": 6442.702,
+			"method": "Main.set_theme",
+			"ms": 0.371,
+			"phase": "manifest",
+			"theme": "ink"
+		},
+		{
+			"at_ms": 6443.076,
+			"family": "ink",
+			"men": 7,
+			"method": "BoardView.present",
+			"ms": 0.424
+		},
+		{
+			"at_ms": 7099.131,
+			"method": "Main.set_theme",
+			"ms": 0.982,
+			"phase": "battle",
+			"theme": "ink"
+		},
+		{
+			"at_ms": 7100.124,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.216
+		},
+		{
+			"at_ms": 7875.506,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.276
+		},
+		{
+			"at_ms": 8955.264,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.968
+		},
+		{
+			"at_ms": 10609.185,
+			"method": "Narrative.settle.begin",
+			"plies": 84
+		},
+		{
+			"accepted": true,
+			"at_ms": 10905.083,
+			"method": "Narrative.settle.end",
+			"ms": 295.898
+		},
+		{
+			"at_ms": 10918.412,
+			"method": "Main.set_theme",
+			"ms": 6.516,
+			"phase": "death_intro",
+			"theme": "death"
+		},
+		{
+			"at_ms": 10918.554,
+			"family": "death",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 5.986
+		},
+		{
+			"at_ms": 10924.931,
+			"family": "death",
+			"men": 3,
+			"method": "BoardView.present",
+			"ms": 2.034
+		},
+		{
+			"at_ms": 11590.364,
+			"method": "Main.set_theme",
+			"ms": 0.966,
+			"phase": "opening",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 11590.569,
+			"family": "hall",
+			"men": 3,
+			"method": "BoardView.present",
+			"ms": 0.156
+		},
+		{
+			"at_ms": 11591.333,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.179
+		},
+		{
+			"at_ms": 11663.686,
+			"method": "Main.set_theme",
+			"ms": 4.038,
+			"phase": "battle",
+			"theme": "ink"
+		},
+		{
+			"at_ms": 11663.823,
+			"family": "ink",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 3.411
+		},
+		{
+			"at_ms": 11667.73,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.139
+		},
+		{
+			"at_ms": 12325.12,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.272
+		},
+		{
+			"at_ms": 13404.187,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.547
+		},
+		{
+			"at_ms": 15054.295,
+			"method": "Narrative.settle.begin",
+			"plies": 84
+		},
+		{
+			"accepted": true,
+			"at_ms": 15405.15,
+			"method": "Narrative.settle.end",
+			"ms": 350.856
+		},
+		{
+			"at_ms": 15407.362,
+			"method": "Main.set_theme",
+			"ms": 0.944,
+			"phase": "death_intro",
+			"theme": "death"
+		},
+		{
+			"at_ms": 15407.527,
+			"family": "death",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.35
+		},
+		{
+			"at_ms": 15408.31,
+			"family": "death",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 6.203
+		}
+	],
+	"failures": [
+		"Production terminal decision differs",
+		"Production terminal decision differs"
+	],
+	"frame_summary": {
+		"death_first_use": {
+			"frames": 950,
+			"max_ms": 157.379,
+			"median_ms": 4.165,
+			"p99_ms": 4.618
+		},
+		"death_second_use": {
+			"frames": 967,
+			"max_ms": 171.946,
+			"median_ms": 4.169,
+			"p99_ms": 4.577
+		},
+		"first_opening": {
+			"frames": 604,
+			"max_ms": 1248.931,
+			"median_ms": 8.451,
+			"p99_ms": 12.014
+		}
+	},
+	"outliers": [
+		{
+			"at_ms": 1517.121,
+			"busy": true,
+			"ms": 1248.931,
+			"pending": true,
+			"phase": "opening",
+			"plies": 1,
+			"stage": "first_opening"
+		},
+		{
+			"at_ms": 1774.409,
+			"busy": true,
+			"ms": 109.946,
+			"pending": false,
+			"phase": "manifest",
+			"plies": 1,
+			"stage": "first_opening"
+		},
+		{
+			"at_ms": 3197.625,
+			"busy": true,
+			"ms": 894.741,
+			"pending": false,
+			"phase": "manifest",
+			"plies": 1,
+			"stage": "first_opening"
+		},
+		{
+			"at_ms": 6472.449,
+			"busy": false,
+			"ms": 30.474,
+			"pending": true,
+			"phase": "battle",
+			"plies": 2,
+			"stage": "first_opening"
+		},
+		{
+			"at_ms": 10766.24,
+			"busy": true,
+			"ms": 157.379,
+			"pending": true,
+			"phase": "battle",
+			"plies": 84,
+			"stage": "death_first_use"
+		},
+		{
+			"at_ms": 10944.941,
+			"busy": false,
+			"ms": 40.73,
+			"pending": true,
+			"phase": "death_intro",
+			"plies": 84,
+			"stage": "death_first_use"
+		},
+		{
+			"at_ms": 15225.867,
+			"busy": true,
+			"ms": 171.946,
+			"pending": true,
+			"phase": "battle",
+			"plies": 84,
+			"stage": "death_second_use"
+		}
+	],
+	"scope": "diagnostic wrappers call production super methods; legal 82-ply live fixture, not full gameplay acceptance"
+}

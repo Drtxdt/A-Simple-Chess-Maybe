@@ -1,0 +1,57 @@
+{
+  "method": "Real native Qh7 drag, no QA flags or seek; sequential window observations of uninterrupted production animation.",
+  "frames": [
+    {
+      "file": "continuous_00.png",
+      "after_drag_ms": 384
+    },
+    {
+      "file": "continuous_01.png",
+      "after_drag_ms": 721
+    },
+    {
+      "file": "continuous_02.png",
+      "after_drag_ms": 1046
+    },
+    {
+      "file": "continuous_03.png",
+      "after_drag_ms": 1386
+    },
+    {
+      "file": "continuous_04.png",
+      "after_drag_ms": 1713
+    },
+    {
+      "file": "continuous_05.png",
+      "after_drag_ms": 2052
+    },
+    {
+      "file": "continuous_06.png",
+      "after_drag_ms": 2385
+    },
+    {
+      "file": "continuous_07.png",
+      "after_drag_ms": 2720
+    },
+    {
+      "file": "continuous_08.png",
+      "after_drag_ms": 3058
+    },
+    {
+      "file": "continuous_09.png",
+      "after_drag_ms": 3388
+    },
+    {
+      "file": "continuous_10.png",
+      "after_drag_ms": 3708
+    },
+    {
+      "file": "continuous_11.png",
+      "after_drag_ms": 4054
+    },
+    {
+      "file": "continuous_12_final_battle.png",
+      "after_drag_ms": 27752
+    }
+  ]
+}

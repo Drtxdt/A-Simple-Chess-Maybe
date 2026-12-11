@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"checks":89,"failures":["Hints do not play","Mouse path h2h1c","Mouse checkmate","Different second line","A bare king can rewind","Explain the king guard and retain selection","Second occurrence offers rewind","A draw is not a verdict","Death set","Independent ferryman","Pause answers back","Skip on first meeting","No double charge or victory","Declining costs nothing","Continue after debt","Win does not charge debt"]}
+FAIL: Hints do not play
+FAIL: Mouse path h2h1c
+FAIL: Mouse checkmate
+FAIL: Different second line
+FAIL: A bare king can rewind
+FAIL: Explain the king guard and retain selection
+FAIL: Second occurrence offers rewind
+FAIL: A draw is not a verdict
+FAIL: Death set
+FAIL: Independent ferryman
+FAIL: Pause answers back
+FAIL: Skip on first meeting
+FAIL: No double charge or victory
+FAIL: Declining costs nothing
+FAIL: Continue after debt
+FAIL: Win does not charge debt

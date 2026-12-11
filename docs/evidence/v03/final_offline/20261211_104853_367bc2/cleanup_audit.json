@@ -1,0 +1,17 @@
+{
+  "scope": "Read-only recursive ACL check after launcher cleanup",
+  "checked_items": 19,
+  "package_sid": "S-1-15-2-1643142526-1880310768-3967078135-3421972955-1427189538-679261907-2155510954",
+  "remaining_sid_ace_paths": [],
+  "profile_delete_hresult": 0,
+  "profile_folder_exists": false,
+  "access_control": {
+    "bin_sddl_matches_original": false,
+    "bin_access_entries_identical": true,
+    "bin_sddl_after": "D:AI(A;ID;FA;;;BA)(A;OICIIOID;GA;;;BA)(A;ID;FA;;;SY)(A;OICIIOID;GA;;;SY)(A;ID;0x1301bf;;;AU)(A;OICIIOID;SDGXGWGR;;;AU)(A;ID;0x1200a9;;;BU)(A;OICIIOID;GXGR;;;BU)",
+    "data_sddl_matches_original": false,
+    "data_access_entries_identical": true,
+    "data_sddl_after": "D:AI(A;ID;FA;;;BA)(A;OICIIOID;GA;;;BA)(A;ID;FA;;;SY)(A;OICIIOID;GA;;;SY)(A;ID;0x1301bf;;;AU)(A;OICIIOID;SDGXGWGR;;;AU)(A;ID;0x1200a9;;;BU)(A;OICIIOID;GXGR;;;BU)"
+  },
+  "sddl_difference": "Windows added auto-inherited D:AI flag; DACL access entries are identical; raw SDDL strings are not claimed identical."
+}

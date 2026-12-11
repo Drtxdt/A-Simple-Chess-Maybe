@@ -1,0 +1,31 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+王作炮架
+  White options after reversal [14, 2, 9]
+  Last decision 8/5n2/3b2C1/7K/8/7k/7r/8 b - - 1 5 black_relic=1
+  h2h1c# 8/5n2/3b2C1/7K/8/7k/8/7c w - - 0 6
+  h3g3# 8/5n2/3b2C1/7K/8/6k1/7r/8 w - - 2 6
+
+马去马回
+  White options after reversal [23, 13, 9]
+  Last decision 8/5n2/3b2C1/7K/8/7k/r7/8 b - - 1 5 black_relic=1
+  a2h2c# 8/5n2/3b2C1/7K/8/7k/7c/8 w - - 0 6
+
+借象吃炮
+  White options after reversal [16, 15, 5]
+  Last decision 8/r2B3C/3b3n/8/8/7K/8/6k1 b - - 6 5 black_relic=1
+  a7h7c# 8/3B3c/3b3n/8/8/7K/8/6k1 w - - 0 6
+
+借白象·右
+  White options after reversal [16, 14, 2]
+  Last decision 8/5n2/8/7C/c4bBK/8/6k1/8 b - - 3 5 black_relic=0
+  f4g5# 8/5n2/8/6bC/c5BK/8/6k1/8 w - - 4 6
+  f4g3# 8/5n2/8/7C/c5BK/6b1/6k1/8 w - - 4 6
+
+借白象·左
+  White options after reversal [16, 14, 2]
+  Last decision 8/5n2/8/7C/c1B2b1K/8/6k1/8 b - - 3 5 black_relic=0
+  f4g5# 8/5n2/8/6bC/c1B4K/8/6k1/8 w - - 4 6
+  f4g3# 8/5n2/8/7C/c1B4K/6b1/6k1/8 w - - 4 6
+Verified 8 exact mate endings across 5 lines. Failures: 0

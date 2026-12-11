@@ -1,0 +1,38 @@
+[
+  {
+    "test": "flow_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 45.96,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/flow_test.gd",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "demo_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 24.31,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/demo_test.gd",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa"
+    ]
+  }
+]

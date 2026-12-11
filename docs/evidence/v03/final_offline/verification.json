@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "release_status": "wave-fixed bb46 package; native/GPU/default-suite results recorded separately",
+  "game_checks": 439,
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "exe_bytes": 132887648,
+  "mode": "actual export in zero-capability AppContainer; headless",
+  "run": "docs/evidence/v03/final_offline/20261211_113334_6b715b",
+  "artifact_sha256": {
+    "docs/evidence/v03/final_offline/20261211_113334_6b715b/acceptance.json": "5df0750962dd45f9f9e95b4b5453a0d8c40ab6c4ea0b7da801c85ed363b5a229",
+    "docs/evidence/v03/final_offline/20261211_113334_6b715b/cleanup_audit.json": "2d5727c6c2e2175aed262e57cd54a50a92b96cad0152f1edc5c3f17a2cc979a7",
+    "docs/evidence/v03/final_offline/20261211_113334_6b715b/game.log": "4545e7d8f4a6fb8394c9055fa307ca2c479c1bf778f88bfb4976fdc6b6dff28a",
+    "docs/evidence/v03/final_offline/20261211_113334_6b715b/harness_source/offline_appcontainer.cs": "7c654e6bece8c9ac68207b4eef554c267f1590a674f6d9b3ddb186f65b0355e7",
+    "docs/evidence/v03/final_offline/20261211_113334_6b715b/harness_source/test_offline_appcontainer.ps1": "6083d67cdb011ebc2410f14f1ea20976d4af99d564999505e213670c2f099a5b",
+    "docs/evidence/v03/final_offline/20261211_113334_6b715b/launcher.json": "b61d6d515c7a9583b0aabe9755ea592c8dbf065958f8d71911db63dee34c8225",
+    "docs/evidence/v03/final_offline/package_audit_wave_fixed.json": "2cfd6da5991843a700c38b658503a7ad4aa48bf122c615f5b667274a526bd39b",
+    "docs/evidence/v03/final_offline/package_audit_wave_fixed.log": "6bc37fb5628741035fdd869c6eb0d0f2f71855f66385253ada3d83276f8f53ae",
+    "docs/evidence/v03/final_offline/README.md": "3667f776a3895d4b44492e004d3991250ffa81a3bf9201816fe7449fe8e9ddb0",
+    "tools/offline_appcontainer.cs": "7c654e6bece8c9ac68207b4eef554c267f1590a674f6d9b3ddb186f65b0355e7",
+    "tools/test_offline_appcontainer.ps1": "6083d67cdb011ebc2410f14f1ea20976d4af99d564999505e213670c2f099a5b",
+    "tools/verify.py": "f557dc9d7ec09d94f7b042626f64ac270ef7f264e433c78404f02d441595594c"
+  }
+}

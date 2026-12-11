@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\clean_20261211_183109\\A-Simple-Chess-Maybe\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows\\A-Simple-Chess-Maybe.exe",
+    "--headless",
+    "--log-file",
+    "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\clean_source\\game.log",
+    "--",
+    "--qa",
+    "--acceptance",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\clean_source\\acceptance.json"
+  ],
+  "seconds": 46.51258660000167,
+  "exit": 0,
+  "exe_sha256": "392ec7687b0735977975314050cead2170558cabdfd41f2929b4a8edbeb50229",
+  "completed": true,
+  "checks": 439,
+  "failures": []
+}

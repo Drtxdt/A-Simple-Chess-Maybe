@@ -1,0 +1,27 @@
+{
+  "profile_sha256": "bb0662325931a72e637d444de48a2259acdd0a436ad94c80cc08e1601e2fbb57",
+  "bytes": 147227,
+  "phase": "mate_view",
+  "moves": [
+    "e4h7",
+    "b7h7c",
+    "h2g1",
+    "h5h4",
+    "a2a4c",
+    "h7h5",
+    "d6f4",
+    "h4h3",
+    "f7g5"
+  ],
+  "tutorial_done": true,
+  "fate": "release",
+  "ledger": {
+    "deaths": 0,
+    "debt_unlocked": false,
+    "debts": 0,
+    "failures": 0,
+    "repaid": 0,
+    "retries": 0,
+    "revivals": 0
+  }
+}

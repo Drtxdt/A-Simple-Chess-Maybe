@@ -1,0 +1,1084 @@
+{
+  "engine": "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+  "head": "ee6b8a87c47d65573269ef1f223f81d3d2f82c2a",
+  "before_source_sha256": "f3fd328ecf0e9d3c8b9e25b9028895c309664b0bcb84645d6cb9de02f9c5226f",
+  "runs": [
+    {
+      "name": "queue",
+      "command": [
+        "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "tests/v03_save_queue_test.gd",
+        "--",
+        "--qa"
+      ],
+      "started_utc": "2026-12-11T09:33:53.0710353Z",
+      "elapsed_seconds": 4.0102891,
+      "exit": 0,
+      "source_unchanged": true,
+      "source_before": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "source_after": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "log": "queue.log",
+      "report": "v03_save_queue.json"
+    },
+    {
+      "name": "transaction",
+      "command": [
+        "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "tests/v03_save_transaction_test.gd",
+        "--",
+        "--qa"
+      ],
+      "started_utc": "2026-12-11T09:33:57.1011751Z",
+      "elapsed_seconds": 2.8868397,
+      "exit": 0,
+      "source_unchanged": true,
+      "source_before": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "source_after": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "log": "transaction.log",
+      "report": "v03_save_transaction.json"
+    },
+    {
+      "name": "lifecycle",
+      "command": [
+        "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "tests/v03_save_lifecycle_test.gd",
+        "--",
+        "--qa"
+      ],
+      "started_utc": "2026-12-11T09:34:00.0036325Z",
+      "elapsed_seconds": 31.0143159,
+      "exit": 0,
+      "source_unchanged": true,
+      "source_before": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "source_after": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "log": "lifecycle.log",
+      "report": "v03_save_lifecycle.json"
+    },
+    {
+      "name": "lifecycle_before",
+      "command": [
+        "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "tests/v03_save_lifecycle_test.gd",
+        "--",
+        "--qa",
+        "--before-only"
+      ],
+      "started_utc": "2026-12-11T09:34:31.0268284Z",
+      "elapsed_seconds": 1.1977982,
+      "exit": 0,
+      "source_unchanged": true,
+      "source_before": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "source_after": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "log": "lifecycle_before.log",
+      "report": "v03_save_lifecycle_before.json"
+    },
+    {
+      "name": "interruption",
+      "command": [
+        "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "tests/v03_narrative_flow.gd",
+        "--",
+        "--qa",
+        "--interruption-only"
+      ],
+      "started_utc": "2026-12-11T09:34:32.2329475Z",
+      "elapsed_seconds": 6.9441895,
+      "exit": 0,
+      "source_unchanged": true,
+      "source_before": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "source_after": [
+        {
+          "path": "project.godot",
+          "sha256": "b0cb8f4dae1ad930c3238a627fdc27cd7c277fe658995f09e7f9a62fa2289532"
+        },
+        {
+          "path": "scripts/main.gd",
+          "sha256": "60f299cc37e33c0ffbd3b4a082496130e0b3ab84de208f2231d948c34985e853"
+        },
+        {
+          "path": "scripts/core/save_store.gd",
+          "sha256": "2c0b40749e9c352458f1f310cb391663e96e0a9c23ecc5eae6db190d3720a982"
+        },
+        {
+          "path": "scripts/flow/save_coordinator.gd",
+          "sha256": "c4168a61d1e3587237cf7af74bf24c85c8c6eec22edeaa11e1ed15b46403d72c"
+        },
+        {
+          "path": "scripts/flow/narrative_controller.gd",
+          "sha256": "9f0e01eba48b9e26b0580ba8f313767a23e2c446f12242d128555d9e7c413ac4"
+        },
+        {
+          "path": "scripts/flow/coach_controller.gd",
+          "sha256": "f4c0bf328b59959323bccb5b56a5398f2531376a237f9bae1ea5163c7c2fe7e0"
+        },
+        {
+          "path": "scripts/flow/lesson_controller.gd",
+          "sha256": "9200826ecd59d040b2805ef77719de2049a2c0b8728bf302d3633fe71a220528"
+        },
+        {
+          "path": "scripts/flow/reveal_controller.gd",
+          "sha256": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb"
+        },
+        {
+          "path": "scripts/view/board_view.gd",
+          "sha256": "c41185fc85a00afc9c941b71167ba42be7124b3db175d4a3f443a5d85c10cd6e"
+        },
+        {
+          "path": "scripts/view/opponent_actor.gd",
+          "sha256": "72bf5889e6b9b95ef9da2580d1b37fde8e5632bd0d2ebb72cb29dda472f921ea"
+        },
+        {
+          "path": "scripts/core/encounter_memory.gd",
+          "sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac"
+        },
+        {
+          "path": "scripts/core/coach_history.gd",
+          "sha256": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503"
+        },
+        {
+          "path": "scripts/core/coach_solver.gd",
+          "sha256": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632"
+        },
+        {
+          "path": "scripts/core/opponent_policy.gd",
+          "sha256": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01"
+        },
+        {
+          "path": "scripts/core/rules.gd",
+          "sha256": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366"
+        },
+        {
+          "path": "scripts/core/board_state.gd",
+          "sha256": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6"
+        },
+        {
+          "path": "scripts/core/lesson_model.gd",
+          "sha256": "54a539ca12dcd940096d5029025f74491f94518a89e4a2cb3db9ff2c48a5387b"
+        },
+        {
+          "path": "assets/data/coach_graph.json",
+          "sha256": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5"
+        },
+        {
+          "path": "scenes/main.tscn",
+          "sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7"
+        },
+        {
+          "path": "tests/v03_save_queue_test.gd",
+          "sha256": "b13d2c0720a7462b48a4e88bb809f89ab5381d7539d5759d38b85b1111b2e9ae"
+        },
+        {
+          "path": "tests/v03_save_transaction_test.gd",
+          "sha256": "95bfaf2c4fdd5d9607d10e7704f655555bcb6b6746a619b93032aac945f29149"
+        },
+        {
+          "path": "tests/v03_save_lifecycle_test.gd",
+          "sha256": "fbe3842596ef35b9798bdd001cfc834e0b3a9593a251971cb26e954778a8fdf7"
+        },
+        {
+          "path": "tests/v03_narrative_flow.gd",
+          "sha256": "783c87524f93ca94a5a9f218c1844ee0267b25721eec94cfc1c61e8402121fde"
+        },
+        {
+          "path": "tests/v03_narrative_test.gd",
+          "sha256": "c29e4e395829f1bbef1b73e04166e870b96d1844ddacc06eb37d09d1e8419ddd"
+        }
+      ],
+      "log": "interruption.log",
+      "report": "v03_narrative_interruption.json"
+    }
+  ]
+}

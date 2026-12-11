@@ -1,0 +1,447 @@
+{
+  "source_dir": "tests/runtime/capture/appdata/TheLastCourtesy",
+  "captured_at": "2026-12-11T19:22:06.078149+08:00",
+  "file_count": 83,
+  "total_bytes": 21297882,
+  "scope": "QA long-run point-in-time userdata, not initial save size; no save bodies copied",
+  "saves": [
+    {
+      "file": "qa/export_acceptance/profile.json",
+      "version": 3,
+      "bytes": 4814535,
+      "sha256": "d146a8933e54dbbdcb8ffb8fa38541b93652e1f1029ed9885dc421ed28dc6fd6",
+      "body_checksum_valid": true,
+      "body_sha256": "ef66ba02152db6f882afb4bc1b4477ec47444b6b4e8e1201b8b2d0eef0c79a08"
+    },
+    {
+      "file": "qa/export_acceptance/profile.backup.json",
+      "version": 3,
+      "bytes": 4813887,
+      "sha256": "b917828e858616c03be6cdc1ed4f0c8613f2d8ad5afe471510053c03a3b1398e",
+      "body_checksum_valid": true,
+      "body_sha256": "dc37ae04c0b0f2a2ae7776d54ea2c0394bcb7914bbeddf00796f2bd81cc0efe4"
+    }
+  ],
+  "offline_endgame": {
+    "file": "assets/data/kbnk.bin",
+    "bytes": 5242880,
+    "sha256": "26b5f68bc15f1e41632721d6da734cecc7f183261ecb92100f5ab98eef4f6f2d"
+  },
+  "files": [
+    {
+      "file": "logs/godot.log",
+      "bytes": 578,
+      "sha256": "32f93eba35e1cd309d2a33b4890314af1720607371158886576582be543cc97b"
+    },
+    {
+      "file": "qa/export_acceptance/profile.backup.json",
+      "bytes": 4813887,
+      "sha256": "b917828e858616c03be6cdc1ed4f0c8613f2d8ad5afe471510053c03a3b1398e"
+    },
+    {
+      "file": "qa/export_acceptance/profile.json",
+      "bytes": 4814535,
+      "sha256": "d146a8933e54dbbdcb8ffb8fa38541b93652e1f1029ed9885dc421ed28dc6fd6"
+    },
+    {
+      "file": "shader_cache/BestFitNormalShaderRD/c4b1d2e5a1d6f84559f49734aae94706b402e2be89eae7753b8b413800d96d42/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 852,
+      "sha256": "ee07256ac865092c4cc1235e1adfe1578753c90393fb0000be236128b6c36490"
+    },
+    {
+      "file": "shader_cache/BlitShaderRD/ae4daaa7a60bb17ebd7e9de5db9422fb448b52ad89776ae7aa53fee442f7cc60/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 6484,
+      "sha256": "25af9375a992468423fe69e34a93308c522aa2bcf0be45e80b46561813194b99"
+    },
+    {
+      "file": "shader_cache/BokehDofShaderRD/8c692c9cd2f46f54f2c82d9a4a12be5f889d873a3c9698546a6eb5ec0c263647/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 5876,
+      "sha256": "8e3e5feebe851121b3b02730d2de901328ba23dca1e2b7cef3581fcf779f3d19"
+    },
+    {
+      "file": "shader_cache/CanvasOcclusionShaderRD/606df5c981910bc4bc719cf497719273e80d1f314f65e68820bf8e2111368cdb/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2920,
+      "sha256": "916c62736da4eeab2cd5728d1297ebb54bcec10c818cb9360db08b3a711ee087"
+    },
+    {
+      "file": "shader_cache/CanvasSdfShaderRD/a4f6d732dba9a4cc0c37a1ca52936369e2ee148e9d03efe1b81bfed822adb1eb/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 4776,
+      "sha256": "90e9b5122f98e0777cdedfd3ef5a64a41a1f1e74a7bac437d8a2b9bcf28c8da7"
+    },
+    {
+      "file": "shader_cache/CanvasShaderRD/5454ca85157b6953b76bf324ebe90594c466e36301bf1b3e6adcce117d705c79/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 39424,
+      "sha256": "83d8e4ae585f1ce772a9f83d3cd83dccf7b8bd0c7cd2c346b20eb14d117a84fe"
+    },
+    {
+      "file": "shader_cache/CanvasShaderRD/5454ca85157b6953b76bf324ebe90594c466e36301bf1b3e6adcce117d705c79/89e0c5a264d1558e7bc2ca0dc3d0afd834fbe7b6.vulkan.cache",
+      "bytes": 23900,
+      "sha256": "0f72b35618e9fd47138b02916ec665bd6c6af8c664637134ff28598e77421c14"
+    },
+    {
+      "file": "shader_cache/CanvasShaderRD/5454ca85157b6953b76bf324ebe90594c466e36301bf1b3e6adcce117d705c79/8f9335de72e837eeead40640cc01fddc5baf5a7c.vulkan.cache",
+      "bytes": 23584,
+      "sha256": "c98fa6f94815c8dec46809cf5ba79ad09d1d23f3f65e363be641cb4fc6be0d7a"
+    },
+    {
+      "file": "shader_cache/CanvasShaderRD/5454ca85157b6953b76bf324ebe90594c466e36301bf1b3e6adcce117d705c79/cda6e322446ad0e17ef214d5b4e52bab23b6666a.vulkan.cache",
+      "bytes": 24772,
+      "sha256": "8ad8472585cbc5780a4b20deae066d2aff9cd93ab8393f4b13cec6354c207a4a"
+    },
+    {
+      "file": "shader_cache/ClusterDebugShaderRD/25eb5280da03a5dfefcf122ab21c9f6184c2a0d8edfb398d0b9e784c99ede8d6/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1720,
+      "sha256": "b1d61c0027b8b80ac1d11edfab3cc381466a7384c3316a253e0f7a27321a097d"
+    },
+    {
+      "file": "shader_cache/ClusterRenderShaderRD/092c9f39b8c42523662d45db394a8d4f7f068d617876866d55d9fd69e5afb357/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3108,
+      "sha256": "e73f789b591ad6eba45d6b777470d825eba1cbd125592ee3363031f8a4546c40"
+    },
+    {
+      "file": "shader_cache/ClusterStoreShaderRD/77e74456f71eccced2f4bd06086f33d4ae56a013ce717690f960759226272eb4/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1196,
+      "sha256": "27a157dec9a3d46747f330ce34d06d78acee69d65ec29446fd9017e0febffe06"
+    },
+    {
+      "file": "shader_cache/CopyShaderRD/c374588e7ae9bf64919d0186bea3104b4f721cc0691d284a9998e1e7d06c5eb8/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 13948,
+      "sha256": "2b3ac71c62569e1dbca703cdff4042fb092124bb57b7b413322f44db0a7c3b4a"
+    },
+    {
+      "file": "shader_cache/CopyToFbShaderRD/72456b3a82af4da12c412275d4c8ffa4a6a5447d9daffeeef86bc16965803813/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 5464,
+      "sha256": "fecf3c5cfc0da49e0ce90a477f7e31865992273b44407fa478303ce2434a6f85"
+    },
+    {
+      "file": "shader_cache/CubeToDpShaderRD/da14e2c9b701a4bd7336b87667bf4f3b4f645de09781824763d2bbceead56c83/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1312,
+      "sha256": "40d5ea5422d99d49bf731b40693065b68bd5928d3c1dc5462e71f5fb3de10330"
+    },
+    {
+      "file": "shader_cache/CubeToOctmapShaderRD/7a5a6871c4fae131d3fef2e125ac23cbe81a1a042028f8c294461282de463c9a/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1080,
+      "sha256": "e1cad18c059fe53b756f08cd2e9b0063b5e419034e5cd5859567c133a34d51a5"
+    },
+    {
+      "file": "shader_cache/FsrUpscaleShaderRD/a8da3dfed3e309742ca78c4162d15f2ab08af4f694a51407089ecec1d1be54be/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 11500,
+      "sha256": "b583beaa4ef62115b9230ae25a0c2fea14daf72734a595d491d16133ba06969e"
+    },
+    {
+      "file": "shader_cache/GiShaderRD/3fa2391092c717dea4bdf7f4f65ccf42ffd4018c158c431a4e234d9fa17737a6/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 30500,
+      "sha256": "4782fa0c56f9c4422391ff4104afd26cf28b41c15b3686dbd7ba410448e0c584"
+    },
+    {
+      "file": "shader_cache/GiShaderRD/87dc8f2e3eb0653ed625d759392e8a08fcd79fe90d61dcc8f6ce34a8cfe35f7f/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 33892,
+      "sha256": "eedba64c356be7d66e44078931413fb310059efad165cc3c3098038d6897ae64"
+    },
+    {
+      "file": "shader_cache/IntegrateDfgShaderRD/4d699e26d43b88b86cb33c2b829767ea8e935055bb48dea880f66eb29760577a/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1992,
+      "sha256": "efca5e66472cebd16a695490ad4f03c56c6793c99461deee25c9f51a9185644b"
+    },
+    {
+      "file": "shader_cache/LuminanceReduceShaderRD/c759f2761a12e9ff1fa625818963f94aa0ff511eb314a313ea89c615c37dd078/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2780,
+      "sha256": "7fd68149df3223adf25606c47fa37bc6babb6c4f49c2552a46b01bd959b8aef4"
+    },
+    {
+      "file": "shader_cache/MotionVectorsShaderRD/4d3ba0c01e8b64c74a0f2f0fd20ddc8099d56cfbb3ee9e7dbe6dc3c54c174725/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1628,
+      "sha256": "fe7f7e4c784f437a34498c3fa9d85490f7de4296ef72a8f29aafac4329d054ea"
+    },
+    {
+      "file": "shader_cache/OctmapDownsamplerShaderRD/17404978f453a0a0388dfb81b2d08f173476d2c3b680e2e6aa35bcf438e24f11/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2896,
+      "sha256": "899b62167a2175aa9d3a8ef5f95a27cd917158358423a7fa14a23d19dd7add89"
+    },
+    {
+      "file": "shader_cache/OctmapFilterShaderRD/cd03c4ea34362e2724f4d4536156039ee5ca21c31167b8840dfc65dad2d6bb11/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 23104,
+      "sha256": "bff64714db0c97c731aabb598f7d6ca6d9734fcd672ebc882b669d22cca89d59"
+    },
+    {
+      "file": "shader_cache/OctmapRoughnessShaderRD/8470960c68b74292e24251e3b7e41d28e9a5054dce0cd1d77c2a2a865a10af43/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 5208,
+      "sha256": "108eec3dd875586f117adeb609d90a2165be4623f63e21819a47ef24f7c1521c"
+    },
+    {
+      "file": "shader_cache/ParticlesCopyShaderRD/ce2b95c8a6b9e21f14c989c3ca095de77d9bb5e86213ae4180fb97cbd2c02a10/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 44972,
+      "sha256": "4e6d6cc41493c630d4ccd3560ab18a5b47a1b9f8f29234495feb95ff0216ce14"
+    },
+    {
+      "file": "shader_cache/ParticlesShaderRD/f645828ab356b17f1478c77373935ecd2417e1c227a96b62417396293d13970e/07b5904b662900d90454c39c46885098de79aa4c.vulkan.cache",
+      "bytes": 6256,
+      "sha256": "ff99b44f466dc5a5820d87a11d99913a7cbe4ea1c08b7c2ea34f774b634a00c5"
+    },
+    {
+      "file": "shader_cache/ResolveShaderRD/58e536c56eaff31a31ef93f224579af7b242a06469b7b0a7736cdeb7e16898b6/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3904,
+      "sha256": "4fe9b29cccabd81c155145f55b97308c86aee8f174178dad9b39cb5f2f17dc95"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/10d6bd78f699ee5c66d98bcae1af3dc8f600ba10.vulkan.cache",
+      "bytes": 69256,
+      "sha256": "fc536a9ed6373433aa91d2a634ff3a59bcae7c773018f1d0bf29a2bdfc25ab85"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/2437e70d0170ff8bb5719e2240323dedae7447ec.vulkan.cache",
+      "bytes": 66284,
+      "sha256": "11f67aed32dc3a1531add63a53b6c2366f65d4e78037dd22e72673dcf1ced980"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/347259af253e6bbec7ad5c69332af5ca731015aa.vulkan.cache",
+      "bytes": 58708,
+      "sha256": "47cbb879a9442360f8fae676e8a9175474b75da096053a00c39c6535a9924679"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/64585a294a195444fb848928ddc937fc030ecb60.vulkan.cache",
+      "bytes": 67060,
+      "sha256": "3c7489ad861ddcdbe33aa279bbe07a2cd01d1529f07c3a8b8baa0367e9ccc0d8"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/71987fde93e44d136b0c93051427965169eb7b35.vulkan.cache",
+      "bytes": 64588,
+      "sha256": "6540481d0261effcf5e12a57e08f3f98b2bb83e91df86b1477dc48fcaded4fef"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/8a33e3448804a106dc84cf085356a6f6afc878ff.vulkan.cache",
+      "bytes": 68132,
+      "sha256": "691df1e25ae58feb17351ba791301909b5e84709e51ff0d52083a98f1aa8692a"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/8e33d807274cad421bf40daec5fcaacd367bc59b.vulkan.cache",
+      "bytes": 66572,
+      "sha256": "66c5cd3ded04984131426c17a53550e3db25f754ca3926d6742273728355fb52"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/8f9775aa9848a8da78074e0c904dbb651cd00d3b.vulkan.cache",
+      "bytes": 70664,
+      "sha256": "0f92765161d507a104661be1749a08bf0e02cde86cf9f10ba3f3e345d936f4b3"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/9ae935cd107ff04dc4904f4d9a48208144d11fe5.vulkan.cache",
+      "bytes": 112840,
+      "sha256": "d5aa5cfbf81e90e6492f60baa5e5ede2bafb30869b2ed62dac8dfff405b3084c"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/a733bf9a089899a800ce65e243c9462af8238703.vulkan.cache",
+      "bytes": 68024,
+      "sha256": "fe61848e969f0b3caa890253fc378fb60ce364e10323286b8b846b99dd6b3126"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/a784797763b72ce058effad41b273eb697df9814.vulkan.cache",
+      "bytes": 106424,
+      "sha256": "e57e9265c4e22a16e755c606698555e62e01c2d451725c026ee43d72810bb4d6"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/b600e18e20b53d8932999d48838b29553c586934.vulkan.cache",
+      "bytes": 108956,
+      "sha256": "9cafbf61f79e26338bd7683b8ea9c3c89a8f5dac3dc0c0389e21e855290cc1b9"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/bae6fd5b541168c4dd8dfd93d360db93111b5801.vulkan.cache",
+      "bytes": 68292,
+      "sha256": "b9b1ba2a7a49e0a75c2b2d60e750c90574112326b2d4c96d6b72ee53e4eac970"
+    },
+    {
+      "file": "shader_cache/SceneForwardClusteredShaderRD/cdfe2a8d86deff48154b1cd0d6e857301f5e37f0d8930754f63ff9c2c85045a6/fa6a034a6f006b108578d01eed082b1ebb1faa03.vulkan.cache",
+      "bytes": 129664,
+      "sha256": "2e5b7115e79bb3b3267fada46cc98f2289e8e915f2ea14307d05d4e6eddf05c1"
+    },
+    {
+      "file": "shader_cache/ScreenSpaceReflectionDownsampleShaderRD/f6b46656954490c0153a8a5200455cc0834ec5881821ec7bf328b4c688fc4f6f/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3724,
+      "sha256": "5817fcb95130352f076c4494d2c6ceaefdce1ca45583eff9dc7c4477fcaed0e7"
+    },
+    {
+      "file": "shader_cache/ScreenSpaceReflectionFilterShaderRD/fda60a18cb83e7ff26ce7ee2f43dce1d37326b2767d06922b0e5f9356abd1a1e/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1624,
+      "sha256": "74014535e3a42dc41ec0b113b6780e268cbc0ad840211286b15273c04b9b196f"
+    },
+    {
+      "file": "shader_cache/ScreenSpaceReflectionHizShaderRD/4c407c9b5cd4f954c012a0de78629e18a5e9268536eb1d78853c8a247ef0a772/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2912,
+      "sha256": "404a56d081eaecace24360c461351b512cb38459f8532bebe9ee3f1d4690adb9"
+    },
+    {
+      "file": "shader_cache/ScreenSpaceReflectionResolveShaderRD/b29422945b4d1600883d0fcf89124633e34efb678505e5bcb9fdb6623fbfb8d4/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1616,
+      "sha256": "653beeac91e0bf86231b794424b5ddc6abe52299409a700df700fc75ef4abfdb"
+    },
+    {
+      "file": "shader_cache/ScreenSpaceReflectionShaderRD/a2d0cb08973e8562ed3b82d74b6f0f1ecf1dbd2ac788049eaa06925ad6c28bed/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3868,
+      "sha256": "574b19b87166af074145f8816fa8eb7bc9680ea02f53da2dc77c61cdd5948084"
+    },
+    {
+      "file": "shader_cache/SdfgiDebugProbesShaderRD/05e9a03efe957bf14f0a60730a97ab25e037f5a3f347b3427feb9723fd82fb1c/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 7756,
+      "sha256": "ad309b1ff05b48c4f9fb9719c511dd4b07a0b448b376908e9890dc033e182d70"
+    },
+    {
+      "file": "shader_cache/SdfgiDebugShaderRD/365142e07e83cbbda433d4ed971a1c8413d3a400e8646e2ed2a0f7dda127068a/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2256,
+      "sha256": "5e120521cc75a2f09f8aab7a8877f193e78492876b1a1b78c57f399db9e03b73"
+    },
+    {
+      "file": "shader_cache/SdfgiDirectLightShaderRD/59245d18d90efd79551ef5eda25bbda9867cb893341a1d23b0f75db5d4490716/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 16636,
+      "sha256": "6cf29c41017673bf3cafc23912935fd21ccae42c7bacc162d651516a5dffc1e5"
+    },
+    {
+      "file": "shader_cache/SdfgiIntegrateShaderRD/f20a6d93247c8e2db82979d4e6477fa070ed91e03db2b1320e32dffabdb4ff23/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 12088,
+      "sha256": "08bc5c46bbdb3d62ac363a1f1840c53ba868a7f62052a5b5676d2906bc7c87b0"
+    },
+    {
+      "file": "shader_cache/SdfgiPreprocessShaderRD/548b5bca0563ad9662e1e9577ac4921dfc156154487ba331733b0283ce26fcb9/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 14304,
+      "sha256": "a49621399aed8f4737118420a98fe8f5479ff5c3626dd9fa0bec8d36076a56e0"
+    },
+    {
+      "file": "shader_cache/ShadowFrustumShaderRD/248bc9deb54d10af912f2da1bd4b006bc43cfe08659a206fa573baf48e4050e0/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 696,
+      "sha256": "bb5f1c87be952299077d24be290aecbe43d6bc51bd441577cd872830dba995b0"
+    },
+    {
+      "file": "shader_cache/SkeletonShaderRD/e6bc641e2a094416c99b1294ac5e453c55d24e0b62c1da47c8f7f93ae7877bfa/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 5140,
+      "sha256": "bbc27afb515e77df33716392d530f8cf9f442205228a88a9a14f6663ccfbfc52"
+    },
+    {
+      "file": "shader_cache/SkyShaderRD/25c4162ba5ed1f15e722f73bf07201837a6ae7b301288dd32ff9f71634118d9c/0fa1946a11e1cca806ebfe4b3b4ac7f723d8b701.vulkan.cache",
+      "bytes": 15384,
+      "sha256": "73460aef192686e1f1c744653a290e3ab5bd4f9cc5dd3e691f14135613dd9973"
+    },
+    {
+      "file": "shader_cache/SkyShaderRD/25c4162ba5ed1f15e722f73bf07201837a6ae7b301288dd32ff9f71634118d9c/ff1961ca0c4c55a79eb12f819a7b6345801bbbaf.vulkan.cache",
+      "bytes": 15696,
+      "sha256": "c010c13f5bf98eced7b536f2cd7af249319af82891225b2ac15b792602b0718e"
+    },
+    {
+      "file": "shader_cache/SmaaBlendingShaderRD/d7b7c8cec00f24f9aa8db356b4df88c5fe032d38ce38673bd520c280c936fb80/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1940,
+      "sha256": "43393ff8bbf87f3b67dea27116bd9a7b10c7f6cbaa8c0d34a603387a4cc827fa"
+    },
+    {
+      "file": "shader_cache/SmaaEdgeDetectionShaderRD/8879d099a2601bd01d4582b1e86a091c5f89a7bc46aecc9e805410f75bcda245/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 1400,
+      "sha256": "4e965be68628f18437d4a7e4ad2eac20e1cdce027ceb03ba492e457b584b8582"
+    },
+    {
+      "file": "shader_cache/SmaaWeightCalculationShaderRD/de1d49d5ff947e8b8382f43a79f57c4cceb02eed6f86d5175093ca63e94052bf/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 4496,
+      "sha256": "7087bf9ec0924ab62084c1043f0f2ecd4c14c3a00525b14d7be039a1c2214285"
+    },
+    {
+      "file": "shader_cache/SortShaderRD/d8d77897b86870d358bf870233e14233981c2db9ff06641cd8f405379ac8872f/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3020,
+      "sha256": "5a256d1878adf2679aef1c77d8b0c13f3adf6059532d145c7ffedcb5ddb39eae"
+    },
+    {
+      "file": "shader_cache/SpecularMergeShaderRD/70920fc883de48dd253fbc2503dd8f4e65941df0da07e074541df12df090de98/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3268,
+      "sha256": "abcbf21636646d4670474a55a183f91bed3017a83878fc22907b24884a78a1e9"
+    },
+    {
+      "file": "shader_cache/SsaoBlurShaderRD/379e714dbee2f412e6657f0557a56dd9f4a00c93ed1aef7af78b047b59ef4bcb/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3036,
+      "sha256": "8f290b1045acd117ddc0f9249000335ac5ef2c43280c647ff503a2db675d40e4"
+    },
+    {
+      "file": "shader_cache/SsaoImportanceMapShaderRD/72382d26e5b22e99ee9ed29670565e78ff7ee01c960072119a5be86db2ee0fc8/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2536,
+      "sha256": "850d901fc358c8d6fbc1972ba58f6c122335d23e84d6685fc5ebd1ca631aefc0"
+    },
+    {
+      "file": "shader_cache/SsaoInterleaveShaderRD/cb27e637ffea15e2c6c4ae1b2c90deac962dae9481ef866601d8ecb863d6a9b6/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2696,
+      "sha256": "58aee779df6a535ace4914b428476ad5b88c0b4a93b1ff046702354ad63ed508"
+    },
+    {
+      "file": "shader_cache/SsaoShaderRD/40091d5cef6924b0632dfb92dbf5a6c61f97edd6dd653d20e2c7662009912eed/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 14364,
+      "sha256": "9d8dab0d62c86a6a82b255f7c0b54ccb428360456eed7b236a99222bf97aff5b"
+    },
+    {
+      "file": "shader_cache/SsEffectsDownsampleShaderRD/d2ccd37f99a0b00eca4ba6f53cddf8d03f02119a69a0b02dc777026129561703/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 9604,
+      "sha256": "3dee2e6b3a436d67e07457d1d280e1f3e068e0ae5972c41cd623a7e9b1adccb4"
+    },
+    {
+      "file": "shader_cache/SsilBlurShaderRD/4f0d60ba5581090f5efc9941b040e46832bf6864d77d52e8631cea227b5d8279/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3112,
+      "sha256": "c2a6492784ca10300a21b0881860834bc59fabf3584c87944332fbacdebde951"
+    },
+    {
+      "file": "shader_cache/SsilImportanceMapShaderRD/bf370911d6b5be81e5fbf6014d236deb74697ee1b3e2eeb870f5140913d9bee6/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2580,
+      "sha256": "359337fe4eae2a9a6c7c2035088ec5390943cac2b3af43521067eb7693fd8488"
+    },
+    {
+      "file": "shader_cache/SsilInterleaveShaderRD/0f78dde6bc33a0264706f9a466ae77f41b24641381aa171c2b1ee40923f6547c/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2840,
+      "sha256": "e0c97c7944387ab11840063eddfa2a35695a336f2927f719887d1c3b8310c56e"
+    },
+    {
+      "file": "shader_cache/SsilShaderRD/17c51ec55574b54c0834b41688f478d19599eb3f90a1230981e06d74d89473e1/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 14184,
+      "sha256": "6ba5106f62fa4594a4848d8ee09472dc4555e9158b2fd223a4595625b76d3662"
+    },
+    {
+      "file": "shader_cache/SubsurfaceScatteringShaderRD/4870fb4fc36514a7031473d566046fc2841628db992f9421056a8dfbc0830d97/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 5120,
+      "sha256": "b8abf74b09d5596a2f59f80b809e3ac1fbbdd0b4536036de35883131bd8aa4c0"
+    },
+    {
+      "file": "shader_cache/TaaResolveShaderRD/a1ca2d745847530de0720910ad5bfa2466e0ab33647b7a631f2900d7b4617a60/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 3664,
+      "sha256": "a7acc18932fe803c687513c524f5846477d775f20110032ad55c2012200a0278"
+    },
+    {
+      "file": "shader_cache/TexBlitShaderRD/fd9c885eab1da0d330a04ebfd7796019cde57f82208202f3bfc96cae74155212/1e8995c9eb0e9b0b053035999de68595c521a33e.vulkan.cache",
+      "bytes": 6316,
+      "sha256": "804abfd247e747b36dfdef4b2b16f71390ad77f948546562bd7593bdde23c5d9"
+    },
+    {
+      "file": "shader_cache/TonemapShaderRD/1b9049fef136690ef56085339cc9ad699de6d63e5d3afa1677201c6dedd6f2a8/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 23436,
+      "sha256": "2b2d12c78d0b3c690d3daf87af22d0f94d7f9e2ab361fd4f548ca381fe26a97c"
+    },
+    {
+      "file": "shader_cache/VolumetricFogProcessShaderRD/7ac17802c709a8ec8fb2d47fade023ddd95a3c675451c8e53ce81469b4ce8b5d/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 28388,
+      "sha256": "5fc8b609906a516843eec534c2c355045a83e7d0543408b6cd72c86b44e31a75"
+    },
+    {
+      "file": "shader_cache/VolumetricFogShaderRD/8454dc7c2a5c9574b6123e01388a4c83969bb236ab7422fd0eb06b91dd9f7449/3377d4ca9d0fc2e16f62596ee37d619e8e7e3f54.vulkan.cache",
+      "bytes": 3172,
+      "sha256": "39b53aa503547f042f84dff1cb4d33bbd61f64148040d7f27e0c3fe76227dee8"
+    },
+    {
+      "file": "shader_cache/VoxelGiDebugShaderRD/e7afc074bea566006e261dd7312ae8e5c1a6a22e1eab6aa29b590ca925df679b/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 4808,
+      "sha256": "ead60140d9e1cde2f27f9637b80fddc3a82ada2ed50dfe932eed3e241e37f640"
+    },
+    {
+      "file": "shader_cache/VoxelGiShaderRD/cf478b2dd85c8c4b0519274ac94659b26ee34e27a1714122915056a7010b4b7c/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 21968,
+      "sha256": "e9f0ef42110d5ff91854d2772784c9fdcf40f87ea4fb0a0f06e622f2000374ae"
+    },
+    {
+      "file": "shader_cache/VrsShaderRD/fa59a74699f8241cd3f8174eaef045dc8d40f3b29bf36af5414713c289f82717/8305c75c1294a9f00656f0f14344bb8bedcfe4e7.vulkan.cache",
+      "bytes": 2560,
+      "sha256": "8a64917f994c33336e2e9c7aacc04709ef0330199ff1192000b6fcc9818e6172"
+    },
+    {
+      "file": "vulkan/pipelines.forward_plus.nvidia_geforce_rtx_4070_laptop_gpu.cache",
+      "bytes": 9942162,
+      "sha256": "151952de62c2078f53685ef07cb22f31f0b457878e8e4339f7f8a256e36f868c"
+    }
+  ]
+}

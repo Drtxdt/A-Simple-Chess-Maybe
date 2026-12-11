@@ -1,0 +1,291 @@
+{
+  "checked_at": "2026-12-11T19:52:12.500901+08:00",
+  "scope": "Independent log-completion, discovery-list and SHA audit; no Godot/test/GPU execution",
+  "source_unchanged_during_run": true,
+  "source_still_matches": true,
+  "source_files": 285,
+  "all_passed": true,
+  "entries_including_first_import": 35,
+  "default_test_invocations": 34,
+  "distinct_test_scripts": 33,
+  "first_import_entries": 1,
+  "reported_numeric_checks": 11252,
+  "numeric_count_scope": "Sum of reported numeric counters only; not distinct cases or human success data",
+  "tests_without_numeric_count": [
+    "content_test",
+    "campaign_test",
+    "ink_reversal_proof",
+    "v03_coach_variety"
+  ],
+  "import_diagnostics": [
+    "WARNING: 66 ObjectDB instances were leaked at exit (run with `--verbose` for details).",
+    "ERROR: 31 resources still in use at exit (run with --verbose for details)."
+  ],
+  "import_diagnostics_scope": "Known source-editor addon exit diagnostics retained; clean staged import and release are separately audited",
+  "changes_since_pre_wave_candidate": {
+    "assets/shaders/surface.gdshader": {
+      "before": "be5b473ccd1684b8e529e30c90a35bb59e90a4af3e324afefa7533db5ce0ff42",
+      "after": "7055ed9ab7dc4beafd9f5173ddcbdee19e1061304154e9490615f8086f421646"
+    },
+    "scripts/flow/reveal_controller.gd": {
+      "before": "fcc0859c38b7a0de18ffe43575f5bb3c8d6a45359191684e9e69bae8266944fb",
+      "after": "040f8d66fe7ea7b3f06b2f41916739bfbdfa98174064eb420c729dd1ad56a6bb"
+    },
+    "tests/v03_reveal_test.gd": {
+      "before": "fdda1ce98b05909b72cecb5d1e2453afa2da36bd35320e99ba1a1218879227a0",
+      "after": "0aa75f3a03224cf66deb6cb3f8b924dc4e120042e6f37598412d6881abd4d7f8"
+    }
+  },
+  "coach_source_overlap_files": 11,
+  "coach_source_overlap_matches": true,
+  "coach_scope": "Earlier full14 execution reused only for these identical11 core inputs; not a new full rerun",
+  "export_raw_source_overlap_files": 219,
+  "export_raw_source_overlap_matches": true,
+  "export_generated_inputs": [
+    "project.godot",
+    "export_presets.cfg"
+  ],
+  "export_exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "verification_json_sha256": "dd11a3f9ccbaf97e3b380c2ff89f43a1b53e764297ced113ec1e9d81e9cd80fc",
+  "verification_source_sha256": "5483aee09b25a9ce7767e4adcebac75eb12cbe2249f225fa6f210f73e95caa20",
+  "completion": [
+    {
+      "test": "rules_test",
+      "script": "tests/rules_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 7280,
+      "log_sha256": "4f759650214fb3808a6274bcfa9426c1878af2e31b8d7c6ef938b369e54f691e"
+    },
+    {
+      "test": "content_test",
+      "script": "tests/content_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": null,
+      "log_sha256": "87da291fcb3ba3b81344ca19bc534018cf5777e6651610027aa30fa62428242b"
+    },
+    {
+      "test": "endgame_test",
+      "script": "tests/endgame_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 320,
+      "log_sha256": "116151b729778c97b569ed540d30f3b93c97079473d41ef96e4b1eb10a74b624"
+    },
+    {
+      "test": "flow_test",
+      "script": "tests/flow_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 182,
+      "log_sha256": "e862be09423095385f448c49acfe75de031dfb921e01b60dfed1699a9da9c74b"
+    },
+    {
+      "test": "campaign_test",
+      "script": "tests/campaign_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": null,
+      "log_sha256": "92d27e46e6b46e43e2f3b41cfe4fc9bb5318cafa0c867be607abfdffbd471e26"
+    },
+    {
+      "test": "demo_test",
+      "script": "tests/demo_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 132,
+      "log_sha256": "f82384060c9bc23de5a4a7e54a5f4ab82082326166d9f22e742fcb2b51fc72a5"
+    },
+    {
+      "test": "ai_loop_test",
+      "script": "tests/ai_loop_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 16,
+      "log_sha256": "28855dd8a97da836703605e248bf18d558edd91b1c8bdaa783d3940094daaf59"
+    },
+    {
+      "test": "ink_reversal_proof",
+      "script": "tests/ink_reversal_proof.gd",
+      "completion_marker_verified": true,
+      "reported_checks": null,
+      "log_sha256": "2bb9eb79b3bdda1438d0ff078ddeedb8852639842fb7a23554b96179c66cb2d4"
+    },
+    {
+      "test": "routes_input_test",
+      "script": "tests/routes_input_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 106,
+      "log_sha256": "f9f6815cc56783d43ba380c40a2d25b5853129120fee1b48a0ace5bef1d24505"
+    },
+    {
+      "test": "presentation_test",
+      "script": "tests/presentation_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 34,
+      "log_sha256": "e381731eb97f95702bcdea162d0561af9a1e9ab83edc84d8099ac457041512e8"
+    },
+    {
+      "test": "v03_coach_smoke",
+      "script": "tests/v03_coach_smoke.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 25,
+      "log_sha256": "6b654432c264fbf291b62db14383f0cf5635f6884f11b157d16dc855a440f68e"
+    },
+    {
+      "test": "v03_coach_contracts",
+      "script": "tests/v03_coach_contracts.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 16,
+      "log_sha256": "dbe2536872e99cbb8f3cdcaba3a51d4cf01729c0772c5861be3616b73a8ee30a"
+    },
+    {
+      "test": "v03_coach_history",
+      "script": "tests/v03_coach_history.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 49,
+      "log_sha256": "93828d2c75dfc824df969facb2bcb14ff1e6dd23bb90886a925262eaf5d91b1f"
+    },
+    {
+      "test": "v03_coach_rematch",
+      "script": "tests/v03_coach_rematch.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 60,
+      "log_sha256": "f99192f597843dfc5fcb9275ad8b3d66bdc8818b817b49110a3c1ee88918eaf4"
+    },
+    {
+      "test": "v03_coach_actual_memory",
+      "script": "tests/v03_coach_actual_memory.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 120,
+      "log_sha256": "4c3742e7d2c137498566092bd2b546a06aa59c9c893b43ba860cdff91bd549bf"
+    },
+    {
+      "test": "v03_coach_variety",
+      "script": "tests/v03_coach_variety.gd",
+      "completion_marker_verified": true,
+      "reported_checks": null,
+      "log_sha256": "0ece21b67daeb4e721d7de0ad55f62fc2fe4fafe6161ba8152ccb8d8f8dd5ef8"
+    },
+    {
+      "test": "v03_coach_roots",
+      "script": "tests/v03_coach_roots.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 13,
+      "log_sha256": "e2ef380dd483be3a63171aaeb0bb38b4ae1d69cbcb690aa8576c9b8e31248b44"
+    },
+    {
+      "test": "v03_memory_test",
+      "script": "tests/v03_memory_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 272,
+      "log_sha256": "1ce09f7c098990be39b50cf550957245c23a596821243e5628e202f65cd4a11d"
+    },
+    {
+      "test": "v03_memory_native_variant",
+      "script": "tests/v03_memory_native_variant.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 220,
+      "log_sha256": "54a7eca0373c7ed9a424bd62982daf2d15534e52291cbfd89bb33b507ca773dc"
+    },
+    {
+      "test": "v03_persistence_test",
+      "script": "tests/v03_persistence_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 149,
+      "log_sha256": "8cf989be5e7ccc2a201d5b5fd3ad6fa8b04d01a109156606794a1f50ade69a79"
+    },
+    {
+      "test": "v03_save_queue_test",
+      "script": "tests/v03_save_queue_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 47,
+      "log_sha256": "35065b7bb2b1be90d665c15c938b96ac83574b174c5cabd7433181210ae8e5a8"
+    },
+    {
+      "test": "v03_save_transaction_test",
+      "script": "tests/v03_save_transaction_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 43,
+      "log_sha256": "10086c6288193998c0fc9df694133293f5988cf4fbcb89dd27fc8d15fcbc5cde"
+    },
+    {
+      "test": "v03_save_lifecycle_test",
+      "script": "tests/v03_save_lifecycle_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 38,
+      "log_sha256": "3a7ed84a25bd45ad48e1b530a1e6ce2bfc0af82979fe4c93e35842b447418314"
+    },
+    {
+      "test": "v03_narrative_preparation_test",
+      "script": "tests/v03_narrative_preparation_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 33,
+      "log_sha256": "9b50041de0a53f2db3cd8d0e8d669c83c4398534f92f0c56a5e13c6bfd1c3ca2"
+    },
+    {
+      "test": "v03_coach_session",
+      "script": "tests/v03_coach_session.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 410,
+      "log_sha256": "a3cc2b2ed3af148601a9b62d1476052064607513c9ac633004df0f9de4bdc690"
+    },
+    {
+      "test": "v03_controller_contracts",
+      "script": "tests/v03_controller_contracts.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 53,
+      "log_sha256": "547bbea24d5d2a53cbb241d9b4c69a1c968c8242112fa72cb0b8a5b14269c1dc"
+    },
+    {
+      "test": "v03_preview_test",
+      "script": "tests/v03_preview_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 20,
+      "log_sha256": "6d3701c8945e74daee17fd91846e5caa2ef7a56551acc8a15bd0ce90195e5ba2"
+    },
+    {
+      "test": "v03_lessons_test",
+      "script": "tests/v03_lessons_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 183,
+      "log_sha256": "368a7a722dbad184d9d5e342226da944bd703074fbbf3488031307e4107151e4"
+    },
+    {
+      "test": "v03_lesson_flow",
+      "script": "tests/v03_lesson_flow.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 56,
+      "log_sha256": "f2373184b17bdc2813785c8a1a1057093c234324d27f62df32f963c9eca6c1f0"
+    },
+    {
+      "test": "v03_slice_test",
+      "script": "tests/v03_slice_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 27,
+      "log_sha256": "fdce7bf6ff3026df345e13b8bc27d3e0b67c36908ddae6eb767c2bb62fefb04f"
+    },
+    {
+      "test": "v03_narrative_test",
+      "script": "tests/v03_narrative_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 195,
+      "log_sha256": "7b3ca765f4b7d00eb806b2c08b312d13c26a45a12dbf82a73af1b880cb299943"
+    },
+    {
+      "test": "v03_narrative_flow",
+      "script": "tests/v03_narrative_flow.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 872,
+      "log_sha256": "8cbcff2be069ef94bf239f765f4359a78b9f08e02d9cb2743f24805e514848fb"
+    },
+    {
+      "test": "v03_narrative_interruption",
+      "script": "tests/v03_narrative_flow.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 17,
+      "log_sha256": "e0931e258b3c2fa53729034bd05d011ce4880801f6006d356086588dcec97bfa"
+    },
+    {
+      "test": "v03_reveal_test",
+      "script": "tests/v03_reveal_test.gd",
+      "completion_marker_verified": true,
+      "reported_checks": 264,
+      "log_sha256": "11d2d69c32e3ed591d6ea1efd600522fc337952941f6fb2e38266a44b811a85d"
+    }
+  ]
+}

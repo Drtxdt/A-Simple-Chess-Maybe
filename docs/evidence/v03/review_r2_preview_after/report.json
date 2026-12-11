@@ -1,0 +1,187 @@
+{
+	"actual_losses": [],
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"checks": 20,
+	"coach_jobs": [
+		{
+			"latency_ms": 60,
+			"ms": 59,
+			"search_ms": 53,
+			"timeout": false
+		},
+		{
+			"latency_ms": 26,
+			"ms": 24,
+			"search_ms": 17,
+			"timeout": false
+		}
+	],
+	"completed": true,
+	"debt": 0,
+	"debug_bridge": true,
+	"engine": "4.7.2-stable (official)",
+	"executable": "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64.exe",
+	"failures": [],
+	"first_match": {},
+	"frame_outliers": [
+		{
+			"at_ms": 2879.758,
+			"busy": true,
+			"from_phase": "opening",
+			"ms": 107.306,
+			"pending_save": false,
+			"plies": 1,
+			"stage": "reveal",
+			"to_phase": "manifest"
+		},
+		{
+			"at_ms": 4367.132,
+			"busy": true,
+			"from_phase": "manifest",
+			"ms": 957.723,
+			"pending_save": false,
+			"plies": 1,
+			"stage": "reveal",
+			"to_phase": "manifest"
+		},
+		{
+			"at_ms": 13668.263,
+			"busy": true,
+			"from_phase": "battle",
+			"ms": 55.855,
+			"pending_save": false,
+			"plies": 3,
+			"stage": "guided_recovery",
+			"to_phase": "battle"
+		},
+		{
+			"at_ms": 15120.334,
+			"busy": false,
+			"from_phase": "battle",
+			"ms": 87.169,
+			"pending_save": false,
+			"plies": 4,
+			"stage": "guided_recovery",
+			"to_phase": "battle"
+		}
+	],
+	"history_jobs": [],
+	"mode": "gpu",
+	"operations": [
+		{
+			"black": "e5f5",
+			"ms": 303.736,
+			"phase": "tutorial",
+			"stage": "teaching"
+		},
+		{
+			"black": "h2g1",
+			"ms": 1430.103,
+			"phase": "battle",
+			"stage": "guided_recovery"
+		}
+	],
+	"performance": {
+		"guided_recovery": {
+			"fps": 211.255564438559,
+			"frames": 320,
+			"max_ms": 87.169,
+			"median_ms": 4.167,
+			"p95_ms": 4.804,
+			"p99_ms": 18.218,
+			"sample_seconds": 1.514753
+		},
+		"ink_steady": {
+			"fps": 240.818735777517,
+			"frames": 1206,
+			"max_ms": 6.146,
+			"median_ms": 4.167,
+			"p95_ms": 4.325,
+			"p99_ms": 4.996,
+			"sample_seconds": 5.007916
+		},
+		"reveal": {
+			"fps": 100.138582590159,
+			"frames": 522,
+			"max_ms": 957.723,
+			"median_ms": 8.846,
+			"p95_ms": 9.627,
+			"p99_ms": 12.758,
+			"sample_seconds": 5.212776
+		},
+		"teaching": {
+			"fps": 245.392262848275,
+			"frames": 74,
+			"max_ms": 9.066,
+			"median_ms": 4.142,
+			"p95_ms": 5.225,
+			"p99_ms": 9.066,
+			"sample_seconds": 0.301558
+		}
+	},
+	"practice_count": 0,
+	"qa_shortened_motion": false,
+	"render_target": "(2304.0, 1296.0)",
+	"saved_fate": "",
+	"scope": "preview_reply_only",
+	"screenshots": [
+		{
+			"name": "01_title",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/01_title.png",
+			"phase": "arrival",
+			"pixels": "(1920, 1080)",
+			"ply": 0
+		},
+		{
+			"name": "02_hall",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/02_hall.png",
+			"phase": "arrival",
+			"pixels": "(1920, 1080)",
+			"ply": 0
+		},
+		{
+			"name": "03_memory",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/03_memory.png",
+			"phase": "tutorial",
+			"pixels": "(1920, 1080)",
+			"ply": 0
+		},
+		{
+			"name": "04_reveal",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/04_reveal.png",
+			"phase": "manifest",
+			"pixels": "(1920, 1080)",
+			"ply": 1
+		},
+		{
+			"name": "05_ink",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/05_ink.png",
+			"phase": "battle",
+			"pixels": "(1920, 1080)",
+			"ply": 2
+		},
+		{
+			"name": "06_overhead",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/06_overhead.png",
+			"phase": "battle",
+			"pixels": "(1920, 1080)",
+			"ply": 2
+		},
+		{
+			"name": "07_small_window",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/07_small_window.png",
+			"phase": "battle",
+			"pixels": "(1024, 576)",
+			"ply": 2
+		},
+		{
+			"name": "08_trial",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_preview_after/08_trial.png",
+			"phase": "battle",
+			"pixels": "(1920, 1080)",
+			"ply": 4
+		}
+	],
+	"source_or_package": "source",
+	"window": "(1920, 1080)"
+}

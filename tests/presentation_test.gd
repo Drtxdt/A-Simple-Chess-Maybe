@@ -24,6 +24,7 @@ func run() -> void:
 	game = load("res://scenes/main.tscn").instantiate()
 	root.add_child(game)
 	current_scene = game
+	while game.booting: await process_frame
 	game.store = SaveStore.new("user://tests/presentation")
 	game.profile = SaveStore.fresh_profile()
 	game.show_main_menu()
@@ -39,14 +40,20 @@ func run() -> void:
 	var deadline := Time.get_ticks_msec()+28000
 	while game.busy and Time.get_ticks_msec() < deadline:
 		await process_frame
-		if game.view.wash_origin >= 0 and game.view.wave_done.size() > 1 and game.view.wave_done.size() < game.view.pieces.size():
-			observed = true
-		if not brush and game.phase == "manifest" and game.view.path_root.has_node("Brush"):
+		if game.reveal.active:
+			var families: Array = game.reveal._families.values()
+			if families.has("hall") and families.has("ink") and game.reveal.wave_front > 0:
+				observed = true
+		if not brush and game.reveal.active and game.reveal.progress > .35 and game.reveal.progress < .55 and game.reveal._capture_line.visible:
 			brush = true
 			game.toggle_pause()
+			var paused_progress: float = game.reveal.progress
+			var paused_board: Dictionary = game.board.to_dict()
 			await create_timer(.1,true).timeout
+			expect(game.reveal.progress == paused_progress and game.board.to_dict() == paused_board,"Paused unified reveal holds visual time and legal board")
 			game.toggle_pause()
-	expect(observed and brush, "A real wave and brush stroke were present")
+	expect(observed and brush, "A spatial mixed-family wave and the cannon's capture line were present")
+	expect(game.reveal.commit_count == 1, "Unified reveal commits the cannon exactly once")
 	expect(game.phase == "battle" and game.move_log == Prologue.COUNTER,"Counter committed one time")
 	expect(game.board.to_dict() == Prologue.checkpoint().to_dict(),"Checkpoint matches animation")
 	expect(game.view.path_root.get_child_count() == 1, "Only the threat line survives")

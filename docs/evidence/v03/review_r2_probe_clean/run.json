@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+    "--path",
+    "E:\\my_code\\Creative\\chess\\tests\\runtime\\r2_clean_project",
+    "--position",
+    "-32000,-32000",
+    "--script",
+    "tests/r2_performance_probe.gd",
+    "--",
+    "--qa",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_probe_clean\\report.json"
+  ],
+  "exit": 0,
+  "seconds": 23.042706799998996
+}

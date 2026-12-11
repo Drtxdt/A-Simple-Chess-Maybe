@@ -1,0 +1,5 @@
+{
+  "checks": 195,
+  "failures": [],
+  "scope": "isolated_director_with_real_rules_save_and_authored_replay_controls"
+}

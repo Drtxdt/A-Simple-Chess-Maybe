@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b20q51mktih6q"
+path="res://.godot/imported/carved_ferryman_leftarm_hand_little_finger.obj-cc4f69c1cb89928bf861025a935609ea.mesh"
+
+[deps]
+
+files=["res://.godot/imported/carved_ferryman_leftarm_hand_little_finger.obj-cc4f69c1cb89928bf861025a935609ea.mesh"]
+
+source_file="res://assets/models/carved_ferryman_leftarm_hand_little_finger.obj"
+dest_files=["res://.godot/imported/carved_ferryman_leftarm_hand_little_finger.obj-cc4f69c1cb89928bf861025a935609ea.mesh", "res://.godot/imported/carved_ferryman_leftarm_hand_little_finger.obj-cc4f69c1cb89928bf861025a935609ea.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

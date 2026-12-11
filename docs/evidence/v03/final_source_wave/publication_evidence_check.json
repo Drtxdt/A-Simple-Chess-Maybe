@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-11T19:52:12.500901+08:00",
+  "scope": "Read-only check of existing bb46 rebuild/offline indexes and links",
+  "sources": {
+    "final_rebuild": {
+      "verified_artifact_hashes": 142,
+      "missing_readme_links": [],
+      "mismatches": [],
+      "verification_sha256": "b9d379bf646698e3179891372a98c6f67599e600d93656b12129430139163a63",
+      "readme_sha256": "29cdb927a252f1daae8547f57a7b11c6cac923f0aa1945609b5d64e590068bd6",
+      "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f"
+    },
+    "final_offline": {
+      "verified_artifact_hashes": 12,
+      "missing_readme_links": [],
+      "mismatches": [],
+      "verification_sha256": "17ce97f58aa0aa2e8322e2f221e1011a002774a6b4dd5b76a9a74fa07fbcb55f",
+      "readme_sha256": "3667f776a3895d4b44492e004d3991250ffa81a3bf9201816fe7449fe8e9ddb0",
+      "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f"
+    }
+  }
+}

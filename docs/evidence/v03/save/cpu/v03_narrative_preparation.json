@@ -1,0 +1,19 @@
+{
+  "checks": 33,
+  "failures": [],
+  "metrics": {
+    "live_offer_ms": 0.057,
+    "preparation": [
+      {
+        "kind": "settle",
+        "ms": 122.146,
+        "plies": 74
+      }
+    ],
+    "settle_frames": 57,
+    "settle_max_frame_ms": 9.709,
+    "settle_submit_ms": 0.355,
+    "twenty_cached_targets_ms": 0.269
+  },
+  "scope": "CPU preparation and untrusted recovery contracts using a complete rules-legal fixture"
+}

@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-11T20:10:13.116352+08:00",
+  "branch": "feat/demo-03-other-side",
+  "head_before_delivery_commit": "ee6b8a87c47d65573269ef1f223f81d3d2f82c2a",
+  "changed_staged_paths": 2204,
+  "forbidden_paths": [],
+  "evidence_blob_count": 2018,
+  "evidence_index_byte_mismatches": [],
+  "evidence_scope": "All staged docs/evidence bytes match working originals; this report is generated after that snapshot. Evidence preserves original whitespace and is exempt from formatting checks. Thirty previously tracked historical evidence files were re-added as their original working bytes, changing only the index line-ending treatment.",
+  "default_diff_check": {
+    "exit": 2,
+    "messages": [
+      "tests/v03_narrative_test.gd:354: new blank line at EOF.",
+      "tools/coach_score_coverage.py:100: new blank line at EOF."
+    ]
+  },
+  "source_style_check": {
+    "command": "git -c core.whitespace=trailing-space,space-before-tab,-blank-at-eof diff --cached --check",
+    "exit": 0,
+    "messages": []
+  },
+  "notes": "Two already validated source scripts retain an empty final line. No frozen production/test code was altered for formatting. Source ZIP preserves recorded source bytes; ordinary Git source text retains LF normalization."
+}

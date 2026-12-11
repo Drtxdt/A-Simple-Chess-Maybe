@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU
+
+{"completed":true,"failures":["Production terminal decision differs","Production terminal decision differs"],"frame_summary":{"death_first_use":{"frames":950,"max_ms":157.379,"median_ms":4.165,"p99_ms":4.618},"death_second_use":{"frames":967,"max_ms":171.946,"median_ms":4.169,"p99_ms":4.577},"first_opening":{"frames":604,"max_ms":1248.931,"median_ms":8.451,"p99_ms":12.014}},"report":"E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\review_r2_performance_probe\\report.json"}

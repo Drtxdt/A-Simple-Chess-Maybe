@@ -1,0 +1,20 @@
+{
+  "scripts/main.gd": "d14ebb612734336a2f4752f64141b0e6d93a0ba9371e3f07be4a9d7e77125da1",
+  "scripts/core/board_state.gd": "818ebab11a782132f536ec40d482e4aaa8ca3a92347a83a96a6d8603e64452d6",
+  "scripts/core/chess_ai.gd": "cf390561410519038f88cb814f4959d01f1ab6722e1d312853ff79eb22bdb5cd",
+  "scripts/core/coach_history.gd": "ae195335114ab71201384f879281ff4cceeca58514dd1a4ab780ba3d88dd3503",
+  "scripts/core/coach_session.gd": "1033f44832f1fb5c3154515f37f4e59d9bf793b873771f3dac7c45f32cdef346",
+  "scripts/core/coach_solver.gd": "02d4dc474c7770ffa2a92fafbe6ae0ff587ea7db51c743d6fecc8ef8ec074632",
+  "scripts/core/content.gd": "d81940ee12b8fc143b01e6f909c1e2fc78b46c191891b20a3682b3dd8c705af9",
+  "scripts/core/encounter_memory.gd": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac",
+  "scripts/core/endgame_guide.gd": "fe6cc127a5f51900b231a981f8480b8f71cb22226ba83d561ff7147a711f1cae",
+  "scripts/core/move_preview.gd": "c6129cf58f7e06cbe0ac6823295e0936f38480de8c877a42957b3ec2ec410e21",
+  "scripts/core/opponent_policy.gd": "9f3af0875783ed0d86c3804ed172a319db5853666874a05e2e2d581b1ce9ca01",
+  "scripts/core/prologue.gd": "926834eaa4891b0f066ebc668a00a35129b71cfbcce58c56c8ee042987d77ae3",
+  "scripts/core/rules.gd": "c4f095d0169b3b958b559b0bb17b9ba76a517a86cc3732e62b15c6851b326366",
+  "scripts/core/save_store.gd": "caf55ddde8981f90ea199f832ede0c9d34a5469730848aca61684025361a6777",
+  "scripts/flow/coach_controller.gd": "c70981aa0b0b36fcda196403d63d92e4e9e23a60a9b83b4123e97298bb74738d",
+  "scripts/qa/runtime_acceptance.gd": "3fda2b05c4f80ba5e556f936aa4e0d4c7d1527786b669525df761ba345b9fd46",
+  "scripts/view/board_view.gd": "ab3f12904487f06e2993affbad1e80455ccf0825e493daf60cfee83c516f58ad",
+  "scripts/view/opponent_actor.gd": "0f8a1e39f4786e2c028f9b4f1586d90d65b2119ca81712c20c3c4816fa815b4e"
+}

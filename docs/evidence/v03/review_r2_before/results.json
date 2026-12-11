@@ -1,0 +1,72 @@
+[
+  {
+    "suite": "rules_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 3.15,
+    "source_sha256": "c462ea24a46462789f64cfdc1ee9cb2d8e651df73fe88902635690fad0e4c2bf"
+  },
+  {
+    "suite": "content_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 0.28,
+    "source_sha256": "de729951661e7b7bd82f14c2a0c401136d1c62d3372777f7f8b9ccbe6b2ac18e"
+  },
+  {
+    "suite": "endgame_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 0.64,
+    "source_sha256": "2fe6038f722af16620519c73f2d34948e2c3b6d218a05d923aaf3bedb24e2403"
+  },
+  {
+    "suite": "flow_test",
+    "passed": false,
+    "exit": "timeout",
+    "seconds": 120.01,
+    "source_sha256": "35fb3706b37f5937013b9e0db1a7f0a8db5f6f24601a5a3c0a99d710ace80d28"
+  },
+  {
+    "suite": "campaign_test",
+    "passed": false,
+    "exit": 1,
+    "seconds": 5.69,
+    "source_sha256": "d86384eb755aedd40383789b8ee384f769a19e55078fd3a20421b4d8412ca972"
+  },
+  {
+    "suite": "demo_test",
+    "passed": false,
+    "exit": 1,
+    "seconds": 6.72,
+    "source_sha256": "09a653dfc40825b85ee19c380d63a4f44be6fed41f1fa7e1c06138c5dcfc4fb6"
+  },
+  {
+    "suite": "ai_loop_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 0.68,
+    "source_sha256": "cea18cf9bc69e74fa74278037d63d5fcf004a849e24ede24f520ebfa698e448f"
+  },
+  {
+    "suite": "ink_reversal_proof",
+    "passed": true,
+    "exit": 0,
+    "seconds": 0.59,
+    "source_sha256": "804124c4cf882f0a9db8040fb01d31ab8ddc2fab461ad1be1b0d618f4b5ea794"
+  },
+  {
+    "suite": "routes_input_test",
+    "passed": false,
+    "exit": 1,
+    "seconds": 5.61,
+    "source_sha256": "5940499e90ef0be296c2c1cce80a201fd590a6b2be0e346c32299467ce089b3f"
+  },
+  {
+    "suite": "presentation_test",
+    "passed": false,
+    "exit": 1,
+    "seconds": 2.65,
+    "source_sha256": "30e1b6df0037823db2173a185248a45fe8baf8ec674c15ef300e39459a0a5274"
+  }
+]

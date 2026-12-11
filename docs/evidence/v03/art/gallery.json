@@ -1,0 +1,1561 @@
+{
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"frames": [
+		{
+			"angle": "seated",
+			"family": "hall",
+			"name": "hall_seated_material_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"name": "hall_seated_outline_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": true,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"name": "hall_overhead_material_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"name": "hall_overhead_outline_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": true,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"name": "ink_seated_material_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"name": "ink_seated_outline_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": true,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"name": "ink_overhead_material_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"name": "ink_overhead_outline_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": true,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"name": "death_seated_material_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"name": "death_seated_outline_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": true,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"name": "death_overhead_material_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"name": "death_overhead_outline_1920",
+			"render_target": "(1920, 1080)",
+			"silhouette": true,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"name": "hall_seated_material_1024",
+			"render_target": "(1024, 576)",
+			"silhouette": false,
+			"window": "(1024, 576)"
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"name": "hall_overhead_material_1024",
+			"render_target": "(1024, 576)",
+			"silhouette": false,
+			"window": "(1024, 576)"
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"name": "ink_seated_material_1024",
+			"render_target": "(1024, 576)",
+			"silhouette": false,
+			"window": "(1024, 576)"
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"name": "ink_overhead_material_1024",
+			"render_target": "(1024, 576)",
+			"silhouette": false,
+			"window": "(1024, 576)"
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"name": "death_seated_material_1024",
+			"render_target": "(1024, 576)",
+			"silhouette": false,
+			"window": "(1024, 576)"
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"name": "death_overhead_material_1024",
+			"render_target": "(1024, 576)",
+			"silhouette": false,
+			"window": "(1024, 576)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_conceal_00",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_conceal_28",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_conceal_55",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_conceal_78",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_conceal_100",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_hesitate_00",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_hesitate_28",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_hesitate_55",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_hesitate_78",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_hesitate_100",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_continue_00",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_continue_28",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_continue_55",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_continue_78",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "hall",
+			"name": "actor_hall_continue_100",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_conceal_00",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_conceal_28",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_conceal_55",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_conceal_78",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_conceal_100",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_hesitate_00",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_hesitate_28",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_hesitate_55",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_hesitate_78",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_hesitate_100",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_continue_00",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_continue_28",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_continue_55",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_continue_78",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "actor",
+			"family": "death",
+			"name": "actor_death_continue_100",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 132,
+			"family": "hall",
+			"motion_progress": 0.0555555559694767,
+			"name": "continuous_move_00",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 299,
+			"family": "hall",
+			"motion_progress": 0.123649679124355,
+			"name": "continuous_move_01",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 461,
+			"family": "hall",
+			"motion_progress": 0.19155091047287,
+			"name": "continuous_move_02",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 625,
+			"family": "hall",
+			"motion_progress": 0.260823160409927,
+			"name": "continuous_move_03",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 792,
+			"family": "hall",
+			"motion_progress": 0.330320805311203,
+			"name": "continuous_move_04",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 958,
+			"family": "hall",
+			"motion_progress": 0.399751484394073,
+			"name": "continuous_move_05",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 1126,
+			"family": "hall",
+			"motion_progress": 0.469465672969818,
+			"name": "continuous_move_06",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 1292,
+			"family": "hall",
+			"motion_progress": 0.538965106010437,
+			"name": "continuous_move_07",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 1460,
+			"family": "hall",
+			"motion_progress": 0.608377575874329,
+			"name": "continuous_move_08",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 1696,
+			"family": "hall",
+			"motion_progress": 0.698799967765808,
+			"name": "continuous_move_09",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 1904,
+			"family": "hall",
+			"motion_progress": 0.786555290222168,
+			"name": "continuous_move_10",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 2130,
+			"family": "hall",
+			"motion_progress": 0.877562344074249,
+			"name": "continuous_move_11",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 2329,
+			"family": "hall",
+			"motion_progress": 0.959167838096619,
+			"name": "continuous_move_12",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 2527,
+			"family": "hall",
+			"motion_progress": 1.0,
+			"name": "continuous_move_13",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 2745,
+			"family": "hall",
+			"motion_progress": 1.0,
+			"name": "continuous_move_14",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		},
+		{
+			"angle": "continuous_actor",
+			"elapsed_ms": 2941,
+			"family": "hall",
+			"motion_progress": 1.0,
+			"name": "continuous_move_15",
+			"render_target": "(1920, 1080)",
+			"silhouette": false,
+			"window": "(1920, 1080)"
+		}
+	],
+	"masks": [
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_black_1.png",
+			"piece": "black_1",
+			"rect": [
+				719,
+				407,
+				50,
+				64
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_black_2.png",
+			"piece": "black_2",
+			"rect": [
+				780,
+				383,
+				68,
+				95
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_black_3.png",
+			"piece": "black_3",
+			"rect": [
+				862,
+				383,
+				50,
+				89
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_black_4.png",
+			"piece": "black_4",
+			"rect": [
+				935,
+				398,
+				51,
+				76
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_black_5.png",
+			"piece": "black_5",
+			"rect": [
+				1006,
+				383,
+				54,
+				90
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_black_6.png",
+			"piece": "black_6",
+			"rect": [
+				1075,
+				373,
+				63,
+				102
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_black_7.png",
+			"piece": "black_7",
+			"rect": [
+				1145,
+				429,
+				60,
+				46
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_white_1.png",
+			"piece": "white_1",
+			"rect": [
+				650,
+				639,
+				65,
+				80
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_white_2.png",
+			"piece": "white_2",
+			"rect": [
+				728,
+				608,
+				93,
+				120
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_white_3.png",
+			"piece": "white_3",
+			"rect": [
+				835,
+				611,
+				64,
+				110
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_white_4.png",
+			"piece": "white_4",
+			"rect": [
+				928,
+				627,
+				64,
+				96
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_white_5.png",
+			"piece": "white_5",
+			"rect": [
+				1020,
+				610,
+				69,
+				112
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_white_6.png",
+			"piece": "white_6",
+			"rect": [
+				1107,
+				598,
+				82,
+				126
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "hall",
+			"file": "masks/hall_seated_white_7.png",
+			"piece": "white_7",
+			"rect": [
+				1197,
+				661,
+				78,
+				63
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_black_1.png",
+			"piece": "black_1",
+			"rect": [
+				661,
+				266,
+				61,
+				60
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_black_2.png",
+			"piece": "black_2",
+			"rect": [
+				731,
+				247,
+				92,
+				92
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_black_3.png",
+			"piece": "black_3",
+			"rect": [
+				838,
+				257,
+				62,
+				72
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_black_4.png",
+			"piece": "black_4",
+			"rect": [
+				929,
+				258,
+				62,
+				73
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_black_5.png",
+			"piece": "black_5",
+			"rect": [
+				1018,
+				254,
+				67,
+				77
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_black_6.png",
+			"piece": "black_6",
+			"rect": [
+				1104,
+				249,
+				79,
+				84
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_black_7.png",
+			"piece": "black_7",
+			"rect": [
+				1192,
+				266,
+				68,
+				67
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_white_1.png",
+			"piece": "white_1",
+			"rect": [
+				661,
+				716,
+				61,
+				58
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_white_2.png",
+			"piece": "white_2",
+			"rect": [
+				733,
+				703,
+				92,
+				89
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_white_3.png",
+			"piece": "white_3",
+			"rect": [
+				838,
+				713,
+				62,
+				69
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_white_4.png",
+			"piece": "white_4",
+			"rect": [
+				929,
+				710,
+				62,
+				71
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_white_5.png",
+			"piece": "white_5",
+			"rect": [
+				1018,
+				710,
+				67,
+				75
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_white_6.png",
+			"piece": "white_6",
+			"rect": [
+				1104,
+				708,
+				79,
+				81
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "hall",
+			"file": "masks/hall_overhead_white_7.png",
+			"piece": "white_7",
+			"rect": [
+				1192,
+				709,
+				68,
+				67
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_black_1.png",
+			"piece": "black_1",
+			"rect": [
+				720,
+				420,
+				50,
+				52
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_black_2.png",
+			"piece": "black_2",
+			"rect": [
+				788,
+				405,
+				57,
+				68
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_black_3.png",
+			"piece": "black_3",
+			"rect": [
+				861,
+				402,
+				54,
+				72
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_black_4.png",
+			"piece": "black_4",
+			"rect": [
+				935,
+				411,
+				50,
+				63
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_black_5.png",
+			"piece": "black_5",
+			"rect": [
+				1003,
+				397,
+				59,
+				77
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_black_6.png",
+			"piece": "black_6",
+			"rect": [
+				1075,
+				395,
+				59,
+				79
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_black_7.png",
+			"piece": "black_7",
+			"rect": [
+				1145,
+				429,
+				60,
+				46
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_white_1.png",
+			"piece": "white_1",
+			"rect": [
+				652,
+				653,
+				64,
+				66
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_white_2.png",
+			"piece": "white_2",
+			"rect": [
+				739,
+				634,
+				74,
+				88
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_white_3.png",
+			"piece": "white_3",
+			"rect": [
+				833,
+				630,
+				68,
+				94
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_white_4.png",
+			"piece": "white_4",
+			"rect": [
+				929,
+				641,
+				63,
+				81
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_white_5.png",
+			"piece": "white_5",
+			"rect": [
+				1016,
+				623,
+				75,
+				99
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_white_6.png",
+			"piece": "white_6",
+			"rect": [
+				1107,
+				622,
+				77,
+				101
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "ink",
+			"file": "masks/ink_seated_white_7.png",
+			"piece": "white_7",
+			"rect": [
+				1197,
+				661,
+				78,
+				63
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_black_1.png",
+			"piece": "black_1",
+			"rect": [
+				664,
+				269,
+				58,
+				57
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_black_2.png",
+			"piece": "black_2",
+			"rect": [
+				747,
+				256,
+				68,
+				75
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_black_3.png",
+			"piece": "black_3",
+			"rect": [
+				838,
+				251,
+				65,
+				81
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_black_4.png",
+			"piece": "black_4",
+			"rect": [
+				930,
+				261,
+				61,
+				70
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_black_5.png",
+			"piece": "black_5",
+			"rect": [
+				1015,
+				248,
+				71,
+				83
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_black_6.png",
+			"piece": "black_6",
+			"rect": [
+				1105,
+				249,
+				71,
+				82
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_black_7.png",
+			"piece": "black_7",
+			"rect": [
+				1192,
+				266,
+				68,
+				67
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_white_1.png",
+			"piece": "white_1",
+			"rect": [
+				664,
+				715,
+				58,
+				56
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_white_2.png",
+			"piece": "white_2",
+			"rect": [
+				747,
+				705,
+				68,
+				74
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_white_3.png",
+			"piece": "white_3",
+			"rect": [
+				838,
+				701,
+				65,
+				79
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_white_4.png",
+			"piece": "white_4",
+			"rect": [
+				930,
+				709,
+				61,
+				68
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_white_5.png",
+			"piece": "white_5",
+			"rect": [
+				1015,
+				700,
+				71,
+				81
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_white_6.png",
+			"piece": "white_6",
+			"rect": [
+				1105,
+				701,
+				71,
+				80
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "ink",
+			"file": "masks/ink_overhead_white_7.png",
+			"piece": "white_7",
+			"rect": [
+				1192,
+				709,
+				68,
+				67
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_black_1.png",
+			"piece": "black_1",
+			"rect": [
+				721,
+				413,
+				46,
+				57
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_black_2.png",
+			"piece": "black_2",
+			"rect": [
+				777,
+				383,
+				71,
+				93
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_black_3.png",
+			"piece": "black_3",
+			"rect": [
+				862,
+				386,
+				51,
+				87
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_black_4.png",
+			"piece": "black_4",
+			"rect": [
+				934,
+				401,
+				53,
+				73
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_black_5.png",
+			"piece": "black_5",
+			"rect": [
+				1004,
+				380,
+				60,
+				94
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_black_6.png",
+			"piece": "black_6",
+			"rect": [
+				1074,
+				369,
+				65,
+				106
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_black_7.png",
+			"piece": "black_7",
+			"rect": [
+				1145,
+				429,
+				60,
+				46
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_white_1.png",
+			"piece": "white_1",
+			"rect": [
+				654,
+				646,
+				60,
+				72
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_white_2.png",
+			"piece": "white_2",
+			"rect": [
+				729,
+				609,
+				95,
+				117
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_white_3.png",
+			"piece": "white_3",
+			"rect": [
+				835,
+				614,
+				64,
+				107
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_white_4.png",
+			"piece": "white_4",
+			"rect": [
+				927,
+				631,
+				67,
+				93
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_white_5.png",
+			"piece": "white_5",
+			"rect": [
+				1017,
+				607,
+				76,
+				117
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_white_6.png",
+			"piece": "white_6",
+			"rect": [
+				1106,
+				594,
+				85,
+				131
+			]
+		},
+		{
+			"angle": "seated",
+			"family": "death",
+			"file": "masks/death_seated_white_7.png",
+			"piece": "white_7",
+			"rect": [
+				1197,
+				661,
+				78,
+				63
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_black_1.png",
+			"piece": "black_1",
+			"rect": [
+				664,
+				270,
+				56,
+				55
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_black_2.png",
+			"piece": "black_2",
+			"rect": [
+				727,
+				248,
+				96,
+				90
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_black_3.png",
+			"piece": "black_3",
+			"rect": [
+				838,
+				257,
+				62,
+				72
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_black_4.png",
+			"piece": "black_4",
+			"rect": [
+				928,
+				258,
+				65,
+				74
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_black_5.png",
+			"piece": "black_5",
+			"rect": [
+				1015,
+				252,
+				74,
+				80
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_black_6.png",
+			"piece": "black_6",
+			"rect": [
+				1103,
+				247,
+				82,
+				87
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_black_7.png",
+			"piece": "black_7",
+			"rect": [
+				1192,
+				266,
+				68,
+				67
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_white_1.png",
+			"piece": "white_1",
+			"rect": [
+				664,
+				717,
+				56,
+				54
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_white_2.png",
+			"piece": "white_2",
+			"rect": [
+				733,
+				704,
+				95,
+				88
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_white_3.png",
+			"piece": "white_3",
+			"rect": [
+				838,
+				712,
+				62,
+				69
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_white_4.png",
+			"piece": "white_4",
+			"rect": [
+				928,
+				709,
+				65,
+				73
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_white_5.png",
+			"piece": "white_5",
+			"rect": [
+				1015,
+				709,
+				74,
+				77
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_white_6.png",
+			"piece": "white_6",
+			"rect": [
+				1103,
+				707,
+				82,
+				84
+			]
+		},
+		{
+			"angle": "overhead",
+			"family": "death",
+			"file": "masks/death_overhead_white_7.png",
+			"piece": "white_7",
+			"rect": [
+				1192,
+				709,
+				68,
+				67
+			]
+		}
+	]
+}

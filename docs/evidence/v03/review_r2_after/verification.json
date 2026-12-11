@@ -1,0 +1,76 @@
+[
+  {
+    "test": "demo_test",
+    "passed": false,
+    "exit": 1,
+    "seconds": 30.22,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/demo_test.gd",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "routes_input_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 25.43,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/routes_input_test.gd",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "presentation_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 2.77,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--fixed-fps",
+      "60",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/presentation_test.gd",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "campaign_test",
+    "passed": true,
+    "exit": 0,
+    "seconds": 5.72,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/campaign_test.gd",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa"
+    ]
+  }
+]

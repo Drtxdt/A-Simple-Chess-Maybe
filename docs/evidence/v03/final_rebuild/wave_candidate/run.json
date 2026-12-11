@@ -1,0 +1,19 @@
+{
+  "command": [
+    "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5WaveFixed-Windows\\A-Simple-Chess-Maybe.exe",
+    "--headless",
+    "--log-file",
+    "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\wave_candidate\\game.log",
+    "--",
+    "--qa",
+    "--acceptance",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\wave_candidate\\acceptance.json"
+  ],
+  "seconds": 45.387593300001754,
+  "exit": 0,
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "completed": true,
+  "checks": 439,
+  "failures": [],
+  "parallel_cpu_work": "root source suites and separate headless diagnostics; not performance measurement"
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5MemoryFixed-Windows\\A-Simple-Chess-Maybe.exe",
+    "--headless",
+    "--log-file",
+    "E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\memory_fixed_candidate\\game.log",
+    "--",
+    "--qa",
+    "--acceptance",
+    "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v03\\final_rebuild\\memory_fixed_candidate\\acceptance.json"
+  ],
+  "seconds": 50.01701469999898,
+  "exit": 0,
+  "exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "completed": true,
+  "checks": 439,
+  "failures": [],
+  "parallel_cpu_work": "root source suites/full coach; not a performance measurement"
+}

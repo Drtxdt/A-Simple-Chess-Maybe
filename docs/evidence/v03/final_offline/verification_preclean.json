@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "game_checks": 439,
+  "exe_sha256": "f0b1d44567f653d6348a448d20d315c87634fcb2e8296bfecb6e325a2b2ab2ba",
+  "exe_bytes": 136176600,
+  "mode": "actual export in zero-capability AppContainer; headless",
+  "package_audit_mode": "pinned console engine --main-pack EXACT_EXE, cwd exported directory; embedded resource inspection only",
+  "pinned_console_sha256": "c8f0a6bc45a19b33541501e57f6f7cd972ab18453743266339d495cbbe846643",
+  "artifact_sha256": {
+    "tools/offline_appcontainer.cs": "d804e6f0c560b009954aaf7ad018f3089b4fcf7845c7a0cadb1fe93bb0c55c10",
+    "tools/test_offline_appcontainer.ps1": "6c5797f8d604148b8df0bc11032ecf30b8a4987d455b8ed24f240e80653ab040",
+    "tools/verify.py": "53e598b594c401d6cb41b1d044a0b915325399a459af897dfa567c3fd56523f9",
+    "docs/evidence/v03/final_offline/20261211_101128_6931a2/acceptance.json": "e372616c2cac6261757a7bc76ea8bb88ee8cea404570ec4f9f28a16bd0b043c2",
+    "docs/evidence/v03/final_offline/20261211_101128_6931a2/cleanup_audit.json": "03841a681367411cae594e05fc5f050fda57c9c96f261bdc346c1bb969590b24",
+    "docs/evidence/v03/final_offline/20261211_101128_6931a2/game.log": "83290a7c7c78d030b5aff9cc1875aea68d55df7fc33893a8c5f878d82289b50d",
+    "docs/evidence/v03/final_offline/20261211_101128_6931a2/launcher.json": "11806e7d6dc761c892099ef0543727fddc1d1e4b6ef714720f09f259fd630158",
+    "docs/evidence/v03/final_offline/README.md": "40c7844b0beaddc2736857423adc542b8ab179849544710906573c95930c84e3",
+    "docs/evidence/v03/final_offline/package_audit.json": "0d012425ecdf6140fee264fe0972d82fcc3a2207d6088fc977483864fb6732fb",
+    "docs/evidence/v03/final_offline/package_audit.log": "f75b7516a7d6c5284095dc6a50614f28fb30686924a6ceded2231eda81d26894"
+  }
+}

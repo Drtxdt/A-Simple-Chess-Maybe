@@ -1,48 +1,204 @@
-"""Run checked-in independent rules fixtures and actual scene/AI acceptance tests."""
+"""Run rules and production-scene regression suites. Exhaustive coaching: coach_verify.py --full."""
 from pathlib import Path
-import argparse, json, os, subprocess, time
+import argparse
+import ctypes
+import hashlib
+import json
+import os
+import re
+import subprocess
+import time
+import threading
 
-ROOT=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser()
-parser.add_argument('--packaged',type=Path)
-args=parser.parse_args()
-lock=json.loads((ROOT/'tools/build-lock.json').read_text())
-engine=Path(os.environ.get('GODOT_EXE',lock['engine']))
-output=ROOT/'tests/output'
-output.mkdir(exist_ok=True)
-env=os.environ.copy()
-env['APPDATA']=str(ROOT/'tests/runtime/appdata')
-env['LOCALAPPDATA']=str(ROOT/'tests/runtime/local')
-if not (ROOT/'.godot/global_script_class_cache.cfg').exists():
-    imported=subprocess.run([str(engine),'--headless','--path',str(ROOT),'--editor','--import','--quit'],
-                            capture_output=True,text=True,encoding='utf-8',errors='replace',env=env,timeout=120)
-    (output/'first_import.log').write_text(imported.stdout+imported.stderr,encoding='utf-8')
-    if imported.returncode or 'SCRIPT ERROR:' in imported.stderr:
-        raise RuntimeError(imported.stdout+imported.stderr)
-results=[]
-for script in ('rules_test','content_test','endgame_test','flow_test','campaign_test','demo_test','ai_loop_test','ink_reversal_proof','routes_input_test','presentation_test'):
-    started=time.monotonic()
-    timing=['--fixed-fps','60'] if script == 'presentation_test' else []
-    result=subprocess.run([str(engine),'--headless',*timing,'--path',str(ROOT),'--script','tests/'+script+'.gd',
-                           '--quit-after','100000','--','--qa'],capture_output=True,text=True,encoding='utf-8',errors='replace',env=env,timeout=120)
-    log=result.stdout+result.stderr
-    (output/(script+'.log')).write_text(log,encoding='utf-8')
-    ok=result.returncode==0 and not any(t in log for t in ('SCRIPT ERROR:','\nERROR:','FAIL:','FAIL '))
-    results.append({'test':script,'passed':ok,'seconds':round(time.monotonic()-started,2)})
-    print(script, 'PASS' if ok else 'FAIL',flush=True)
-    if not ok:print(log[-5000:],flush=True)
-if args.packaged:
-    executable=args.packaged.resolve()
-    report=output/'packaged_campaign.json'
-    report.unlink(missing_ok=True)
-    result=subprocess.run([str(executable),'--headless','--quit-after','30000','--','--qa','--acceptance',
-                           '--report='+str(output/'packaged_campaign.json')],cwd=str(executable.parent),
-                          capture_output=True,text=True,encoding='utf-8',errors='replace',env=env,timeout=60)
-    log=result.stdout+result.stderr
-    (output/'packaged_campaign.log').write_text(log,encoding='utf-8')
-    ok=result.returncode==0 and report.exists() and not json.loads(report.read_text()).get('failures') and 'ERROR:' not in log
-    results.append({'test':'packaged_campaign','passed':ok})
-    print('packaged_campaign','PASS' if ok else 'FAIL',flush=True)
-    if not ok:print(log[-5000:],flush=True)
-(output/'verification.json').write_text(json.dumps(results,indent=2),encoding='utf-8')
-raise SystemExit(0 if all(r['passed'] for r in results) else 1)
+ROOT = Path(__file__).resolve().parents[1]
+OLD_SUITES = [
+    "rules_test", "content_test", "endgame_test", "flow_test", "campaign_test",
+    "demo_test", "ai_loop_test", "ink_reversal_proof", "routes_input_test", "presentation_test",
+]
+STABLE_V03 = [
+    "v03_coach_smoke", "v03_coach_contracts", "v03_coach_history", "v03_coach_rematch",
+    "v03_coach_actual_memory", "v03_coach_variety", "v03_coach_roots", "v03_memory_test", "v03_memory_native_variant",
+    "v03_persistence_test", "v03_save_queue_test", "v03_save_transaction_test", "v03_save_lifecycle_test", "v03_narrative_preparation_test",
+    "v03_coach_session", "v03_controller_contracts", "v03_preview_test",
+    "v03_lessons_test", "v03_lesson_flow", "v03_slice_test", "v03_narrative_test",
+    "v03_narrative_flow", "v03_reveal_test",
+]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--packaged", type=Path, help="Run real ordinary flow in the exported executable")
+parser.add_argument("--gpu", action="store_true", help="Also capture an offscreen GPU viewport without activating a desktop window")
+parser.add_argument("--runtime", action="store_true", help="Exercise the same runtime driver from project source")
+parser.add_argument("--only", nargs="+", choices=OLD_SUITES + STABLE_V03, help="Run the named independently requested suites")
+parser.add_argument("--output", type=Path, default=ROOT / "tests/output")
+parser.add_argument("--timeout", type=int, default=300)
+parser.add_argument("--import", dest="force_import", action="store_true")
+args = parser.parse_args()
+if args.gpu and not (args.packaged or args.runtime):
+    parser.error("--gpu requires --packaged or --runtime")
+lock = json.loads((ROOT / "tools/build-lock.json").read_text())
+engine = Path(os.environ.get("GODOT_EXE", lock["engine"]))
+output = args.output.resolve()
+output.mkdir(parents=True, exist_ok=True)
+env = os.environ.copy()
+env.pop("OPENAI_API_KEY", None)
+env["APPDATA"] = str(ROOT / "tests/runtime/verify/appdata")
+env["LOCALAPPDATA"] = str(ROOT / "tests/runtime/verify/local")
+results = []
+
+def fingerprint():
+    """Include render assets and the actual test drivers, not only GDScript."""
+    paths = [p for folder in ("scripts", "scenes", "assets")
+             for p in (ROOT / folder).rglob("*")
+             if p.is_file() and p.suffix not in (".import", ".uid")]
+    paths += list((ROOT / "tests").glob("*.gd"))
+    paths += list((ROOT / "tools").glob("*.py"))
+    paths += [ROOT / name for name in ("project.godot", "export_presets.cfg", "icon.svg", "tools/build-lock.json")]
+    return {str(p.relative_to(ROOT)).replace("\\", "/"): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in sorted(paths)}
+
+source_sha = fingerprint()
+
+def suite_completion(name, log):
+    """An engine exit by itself is not evidence that a test reached its end."""
+    if name == "content_test":
+        return bool(re.search(r"Content positions verified: [1-9]\d*", log)), None
+    if name == "ink_reversal_proof":
+        return bool(re.search(r"Verified [1-9]\d* exact mate endings.*Failures: 0", log)), None
+    if name == "v03_reveal_test":
+        match = re.search(r"Reveal checks: (\d+); failures: 0", log)
+        return bool(match), int(match[1]) if match else None
+    for line in reversed(log.splitlines()):
+        try:
+            value = json.loads(line)
+        except ValueError:
+            continue
+        if not isinstance(value, dict):
+            continue
+        if name == "v03_coach_roots":
+            return value.get("roots", 0) > 0 and value.get("missing") == 0 and not value.get("authoring"), value.get("roots")
+        if "failures" in value:
+            return value["failures"] == [], value.get("checks", value.get("positions"))
+    return False, None
+
+def run(name, command, *, timeout=None, cwd=ROOT, report=None):
+    started = time.monotonic()
+    chunks = []
+    fatal = threading.Event()
+    child = None
+    code = "launch_error"
+    background_gpu = name.endswith("_gpu") and os.name == "nt"
+    startup = None
+    flags = 0
+    if background_gpu:
+        startup = subprocess.STARTUPINFO()
+        startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+        startup.wShowWindow = subprocess.SW_HIDE
+        flags = subprocess.CREATE_NO_WINDOW
+    try:
+        child = subprocess.Popen(command, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                 text=True, encoding="utf-8", errors="replace", env=env, bufsize=1,
+                                 startupinfo=startup, creationflags=flags)
+        def consume():
+            with (output / (name + ".log")).open("w", encoding="utf-8") as stream:
+                for line in child.stdout:
+                    chunks.append(line)
+                    stream.write(line)
+                    stream.flush()
+                    if "SCRIPT ERROR:" in line:
+                        fatal.set()
+        reader = threading.Thread(target=consume, daemon=True)
+        reader.start()
+        deadline = started + (timeout or args.timeout)
+        while child.poll() is None:
+            owns_focus = False
+            if background_gpu:
+                foreground = ctypes.windll.user32.GetForegroundWindow
+                foreground.restype = ctypes.c_void_p
+                pid = ctypes.c_ulong()
+                ctypes.windll.user32.GetWindowThreadProcessId(ctypes.c_void_p(foreground()), ctypes.byref(pid))
+                owns_focus = pid.value == child.pid
+            if fatal.is_set() or time.monotonic() >= deadline or owns_focus:
+                code = "focus_requested" if owns_focus else "script_error" if fatal.is_set() else "timeout"
+                child.terminate()
+                try:
+                    child.wait(timeout=5)
+                except subprocess.TimeoutExpired:
+                    child.kill()
+                    child.wait()
+                break
+            time.sleep(.05)
+        else:
+            code = child.returncode
+        reader.join(timeout=5)
+        log = "".join(chunks)
+        if isinstance(code, str):
+            log += "\nHARNESS " + code.upper() + ": child terminated; earlier output preserved\n"
+    except KeyboardInterrupt:
+        if child and child.poll() is None:
+            child.terminate()
+            child.wait(timeout=5)
+        raise
+    except OSError as error:
+        log, code = str(error), "launch_error"
+    (output / (name + ".log")).write_text(log, encoding="utf-8")
+    checked_log = log
+    if name == "first_import":
+        # The development Forge editor plugin retains 31 resources at editor
+        # shutdown. Keep its full diagnostic in the import log; this specific
+        # editor-only exit warning is not a game/import script failure.
+        checked_log = re.sub(r"\nERROR: 31 resources still in use at exit \(run with --verbose for details\)\.\r?\n   at: clear \(core/io/resource\.cpp:822\)", "", checked_log)
+    ok = code == 0 and not any(t in checked_log for t in ("SCRIPT ERROR:", "\nERROR:", "FAIL:", "FAIL "))
+    checks = None
+    if name in OLD_SUITES + STABLE_V03 + ["v03_narrative_interruption"]:
+        completed, checks = suite_completion(name, log)
+        ok = ok and completed
+    if report:
+        try:
+            data = json.loads(report.read_text(encoding="utf-8"))
+            ok = ok and not data.get("failures") and data.get("completed", False)
+            checks = data.get("checks", checks)
+        except (OSError, ValueError):
+            ok = False
+    entry = {"test": name, "passed": ok, "exit": code, "checks": checks, "seconds": round(time.monotonic() - started, 2), "command": command}
+    results.append(entry)
+    (output / "verification.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
+    print(name, "PASS" if ok else "FAIL", flush=True)
+    if not ok:
+        print(log[-6000:], flush=True)
+    return ok
+
+if args.force_import or not (ROOT / ".godot/global_script_class_cache.cfg").exists():
+    if not run("first_import", [str(engine), "--headless", "--path", str(ROOT), "--editor", "--import", "--quit"], timeout=180):
+        raise SystemExit(1)
+for script in args.only or OLD_SUITES + STABLE_V03:
+    timing = ["--fixed-fps", "60"] if script in ["presentation_test", "v03_reveal_test"] else []
+    run(script, [str(engine), "--headless", *timing, "--path", str(ROOT), "--script", "tests/" + script + ".gd", "--", "--qa"],
+        timeout=max(args.timeout, 1200) if script == "v03_narrative_flow" else args.timeout)
+    if script == "v03_narrative_flow":
+        run("v03_narrative_interruption", [str(engine), "--headless", "--path", str(ROOT), "--script", "tests/v03_narrative_flow.gd", "--", "--qa", "--interruption-only"])
+if args.packaged or args.runtime:
+    executable = args.packaged.resolve() if args.packaged else engine
+    prefix = [str(executable)] + ([] if args.packaged else ["--path", str(ROOT)])
+    if args.runtime and not run("runtime_script_check", [str(engine), "--headless", "--path", str(ROOT), "--check-only", "--script", "scripts/qa/runtime_acceptance.gd"]):
+        raise SystemExit(1)
+    for gpu in [False, True] if args.gpu else [False]:
+        name = ("packaged_" if args.packaged else "runtime_") + ("gpu" if gpu else "headless")
+        report = output / (name + ".json")
+        report.unlink(missing_ok=True)
+        evidence = output / (name + "_screens")
+        command = prefix + (["--position", "-32000,-32000"] if gpu else ["--headless"]) + ["--quit-after", "1000000", "--", "--qa", "--acceptance", "--report=" + str(report)]
+        if gpu:
+            command += ["--capture", "--evidence=" + str(evidence)]
+        run(name, command, timeout=max(args.timeout, 600), cwd=executable.parent if args.packaged else ROOT, report=report)
+    if args.packaged and any(r["test"] == "packaged_headless" and r["passed"] for r in results):
+        audit = output / "package_audit.json"
+        audit.unlink(missing_ok=True)
+        # Release templates ignore standalone --script. This step inspects the
+        # exact embedded PCK using the pinned console engine; ordinary runtime
+        # acceptance above still launches the actual exported executable.
+        run("package_audit", [str(engine), "--headless", "--main-pack", str(executable), "--script", "res://scripts/qa/package_audit.gd", "--", "--qa", "--report=" + str(audit)],
+            cwd=executable.parent, report=audit)
+unchanged = fingerprint() == source_sha
+(output / "verification_source.json").write_text(json.dumps({"source_sha256": source_sha, "source_unchanged_during_run": unchanged, "full_coach_command": "python -X utf8 tools/coach_verify.py --full"}, indent=2), encoding="utf-8")
+if not unchanged:
+    print("Source changed during this run; rerun this verification before release.", flush=True)
+raise SystemExit(0 if unchanged and all(r["passed"] for r in results) else 1)

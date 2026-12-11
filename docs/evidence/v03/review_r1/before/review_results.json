@@ -1,0 +1,54 @@
+{
+	"accepts_non_dictionary_coach": true,
+	"black_screen_capture_legal": true,
+	"black_screen_explanation": "白兵站在中间，白炮才够得到你的车。",
+	"box_closed": true,
+	"choice_input": [
+		{
+			"choice": 0,
+			"last": "a2a1",
+			"moves_on_release": 1,
+			"overhead": false,
+			"selected": -1
+		},
+		{
+			"choice": 1,
+			"last": "e6d7",
+			"moves_on_release": 0,
+			"overhead": false,
+			"selected": 8
+		},
+		{
+			"choice": 0,
+			"last": "a2a3",
+			"moves_on_release": 1,
+			"overhead": true,
+			"selected": -1
+		},
+		{
+			"choice": 1,
+			"last": "e6d7",
+			"moves_on_release": 0,
+			"overhead": true,
+			"selected": 8
+		}
+	],
+	"defended_capture_explanation": "这枚棋刚才没人保护。可以把两步摆回来看看。",
+	"defended_capture_legal": true,
+	"fallback_branches": 0,
+	"fallback_log_size": 2,
+	"fallback_records": 0,
+	"fallback_title": "回到落炮时刻？",
+	"hint_after_box": false,
+	"hint_after_resume": "正在核实这一手。你仍可以走棋或回看。",
+	"hint_before_box": true,
+	"history_after_resume": 1,
+	"legal_recaptures": 1,
+	"migration_history_before_resume": 3,
+	"migration_trusted": true,
+	"proof_while_paused": "proven",
+	"resumed_checkpoint_is_current": true,
+	"solve_actual_ms": 33,
+	"solve_reported_ms": 4,
+	"solve_result": "unresolved"
+}

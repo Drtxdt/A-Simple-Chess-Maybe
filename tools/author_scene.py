@@ -1,11 +1,15 @@
 """Author real editable .tscn/.tres assets, never a runtime room builder."""
 from pathlib import Path
-import json, math, random
+import json, math, random, sys, re
 
 ROOT=Path(__file__).resolve().parents[1]
 random.seed(1472)
 
 def write(path,text):
+    if '--only-listener' in sys.argv and path != 'scenes/world/listener.tscn' and not path.startswith(('assets/models/carved_mortal_', 'assets/models/carved_ferryman_', 'assets/models/carved_listener_')):
+        return
+    if '--only-composition' in sys.argv and path not in ('scenes/main.tscn','scenes/world/listener.tscn') and not path.startswith(('assets/models/carved_mortal_', 'assets/models/carved_ferryman_', 'assets/models/carved_listener_')):
+        return
     dest=ROOT/path; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_text(text,encoding='utf-8')
 def v(x,y,z): return f'Vector3({x:.5f}, {y:.5f}, {z:.5f})'
 def c(r,g,b,a=1): return f'Color({r}, {g}, {b}, {a})'
@@ -46,6 +50,7 @@ def material(name,base,ink,grain=1,metal=0):
     death = {'light':(.42,.54,.57),'dark':(.102,.184,.211),'gold':(.54,.81,.84),
              'wood':(.045,.088,.113)}.get(name,base)
     relief = 1 if name.split('_')[-1] in ['white','black','gold'] else 0
+    kind = 2 if name.startswith('death_') or name=='stone' else (1 if name.startswith('ink_') or name=='page' else (3 if name in ('robe','hair','sash','reed','glove') else (4 if name=='gold' else 0)))
     write(f'assets/materials/{name}.tres',f'''[gd_resource type="ShaderMaterial" load_steps=2 format=3]
 [ext_resource type="Shader" path="res://assets/shaders/surface.gdshader" id="1"]
 [resource]
@@ -55,6 +60,7 @@ shader_parameter/ink_color = {c(*ink)}
 shader_parameter/grain = {grain}
 shader_parameter/ferryman_color = {c(*death)}
 shader_parameter/carved = {relief}.0
+shader_parameter/material_kind = {kind}
 shader_parameter/metallic_amount = {metal}
 shader_parameter/roughness_amount = {0.51 if metal > 0.1 else 0.83}
 ''')
@@ -63,20 +69,23 @@ for args in [
  ('wood',(0.17,0.072,0.037),(0.60,0.60,0.54),1,0),
  ('dark',(0.075,0.050,0.036),(.394,.452,.424),1,0),
  ('light',(0.65,0.47,0.26),(.861,.826,.717),1,0),
- ('black',(.127,.119,.113),(.052,.057,.049),.73,.03),
- ('white',(.898,.821,.659),(.87,.85,.72),.47,.015),
- ('gold',(.72,.528,.262),(.47,.255,.143),.15,.57),
+ ('black',(.174,.143,.111),(.052,.057,.049),.73,.015),
+ ('white',(.775,.634,.432),(.87,.85,.72),.47,.005),
+ ('gold',(.72,.528,.262),(.24,.27,.22),.15,.57),
  ('robe',(0.09,0.12,0.10),(0.28,0.30,0.28),0.3,0),
  ('skin',(0.44,0.31,0.21),(0.57,0.56,0.48),0.1,0),
  ('stone',(0.095,0.10,0.11),(0.68,0.69,0.64),0.8,0),
  ('page',(0.73,0.65,0.47),(0.85,0.84,0.77),0.2,0),
  ('hair',(0.055,0.038,0.027),(0.10,0.12,0.12),0.5,0),
+ ('sash',(.32,.104,.052),(.195,.239,.202),.26,0),
+ ('reed',(.47,.308,.137),(.63,.627,.472),.23,0),
+ ('glove',(.205,.151,.105),(.34,.32,.25),.16,0),
  ('ink_black',(.064,.116,.105),(.064,.112,.115),.14,0),
  ('ink_white',(.981,.932,.79),(.961,.899,.752),.16,0),
- ('ink_gold',(.735,.362,.127),(.612,.216,.112),.11,.16),
- ('death_black',(.05,.103,.139),(.045,.09,.11),.12,.08),
- ('death_white',(.884,.893,.824),(.87,.87,.81),.06,.03),
- ('death_gold',(.413,.803,.873),(.373,.687,.732),.08,.37),
+ ('ink_gold',(.265,.283,.237),(.226,.255,.21),.11,0),
+ ('death_black',(.118,.156,.173),(.092,.132,.148),.24,.015),
+ ('death_white',(.77,.796,.727),(.77,.79,.71),.16,.005),
+ ('death_gold',(.365,.497,.505),(.32,.43,.44),.13,.04),
 ]:material(*args)
 
 def mat(s,name):return s.external('assets/materials/'+name+'.tres','Material')
@@ -112,15 +121,60 @@ cube=burst.resource('BoxMesh',{'size':v(.035,.055,.025),'material':m})
 burst.node('Particles','CPUParticles3D','.',{'emitting':'false','amount':28,'lifetime':.9,'one_shot':'true','explosiveness':1.0,'mesh':cube,'direction':v(0,1,0),'spread':65.0,'gravity':v(0,-2.0,0),'initial_velocity_min':.5,'initial_velocity_max':1.8,'angular_velocity_min':-180.,'angular_velocity_max':180.})
 burst.save('scenes/effects/burst.tscn')
 
-s=Scene('Listener')
+s=Scene('Listener','Node3D','scripts/view/opponent_actor.gd')
 build_listener(s,mat,v,c,cyl,ball,box,write)
+for node_name,_,_,properties,_ in s.nodes:
+    if node_name == 'Head': properties['scale']=v(.65,.65,.65)
+# Cloth folds have authored volume; posing stretches their length, not a plain cylinder.
+from carving import Cut
+for part,profile in [
+    ('ReachUpper',[(-.51,0),(-.49,.17),(-.37,.205),(-.20,.194),(-.06,.183),(.10,.19),(.24,.175),(.40,.158),(.50,.14),(.51,0)]),
+    ('ReachForearm',[(-.51,0),(-.49,.155),(-.36,.17),(-.20,.156),(-.04,.134),(.13,.13),(.28,.115),(.42,.101),(.50,.09),(.51,0)])]:
+    cloth=Cut()
+    rings=[]
+    for y,radius in profile:
+        ring=[]
+        for i in range(24):
+            a=math.tau*i/24
+            r=radius*(1+.09*math.cos(a*6+y*7)+.055*math.sin(a*3-y*12))
+            ring.append((r*math.cos(a),y,r*math.sin(a)))
+        rings.append(ring)
+    cloth.loft(rings)
+    mesh=s.external(cloth.export(write,'listener_'+part.lower()),'ArrayMesh')
+    for node_name,_,_,properties,_ in s.nodes:
+        if node_name.endswith(part): properties['mesh']=mesh
 # Hand performance is an authored animation, separate from rule commits.
 anim=s.resource('Animation',{'resource_name':'"offer"','length':1.8,
  'tracks/0/type':'"value"','tracks/0/path':'NodePath("RightArm:rotation")','tracks/0/interp':1,'tracks/0/keys':'{"times": PackedFloat32Array(0, 0.6, 1.1, 1.8), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Vector3(0,0,0), Vector3(-0.7,-0.3,-0.2), Vector3(-0.5,-0.3,-0.2), Vector3(0,0,0)]}',
  'tracks/1/type':'"value"','tracks/1/path':'NodePath("Head:rotation")','tracks/1/interp':1,'tracks/1/keys':'{"times": PackedFloat32Array(0, 0.6, 1.8), "transitions": PackedFloat32Array(1, 1, 1), "update": 0, "values": [Vector3(0,0,0), Vector3(0.15,-0.12,0), Vector3(0,0,0)]}'})
-library=s.resource('AnimationLibrary',{'_data':'{&"offer": '+anim+'}'})
+clips={'offer':anim}
+for name,values in {
+    'conceal':[(0,0,0),(.12,-.21,-.025),(.07,-.13,0),(0,0,0)],
+    'hesitate':[(0,0,0),(.12,.14,.025),(.07,-.16,0),(0,0,0)],
+    'continue':[(0,0,0),(.16,-.18,0),(.19,-.24,.015),(0,0,0)],
+    'move':[(0,0,0),(.13,.09,0),(.13,-.08,0),(0,0,0)]
+}.items():
+    clips[name]=s.resource('Animation',{'resource_name':json.dumps(name),'length':1.,
+        'tracks/0/type':'"value"','tracks/0/path':'NodePath("Head:rotation")','tracks/0/interp':2,
+        'tracks/0/keys':'{"times": PackedFloat32Array(0, 0.26, 0.72, 1), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": ['+', '.join(v(*q) for q in values)+']}'})
+library=s.resource('AnimationLibrary',{'_data':'{'+', '.join('&"'+name+'": '+clip for name,clip in clips.items())+'}'})
 s.node('AnimationPlayer','AnimationPlayer','.',{'libraries':'{&"": '+library+'}'})
+# The far-side bookmark uses the game's own typeface and literal action word.
+s.node('ContinueProp','Node3D','.',{'position':v(.90,.18,.25),'rotation':v(0,math.pi,0),'visible':'false'})
+box(s,'Backing','ContinueProp',(.88,.035,.45),(0,0,0),mat(s,'wood'))
+box(s,'Page','ContinueProp',(.84,.014,.41),(0,.028,0),mat(s,'page'))
+for i in range(4):
+    box(s,'Stitch'+str(i),'ContinueProp',(.025,.012,.055),(-.32+i*.21,.041,.16),mat(s,'hair'))
+s.node('Word','Label3D','ContinueProp',{'text':'"继续"','font':s.external('assets/fonts/Reading.tres','FontVariation'),
+    'font_size':72,'pixel_size':.005,'position':v(0,.043,-.015),'rotation':v(-math.pi/2,0,0),
+    'modulate':c(.14,.12,.08),'outline_size':0,'no_depth_test':'false','double_sided':'false'})
+s.node('PressPoint','Marker3D','ContinueProp',{'position':v(0,.07,0)})
+s.node('HiddenSeal',None,'RightArm/Hand',{'position':v(0,.035,-.09),'scale':v(.43,.43,.43),'visible':'false'},
+       instance=s.external('scenes/pieces/white_7.tscn'))
 s.save('scenes/world/listener.tscn')
+if '--only-listener' in sys.argv:
+    print('Authored listener rig and its meshes only.')
+    sys.exit(0)
 
 # Board's 64 squares and frame are authored in the scene; only pieces are dynamic.
 s=Scene('Board','Node3D','scripts/view/board_view.gd');wood=mat(s,'wood');gold=mat(s,'gold')
@@ -155,15 +209,18 @@ for file in range(8):
     s.node('File'+str(file),'Label3D','.',{'text':json.dumps('abcdefgh'[file]),'font':font,'font_size':40,'pixel_size':.003,'position':v((3.5-file)*.54,.226,2.27),'rotation':v(-math.pi/2,0,0),'modulate':c(.82,.68,.41),'outline_size':0})
 for rank in range(8):
     s.node('Rank'+str(rank),'Label3D','.',{'text':json.dumps(str(rank+1)),'font':font,'font_size':40,'pixel_size':.003,'position':v(2.27,.226,(rank-3.5)*.54),'rotation':v(-math.pi/2,0,0),'modulate':c(.82,.68,.41),'outline_size':0})
-for name in ['Pieces','Markers','Paths','Effects']:s.node(name,'Node3D')
+for name in ['Pieces','Markers','Paths','Effects','Preview']:s.node(name,'Node3D')
+s.node('RookChoice',None,'.',instance=s.external('scenes/effects/rook_choice.tscn','PackedScene'))
 s.save('scenes/world/board.tscn')
+from author_art_gallery import save_static_board, save_world_stage
+save_static_board(s)
 
 # Main set.
 s=Scene('Main','Node3D','scripts/main.gd');s.nodes[0][3]['process_mode']=3
 s.node('World','Node3D','.',{'process_mode':1})
 env=s.resource('Environment',{'background_mode':1,'background_color':c(.018,.023,.029),'ambient_light_source':3,'ambient_light_color':c(.36,.39,.43),'ambient_light_energy':.48,'reflected_light_source':2,'tonemap_mode':2,'glow_enabled':'true','glow_intensity':.38,'fog_enabled':'true','fog_light_color':c(.07,.08,.095),'fog_density':.018})
 s.node('Environment','WorldEnvironment','World',{'environment':env})
-s.node('Camera','Camera3D','World',{'position':v(0,5.65,7.25),'rotation':v(-.62,0,0),'current':'true','fov':44.0,'near':.08,'far':80.})
+s.node('Camera','Camera3D','World',{'position':v(0,3.2,3.85),'rotation':v(-.55,0,0),'current':'true','fov':44.0,'near':.08,'far':80.})
 s.node('Key','OmniLight3D','World',{'position':v(-2.3,3.5,1.3),'light_color':c(1,.69,.37),'light_energy':3.4,'omni_range':10.,'shadow_enabled':'true'})
 s.node('Fill','OmniLight3D','World',{'position':v(2.7,3.0,-.5),'light_color':c(.51,.65,.83),'light_energy':1.5,'omni_range':9.})
 s.node('Rim','SpotLight3D','World',{'position':v(0,5,-4),'rotation':v(-.6,math.pi,0),'light_color':c(.95,.68,.36),'light_energy':4.,'spot_range':12.,'spot_angle':46.})
@@ -201,8 +258,8 @@ for x in [-2.65,2.65]:
     for z in [-2.25,2.6]:cyl(s,f'TableLeg{x}_{z}','World',.12,1.8,-1.04,gold,x=x,z=z,segments=12)
 for x in [-3.0,3.0]:
     box(s,'TableEdge'+str(x),'World',(.018,.014,5.8),(x,.09,.2),gold)
-s.node('Board',None,'World',instance=s.external('scenes/world/board.tscn'))
-s.node('Opponent',None,'World',{'position':v(0,-.05,-3.3)},instance=s.external('scenes/world/listener.tscn'))
+s.node('Board',None,'World',{'scale':v(.48,.48,.48)},instance=s.external('scenes/world/board.tscn'))
+s.node('Opponent',None,'World',{'position':v(0,-.05,-1.65)},instance=s.external('scenes/world/listener.tscn'))
 box(s,'ChairBack','World',(1.45,2.85,.22),(0,1.1,-3.9),wood)
 box(s,'ChairCrest','World',(1.7,.17,.27),(0,2.6,-3.9),gold)
 for x in [-.63,.63]:
@@ -241,12 +298,12 @@ def ridge(name,layer,x,z,yaw,span,height):
     rng=random.Random(3256+len(s.nodes))
     verts=[];faces=[]
     n=101
-    peaks=[(rng.random(),.021+rng.random()*.1,.4+rng.random()*.54) for _ in range(12)]
+    peaks=[(rng.random(),.045+rng.random()*.13,.4+rng.random()*.54) for _ in range(9)]
     for i in range(n):
         t=i/(n-1)
         profile=max(h*math.exp(-((t-u)/w)**2) for u,w,h in peaks)
         edge=.4+.6*math.sin(t*math.pi)
-        h=height*(.13+profile+.042*math.sin(153*t)+.035*rng.uniform(-1.,1.))*edge
+        h=height*(.13+profile+.018*math.sin(71*t)+.012*rng.uniform(-1.,1.))*edge
         for j in range(7):
             a=j/6
             verts.append(((t-.5)*span,-1.68+h*a, .76*math.sin(14*t)+.27*math.sin(54*t)+.14*rng.uniform(-1.,1.)+1.02*(1-a)))
@@ -264,6 +321,12 @@ for i,side in enumerate([-1,1]):
 water=s.resource('ShaderMaterial',{'shader':s.external('assets/shaders/water.gdshader','Shader')})
 s.mesh('Water','World','PlaneMesh',{'size':'Vector2(70,70)'},(0,-.7,0),water)
 s.nodes[-1][3]['visible']='false'
+for node_name,_,parent,properties,_ in s.nodes:
+    if parent == 'World' and (node_name.startswith(('Table','Chair','Contract','ScriptLine','Candle','Holder','Wax','Flame','Stem')) or node_name in ('Seal','PlayerHands','CapturedPawn')):
+        for key,default in [('position',v(0,0,0)),('scale',v(1,1,1))]:
+            xyz=[float(value) for value in re.findall(r'-?\d+(?:\.\d+)?',properties.get(key,default).split('(',1)[1])]
+            properties[key]=v(xyz[0]*.52,xyz[1],xyz[2]*.52)
+save_world_stage(s,v,c)
 # The HUD exists in the editor, with a shared theme.
 font=s.external('assets/fonts/Reading.tres','FontVariation')
 display=s.external('assets/fonts/Display.tres','FontVariation')
@@ -294,14 +357,14 @@ s.node('Side','PanelContainer',root,{'anchor_left':1.,'anchor_right':1.,'offset_
 s.node('Stack','VBoxContainer',root+'/Side')
 label('Eyebrow',root+'/Side/Stack','黑方执子',18,{'theme_override_colors/font_color':c(.67,.53,.31)})
 label('Piece',root+'/Side/Stack','轮到你了',28)
-label('Rule',root+'/Side/Stack','拿起一枚黑棋。',21,{'autowrap_mode':2,'custom_minimum_size':'Vector2(220, 56)'})
-label('Threat',root+'/Side/Stack','',18,{'autowrap_mode':2,'theme_override_colors/font_color':c(.95,.54,.34)})
+label('Rule',root+'/Side/Stack','拿起一枚黑棋。',21,{'autowrap_mode':3,'custom_minimum_size':'Vector2(220, 56)'})
+label('Threat',root+'/Side/Stack','',18,{'autowrap_mode':3,'theme_override_colors/font_color':c(.95,.54,.34)})
 button('Rules',root+'/Side/Stack','查看棋规')
 button('Relic',root+'/Side/Stack','故乡之炮')
 s.node('Dialogue','PanelContainer',root,{'anchor_top':1.,'anchor_bottom':1.,'offset_left':55.,'offset_top':-119.,'offset_right':1166.,'offset_bottom':-25.,'theme_override_styles/panel':clear,'mouse_filter':2})
 s.node('Stack','VBoxContainer',root+'/Dialogue',{'mouse_filter':2})
 label('Speaker',root+'/Dialogue/Stack','司律者',19,{'theme_override_colors/font_color':c(.72,.55,.29)})
-label('Line',root+'/Dialogue/Stack','陛下，请入席。',23,{'autowrap_mode':2})
+label('Line',root+'/Dialogue/Stack','陛下，请入席。',23,{'autowrap_mode':3})
 s.node('BottomActions','VBoxContainer',root,{'anchor_left':1.,'anchor_right':1.,'anchor_top':1.,'anchor_bottom':1.,'offset_left':-310.,'offset_right':-40.,'offset_top':-155.,'offset_bottom':-32.})
 button('Hint',root+'/BottomActions','提示    H');button('Next',root+'/BottomActions','继续 [Space]')
 label('Toast',root,'',23,{'anchor_left':.5,'anchor_right':.5,'offset_left':-320.,'offset_right':320.,'offset_top':32.,'offset_bottom':94.,'theme_override_constants/outline_size':8,'horizontal_alignment':1,'theme_override_colors/font_color':c(.90,.72,.39)})
@@ -316,7 +379,11 @@ s.node('Modal','PanelContainer',root,{'anchor_left':.5,'anchor_right':.5,'anchor
 s.node('Stack','VBoxContainer',root+'/Modal')
 label('Kicker',root+'/Modal/Stack','序 章',18,{'theme_override_colors/font_color':c(.73,.56,.30)})
 label('Title',root+'/Modal/Stack','一个简单的国际象棋……也许',37)
-label('Body',root+'/Modal/Stack','烛火还亮着。',21,{'autowrap_mode':2,'custom_minimum_size':'Vector2(470, 48)'})
+label('Body',root+'/Modal/Stack','烛火还亮着。',21,{'autowrap_mode':3,'custom_minimum_size':'Vector2(470, 48)'})
 for i in range(6):button(f'Choice{i}',root+'/Modal/Stack','继续',{'alignment':0,'theme_override_font_sizes/font_size':23})
+from author_coach_ui import attach
+attach(s, root)
 s.save('scenes/main.tscn')
-print('Authored 42 piece scenes, two opponents, scroll, reliquary and hall.')
+from author_art_gallery import build_gallery
+build_gallery(Scene, mat, v, c, box)
+print('Authored composition and listener only.' if '--only-composition' in sys.argv else 'Authored 42 piece scenes, two opponents, scroll, reliquary and hall.')

@@ -8,6 +8,7 @@ tests/output/
 tests/runtime/
 __pycache__/
 .env
+.env.*
 *.tmp
 tools/tablebase_cache/
 tools/fathom/

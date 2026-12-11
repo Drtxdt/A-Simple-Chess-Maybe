@@ -1,0 +1,1131 @@
+{
+	"actual_losses": [
+		{
+			"hash": "d6b60380fcd5a8df96ce61a5d0e199b4f0a7805984c41b4f19a020e36510da6c",
+			"moves": [
+				"e4h7",
+				"b7h7c",
+				"h2g3",
+				"h7g7",
+				"a2a4c",
+				"e6f7",
+				"a4b4",
+				"f7c4",
+				"d6e7",
+				"h5g6",
+				"g3h2",
+				"g6f5",
+				"b4b3",
+				"c4b3",
+				"e7f6",
+				"f5f6",
+				"h2g1",
+				"g7e7",
+				"g1g2",
+				"b3d5",
+				"g2f1",
+				"e7e5",
+				"f1g1",
+				"f6g5",
+				"g1f2",
+				"g5g4",
+				"f2e1",
+				"g4f4",
+				"e1f2",
+				"d5e4",
+				"f2f1",
+				"f4g3",
+				"f1g1",
+				"g3f3",
+				"g1h2",
+				"f3f2",
+				"h2h3",
+				"f2f3",
+				"h3h2",
+				"e4d5",
+				"h2h1",
+				"f3f2",
+				"h1h2",
+				"e5f5",
+				"h2h3",
+				"f2f3",
+				"h3h2",
+				"f5f4",
+				"h2h1",
+				"f4e4",
+				"h1h2",
+				"d5c4",
+				"h2h1",
+				"e4d4",
+				"h1g1",
+				"c4d5",
+				"g1h2",
+				"f3f2",
+				"h2h3",
+				"d5e4",
+				"h3h2",
+				"d4c4",
+				"h2h3",
+				"e4f5",
+				"h3h2",
+				"f2f3",
+				"h2g1",
+				"c4d4",
+				"g1f1",
+				"f5e4",
+				"f1e1",
+				"e4d5",
+				"e1f1",
+				"d4e4",
+				"f1g1",
+				"e4f4",
+				"g1h2",
+				"f4d4",
+				"h2h1",
+				"f3g3",
+				"h1g1",
+				"d4e4",
+				"g1h1",
+				"e4g4"
+			]
+		},
+		{
+			"hash": "38275f4199de0b857b83d17363260355d92229ad2dd3fe2d2377fad7e7bdc030",
+			"moves": [
+				"e4h7",
+				"b7h7c",
+				"h2g3",
+				"h7g7",
+				"a2a4c",
+				"e6f7",
+				"a4b4",
+				"f7c4",
+				"d6e7",
+				"h5g6",
+				"g3h2",
+				"g6f5",
+				"b4b3",
+				"c4b3",
+				"e7f6",
+				"f5f6",
+				"h2g1",
+				"g7e7",
+				"g1g2",
+				"b3d5",
+				"g2f1",
+				"e7e5",
+				"f1g1",
+				"f6g5",
+				"g1f2",
+				"g5g4",
+				"f2e1",
+				"g4f4",
+				"e1f2",
+				"d5e4",
+				"f2f1",
+				"f4g3",
+				"f1g1",
+				"g3f3",
+				"g1h2",
+				"f3f2",
+				"h2h3",
+				"f2f3",
+				"h3h2",
+				"e4d5",
+				"h2h1",
+				"f3f2",
+				"h1h2",
+				"e5f5",
+				"h2h3",
+				"f2f3",
+				"h3h2",
+				"f5f4",
+				"h2h1",
+				"f4e4",
+				"h1h2",
+				"d5c4",
+				"h2h1",
+				"e4d4",
+				"h1g1",
+				"c4d5",
+				"g1h2",
+				"f3f2",
+				"h2h3",
+				"d5e4",
+				"h3h2",
+				"d4c4",
+				"h2h3",
+				"e4f5",
+				"h3h2",
+				"f2f3",
+				"h2g1",
+				"c4d4",
+				"g1f1",
+				"f5e4",
+				"f1e1",
+				"e4d5",
+				"e1f1",
+				"d4e4",
+				"f1g1",
+				"e4f4",
+				"g1h2",
+				"f4d4",
+				"h2h1",
+				"f3g3",
+				"h1g1",
+				"d4e4",
+				"g1h1",
+				"e4g4"
+			]
+		}
+	],
+	"adapter": "headless",
+	"checks": 433,
+	"coach_jobs": [
+		{
+			"latency_ms": 65,
+			"ms": 62,
+			"search_ms": 54,
+			"timeout": false
+		},
+		{
+			"latency_ms": 27,
+			"ms": 24,
+			"search_ms": 19,
+			"timeout": false
+		},
+		{
+			"latency_ms": 1245,
+			"ms": 1240,
+			"search_ms": 1202,
+			"timeout": true
+		},
+		{
+			"latency_ms": 25,
+			"ms": 22,
+			"search_ms": 17,
+			"timeout": false
+		},
+		{
+			"latency_ms": 28,
+			"ms": 22,
+			"search_ms": 14,
+			"timeout": false
+		},
+		{
+			"latency_ms": 18,
+			"ms": 15,
+			"search_ms": 10,
+			"timeout": false
+		},
+		{
+			"latency_ms": 80,
+			"ms": 77,
+			"search_ms": 72,
+			"timeout": false
+		},
+		{
+			"latency_ms": 33,
+			"ms": 26,
+			"search_ms": 21,
+			"timeout": false
+		},
+		{
+			"latency_ms": 26,
+			"ms": 22,
+			"search_ms": 17,
+			"timeout": false
+		},
+		{
+			"latency_ms": 24,
+			"ms": 15,
+			"search_ms": 9,
+			"timeout": false
+		},
+		{
+			"latency_ms": 59,
+			"ms": 55,
+			"search_ms": 51,
+			"timeout": false
+		},
+		{
+			"latency_ms": 30,
+			"ms": 26,
+			"search_ms": 21,
+			"timeout": false
+		},
+		{
+			"latency_ms": 157,
+			"ms": 70,
+			"search_ms": 64,
+			"timeout": false
+		},
+		{
+			"latency_ms": 103,
+			"ms": 60,
+			"search_ms": 54,
+			"timeout": false
+		},
+		{
+			"latency_ms": 127,
+			"ms": 100,
+			"search_ms": 88,
+			"timeout": false
+		},
+		{
+			"latency_ms": 230,
+			"ms": 120,
+			"search_ms": 114,
+			"timeout": false
+		}
+	],
+	"completed": true,
+	"debt": 1,
+	"debug_bridge": true,
+	"engine": "4.7.2-stable (official)",
+	"executable": "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64.exe",
+	"failures": [],
+	"first_match": {
+		"fen": "8/3B3c/3b3n/8/8/7K/8/6k1 w - - 0 6",
+		"moves": [
+			"e4h7",
+			"b7h7c",
+			"h2g1",
+			"e6d7",
+			"a2a7",
+			"h5g4",
+			"f7h6",
+			"g4h3",
+			"a7h7c"
+		],
+		"outcome": "black_win"
+	},
+	"history_jobs": [
+		{
+			"accepted": false,
+			"ms": 164,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 182,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 194,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 215,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 233,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 253,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 293,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 353,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 413,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 462,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 567,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 656,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 752,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 888,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 1036,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 1119,
+			"stale": true
+		},
+		{
+			"accepted": true,
+			"ms": 848,
+			"stale": false
+		},
+		{
+			"accepted": false,
+			"ms": 153,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 182,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 185,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 208,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 206,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 254,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 261,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 290,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 278,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 352,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 382,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 407,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 464,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 495,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 509,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 578,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 605,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 654,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 737,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 768,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 784,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 931,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 977,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 1113,
+			"stale": true
+		},
+		{
+			"accepted": false,
+			"ms": 1145,
+			"stale": true
+		},
+		{
+			"accepted": true,
+			"ms": 942,
+			"stale": false
+		}
+	],
+	"mode": "headless",
+	"operations": [
+		{
+			"black": "e5f5",
+			"ms": 49.311,
+			"phase": "tutorial",
+			"stage": "teaching"
+		},
+		{
+			"black": "h2g1",
+			"ms": 196.216,
+			"phase": "battle",
+			"stage": "guided_recovery"
+		},
+		{
+			"black": "a2h2",
+			"ms": 1415.319,
+			"phase": "battle",
+			"stage": "guided_recovery"
+		},
+		{
+			"black": "a2a7",
+			"ms": 186.571,
+			"phase": "battle",
+			"stage": "guided_recovery"
+		},
+		{
+			"black": "f7h6",
+			"ms": 168.349,
+			"phase": "battle",
+			"stage": "guided_recovery"
+		},
+		{
+			"black": "a7h7c",
+			"ms": 120.628,
+			"phase": "mate_view",
+			"stage": "guided_recovery"
+		},
+		{
+			"black": "h2g1",
+			"ms": 216.99,
+			"phase": "battle",
+			"stage": "rematch"
+		},
+		{
+			"black": "a2a4c",
+			"ms": 195.745,
+			"phase": "battle",
+			"stage": "rematch"
+		},
+		{
+			"black": "d6f4",
+			"ms": 181.116,
+			"phase": "battle",
+			"stage": "rematch"
+		},
+		{
+			"black": "f7g5",
+			"ms": 103.121,
+			"phase": "mate_view",
+			"stage": "rematch"
+		},
+		{
+			"black": "h2g3",
+			"ms": 214.931,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "a2a4c",
+			"ms": 206.857,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "a4b4",
+			"ms": 219.69,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "d6e7",
+			"ms": 207.55,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g3h2",
+			"ms": 224.528,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "b4b3",
+			"ms": 237.883,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "e7f6",
+			"ms": 210.299,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2g1",
+			"ms": 183.262,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g1g2",
+			"ms": 200.572,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g2f1",
+			"ms": 193.375,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "f1g1",
+			"ms": 198.307,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g1f2",
+			"ms": 201.878,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "f2e1",
+			"ms": 202.363,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "e1f2",
+			"ms": 189.855,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "f2f1",
+			"ms": 210.865,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "f1g1",
+			"ms": 184.505,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g1h2",
+			"ms": 196.518,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h3",
+			"ms": 192.438,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h3h2",
+			"ms": 195.844,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h1",
+			"ms": 187.642,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h1h2",
+			"ms": 195.395,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h3",
+			"ms": 198.881,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h3h2",
+			"ms": 192.999,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h1",
+			"ms": 193.018,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h1h2",
+			"ms": 208.286,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h1",
+			"ms": 194.858,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h1g1",
+			"ms": 206.308,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g1h2",
+			"ms": 196.213,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h3",
+			"ms": 209.434,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h3h2",
+			"ms": 213.71,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h3",
+			"ms": 224.151,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h3h2",
+			"ms": 204.725,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2g1",
+			"ms": 213.956,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g1f1",
+			"ms": 215.992,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "f1e1",
+			"ms": 221.177,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "e1f1",
+			"ms": 214.023,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "f1g1",
+			"ms": 221.999,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g1h2",
+			"ms": 224.083,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h2h1",
+			"ms": 229.05,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "h1g1",
+			"ms": 223.232,
+			"phase": "battle",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g1h1",
+			"ms": 819.424,
+			"phase": "death_intro",
+			"stage": "free_loss_1"
+		},
+		{
+			"black": "g6g5",
+			"ms": 141.727,
+			"phase": "death_fail",
+			"stage": "death"
+		},
+		{
+			"black": "h2g3",
+			"ms": 390.31,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "a2a4c",
+			"ms": 378.73,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "a4b4",
+			"ms": 408.263,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "d6e7",
+			"ms": 390.873,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g3h2",
+			"ms": 400.722,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "b4b3",
+			"ms": 432.0,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "e7f6",
+			"ms": 399.674,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2g1",
+			"ms": 370.307,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g1g2",
+			"ms": 376.048,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g2f1",
+			"ms": 373.101,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "f1g1",
+			"ms": 377.152,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g1f2",
+			"ms": 372.691,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "f2e1",
+			"ms": 378.141,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "e1f2",
+			"ms": 374.024,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "f2f1",
+			"ms": 378.458,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "f1g1",
+			"ms": 391.226,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g1h2",
+			"ms": 370.935,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h3",
+			"ms": 368.176,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h3h2",
+			"ms": 369.339,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h1",
+			"ms": 366.919,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h1h2",
+			"ms": 399.104,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h3",
+			"ms": 381.135,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h3h2",
+			"ms": 389.409,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h1",
+			"ms": 371.805,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h1h2",
+			"ms": 385.373,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h1",
+			"ms": 384.238,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h1g1",
+			"ms": 383.792,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g1h2",
+			"ms": 390.739,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h3",
+			"ms": 397.5,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h3h2",
+			"ms": 398.378,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h3",
+			"ms": 390.474,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h3h2",
+			"ms": 404.58,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2g1",
+			"ms": 412.586,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g1f1",
+			"ms": 408.554,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "f1e1",
+			"ms": 405.253,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "e1f1",
+			"ms": 388.77,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "f1g1",
+			"ms": 406.989,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g1h2",
+			"ms": 402.725,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h2h1",
+			"ms": 413.244,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "h1g1",
+			"ms": 406.333,
+			"phase": "battle",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "g1h1",
+			"ms": 937.242,
+			"phase": "death_intro",
+			"stage": "free_loss_2"
+		},
+		{
+			"black": "e4h7",
+			"ms": 481.251,
+			"phase": "death",
+			"stage": "death"
+		},
+		{
+			"black": "h7h3",
+			"ms": 236.738,
+			"phase": "revival",
+			"stage": "death"
+		},
+		{
+			"black": "b2h2c",
+			"ms": 195.345,
+			"phase": "practice_done",
+			"stage": "practice"
+		},
+		{
+			"black": "e2e1n",
+			"ms": 249.586,
+			"phase": "practice",
+			"stage": "practice"
+		},
+		{
+			"black": "e1c2",
+			"ms": 241.563,
+			"phase": "practice_done",
+			"stage": "practice"
+		},
+		{
+			"black": "e8g8",
+			"ms": 184.342,
+			"phase": "practice_done",
+			"stage": "practice"
+		},
+		{
+			"black": "e4d3",
+			"ms": 184.896,
+			"phase": "practice_done",
+			"stage": "practice"
+		}
+	],
+	"performance": {},
+	"practice_count": 4,
+	"qa_shortened_motion": true,
+	"render_target": "none",
+	"saved_fate": "spare",
+	"screenshots": [],
+	"source_or_package": "source",
+	"window": "(64, 64)"
+}

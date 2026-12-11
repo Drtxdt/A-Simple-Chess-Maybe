@@ -1,0 +1,81 @@
+{
+  "session": "final_wave_skip",
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "status": "native_observations_reviewed",
+  "source_image_count": 3,
+  "visually_inspected_image_count": 3,
+  "native_client_pixels": [
+    1280,
+    720
+  ],
+  "windows_dpi": 144,
+  "input_events": 7,
+  "observations": [],
+  "sources": [
+    {
+      "file": "01_fresh_title.jpg",
+      "sha256": "ee29b86f8ac29513494cf5431add7ec3173015abda0a24206938c09e319bbc44",
+      "bytes": 48124,
+      "mtime_ns": 1796989986458506500,
+      "encoded_format": "JPEG",
+      "image_pixels": [
+        856,
+        511
+      ],
+      "visually_inspected": true,
+      "observed_at_utc": "2026-12-11T11:53:06.458Z"
+    },
+    {
+      "file": "02_skip_teaching.jpg",
+      "sha256": "e06b6c8886508a917e3f53e2a46d81c9127cf2ce5c183a27ca85cbc133bd1ae0",
+      "bytes": 52521,
+      "mtime_ns": 1796990008869122800,
+      "encoded_format": "JPEG",
+      "image_pixels": [
+        856,
+        511
+      ],
+      "visually_inspected": true,
+      "observed_at_utc": "2026-12-11T11:53:28.869Z"
+    },
+    {
+      "file": "03_skip_path_reaches_real_battle.jpg",
+      "sha256": "057832edb29bda5b34336c140f235fc9e38841b056a8f9071eb77a39782afb91",
+      "bytes": 50797,
+      "mtime_ns": 1796990019215290700,
+      "encoded_format": "JPEG",
+      "image_pixels": [
+        856,
+        511
+      ],
+      "visually_inspected": true,
+      "observed_at_utc": "2026-12-11T11:53:39.215Z"
+    },
+    {
+      "file": "20261211_195247.json",
+      "sha256": "72fefd4b132c47275fa775dff1b98e88d57d7f4ffe284e21622b95ca7c593f24",
+      "bytes": 1277,
+      "mtime_ns": 1796990025562478900
+    },
+    {
+      "file": "20261211_195247.log",
+      "sha256": "f63924b328c61fae74817baac113545545c97429d9a320175b022a696e138034",
+      "bytes": 165,
+      "mtime_ns": 1796989969335938300
+    },
+    {
+      "file": "input_log.json",
+      "sha256": "02115c5b7de72572b0c72988511fed9f5f8edeebd3e17ab771f150ab8d4ad992",
+      "bytes": 821,
+      "mtime_ns": 1796990024681702800
+    }
+  ],
+  "identical_original_image_groups": [],
+  "limits": [
+    "This independent session skips teaching; it must not be counted as completing the eight lessons.",
+    "Its saved board is compared to the production-rule-verified opening counter from the main session; no additional Godot process is claimed.",
+    "No human novice success-rate claim. Windows 100% and 125% DPI are not covered here.",
+    "The native launcher does not itself enforce offline networking; that separate acceptance has its own evidence."
+  ],
+  "originals_unchanged": true
+}

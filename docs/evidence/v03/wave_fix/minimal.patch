@@ -1,0 +1,235 @@
+--- a/assets/shaders/surface.gdshader
++++ b/assets/shaders/surface.gdshader
+@@ -15,7 +15,15 @@
+ uniform float wave_scale = 1.0;
+ instance uniform vec3 torso_shift = vec3(0.0);
+ instance uniform float torso_angle = 0.0;
++// Animated actors keep their reveal coordinates from the start of the gesture.
++// Four vectors avoid matrix instance uniforms, which Godot does not support.
++instance uniform bool wave_rest_enabled = false;
++instance uniform vec3 wave_rest_origin = vec3(0.0);
++instance uniform vec3 wave_rest_x = vec3(1.0,0.0,0.0);
++instance uniform vec3 wave_rest_y = vec3(0.0,1.0,0.0);
++instance uniform vec3 wave_rest_z = vec3(0.0,0.0,1.0);
+ varying vec3 world_p;
++varying vec3 wave_world_p;
+ varying vec3 local_p;
+ varying vec3 local_n;
+ float hash21(vec2 p) {
+@@ -33,6 +41,7 @@
+     return .5+.5*sin(phase)*clamp(1.-fwidth(phase)*.32,0.,1.);
+ }
+ void vertex() {
++    vec3 rest_vertex = VERTEX;
+     // Cloth bends above the waist; the hem keeps its weight beside the chair.
+     float torso_weight = smoothstep(.42,1.22,VERTEX.y);
+     vec3 relative = VERTEX-vec3(0.,.55,0.);
+@@ -44,10 +53,13 @@
+     local_p = VERTEX;
+     local_n = NORMAL;
+     world_p = (MODEL_MATRIX*vec4(VERTEX,1.)).xyz;
++    wave_world_p = wave_rest_enabled
++        ? wave_rest_origin+wave_rest_x*rest_vertex.x+wave_rest_y*rest_vertex.y+wave_rest_z*rest_vertex.z
++        : world_p;
+ }
+ void fragment() {
+     vec2 uv = local_p.xz + vec2(.32,.57)*local_p.y;
+-    vec2 p = world_p.xz;
++    vec2 p = wave_world_p.xz;
+     float broad = noise2(uv*5.7);
+     float patina = noise2(uv*20.)*.65+noise2(uv*41.)*.35;
+     vec3 timber_p = mix(world_p,local_p,carved);
+--- a/scripts/flow/reveal_controller.gd
++++ b/scripts/flow/reveal_controller.gd
+@@ -13,6 +13,7 @@
+ const BLACK_KING := 15 # h2
+ const MILESTONES := [0.0, .15, .35, .55, .75, 1.0]
+ const FRONTS := [0.0, .04, 2.16, 2.75, 3.42, 5.25]
++const ACTOR_WAVE_PARAMETERS := ["wave_rest_enabled","wave_rest_origin","wave_rest_x","wave_rest_y","wave_rest_z"]
+ 
+ var game: Node
+ var active := false
+@@ -48,6 +49,7 @@
+ var _fade_nodes: Array[Dictionary] = []
+ var _ink_meshes: Array[GeometryInstance3D] = []
+ var _props: Array[Node3D] = []
++var _actor_wave_instances: Array[Dictionary] = []
+ var _stage := -1
+ 
+ func _init(target: Node) -> void:
+@@ -204,6 +206,32 @@
+ 	for node in game.get_node("World/InkWorld").find_children("*","GeometryInstance3D",true,false):
+ 		_ink_meshes.append(node)
+ 	_configure_wave(game.get_node("World"))
++	_freeze_actor_wave()
++
++func _freeze_actor_wave() -> void:
++	# Freeze before perform_move bends cloth or moves the head and hand joints.
++	# The shader still receives the spatial wave, but a moving material point
++	# cannot retreat outside it. A seek is deterministic without a running max.
++	for mesh: MeshInstance3D in _actor.find_children("*","MeshInstance3D",true,false):
++		var material := mesh.material_override as ShaderMaterial
++		if not material or not material.shader.resource_path.ends_with("surface.gdshader"): continue
++		var previous: Dictionary = {}
++		for parameter: String in ACTOR_WAVE_PARAMETERS:
++			previous[parameter] = mesh.get_instance_shader_parameter(parameter)
++		_actor_wave_instances.append({"node":mesh,"previous":previous})
++		var reference := mesh.global_transform
++		mesh.set_instance_shader_parameter("wave_rest_origin",reference.origin)
++		mesh.set_instance_shader_parameter("wave_rest_x",reference.basis.x)
++		mesh.set_instance_shader_parameter("wave_rest_y",reference.basis.y)
++		mesh.set_instance_shader_parameter("wave_rest_z",reference.basis.z)
++		mesh.set_instance_shader_parameter("wave_rest_enabled",true)
++
++func _release_actor_wave() -> void:
++	for entry: Dictionary in _actor_wave_instances:
++		if not is_instance_valid(entry.node): continue
++		for parameter: String in ACTOR_WAVE_PARAMETERS:
++			entry.node.set_instance_shader_parameter(parameter,entry.previous[parameter])
++	_actor_wave_instances.clear()
+ 
+ func _configure_wave(root: Node) -> void:
+ 	var origin := _view.to_global(BoardView.point(SOURCE))
+@@ -397,6 +425,7 @@
+ 			game.say("司律者","他的王，也能做炮架。")
+ 
+ func _cleanup() -> void:
++	_release_actor_wave()
+ 	if _actor_tween and _actor_tween.is_valid(): _actor_tween.kill()
+ 	if is_instance_valid(_actor) and _actor.tween == _actor_tween:
+ 		_actor.cancel_performance()
+--- a/tests/v03_reveal_test.gd
++++ b/tests/v03_reveal_test.gd
+@@ -5,6 +5,7 @@
+ var failures: Array[String] = []
+ var checks := 0
+ var samples: Array = []
++var actor_wave_samples: Array = []
+ var destination := "res://tests/output"
+ var capture := false
+ 
+@@ -12,6 +13,7 @@
+ 	for argument: String in OS.get_cmdline_user_args():
+ 		if argument.begins_with("--evidence="): destination = argument.trim_prefix("--evidence=")
+ 		if argument == "--reveal-capture": capture = true
++	if capture: root.unfocusable = true
+ 	call_deferred("run")
+ 
+ func check(value: bool,message: String) -> void:
+@@ -75,7 +77,7 @@
+ 		check(not reveal.start(),"Repeated start is ignored")
+ 		check(is_equal_approx(reveal.duration,4.0),"Normal clock lasts four seconds even in QA")
+ 		check(not reveal._actor_tween.is_running(),"Actor Tween is paused under the reveal clock")
+-		for p: float in [0.0,.15,.35,.549999,.55,.75]:
++		for p: float in [0.0,.15,.35,.45,.50,.549999,.55,.60,.65,.75,.85,.95]:
+ 			reveal.seek(p)
+ 			var row := snapshot(("overhead" if overhead else "seated")+"_"+str(p))
+ 			check(game.camera.transform == camera_before,"Reveal never moves camera through the board")
+@@ -94,7 +96,9 @@
+ 				check(reveal._cannon.position.is_equal_approx(BoardView.point(RevealController.TARGET)),"55% actual cannon has landed on h7")
+ 			if is_equal_approx(p,.75):
+ 				check(row.ink_king == "ink" and row.screen_mark and row.second_ray,"75% shows white king screen and second threat")
+-			if capture: await capture_frame(("overhead" if overhead else "seated")+"_%03d" % roundi(p*100))
++			if capture:
++				var suffix := "_before_commit" if p > .54 and p < .55 else ""
++				await capture_frame(("overhead" if overhead else "seated")+"_%03d" % roundi(p*100)+suffix)
+ 		reveal.seek(.35)
+ 		check(game.board.to_dict() == Prologue.checkpoint().to_dict() and reveal.commit_count == 1,"Visual rewind cannot uncommit or duplicate a rule action")
+ 		var frozen := snapshot("before_pause")
+@@ -168,10 +172,12 @@
+ 	setup()
+ 	game.board = Prologue.checkpoint()
+ 	check(not reveal.start(),"Already transformed board cannot restart counter")
++	test_actor_wave_coordinates()
+ 	game.coach.shutdown()
+ 	var report := {"engine":Engine.get_version_info().string,"checks":checks,"failures":failures,
+ 		"source":"real main.tscn and production RevealController/ChessRules/OpponentActor",
+-		"headless":DisplayServer.get_name() == "headless","samples":samples}
++		"headless":DisplayServer.get_name() == "headless","samples":samples,
++		"actor_wave_samples":actor_wave_samples}
+ 	var file := FileAccess.open(destination.path_join("reveal_results.json"),FileAccess.WRITE)
+ 	file.store_string(JSON.stringify(report,"\t"))
+ 	file.close()
+@@ -180,6 +186,82 @@
+ 	await process_frame
+ 	quit(0 if failures.is_empty() else 1)
+ 
++func test_actor_wave_coordinates() -> void:
++	# These are vertices on the production head, cloth and both moving hands. The
++	# wave must follow the same material point through reach, handoff and withdrawal.
++	setup()
++	var actor := game.get_node("World/Opponent") as OpponentActor
++	var probes: Array[Dictionary] = []
++	for path: String in ["MortalStole","Head/MortalReedHat",
++			"RightArm/Hand/MortalPalm","LeftArm/Hand/MortalPalm"]:
++		var mesh := actor.get_node(path) as MeshInstance3D
++		var vertices: PackedVector3Array = mesh.mesh.surface_get_arrays(0)[Mesh.ARRAY_VERTEX]
++		var vertex: Vector3 = vertices[vertices.size()/2]
++		probes.append({"mesh":mesh,"vertex":vertex,"rest":mesh.to_global(vertex),
++			"last_margin":-INF,"moved":false})
++	check(reveal.start(),"Actor wave regression starts a real reveal")
++	for p: float in [0.0,.15,.35,.45,.50,.55,.60,.65,.75,.85,.95]:
++		reveal.seek(p)
++		for probe: Dictionary in probes:
++			var mesh: MeshInstance3D = probe.mesh
++			var coordinate := actor_wave_coordinate(mesh,probe.vertex)
++			var origin: Vector3 = game.view.to_global(BoardView.point(RevealController.SOURCE))
++			var radius: float = Vector2(coordinate.x-origin.x,coordinate.z-origin.z).length()/game.view.global_basis.x.length()
++			var margin: float = reveal.wave_front-radius
++			check(coordinate.is_equal_approx(probe.rest),"Actor material reference remains fixed: %s at %s" % [mesh.get_path(),p])
++			check(margin+.00001 >= probe.last_margin,"Actor wave never retreats during withdrawal: %s at %s" % [mesh.get_path(),p])
++			probe.last_margin = margin
++			probe.moved = probe.moved or mesh.to_global(probe.vertex).distance_to(probe.rest) > .05
++			actor_wave_samples.append({"mesh":str(actor.get_path_to(mesh)),"progress":p,
++				"coordinate":str(coordinate),"rest":str(probe.rest),"wave_margin":margin})
++	for probe: Dictionary in probes:
++		if probe.mesh.name != "MortalStole": check(probe.moved,"Regression exercises an actually moving actor part")
++	# Seeking is a pure presentation operation: replaying a position has the same
++	# reference, without a running maximum that would break backwards seeks.
++	reveal.seek(.35)
++	for probe: Dictionary in probes:
++		check(actor_wave_coordinate(probe.mesh,probe.vertex).is_equal_approx(probe.rest),"Backward seek preserves deterministic material coordinates")
++	reveal.cancel()
++	check_actor_wave_released(actor,"cancel before replacement")
++	setup()
++	reveal.start()
++	reveal.seek(.60)
++	game.generation += 1
++	reveal.tick(.1)
++	check_actor_wave_released(actor,"stale generation")
++	setup()
++	reveal.start()
++	reveal.seek(.35)
++	reveal.skip()
++	reveal.skip()
++	check_actor_wave_released(actor,"repeated skip")
++	setup()
++	reveal.start()
++	reveal.tick(4.0)
++	check_actor_wave_released(actor,"normal finish")
++
++func actor_wave_coordinate(mesh: MeshInstance3D,vertex: Vector3) -> Vector3:
++	if mesh.get_instance_shader_parameter("wave_rest_enabled") == true:
++		var origin: Vector3 = mesh.get_instance_shader_parameter("wave_rest_origin")
++		var axis_x: Vector3 = mesh.get_instance_shader_parameter("wave_rest_x")
++		var axis_y: Vector3 = mesh.get_instance_shader_parameter("wave_rest_y")
++		var axis_z: Vector3 = mesh.get_instance_shader_parameter("wave_rest_z")
++		return origin+axis_x*vertex.x+axis_y*vertex.y+axis_z*vertex.z
++	# Old shader path, including the actual cloth bend. Keeping this readback lets
++	# the same regression produce a concrete failure against the unmodified game.
++	var shift: Variant = mesh.get_instance_shader_parameter("torso_shift")
++	var angle: Variant = mesh.get_instance_shader_parameter("torso_angle")
++	if shift is Vector3 and angle is float:
++		var hip := Vector3(0,.55,0)
++		vertex = vertex.lerp(Basis(Vector3.RIGHT,angle)*(vertex-hip)+hip+shift,smoothstep(.42,1.22,vertex.y))
++	return mesh.to_global(vertex)
++
++func check_actor_wave_released(actor: OpponentActor,reason: String) -> void:
++	var leaking := 0
++	for mesh: MeshInstance3D in actor.find_children("*","MeshInstance3D",true,false):
++		if mesh.get_instance_shader_parameter("wave_rest_enabled") == true: leaking += 1
++	check(leaking == 0,"Actor wave reference is released after "+reason)
++
+ func capture_frame(name: String) -> void:
+ 	for frame in range(4): await process_frame
+ 	await RenderingServer.frame_post_draw

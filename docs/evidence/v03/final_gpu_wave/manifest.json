@@ -1,0 +1,132 @@
+{
+  "status": "Final bb46 full-motion exported EXE evidence, reviewed",
+  "exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "file_count": 25,
+  "files": [
+    {
+      "path": "01_title.png",
+      "bytes": 425661,
+      "sha256": "6cd5e28988677db086efa8178eb83458f344d6c8b623d73e34a5d7c8a180575e"
+    },
+    {
+      "path": "02_hall.png",
+      "bytes": 561013,
+      "sha256": "5f06b300b7be482259e8e653f90c0394b9fe7ee2d4feb29aa514cf422f6ea4c6"
+    },
+    {
+      "path": "03_memory.png",
+      "bytes": 543235,
+      "sha256": "cbf30cac8e53822e741e638aa8c097ee12daee12a409b05c4f47de42199df781"
+    },
+    {
+      "path": "04_reveal.png",
+      "bytes": 872953,
+      "sha256": "4b98374cb616493e5186a8a09c77ba4b73ea1e89f5c7f2befe26798108b5fd7b"
+    },
+    {
+      "path": "04_reveal_loss_1.png",
+      "bytes": 883226,
+      "sha256": "6ab2ee8aa4b2dfca7e476d3bbacb853c13eaf092f8126908b91e6d91980f2c5e"
+    },
+    {
+      "path": "04_reveal_loss_2.png",
+      "bytes": 882804,
+      "sha256": "4cf5c5c162114bce369cec9256690ad556ff6ef64238ee5a63bc6fe795f77400"
+    },
+    {
+      "path": "05_ink.png",
+      "bytes": 717471,
+      "sha256": "06f3a3d0de41333b82627c830131e45efdb2b849252670bd06e7102cdf823fea"
+    },
+    {
+      "path": "06_overhead.png",
+      "bytes": 481667,
+      "sha256": "3919cba895e632212fdd14d50ebd19f93ce8fd503427f43eeace8a4bd21a324e"
+    },
+    {
+      "path": "07_small_window.png",
+      "bytes": 281827,
+      "sha256": "500629d617f9b14e2cb58cb5559726c7aa9bee5fbf2447f62816e627daa55722"
+    },
+    {
+      "path": "08_trial.png",
+      "bytes": 776751,
+      "sha256": "a1331c5ceaad62e3aafc02bc0d6d887cdf0976bae3a8e5fff9da4b77252fb2fc"
+    },
+    {
+      "path": "09_local_recovery.png",
+      "bytes": 557155,
+      "sha256": "9285db5426e57990bcb0204adfe2c1858864725c30666d6ea3d8d5fe1fec4f29"
+    },
+    {
+      "path": "10_mate_inspection.png",
+      "bytes": 726956,
+      "sha256": "7698da52aa049504c5f475242d7d2adbd8776bf048548e2c3990d50d5a9b9ab0"
+    },
+    {
+      "path": "11_verdict.png",
+      "bytes": 372784,
+      "sha256": "d210394265744c38caee9b0910dc49f0cd5815660f840c78209af8a261ac4ffc"
+    },
+    {
+      "path": "12_rematch_offer.png",
+      "bytes": 373983,
+      "sha256": "2b7001ef4df4bdb1507212dd30ff87d126e3a33b2dfcb1ffdd5e882abbe1a976"
+    },
+    {
+      "path": "13_rematch_mate.png",
+      "bytes": 721440,
+      "sha256": "b8a9adddd06e894552c57b3fccc5da2b0077b9d3c1836e6f2cdb58d03a8852e8"
+    },
+    {
+      "path": "14_death.png",
+      "bytes": 422423,
+      "sha256": "b3e189283f4c8f0c699d41c0f1efd4b9e2152f150151af0c9384461c88e410e2"
+    },
+    {
+      "path": "15_debt_receipt.png",
+      "bytes": 182408,
+      "sha256": "3cd57251965e56d420c550ac191c4f946f446e24961c866ba366ba75b2ec2f08"
+    },
+    {
+      "path": "16_practice.png",
+      "bytes": 368615,
+      "sha256": "848a255d7d2fae1d604944fd52d06736c845ee7a4312fb0bf03de3b5a53ba7e0"
+    },
+    {
+      "path": "gallery.html",
+      "bytes": 5585,
+      "sha256": "630c3418af10bacbb3c43d679970c27576fe3e78ed4d0aad53902fd9c8491abe"
+    },
+    {
+      "path": "metrics_summary.json",
+      "bytes": 7755,
+      "sha256": "7de99584cbd6f9f4ac3674780a81cf92f772cddb116df59396e8ce0f6292664f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7837,
+      "sha256": "d44b2d31163f9535c5a2a43874b09972111de8b5b32e17277473f671e76d1835"
+    },
+    {
+      "path": "release_acceptance.json",
+      "bytes": 31915,
+      "sha256": "3ad00344d8c35f98e73a6db3cd5bb2cddd7cac25a014088c49055106b2c95693"
+    },
+    {
+      "path": "release_capture.log",
+      "bytes": 589,
+      "sha256": "2bb90acda9ce2343da58aaca9eb85f4c618d810e60852bbb861ba283109892c7"
+    },
+    {
+      "path": "userdata_snapshot.json",
+      "bytes": 26166,
+      "sha256": "d5b97ac28f074e9fde2a4133a3dfed501bb7ba1203d5fcfbcdbca52f4906c665"
+    },
+    {
+      "path": "visual_review.json",
+      "bytes": 7635,
+      "sha256": "2455f28f88754c2a24c09f986ecf13e95d932b74719936cf125e0244e9901db5"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source_archive": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\20261211_181911\\temporary-source.zip",
+  "source_archive_sha256": "9db3aa8c5e0c023fd9184c3ca6bb71e407c5f7679be2fe66c460a9086a012d31",
+  "files_verified": 1233,
+  "extracted_root": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\20261211_181911\\A-Simple-Chess-Maybe",
+  "guarded_parent": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格",
+  "archive_command": [
+    "python",
+    "-X",
+    "utf8",
+    "tools/package_source.py",
+    "--output",
+    "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\20261211_181911\\temporary-source.zip"
+  ],
+  "production_reference_exe_sha256": "f0b1d44567f653d6348a448d20d315c87634fcb2e8296bfecb6e325a2b2ab2ba",
+  "scope": "Temporary source snapshot before final docs/native closure; proves unchanged production inputs rebuild"
+}

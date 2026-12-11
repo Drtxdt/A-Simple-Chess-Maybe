@@ -1,0 +1,17 @@
+{
+  "scope": "Native GPU seek diagnostics; not physical input acceptance",
+  "frames": {
+    "gpu/overhead_000.png": "a248ebd715e59638e98e52b9fa71c6432d7ab262a75e9cecd4729085d97775c1",
+    "gpu/overhead_015.png": "39c49f8d0013313021f7209d2b456bfe7668996b402b112a87dd0f28e3a03aa6",
+    "gpu/overhead_035.png": "9d3d35f2e1443d8eee52a2ba10afb4c514672a3e2bb49792bc8b1e2c4552bd05",
+    "gpu/overhead_055.png": "f165bc7f6b8d31793cc36f01c464a8a3fdec159b73f732788267cb9097f39648",
+    "gpu/overhead_075.png": "7dc080855f61f04fef98bcbd5666787210ed0024fe91cd88045177f6d2654b9c",
+    "gpu/overhead_100.png": "88148d24849e6de89f30ad320a0c00cdf628b921d5a89334c0076a4da9a05208",
+    "gpu/seated_000.png": "5515a0d239b5485204a8c2c4840071e632bdd23ea247f2896009017a334b214d",
+    "gpu/seated_015.png": "223cab04c2c95392a229a12c3bc9179813ea3ca41bf97c48b0bb08966bb8e6b2",
+    "gpu/seated_035.png": "ea6e97dadc80d9582e1dec5b1712c0cffed0a3ec4566d7b8a34e921f50eb19e2",
+    "gpu/seated_055.png": "5c1f5b22b60ff4330c3f10e4e27a82f2d9ddb5d2e565983e44f8290b3272cacb",
+    "gpu/seated_075.png": "6a11fc56ac7528179d5c2b3c7f4610ed8a302b786ae907aa4f09f6429211f0ac",
+    "gpu/seated_100.png": "d16c6bcaa3984c4840909fe399a1b98067bc5f2c078b75d06a0299a85d161067"
+  }
+}

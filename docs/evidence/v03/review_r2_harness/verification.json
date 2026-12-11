@@ -1,0 +1,53 @@
+[
+  {
+    "test": "content_test",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.31,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/content_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "ink_reversal_proof",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.56,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/ink_reversal_proof.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_roots",
+    "passed": true,
+    "exit": 0,
+    "checks": 13,
+    "seconds": 1.22,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_roots.gd",
+      "--",
+      "--qa"
+    ]
+  }
+]

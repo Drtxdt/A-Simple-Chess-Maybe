@@ -1,0 +1,87 @@
+{
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"engine": "4.7.2-stable (official)",
+	"frames": [
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.813878, -0.581035), Z: (0.0, 0.581035, 0.813878), O: (0.0, 5.65, 7.25)]",
+			"file": "original_seated_b7_grasp.png",
+			"pose": "b7_grasp",
+			"reach": 3.82180619239807,
+			"shoulder": "(0.56, 1.217544, -2.331449)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(1.35, 0.562539, 1.350001)"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.813878, -0.581035), Z: (0.0, 0.581035, 0.813878), O: (0.0, 5.65, 7.25)]",
+			"file": "original_seated_h7_release.png",
+			"pose": "h7_release",
+			"reach": 4.48658466339111,
+			"shoulder": "(0.56, 1.217544, -2.331449)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(-1.89, 0.46, 1.35)"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.813878, -0.581035), Z: (0.0, 0.581035, 0.813878), O: (0.0, 5.65, 7.25)]",
+			"file": "original_seated_h7_clear.png",
+			"pose": "h7_clear",
+			"reach": 1.62131905555725,
+			"shoulder": "(0.56, 1.186476, -3.113503)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(0.029228, 0.640241, -1.682215)"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.813878, -0.581035), Z: (0.0, 0.581035, 0.813878), O: (0.0, 5.65, 7.25)]",
+			"file": "original_seated_memory_g6_hold.png",
+			"pose": "memory_g6_hold",
+			"reach": 4.44741821289063,
+			"shoulder": "(0.56, 1.182, -3.182)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(-1.35, 0.74, 0.81)"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 8.5, 0.12)]",
+			"file": "original_overhead_b7_grasp.png",
+			"pose": "b7_grasp",
+			"reach": 3.82180619239807,
+			"shoulder": "(0.56, 1.217544, -2.331449)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(1.35, 0.562539, 1.350001)"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 8.5, 0.12)]",
+			"file": "original_overhead_h7_release.png",
+			"pose": "h7_release",
+			"reach": 4.48658466339111,
+			"shoulder": "(0.56, 1.217544, -2.331449)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(-1.89, 0.46, 1.35)"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 8.5, 0.12)]",
+			"file": "original_overhead_h7_clear.png",
+			"pose": "h7_clear",
+			"reach": 1.62131905555725,
+			"shoulder": "(0.56, 1.186476, -3.113503)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(0.029228, 0.640241, -1.682215)"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 8.5, 0.12)]",
+			"file": "original_overhead_memory_g6_hold.png",
+			"pose": "memory_g6_hold",
+			"reach": 4.44741821289063,
+			"shoulder": "(0.56, 1.182, -3.182)",
+			"variant": "original",
+			"view_scale": "(1.0, 1.0, 1.0)",
+			"wrist": "(-1.35, 0.74, 0.81)"
+		}
+	],
+	"scope": "Actual game scene, diagnostic pose seeks; not physical input acceptance"
+}

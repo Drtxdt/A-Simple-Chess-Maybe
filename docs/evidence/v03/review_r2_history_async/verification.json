@@ -1,0 +1,19 @@
+[
+  {
+    "test": "v03_controller_contracts",
+    "passed": true,
+    "exit": 0,
+    "checks": 53,
+    "seconds": 9.58,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_controller_contracts.gd",
+      "--",
+      "--qa"
+    ]
+  }
+]

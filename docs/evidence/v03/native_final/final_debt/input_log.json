@@ -1,0 +1,317 @@
+[
+  {
+    "at": "2026-12-11T10:30:08.302Z",
+    "label": "01_clean_title",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:30:19.144Z",
+    "label": "new_clean_profile",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:30:24.940Z",
+    "label": "intro_continue_1",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:30:29.919Z",
+    "label": "intro_continue_2",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:30:37.486Z",
+    "label": "skip_tutorial_path",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:31:00.498Z",
+    "label": "seated_opening_e4h7",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:31:09.129Z",
+    "label": "pause_during_reveal_or_first_turn",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:31:15.834Z",
+    "label": "resume_first_turn",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:31:23.446Z",
+    "label": "clean_overhead_camera",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:31:40.325Z",
+    "label": "open_coach_box",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:31:54.076Z",
+    "label": "open_box_visible",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:32:03.061Z",
+    "label": "switch_to_free_mode",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:32:12.927Z",
+    "label": "loss_route_h2g2",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:32:24.724Z",
+    "label": "loss_route_g2g1",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:32:33.310Z",
+    "label": "loss_route_d6g3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:32:41.081Z",
+    "label": "loss_route_f7h8",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:32:51.129Z",
+    "label": "loss_route_h8g6",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:00.508Z",
+    "label": "loss_route_g6e5",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:19.039Z",
+    "label": "loss_route_g1h1",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:29.865Z",
+    "label": "loss_route_e5f7_actual_white_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:32.163Z",
+    "label": "02_true_loss",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:42.491Z",
+    "label": "03_death_intro",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:49.020Z",
+    "label": "death_first_meeting_pause_shortcut",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:59.246Z",
+    "label": "open_loan_receipt",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:33:59.988Z",
+    "label": "04_loan_confirmation",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:34:31.912Z",
+    "label": "cancel_loan_no_charge",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:34:45.409Z",
+    "label": "reopen_death_pause",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:34:53.109Z",
+    "label": "loan_open_again",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:00.890Z",
+    "label": "confirm_single_loan",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:01.978Z",
+    "label": "05_borrowed_return",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:13.093Z",
+    "label": "open_box_after_borrow",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:19.808Z",
+    "label": "enable_guided_after_loan",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:26.771Z",
+    "label": "clean_hint_level_1",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:40.408Z",
+    "label": "clean_hint_level_2",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:45.813Z",
+    "label": "clean_hint_level_3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:46.062Z",
+    "label": "06_clean_hint_ghost",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:35:54.150Z",
+    "label": "guided_after_loan_a2a5",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:36:01.796Z",
+    "label": "next_guided_hint",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:36:11.808Z",
+    "label": "show_orthodox_mate_ghost",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:36:21.802Z",
+    "label": "orthodox_bishop_d6g3_mate_without_conversion",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:36:23.096Z",
+    "label": "07_ordinary_chess_first_win",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:36:54.502Z",
+    "label": "open_first_verdict_with_debt",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:37:01.475Z",
+    "label": "execute_verdict_empty_seat",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:37:02.317Z",
+    "label": "08_ink_hand_continue",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:37:12.746Z",
+    "label": "09_voluntary_repayment_entry",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:37:18.964Z",
+    "label": "voluntarily_start_repayment",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:37:29.745Z",
+    "label": "repayment_evasion_h2g3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:37:39.163Z",
+    "label": "repayment_a2h2",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:37:47.737Z",
+    "label": "repayment_g3h3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:38:03.328Z",
+    "label": "repayment_h3g3_true_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:38:04.948Z",
+    "label": "10_repayment_real_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:38:20.974Z",
+    "label": "continue_after_repayment_win",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:38:36.126Z",
+    "label": "repayment_verdict_confiscate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:38:44.677Z",
+    "label": "11_repaid_hub",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:39:31.239Z",
+    "label": "third_match_from_actual_previous_record",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:39:38.560Z",
+    "label": "remembered_A_h2g3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:39:47.110Z",
+    "label": "remembered_A_a2h2",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:39:56.237Z",
+    "label": "remembered_A_g3h3",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:39:58.457Z",
+    "label": "12_memory_changes_cannon_destination",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:41:59.119Z",
+    "label": "reproduce_memory_priority_gap_repeated_h3g3_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:42:00.609Z",
+    "label": "13_memory_priority_gap_repeated_mate",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:42:07.568Z",
+    "label": "14_gap_settled_before_fix",
+    "screenshot": "screenshot-0"
+  },
+  {
+    "at": "2026-12-11T10:42:14.072Z",
+    "label": "close_prefinal_for_memory_fix",
+    "screenshot": "screenshot-0"
+  }
+]

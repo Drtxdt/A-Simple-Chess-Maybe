@@ -1,0 +1,318 @@
+{
+  "scope": "source GPU deterministic timeline keyframes; not native input or final package performance",
+  "all_26_reviewed": true,
+  "images": [
+    {
+      "file": "gpu_final/overhead_000.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "e67408c7d44b10dfa20f6dda0b9290f2677dd9b850fe2092102a14c9c3d93c59",
+      "view": "overhead",
+      "percent": "0",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_015.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "472b93b8a55963b30200048f8610b38564dd5a0b52bc0808d141eec31dc0cb21",
+      "view": "overhead",
+      "percent": "15",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_035.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "ceee1ca8eb8631b25960c9042c0f8d42e5f9ec457d0b36674335a41f272b0c0a",
+      "view": "overhead",
+      "percent": "35",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_045.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "067805bf52bc607d1e9adc0b43574fbaaa66ef1a43e0853be06e4a01fc9101e9",
+      "view": "overhead",
+      "percent": "45",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_050.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "9ce1c8aba024b0b13f40694f3d61fc03cdc5288fb479d4d05ab54faa53f8bb3e",
+      "view": "overhead",
+      "percent": "50",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_055.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "e575fb125d84681b0e8161694b12ec71fe97c6d7cd07873aee92f412be3b051e",
+      "view": "overhead",
+      "percent": "55",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_055_before_commit.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "c9f4b5f006f285f6ad84b7e46d791aaadb21a0e0664b7aa0d4caf0f11fd8c146",
+      "view": "overhead",
+      "percent": "54.9999",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_060.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "97ae69f58177a272be22e7c73706934046f7448c01677c83c7974a3625e57220",
+      "view": "overhead",
+      "percent": "60",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_065.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "965bd0e56d26f02967646986b8fbbfbd0675dae5698ee5b6fdffc7e1bdff5541",
+      "view": "overhead",
+      "percent": "65",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_075.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "86f23269af62453092a8fc43468b2a4c41c17f19a7abcdab386e9ca8ab1c34a3",
+      "view": "overhead",
+      "percent": "75",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/overhead_085.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "5ccea3c7e1533d2e902c44841a01e02bdb910f3e6445c085556257528ea9000e",
+      "view": "overhead",
+      "percent": "85",
+      "directly_reviewed": true,
+      "note": "可见草帽/披肩/手从一侧展开的空间边界。"
+    },
+    {
+      "file": "gpu_final/overhead_095.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "fd8ccadc4924ea08430e11f3ddcef5adb1bc4319e9b0d917dd2a11ceca9d4cff",
+      "view": "overhead",
+      "percent": "95",
+      "directly_reviewed": true,
+      "note": "草帽绿衣保持，未回到旧色；棋盘与炮架可读。"
+    },
+    {
+      "file": "gpu_final/overhead_100.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "3ed1cae6f6dd74a95a1035be0b7272030f4ec9aca52e1b6c3979fa3679aa9d63",
+      "view": "overhead",
+      "percent": "100",
+      "directly_reviewed": true,
+      "note": "草帽绿衣保持，未回到旧色；棋盘与炮架可读。"
+    },
+    {
+      "file": "gpu_final/seated_000.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "b4b00fb088ee6dcc0498b49e55f8c9b392c649c074898d768330dde2b6adfb94",
+      "view": "seated",
+      "percent": "0",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_015.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "a87aa7f00a830b9d870bce153c63fe5dd3a3c9080d963b0a03d4c84098842764",
+      "view": "seated",
+      "percent": "15",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_035.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "e9f3a2aece0a5b6961c424f9799cb22b752a9a574c3aed628866550fdbfa3316",
+      "view": "seated",
+      "percent": "35",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_045.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "ee9a7d984607747a52f25234b0b669c019bc0091551d4c09cbbfae5a71c7a103",
+      "view": "seated",
+      "percent": "45",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_050.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "43322c935790fd68eecaacb1ad9a4be54be6fc8fb680c7a3864beada1aabc34e",
+      "view": "seated",
+      "percent": "50",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_055.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "c9f9af10a1d36c2093db9c2f4fb3785a6545caa14e18d18f3b775e7b831bcaad",
+      "view": "seated",
+      "percent": "55",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_055_before_commit.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "4cb8385f985108e6a007b614ac23a47b3fb7b8418ea58a28acbe974e0269edc0",
+      "view": "seated",
+      "percent": "54.9999",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_060.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "50fbe4e10e83b761cd1022173a961d28c03ba6797060b8a917f8f89b15d2365b",
+      "view": "seated",
+      "percent": "60",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_065.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "06885565575e1db7490a97efefe2b166dde544c47dadb0d0f36255d69a6a713f",
+      "view": "seated",
+      "percent": "65",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_075.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "330d514556c145b387cf23e757ace9f3d90adbff38d918eb66d423986364e163",
+      "view": "seated",
+      "percent": "75",
+      "directly_reviewed": true,
+      "note": "真实GPU关键帧，演员空间材质单向；规则在55%提交。"
+    },
+    {
+      "file": "gpu_final/seated_085.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "582f510769ca05465f155f5f0a6e31ea0cf5a401328ca0f6dd1c1d229f8714b0",
+      "view": "seated",
+      "percent": "85",
+      "directly_reviewed": true,
+      "note": "可见草帽/披肩/手从一侧展开的空间边界。"
+    },
+    {
+      "file": "gpu_final/seated_095.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "f0857ab4a3b5dd2401b57565713de0d10529867d643a138d990adfead29f3209",
+      "view": "seated",
+      "percent": "95",
+      "directly_reviewed": true,
+      "note": "草帽绿衣保持，未回到旧色；棋盘与炮架可读。"
+    },
+    {
+      "file": "gpu_final/seated_100.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "8e119670f38d99578a58da284b9ca7bb330b3e935f9d06757bc38620fb7d3912",
+      "view": "seated",
+      "percent": "100",
+      "directly_reviewed": true,
+      "note": "草帽绿衣保持，未回到旧色；棋盘与炮架可读。"
+    }
+  ]
+}

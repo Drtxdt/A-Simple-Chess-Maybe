@@ -1,0 +1,30 @@
+{
+  "completed": true,
+  "created_local": "2026-12-11T18:52:33.1415171+08:00",
+  "guard_root": "E:\\my_code\\Creative\\chess\\builds",
+  "source_candidate": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5MemoryFixed-Windows",
+  "canonical_directory": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows",
+  "canonical_zip": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows.zip",
+  "previous_directory": "E:\\my_code\\Creative\\chess\\builds\\previous_exports\\pre_memory_fix_20261211_185229_8627390",
+  "previous_exe_sha256": "fe8f957a2ddfb501d0b3210e2760fefc85f3c3a6670fc8464b73224f8954276e",
+  "previous_zip_sha256": "2b8d40628d808c294482fedd2921792226fa98ceeec8f1ca6058735fc5f4e9f8",
+  "candidate_exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "canonical_exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "zip_embedded_exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "canonical_zip_sha256": "a1fbf1e5e5b2a372f963669d7a5830176451261287940d858ae2bb9e9e425c41",
+  "canonical_exe_bytes": 132885824,
+  "canonical_zip_bytes": 56446404,
+  "archive_members": [
+    "A-Simple-Chess-Maybe-0.3.0-Windows/A-Simple-Chess-Maybe.exe",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/build.json",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/开始前读我.md",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/ASSET-CREDITS.md",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/FATHOM-LICENSE.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/GODOT-LICENSE.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/GODOT-THIRD-PARTY.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/OFL.txt"
+  ],
+  "reexported": false,
+  "metadata_change": "build.json milestone cleared; other package files copied from validated candidate",
+  "scope": "Memory-fixed candidate accepted by strict package audit, actual EXE headless, zero-capability AppContainer and clean source rebuild. Native/GPU evidence is recorded separately."
+}

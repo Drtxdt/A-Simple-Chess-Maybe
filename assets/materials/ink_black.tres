@@ -7,5 +7,6 @@ shader_parameter/ink_color = Color(0.064, 0.112, 0.115, 1)
 shader_parameter/grain = 0.14
 shader_parameter/ferryman_color = Color(0.064, 0.116, 0.105, 1)
 shader_parameter/carved = 1.0
+shader_parameter/material_kind = 1
 shader_parameter/metallic_amount = 0
 shader_parameter/roughness_amount = 0.83

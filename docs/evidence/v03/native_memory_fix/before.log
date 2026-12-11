@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Actual g7g6 defeat takes precedence over previous B/C variant rotation
+FAIL: New intent remembers the actual chosen branch and a real alternative
+FAIL: Memory aligns old g6 and legal new g1 to the actual native record
+FAIL: Production white actually avoids the remembered losing square
+FAIL: Copying the actual old final king move only checks, not mates
+FAIL: Actual g7g6 evidence also wins over a prior C label
+FAIL: Restored production white retains the actual alternative 0
+FAIL: Restored production white retains the actual alternative 1
+FAIL: Restored production white retains the actual alternative 2
+{"checks":214,"failures":["Actual g7g6 defeat takes precedence over previous B/C variant rotation","New intent remembers the actual chosen branch and a real alternative","Memory aligns old g6 and legal new g1 to the actual native record","Production white actually avoids the remembered losing square","Copying the actual old final king move only checks, not mates","Actual g7g6 evidence also wins over a prior C label","Restored production white retains the actual alternative 0","Restored production white retains the actual alternative 1","Restored production white retains the actual alternative 2"],"memory_changes":0,"reply":"g7g6","variant":"D"}

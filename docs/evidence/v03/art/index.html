@@ -1,0 +1,216 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>0.3 实际 Godot 资产检查</title>
+<style>
+body{margin:24px;background:#eee9da;color:#252722;font:16px system-ui,sans-serif}
+p{max-width:980px;line-height:1.6}nav{position:sticky;top:0;background:#eee9da;padding:12px 0;z-index:1}
+button{font:inherit;padding:8px 14px;margin:3px;border:1px solid #88816b;background:#f8f4e9;cursor:pointer}
+button:focus,button:hover{outline:2px solid #765128}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+figure{margin:0;min-width:0}img{width:100%;display:block}figcaption{font-size:13px;padding:8px 2px;overflow-wrap:anywhere}
+[hidden]{display:none!important}@media(max-width:900px){main{grid-template-columns:1fr}}
+</style><h1>0.3 实际 Godot 资产检查</h1>
+<p>原生 Windows Vulkan 渲染，同游戏模型。1920×1080 与 1024×576 两尺寸；三个世界、两阵营、两个游戏机位。
+黑白轮廓隐藏字形。人物五个时间点为可定位姿态；连续动作行由实际 Tween 播放，记录原始时间与进度。
+这是独立资产检查台，不能代替最终游戏操作验收，也不是玩家识别率。</p>
+<nav><button onclick="show('all')">全部</button><button onclick="show('hall')">厅堂</button>
+<button onclick="show('ink')">入墨</button><button onclick="show('death')">黑水</button>
+<button onclick="show('seated')">入席</button><button onclick="show('overhead')">俯视</button>
+<button onclick="show('actor')">记忆动作</button><button onclick="show('continuous_actor')">连续拿放</button></nav>
+<nav><button onclick="show('world_seated')">完整世界 · 入席</button><button onclick="show('world_overhead')">完整世界 · 俯视</button>
+<button onclick="show('comparison')">0.2 / 0.3 同机位</button></nav>
+<main><figure data-family="hall" data-angle="seated">
+      <a href="hall_seated_material_1920.png"><img loading="lazy" src="hall_seated_material_1920.png" alt="hall_seated_material_1920"></a>
+      <figcaption>hall_seated_material_1920<br>hall · seated · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="seated">
+      <a href="hall_seated_outline_1920.png"><img loading="lazy" src="hall_seated_outline_1920.png" alt="hall_seated_outline_1920"></a>
+      <figcaption>hall_seated_outline_1920<br>hall · seated · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="overhead">
+      <a href="hall_overhead_material_1920.png"><img loading="lazy" src="hall_overhead_material_1920.png" alt="hall_overhead_material_1920"></a>
+      <figcaption>hall_overhead_material_1920<br>hall · overhead · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="overhead">
+      <a href="hall_overhead_outline_1920.png"><img loading="lazy" src="hall_overhead_outline_1920.png" alt="hall_overhead_outline_1920"></a>
+      <figcaption>hall_overhead_outline_1920<br>hall · overhead · (1920, 1080)</figcaption></figure><figure data-family="ink" data-angle="seated">
+      <a href="ink_seated_material_1920.png"><img loading="lazy" src="ink_seated_material_1920.png" alt="ink_seated_material_1920"></a>
+      <figcaption>ink_seated_material_1920<br>ink · seated · (1920, 1080)</figcaption></figure><figure data-family="ink" data-angle="seated">
+      <a href="ink_seated_outline_1920.png"><img loading="lazy" src="ink_seated_outline_1920.png" alt="ink_seated_outline_1920"></a>
+      <figcaption>ink_seated_outline_1920<br>ink · seated · (1920, 1080)</figcaption></figure><figure data-family="ink" data-angle="overhead">
+      <a href="ink_overhead_material_1920.png"><img loading="lazy" src="ink_overhead_material_1920.png" alt="ink_overhead_material_1920"></a>
+      <figcaption>ink_overhead_material_1920<br>ink · overhead · (1920, 1080)</figcaption></figure><figure data-family="ink" data-angle="overhead">
+      <a href="ink_overhead_outline_1920.png"><img loading="lazy" src="ink_overhead_outline_1920.png" alt="ink_overhead_outline_1920"></a>
+      <figcaption>ink_overhead_outline_1920<br>ink · overhead · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="seated">
+      <a href="death_seated_material_1920.png"><img loading="lazy" src="death_seated_material_1920.png" alt="death_seated_material_1920"></a>
+      <figcaption>death_seated_material_1920<br>death · seated · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="seated">
+      <a href="death_seated_outline_1920.png"><img loading="lazy" src="death_seated_outline_1920.png" alt="death_seated_outline_1920"></a>
+      <figcaption>death_seated_outline_1920<br>death · seated · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="overhead">
+      <a href="death_overhead_material_1920.png"><img loading="lazy" src="death_overhead_material_1920.png" alt="death_overhead_material_1920"></a>
+      <figcaption>death_overhead_material_1920<br>death · overhead · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="overhead">
+      <a href="death_overhead_outline_1920.png"><img loading="lazy" src="death_overhead_outline_1920.png" alt="death_overhead_outline_1920"></a>
+      <figcaption>death_overhead_outline_1920<br>death · overhead · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="seated">
+      <a href="hall_seated_material_1024.png"><img loading="lazy" src="hall_seated_material_1024.png" alt="hall_seated_material_1024"></a>
+      <figcaption>hall_seated_material_1024<br>hall · seated · (1024, 576)</figcaption></figure><figure data-family="hall" data-angle="overhead">
+      <a href="hall_overhead_material_1024.png"><img loading="lazy" src="hall_overhead_material_1024.png" alt="hall_overhead_material_1024"></a>
+      <figcaption>hall_overhead_material_1024<br>hall · overhead · (1024, 576)</figcaption></figure><figure data-family="ink" data-angle="seated">
+      <a href="ink_seated_material_1024.png"><img loading="lazy" src="ink_seated_material_1024.png" alt="ink_seated_material_1024"></a>
+      <figcaption>ink_seated_material_1024<br>ink · seated · (1024, 576)</figcaption></figure><figure data-family="ink" data-angle="overhead">
+      <a href="ink_overhead_material_1024.png"><img loading="lazy" src="ink_overhead_material_1024.png" alt="ink_overhead_material_1024"></a>
+      <figcaption>ink_overhead_material_1024<br>ink · overhead · (1024, 576)</figcaption></figure><figure data-family="death" data-angle="seated">
+      <a href="death_seated_material_1024.png"><img loading="lazy" src="death_seated_material_1024.png" alt="death_seated_material_1024"></a>
+      <figcaption>death_seated_material_1024<br>death · seated · (1024, 576)</figcaption></figure><figure data-family="death" data-angle="overhead">
+      <a href="death_overhead_material_1024.png"><img loading="lazy" src="death_overhead_material_1024.png" alt="death_overhead_material_1024"></a>
+      <figcaption>death_overhead_material_1024<br>death · overhead · (1024, 576)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_conceal_00.png"><img loading="lazy" src="actor_hall_conceal_00.png" alt="actor_hall_conceal_00"></a>
+      <figcaption>actor_hall_conceal_00<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_conceal_28.png"><img loading="lazy" src="actor_hall_conceal_28.png" alt="actor_hall_conceal_28"></a>
+      <figcaption>actor_hall_conceal_28<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_conceal_55.png"><img loading="lazy" src="actor_hall_conceal_55.png" alt="actor_hall_conceal_55"></a>
+      <figcaption>actor_hall_conceal_55<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_conceal_78.png"><img loading="lazy" src="actor_hall_conceal_78.png" alt="actor_hall_conceal_78"></a>
+      <figcaption>actor_hall_conceal_78<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_conceal_100.png"><img loading="lazy" src="actor_hall_conceal_100.png" alt="actor_hall_conceal_100"></a>
+      <figcaption>actor_hall_conceal_100<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_hesitate_00.png"><img loading="lazy" src="actor_hall_hesitate_00.png" alt="actor_hall_hesitate_00"></a>
+      <figcaption>actor_hall_hesitate_00<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_hesitate_28.png"><img loading="lazy" src="actor_hall_hesitate_28.png" alt="actor_hall_hesitate_28"></a>
+      <figcaption>actor_hall_hesitate_28<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_hesitate_55.png"><img loading="lazy" src="actor_hall_hesitate_55.png" alt="actor_hall_hesitate_55"></a>
+      <figcaption>actor_hall_hesitate_55<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_hesitate_78.png"><img loading="lazy" src="actor_hall_hesitate_78.png" alt="actor_hall_hesitate_78"></a>
+      <figcaption>actor_hall_hesitate_78<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_hesitate_100.png"><img loading="lazy" src="actor_hall_hesitate_100.png" alt="actor_hall_hesitate_100"></a>
+      <figcaption>actor_hall_hesitate_100<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_continue_00.png"><img loading="lazy" src="actor_hall_continue_00.png" alt="actor_hall_continue_00"></a>
+      <figcaption>actor_hall_continue_00<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_continue_28.png"><img loading="lazy" src="actor_hall_continue_28.png" alt="actor_hall_continue_28"></a>
+      <figcaption>actor_hall_continue_28<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_continue_55.png"><img loading="lazy" src="actor_hall_continue_55.png" alt="actor_hall_continue_55"></a>
+      <figcaption>actor_hall_continue_55<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_continue_78.png"><img loading="lazy" src="actor_hall_continue_78.png" alt="actor_hall_continue_78"></a>
+      <figcaption>actor_hall_continue_78<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="actor">
+      <a href="actor_hall_continue_100.png"><img loading="lazy" src="actor_hall_continue_100.png" alt="actor_hall_continue_100"></a>
+      <figcaption>actor_hall_continue_100<br>hall · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_conceal_00.png"><img loading="lazy" src="actor_death_conceal_00.png" alt="actor_death_conceal_00"></a>
+      <figcaption>actor_death_conceal_00<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_conceal_28.png"><img loading="lazy" src="actor_death_conceal_28.png" alt="actor_death_conceal_28"></a>
+      <figcaption>actor_death_conceal_28<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_conceal_55.png"><img loading="lazy" src="actor_death_conceal_55.png" alt="actor_death_conceal_55"></a>
+      <figcaption>actor_death_conceal_55<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_conceal_78.png"><img loading="lazy" src="actor_death_conceal_78.png" alt="actor_death_conceal_78"></a>
+      <figcaption>actor_death_conceal_78<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_conceal_100.png"><img loading="lazy" src="actor_death_conceal_100.png" alt="actor_death_conceal_100"></a>
+      <figcaption>actor_death_conceal_100<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_hesitate_00.png"><img loading="lazy" src="actor_death_hesitate_00.png" alt="actor_death_hesitate_00"></a>
+      <figcaption>actor_death_hesitate_00<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_hesitate_28.png"><img loading="lazy" src="actor_death_hesitate_28.png" alt="actor_death_hesitate_28"></a>
+      <figcaption>actor_death_hesitate_28<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_hesitate_55.png"><img loading="lazy" src="actor_death_hesitate_55.png" alt="actor_death_hesitate_55"></a>
+      <figcaption>actor_death_hesitate_55<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_hesitate_78.png"><img loading="lazy" src="actor_death_hesitate_78.png" alt="actor_death_hesitate_78"></a>
+      <figcaption>actor_death_hesitate_78<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_hesitate_100.png"><img loading="lazy" src="actor_death_hesitate_100.png" alt="actor_death_hesitate_100"></a>
+      <figcaption>actor_death_hesitate_100<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_continue_00.png"><img loading="lazy" src="actor_death_continue_00.png" alt="actor_death_continue_00"></a>
+      <figcaption>actor_death_continue_00<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_continue_28.png"><img loading="lazy" src="actor_death_continue_28.png" alt="actor_death_continue_28"></a>
+      <figcaption>actor_death_continue_28<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_continue_55.png"><img loading="lazy" src="actor_death_continue_55.png" alt="actor_death_continue_55"></a>
+      <figcaption>actor_death_continue_55<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_continue_78.png"><img loading="lazy" src="actor_death_continue_78.png" alt="actor_death_continue_78"></a>
+      <figcaption>actor_death_continue_78<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="actor">
+      <a href="actor_death_continue_100.png"><img loading="lazy" src="actor_death_continue_100.png" alt="actor_death_continue_100"></a>
+      <figcaption>actor_death_continue_100<br>death · actor · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_00.png"><img loading="lazy" src="continuous_move_00.png" alt="continuous_move_00"></a>
+      <figcaption>continuous_move_00<br>hall · continuous_actor · (1920, 1080) · 132 ms · 0.056</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_01.png"><img loading="lazy" src="continuous_move_01.png" alt="continuous_move_01"></a>
+      <figcaption>continuous_move_01<br>hall · continuous_actor · (1920, 1080) · 299 ms · 0.124</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_02.png"><img loading="lazy" src="continuous_move_02.png" alt="continuous_move_02"></a>
+      <figcaption>continuous_move_02<br>hall · continuous_actor · (1920, 1080) · 461 ms · 0.192</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_03.png"><img loading="lazy" src="continuous_move_03.png" alt="continuous_move_03"></a>
+      <figcaption>continuous_move_03<br>hall · continuous_actor · (1920, 1080) · 625 ms · 0.261</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_04.png"><img loading="lazy" src="continuous_move_04.png" alt="continuous_move_04"></a>
+      <figcaption>continuous_move_04<br>hall · continuous_actor · (1920, 1080) · 792 ms · 0.330</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_05.png"><img loading="lazy" src="continuous_move_05.png" alt="continuous_move_05"></a>
+      <figcaption>continuous_move_05<br>hall · continuous_actor · (1920, 1080) · 958 ms · 0.400</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_06.png"><img loading="lazy" src="continuous_move_06.png" alt="continuous_move_06"></a>
+      <figcaption>continuous_move_06<br>hall · continuous_actor · (1920, 1080) · 1126 ms · 0.469</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_07.png"><img loading="lazy" src="continuous_move_07.png" alt="continuous_move_07"></a>
+      <figcaption>continuous_move_07<br>hall · continuous_actor · (1920, 1080) · 1292 ms · 0.539</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_08.png"><img loading="lazy" src="continuous_move_08.png" alt="continuous_move_08"></a>
+      <figcaption>continuous_move_08<br>hall · continuous_actor · (1920, 1080) · 1460 ms · 0.608</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_09.png"><img loading="lazy" src="continuous_move_09.png" alt="continuous_move_09"></a>
+      <figcaption>continuous_move_09<br>hall · continuous_actor · (1920, 1080) · 1696 ms · 0.699</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_10.png"><img loading="lazy" src="continuous_move_10.png" alt="continuous_move_10"></a>
+      <figcaption>continuous_move_10<br>hall · continuous_actor · (1920, 1080) · 1904 ms · 0.787</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_11.png"><img loading="lazy" src="continuous_move_11.png" alt="continuous_move_11"></a>
+      <figcaption>continuous_move_11<br>hall · continuous_actor · (1920, 1080) · 2130 ms · 0.878</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_12.png"><img loading="lazy" src="continuous_move_12.png" alt="continuous_move_12"></a>
+      <figcaption>continuous_move_12<br>hall · continuous_actor · (1920, 1080) · 2329 ms · 0.959</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_13.png"><img loading="lazy" src="continuous_move_13.png" alt="continuous_move_13"></a>
+      <figcaption>continuous_move_13<br>hall · continuous_actor · (1920, 1080) · 2527 ms · 1.000</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_14.png"><img loading="lazy" src="continuous_move_14.png" alt="continuous_move_14"></a>
+      <figcaption>continuous_move_14<br>hall · continuous_actor · (1920, 1080) · 2745 ms · 1.000</figcaption></figure><figure data-family="hall" data-angle="continuous_actor">
+      <a href="continuous_move_15.png"><img loading="lazy" src="continuous_move_15.png" alt="continuous_move_15"></a>
+      <figcaption>continuous_move_15<br>hall · continuous_actor · (1920, 1080) · 2941 ms · 1.000</figcaption></figure><figure data-family="hall" data-angle="world_seated">
+      <a href="world_hall_seated_1920.png"><img loading="lazy" src="world_hall_seated_1920.png" alt="world_hall_seated_1920"></a>
+      <figcaption>world_hall_seated_1920<br>hall · world_seated · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="world_overhead">
+      <a href="world_hall_overhead_1920.png"><img loading="lazy" src="world_hall_overhead_1920.png" alt="world_hall_overhead_1920"></a>
+      <figcaption>world_hall_overhead_1920<br>hall · world_overhead · (1920, 1080)</figcaption></figure><figure data-family="ink" data-angle="world_seated">
+      <a href="world_ink_seated_1920.png"><img loading="lazy" src="world_ink_seated_1920.png" alt="world_ink_seated_1920"></a>
+      <figcaption>world_ink_seated_1920<br>ink · world_seated · (1920, 1080)</figcaption></figure><figure data-family="ink" data-angle="world_overhead">
+      <a href="world_ink_overhead_1920.png"><img loading="lazy" src="world_ink_overhead_1920.png" alt="world_ink_overhead_1920"></a>
+      <figcaption>world_ink_overhead_1920<br>ink · world_overhead · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="world_seated">
+      <a href="world_death_seated_1920.png"><img loading="lazy" src="world_death_seated_1920.png" alt="world_death_seated_1920"></a>
+      <figcaption>world_death_seated_1920<br>death · world_seated · (1920, 1080)</figcaption></figure><figure data-family="death" data-angle="world_overhead">
+      <a href="world_death_overhead_1920.png"><img loading="lazy" src="world_death_overhead_1920.png" alt="world_death_overhead_1920"></a>
+      <figcaption>world_death_overhead_1920<br>death · world_overhead · (1920, 1080)</figcaption></figure><figure data-family="hall" data-angle="world_seated">
+      <a href="world_hall_seated_1024.png"><img loading="lazy" src="world_hall_seated_1024.png" alt="world_hall_seated_1024"></a>
+      <figcaption>world_hall_seated_1024<br>hall · world_seated · (1024, 576)</figcaption></figure><figure data-family="ink" data-angle="world_seated">
+      <a href="world_ink_seated_1024.png"><img loading="lazy" src="world_ink_seated_1024.png" alt="world_ink_seated_1024"></a>
+      <figcaption>world_ink_seated_1024<br>ink · world_seated · (1024, 576)</figcaption></figure><figure data-family="death" data-angle="world_seated">
+      <a href="world_death_seated_1024.png"><img loading="lazy" src="world_death_seated_1024.png" alt="world_death_seated_1024"></a>
+      <figcaption>world_death_seated_1024<br>death · world_seated · (1024, 576)</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/hall_seated_material_1920.png">
+              <img loading="lazy" src="reference_02/hall_seated_material_1920.png" alt="0.2 · 1223710 hall_seated_material_1920"></a>
+              <figcaption>0.2 · 1223710 · hall_seated_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="hall_seated_material_1920.png">
+              <img loading="lazy" src="hall_seated_material_1920.png" alt="0.3 · 当前资产 hall_seated_material_1920"></a>
+              <figcaption>0.3 · 当前资产 · hall_seated_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/hall_overhead_material_1920.png">
+              <img loading="lazy" src="reference_02/hall_overhead_material_1920.png" alt="0.2 · 1223710 hall_overhead_material_1920"></a>
+              <figcaption>0.2 · 1223710 · hall_overhead_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="hall_overhead_material_1920.png">
+              <img loading="lazy" src="hall_overhead_material_1920.png" alt="0.3 · 当前资产 hall_overhead_material_1920"></a>
+              <figcaption>0.3 · 当前资产 · hall_overhead_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/ink_seated_material_1920.png">
+              <img loading="lazy" src="reference_02/ink_seated_material_1920.png" alt="0.2 · 1223710 ink_seated_material_1920"></a>
+              <figcaption>0.2 · 1223710 · ink_seated_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="ink_seated_material_1920.png">
+              <img loading="lazy" src="ink_seated_material_1920.png" alt="0.3 · 当前资产 ink_seated_material_1920"></a>
+              <figcaption>0.3 · 当前资产 · ink_seated_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/ink_overhead_material_1920.png">
+              <img loading="lazy" src="reference_02/ink_overhead_material_1920.png" alt="0.2 · 1223710 ink_overhead_material_1920"></a>
+              <figcaption>0.2 · 1223710 · ink_overhead_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="ink_overhead_material_1920.png">
+              <img loading="lazy" src="ink_overhead_material_1920.png" alt="0.3 · 当前资产 ink_overhead_material_1920"></a>
+              <figcaption>0.3 · 当前资产 · ink_overhead_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/death_seated_material_1920.png">
+              <img loading="lazy" src="reference_02/death_seated_material_1920.png" alt="0.2 · 1223710 death_seated_material_1920"></a>
+              <figcaption>0.2 · 1223710 · death_seated_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="death_seated_material_1920.png">
+              <img loading="lazy" src="death_seated_material_1920.png" alt="0.3 · 当前资产 death_seated_material_1920"></a>
+              <figcaption>0.3 · 当前资产 · death_seated_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/death_overhead_material_1920.png">
+              <img loading="lazy" src="reference_02/death_overhead_material_1920.png" alt="0.2 · 1223710 death_overhead_material_1920"></a>
+              <figcaption>0.2 · 1223710 · death_overhead_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="death_overhead_material_1920.png">
+              <img loading="lazy" src="death_overhead_material_1920.png" alt="0.3 · 当前资产 death_overhead_material_1920"></a>
+              <figcaption>0.3 · 当前资产 · death_overhead_material_1920 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/hall_seated_material_1024.png">
+              <img loading="lazy" src="reference_02/hall_seated_material_1024.png" alt="0.2 · 1223710 hall_seated_material_1024"></a>
+              <figcaption>0.2 · 1223710 · hall_seated_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="hall_seated_material_1024.png">
+              <img loading="lazy" src="hall_seated_material_1024.png" alt="0.3 · 当前资产 hall_seated_material_1024"></a>
+              <figcaption>0.3 · 当前资产 · hall_seated_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/hall_overhead_material_1024.png">
+              <img loading="lazy" src="reference_02/hall_overhead_material_1024.png" alt="0.2 · 1223710 hall_overhead_material_1024"></a>
+              <figcaption>0.2 · 1223710 · hall_overhead_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="hall_overhead_material_1024.png">
+              <img loading="lazy" src="hall_overhead_material_1024.png" alt="0.3 · 当前资产 hall_overhead_material_1024"></a>
+              <figcaption>0.3 · 当前资产 · hall_overhead_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/ink_seated_material_1024.png">
+              <img loading="lazy" src="reference_02/ink_seated_material_1024.png" alt="0.2 · 1223710 ink_seated_material_1024"></a>
+              <figcaption>0.2 · 1223710 · ink_seated_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="ink_seated_material_1024.png">
+              <img loading="lazy" src="ink_seated_material_1024.png" alt="0.3 · 当前资产 ink_seated_material_1024"></a>
+              <figcaption>0.3 · 当前资产 · ink_seated_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/ink_overhead_material_1024.png">
+              <img loading="lazy" src="reference_02/ink_overhead_material_1024.png" alt="0.2 · 1223710 ink_overhead_material_1024"></a>
+              <figcaption>0.2 · 1223710 · ink_overhead_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="ink_overhead_material_1024.png">
+              <img loading="lazy" src="ink_overhead_material_1024.png" alt="0.3 · 当前资产 ink_overhead_material_1024"></a>
+              <figcaption>0.3 · 当前资产 · ink_overhead_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/death_seated_material_1024.png">
+              <img loading="lazy" src="reference_02/death_seated_material_1024.png" alt="0.2 · 1223710 death_seated_material_1024"></a>
+              <figcaption>0.2 · 1223710 · death_seated_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="death_seated_material_1024.png">
+              <img loading="lazy" src="death_seated_material_1024.png" alt="0.3 · 当前资产 death_seated_material_1024"></a>
+              <figcaption>0.3 · 当前资产 · death_seated_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="reference_02/death_overhead_material_1024.png">
+              <img loading="lazy" src="reference_02/death_overhead_material_1024.png" alt="0.2 · 1223710 death_overhead_material_1024"></a>
+              <figcaption>0.2 · 1223710 · death_overhead_material_1024 · 同一相机/灯光</figcaption></figure><figure data-family="comparison" data-angle="comparison"><a href="death_overhead_material_1024.png">
+              <img loading="lazy" src="death_overhead_material_1024.png" alt="0.3 · 当前资产 death_overhead_material_1024"></a>
+              <figcaption>0.3 · 当前资产 · death_overhead_material_1024 · 同一相机/灯光</figcaption></figure></main><script>
+function show(value){document.querySelectorAll('figure').forEach(x=>x.hidden=value!=='all'&&x.dataset.family!==value&&x.dataset.angle!==value)}
+</script>

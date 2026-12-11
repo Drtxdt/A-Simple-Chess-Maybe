@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "-X",
+    "utf8",
+    "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\wave_fixed_20261211_193344_225134\\A-Simple-Chess-Maybe\\tools\\build.py"
+  ],
+  "cwd": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\wave_fixed_20261211_193344_225134\\A-Simple-Chess-Maybe",
+  "seconds": 21.360563199999888,
+  "exit": 0,
+  "source_archive_sha256": "d52255305573ff79fd8401c86859e96fbf026accdbf1b8913512666e5352496e",
+  "parallel_cpu_work": "root default source validation and exported headless; no performance claim"
+}

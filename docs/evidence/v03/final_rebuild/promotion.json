@@ -1,0 +1,30 @@
+{
+  "completed": true,
+  "created_local": "2026-12-11T19:34:46.2005624+08:00",
+  "guard_root": "E:\\my_code\\Creative\\chess\\builds",
+  "source_candidate": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5WaveFixed-Windows",
+  "canonical_directory": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows",
+  "canonical_zip": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-Windows.zip",
+  "previous_directory": "E:\\my_code\\Creative\\chess\\builds\\previous_exports\\pre_wave_fix_20261211_193443_2912677",
+  "previous_exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "previous_zip_sha256": "a1fbf1e5e5b2a372f963669d7a5830176451261287940d858ae2bb9e9e425c41",
+  "candidate_exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "canonical_exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "zip_embedded_exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "canonical_zip_sha256": "cc42a228e0ea36170ce590b41c2e217d11963418ee0e02297f584e1da2eb7c8e",
+  "canonical_exe_bytes": 132887648,
+  "canonical_zip_bytes": 56448345,
+  "archive_members": [
+    "A-Simple-Chess-Maybe-0.3.0-Windows/A-Simple-Chess-Maybe.exe",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/build.json",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/开始前读我.md",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/ASSET-CREDITS.md",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/FATHOM-LICENSE.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/GODOT-LICENSE.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/GODOT-THIRD-PARTY.txt",
+    "A-Simple-Chess-Maybe-0.3.0-Windows/licenses/OFL.txt"
+  ],
+  "reexported": false,
+  "metadata_change": "build.json milestone cleared; other package files copied from validated candidate",
+  "scope_at_promotion": "425 resource audit, actual EXE439 and embedded-pack264 reveal checks passed. Offline/clean-rebuild/native/GPU results are separate records."
+}

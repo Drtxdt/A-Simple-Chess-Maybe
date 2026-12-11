@@ -3,9 +3,10 @@
 [resource]
 shader = ExtResource("1")
 shader_parameter/base_color = Color(0.72, 0.528, 0.262, 1)
-shader_parameter/ink_color = Color(0.47, 0.255, 0.143, 1)
+shader_parameter/ink_color = Color(0.24, 0.27, 0.22, 1)
 shader_parameter/grain = 0.15
 shader_parameter/ferryman_color = Color(0.54, 0.81, 0.84, 1)
 shader_parameter/carved = 1.0
+shader_parameter/material_kind = 4
 shader_parameter/metallic_amount = 0.57
 shader_parameter/roughness_amount = 0.51

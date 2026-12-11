@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-11T18:53:34.825271+08:00",
+  "pack_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "numeric_checks": 13068,
+  "fixture_modal_checks": 92,
+  "canonical_images": 46,
+  "visually_opened_this_run": 8,
+  "identical_to_previously_reviewed_png": 38,
+  "all_passed": true,
+  "fixture_data_identical_to_previous": true,
+  "scope": "M5MemoryFixed embedded pack display matrix only; no native input, continuous campaign or FPS claim",
+  "accepted_visual_remainder": "hall overhead ledger overlaps outer a-file edge/rank 5/6 labels, not tested centers/bodies/legal targets/picks",
+  "dpi_observed": 144,
+  "dpi_100_125_verified": false
+}

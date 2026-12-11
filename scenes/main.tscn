@@ -24,6 +24,7 @@
 [ext_resource type="FontVariation" path="res://assets/fonts/Reading.tres" id="22"]
 [ext_resource type="FontVariation" path="res://assets/fonts/Display.tres" id="23"]
 [ext_resource type="Shader" path="res://assets/shaders/edge.gdshader" id="24"]
+[ext_resource type="PackedScene" path="res://scenes/ui/coach_table.tscn" id="25"]
 
 [sub_resource type="Environment" id="R1"]
 background_mode = 1
@@ -559,8 +560,8 @@ process_mode = 1
 environment = SubResource("R1")
 
 [node name="Camera" type="Camera3D" parent="World"]
-position = Vector3(0.00000, 5.65000, 7.25000)
-rotation = Vector3(-0.62000, 0.00000, 0.00000)
+position = Vector3(0.00000, 3.20000, 3.85000)
+rotation = Vector3(-0.55000, 0.00000, 0.00000)
 current = true
 fov = 44.0
 near = 0.08
@@ -946,207 +947,243 @@ material_override = ExtResource("7")
 
 [node name="Table" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R68")
-position = Vector3(0.00000, -0.04000, 0.20000)
+position = Vector3(0.00000, -0.04000, 0.10400)
 material_override = ExtResource("3")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="TableLeg-2.65_-2.25" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R69")
-position = Vector3(-2.65000, -1.04000, -2.25000)
+position = Vector3(-1.37800, -1.04000, -1.17000)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="TableLeg-2.65_2.6" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R70")
-position = Vector3(-2.65000, -1.04000, 2.60000)
+position = Vector3(-1.37800, -1.04000, 1.35200)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="TableLeg2.65_-2.25" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R71")
-position = Vector3(2.65000, -1.04000, -2.25000)
+position = Vector3(1.37800, -1.04000, -1.17000)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="TableLeg2.65_2.6" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R72")
-position = Vector3(2.65000, -1.04000, 2.60000)
+position = Vector3(1.37800, -1.04000, 1.35200)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="TableEdge-3.0" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R73")
-position = Vector3(-3.00000, 0.09000, 0.20000)
+position = Vector3(-1.56000, 0.09000, 0.10400)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="TableEdge3.0" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R74")
-position = Vector3(3.00000, 0.09000, 0.20000)
+position = Vector3(1.56000, 0.09000, 0.10400)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Board" parent="World" instance=ExtResource("8")]
+scale = Vector3(0.48000, 0.48000, 0.48000)
 
 [node name="Opponent" parent="World" instance=ExtResource("9")]
-position = Vector3(0.00000, -0.05000, -3.30000)
+position = Vector3(0.00000, -0.05000, -1.65000)
 
 [node name="ChairBack" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R75")
-position = Vector3(0.00000, 1.10000, -3.90000)
+position = Vector3(0.00000, 1.10000, -2.02800)
 material_override = ExtResource("3")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ChairCrest" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R76")
-position = Vector3(0.00000, 2.60000, -3.90000)
+position = Vector3(0.00000, 2.60000, -2.02800)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ChairPost-0.63" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R77")
-position = Vector3(-0.63000, 1.00000, -3.90000)
+position = Vector3(-0.32760, 1.00000, -2.02800)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ChairPost0.63" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R78")
-position = Vector3(0.63000, 1.00000, -3.90000)
+position = Vector3(0.32760, 1.00000, -2.02800)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Holder-2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R79")
-position = Vector3(-2.75000, 0.12000, -1.40000)
+position = Vector3(-1.43000, 0.12000, -0.72800)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Stem-2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R80")
-position = Vector3(-2.75000, 0.32000, -1.40000)
+position = Vector3(-1.43000, 0.32000, -0.72800)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Wax-2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R81")
-position = Vector3(-2.75000, 0.77000, -1.40000)
+position = Vector3(-1.43000, 0.77000, -0.72800)
 material_override = ExtResource("5")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Flame-2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R83")
-position = Vector3(-2.75000, 1.10000, -1.40000)
+position = Vector3(-1.43000, 1.10000, -0.72800)
 material_override = SubResource("R82")
-scale = Vector3(0.80000, 2.30000, 0.80000)
+scale = Vector3(0.41600, 2.30000, 0.41600)
 
 [node name="CandleLight-2.75-1.4" type="OmniLight3D" parent="World"]
-position = Vector3(-2.75000, 1.20000, -1.40000)
+position = Vector3(-1.43000, 1.20000, -0.72800)
 light_color = Color(1, 0.52, 0.18, 1)
 light_energy = 0.7
 omni_range = 3.0
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Holder2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R84")
-position = Vector3(2.75000, 0.12000, -1.40000)
+position = Vector3(1.43000, 0.12000, -0.72800)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Stem2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R85")
-position = Vector3(2.75000, 0.32000, -1.40000)
+position = Vector3(1.43000, 0.32000, -0.72800)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Wax2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R86")
-position = Vector3(2.75000, 0.77000, -1.40000)
+position = Vector3(1.43000, 0.77000, -0.72800)
 material_override = ExtResource("5")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Flame2.75-1.4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R88")
-position = Vector3(2.75000, 1.10000, -1.40000)
+position = Vector3(1.43000, 1.10000, -0.72800)
 material_override = SubResource("R87")
-scale = Vector3(0.80000, 2.30000, 0.80000)
+scale = Vector3(0.41600, 2.30000, 0.41600)
 
 [node name="CandleLight2.75-1.4" type="OmniLight3D" parent="World"]
-position = Vector3(2.75000, 1.20000, -1.40000)
+position = Vector3(1.43000, 1.20000, -0.72800)
 light_color = Color(1, 0.52, 0.18, 1)
 light_energy = 0.7
 omni_range = 3.0
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Holder-2.71.8" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R89")
-position = Vector3(-2.70000, 0.12000, 1.80000)
+position = Vector3(-1.40400, 0.12000, 0.93600)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Stem-2.71.8" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R90")
-position = Vector3(-2.70000, 0.32000, 1.80000)
+position = Vector3(-1.40400, 0.32000, 0.93600)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Wax-2.71.8" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R91")
-position = Vector3(-2.70000, 0.77000, 1.80000)
+position = Vector3(-1.40400, 0.77000, 0.93600)
 material_override = ExtResource("5")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Flame-2.71.8" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R93")
-position = Vector3(-2.70000, 1.10000, 1.80000)
+position = Vector3(-1.40400, 1.10000, 0.93600)
 material_override = SubResource("R92")
-scale = Vector3(0.80000, 2.30000, 0.80000)
+scale = Vector3(0.41600, 2.30000, 0.41600)
 
 [node name="CandleLight-2.71.8" type="OmniLight3D" parent="World"]
-position = Vector3(-2.70000, 1.20000, 1.80000)
+position = Vector3(-1.40400, 1.20000, 0.93600)
 light_color = Color(1, 0.52, 0.18, 1)
 light_energy = 0.7
 omni_range = 3.0
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ContractCover" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R94")
-position = Vector3(2.55000, 0.16000, 0.65000)
+position = Vector3(1.32600, 0.16000, 0.33800)
 material_override = ExtResource("7")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ContractPages" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R95")
-position = Vector3(2.55000, 0.23000, 0.65000)
+position = Vector3(1.32600, 0.23000, 0.33800)
 material_override = ExtResource("5")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ScriptLine0" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R96")
-position = Vector3(2.55000, 0.25500, 0.28000)
+position = Vector3(1.32600, 0.25500, 0.14560)
 material_override = ExtResource("3")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ScriptLine1" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R97")
-position = Vector3(2.55000, 0.25500, 0.38000)
+position = Vector3(1.32600, 0.25500, 0.19760)
 material_override = ExtResource("3")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ScriptLine2" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R98")
-position = Vector3(2.55000, 0.25500, 0.48000)
+position = Vector3(1.32600, 0.25500, 0.24960)
 material_override = ExtResource("3")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ScriptLine3" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R99")
-position = Vector3(2.55000, 0.25500, 0.58000)
+position = Vector3(1.32600, 0.25500, 0.30160)
 material_override = ExtResource("3")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ScriptLine4" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R100")
-position = Vector3(2.55000, 0.25500, 0.68000)
+position = Vector3(1.32600, 0.25500, 0.35360)
 material_override = ExtResource("3")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="ScriptLine5" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R101")
-position = Vector3(2.55000, 0.25500, 0.78000)
+position = Vector3(1.32600, 0.25500, 0.40560)
 material_override = ExtResource("3")
 rotation = Vector3(0.00000, -0.15000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Seal" type="MeshInstance3D" parent="World"]
 mesh = SubResource("R102")
-position = Vector3(2.60000, 0.26700, 1.04000)
+position = Vector3(1.35200, 0.26700, 0.54080)
 material_override = ExtResource("4")
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="CapturedPawn" parent="World" instance=ExtResource("10")]
-position = Vector3(-2.65000, 0.12000, 0.20000)
+position = Vector3(-1.37800, 0.12000, 0.10400)
 rotation = Vector3(0.00000, 0.00000, 1.30000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Relic" parent="World" instance=ExtResource("11")]
 position = Vector3(2.60000, 0.13000, 1.90000)
 visible = false
 
 [node name="PlayerHands" type="Node3D" parent="World"]
+position = Vector3(0.00000, 0.00000, 0.00000)
+scale = Vector3(0.52000, 1.00000, 0.52000)
 
 [node name="Left" type="Node3D" parent="World/PlayerHands"]
 position = Vector3(-2.55000, 0.21000, 2.60000)
@@ -1392,14 +1429,14 @@ theme_override_fonts/font = ExtResource("23")
 text = "拿起一枚黑棋。"
 theme_override_font_sizes/font_size = 21
 mouse_filter = 2
-autowrap_mode = 2
+autowrap_mode = 3
 custom_minimum_size = Vector2(220, 56)
 
 [node name="Threat" type="Label" parent="UI/Root/Side/Stack"]
 text = ""
 theme_override_font_sizes/font_size = 18
 mouse_filter = 2
-autowrap_mode = 2
+autowrap_mode = 3
 theme_override_colors/font_color = Color(0.95, 0.54, 0.34, 1)
 
 [node name="Rules" type="Button" parent="UI/Root/Side/Stack"]
@@ -1435,7 +1472,7 @@ theme_override_colors/font_color = Color(0.72, 0.55, 0.29, 1)
 text = "陛下，请入席。"
 theme_override_font_sizes/font_size = 23
 mouse_filter = 2
-autowrap_mode = 2
+autowrap_mode = 3
 theme_override_fonts/font = ExtResource("23")
 
 [node name="BottomActions" type="VBoxContainer" parent="UI/Root"]
@@ -1471,6 +1508,8 @@ offset_bottom = 94.0
 theme_override_constants/outline_size = 8
 horizontal_alignment = 1
 theme_override_colors/font_color = Color(0.9, 0.72, 0.39, 1)
+
+[node name="CoachTable" parent="UI/Root" instance=ExtResource("25")]
 
 [node name="Scrim" type="ColorRect" parent="UI/Root"]
 anchors_preset = 15
@@ -1540,7 +1579,7 @@ theme_override_fonts/font = ExtResource("23")
 text = "烛火还亮着。"
 theme_override_font_sizes/font_size = 21
 mouse_filter = 2
-autowrap_mode = 2
+autowrap_mode = 3
 custom_minimum_size = Vector2(470, 48)
 
 [node name="Choice0" type="Button" parent="UI/Root/Modal/Stack"]

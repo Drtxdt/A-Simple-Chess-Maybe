@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "-X",
+    "utf8",
+    "tools/build.py"
+  ],
+  "cwd": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\clean_20261211_183109\\A-Simple-Chess-Maybe",
+  "exit": 0,
+  "seconds": 22.0689624000006,
+  "fresh_extraction": true
+}

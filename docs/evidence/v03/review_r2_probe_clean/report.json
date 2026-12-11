@@ -1,0 +1,444 @@
+{
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"completed": true,
+	"debug_bridge": false,
+	"events": [
+		{
+			"at_ms": 199.204,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 11.947
+		},
+		{
+			"at_ms": 211.159,
+			"method": "Main.set_theme",
+			"ms": 0.591,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 1518.471,
+			"method": "Main.set_theme",
+			"ms": 0.514,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 1518.991,
+			"family": "hall",
+			"men": 14,
+			"method": "BoardView.present",
+			"ms": 4.36
+		},
+		{
+			"at_ms": 1646.464,
+			"method": "Main.set_theme",
+			"ms": 20.884,
+			"phase": "arrival",
+			"theme": "ink"
+		},
+		{
+			"at_ms": 1646.62,
+			"family": "ink",
+			"men": 14,
+			"method": "BoardView.present",
+			"ms": 20.225
+		},
+		{
+			"at_ms": 1667.353,
+			"family": "ink",
+			"men": 14,
+			"method": "BoardView.present",
+			"ms": 0.314
+		},
+		{
+			"at_ms": 1693.021,
+			"method": "Main.set_theme",
+			"ms": 19.866,
+			"phase": "arrival",
+			"theme": "death"
+		},
+		{
+			"at_ms": 1693.194,
+			"family": "death",
+			"men": 14,
+			"method": "BoardView.present",
+			"ms": 19.23
+		},
+		{
+			"at_ms": 1712.892,
+			"family": "death",
+			"men": 14,
+			"method": "BoardView.present",
+			"ms": 0.268
+		},
+		{
+			"at_ms": 1732.847,
+			"method": "Main.set_theme",
+			"ms": 0.924,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 1732.998,
+			"family": "hall",
+			"men": 14,
+			"method": "BoardView.present",
+			"ms": 0.369
+		},
+		{
+			"at_ms": 1733.775,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.141
+		},
+		{
+			"at_ms": 1748.362,
+			"method": "Main.set_theme",
+			"ms": 0.508,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 1748.917,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.188
+		},
+		{
+			"at_ms": 1785.659,
+			"method": "Main.set_theme",
+			"ms": 0.575,
+			"phase": "arrival",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 1786.238,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.204
+		},
+		{
+			"at_ms": 1786.837,
+			"method": "Main.set_theme",
+			"ms": 0.536,
+			"phase": "opening",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 1787.375,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.139
+		},
+		{
+			"at_ms": 2218.744,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.516
+		},
+		{
+			"at_ms": 2222.055,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.317
+		},
+		{
+			"at_ms": 6993.601,
+			"method": "Main.set_theme",
+			"ms": 0.386,
+			"phase": "manifest",
+			"theme": "ink"
+		},
+		{
+			"at_ms": 6993.991,
+			"family": "ink",
+			"men": 7,
+			"method": "BoardView.present",
+			"ms": 0.422
+		},
+		{
+			"at_ms": 7724.105,
+			"method": "Main.set_theme",
+			"ms": 0.9,
+			"phase": "battle",
+			"theme": "ink"
+		},
+		{
+			"at_ms": 7725.009,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.202
+		},
+		{
+			"at_ms": 8405.138,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.189
+		},
+		{
+			"at_ms": 9484.773,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.624
+		},
+		{
+			"at_ms": 11134.84,
+			"method": "Narrative.settle.begin",
+			"plies": 84
+		},
+		{
+			"accepted": true,
+			"at_ms": 11451.478,
+			"method": "Narrative.settle.end",
+			"ms": 316.638
+		},
+		{
+			"at_ms": 11469.628,
+			"method": "Main.set_theme",
+			"ms": 0.95,
+			"phase": "death_intro",
+			"theme": "death"
+		},
+		{
+			"at_ms": 11469.786,
+			"family": "death",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.344
+		},
+		{
+			"at_ms": 11470.581,
+			"family": "death",
+			"men": 3,
+			"method": "BoardView.present",
+			"ms": 0.093
+		},
+		{
+			"at_ms": 12129.748,
+			"method": "Narrative.offer_debt",
+			"ms": 0.401,
+			"offered": true
+		},
+		{
+			"at_ms": 12129.758,
+			"destination": "anchor",
+			"method": "Narrative._return_target",
+			"ms": 0.032
+		},
+		{
+			"at_ms": 12894.666,
+			"method": "Main.set_theme",
+			"ms": 1.166,
+			"phase": "opening",
+			"theme": "hall"
+		},
+		{
+			"at_ms": 12894.94,
+			"family": "hall",
+			"men": 3,
+			"method": "BoardView.present",
+			"ms": 0.218
+		},
+		{
+			"at_ms": 12895.836,
+			"family": "hall",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.22
+		},
+		{
+			"at_ms": 13036.804,
+			"method": "Main.set_theme",
+			"ms": 1.016,
+			"phase": "battle",
+			"theme": "ink"
+		},
+		{
+			"at_ms": 13036.95,
+			"family": "ink",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.321
+		},
+		{
+			"at_ms": 13037.825,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.139
+		},
+		{
+			"at_ms": 13725.489,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.236
+		},
+		{
+			"at_ms": 14805.417,
+			"family": "ink",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.813
+		},
+		{
+			"at_ms": 16455.155,
+			"method": "Narrative.settle.begin",
+			"plies": 84
+		},
+		{
+			"accepted": true,
+			"at_ms": 16838.746,
+			"method": "Narrative.settle.end",
+			"ms": 383.591
+		},
+		{
+			"at_ms": 16856.506,
+			"method": "Main.set_theme",
+			"ms": 1.041,
+			"phase": "death_intro",
+			"theme": "death"
+		},
+		{
+			"at_ms": 16856.679,
+			"family": "death",
+			"men": 4,
+			"method": "BoardView.present",
+			"ms": 0.365
+		},
+		{
+			"at_ms": 16857.55,
+			"family": "death",
+			"men": 8,
+			"method": "BoardView.present",
+			"ms": 0.165
+		},
+		{
+			"at_ms": 17558.691,
+			"method": "Narrative.offer_debt",
+			"ms": 0.839,
+			"offered": true
+		},
+		{
+			"at_ms": 17558.711,
+			"destination": "anchor",
+			"method": "Narrative._return_target",
+			"ms": 0.217
+		},
+		{
+			"anchor_found": true,
+			"at_ms": 18312.734,
+			"method": "legacy_reference_full_history_decode",
+			"ms": 785.867,
+			"snapshot_count": 13
+		}
+	],
+	"failures": [],
+	"frame_summary": {
+		"death_first_use": {
+			"frames": 991,
+			"max_ms": 40.191,
+			"median_ms": 4.168,
+			"p99_ms": 4.497
+		},
+		"death_second_use": {
+			"frames": 1015,
+			"max_ms": 41.84,
+			"median_ms": 4.165,
+			"p99_ms": 4.61
+		},
+		"first_opening": {
+			"frames": 671,
+			"max_ms": 893.572,
+			"median_ms": 8.521,
+			"p99_ms": 10.966
+		},
+		"loan_first_use": {
+			"frames": 182,
+			"max_ms": 4.992,
+			"median_ms": 4.176,
+			"p99_ms": 4.475
+		},
+		"loan_second_use": {
+			"frames": 181,
+			"max_ms": 4.809,
+			"median_ms": 4.165,
+			"p99_ms": 4.572
+		}
+	},
+	"narrative_preparation": [
+		{
+			"kind": "settle",
+			"ms": 167.421,
+			"plies": 84
+		},
+		{
+			"kind": "settle",
+			"ms": 157.086,
+			"plies": 84
+		}
+	],
+	"outliers": [
+		{
+			"at_ms": 3749.503,
+			"busy": true,
+			"ms": 893.572,
+			"pending": false,
+			"phase": "manifest",
+			"plies": 1,
+			"reveal_progress": 0.158125098484849,
+			"stage": "first_opening"
+		},
+		{
+			"at_ms": 11490.973,
+			"busy": false,
+			"ms": 40.191,
+			"pending": true,
+			"phase": "death_intro",
+			"plies": 84,
+			"reveal_progress": 1.0,
+			"stage": "death_first_use"
+		},
+		{
+			"at_ms": 16879.485,
+			"busy": false,
+			"ms": 41.84,
+			"pending": true,
+			"phase": "death_intro",
+			"plies": 84,
+			"reveal_progress": 1.0,
+			"stage": "death_second_use"
+		}
+	],
+	"scope": "diagnostic wrappers call production super methods; legal 82-ply live fixture, not full gameplay acceptance",
+	"source_or_package": "source",
+	"startup": {
+		"ms": 1536.436,
+		"phases": [
+			{
+				"ms": 127.986,
+				"world": "hall"
+			},
+			{
+				"ms": 46.551,
+				"world": "ink"
+			},
+			{
+				"ms": 39.818,
+				"world": "death"
+			}
+		],
+		"rendered": true
+	}
+}

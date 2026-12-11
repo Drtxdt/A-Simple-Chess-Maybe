@@ -1,0 +1,25 @@
+{
+  "accepted_within_recorded_scope": true,
+  "release_status": "pre-memory-fix candidate; new gameplay correction requires new final build and revalidation",
+  "game_checks": 439,
+  "exe_sha256": "fe8f957a2ddfb501d0b3210e2760fefc85f3c3a6670fc8464b73224f8954276e",
+  "exe_bytes": 132885808,
+  "mode": "actual export in zero-capability AppContainer; headless",
+  "run": "docs/evidence/v03/final_offline/20261211_102935_5eef07",
+  "package_audit_mode": "pinned console engine --main-pack exact EXE, cwd exported directory; embedded resource inspection only",
+  "pinned_console_sha256": "c8f0a6bc45a19b33541501e57f6f7cd972ab18453743266339d495cbbe846643",
+  "artifact_sha256": {
+    "docs/evidence/v03/final_offline/20261211_102935_5eef07/acceptance.json": "5ba1fe5f537aed14c932afc80fca6e68f7eb94b2bcb95a3bcc56a74b092d0913",
+    "docs/evidence/v03/final_offline/20261211_102935_5eef07/cleanup_audit.json": "0d66204db7e9413066072195714fd2fdfd0fb4c548a204d66d3daa505eef53fb",
+    "docs/evidence/v03/final_offline/20261211_102935_5eef07/game.log": "92e1c6a73eff5c76469c90a48e1cd0d3e733e16e0cda0050ffe6f798e3f00eb3",
+    "docs/evidence/v03/final_offline/20261211_102935_5eef07/harness_source/offline_appcontainer.cs": "7c654e6bece8c9ac68207b4eef554c267f1590a674f6d9b3ddb186f65b0355e7",
+    "docs/evidence/v03/final_offline/20261211_102935_5eef07/harness_source/test_offline_appcontainer.ps1": "6083d67cdb011ebc2410f14f1ea20976d4af99d564999505e213670c2f099a5b",
+    "docs/evidence/v03/final_offline/20261211_102935_5eef07/launcher.json": "d6f06f1026013a15c96e5c4d22cc79b1c817fb6ac5bd1eb4c7e08008e015efd7",
+    "docs/evidence/v03/final_offline/package_audit_clean.json": "d27d289c91a82104c3fd2d54772bf86ddb5c7985a4615473b8c3fb5d221eb1c7",
+    "docs/evidence/v03/final_offline/package_audit_clean.log": "b10c4e5ecdbc341f435e90040faef8577724b01687ca047426b5c98e02ba4eb6",
+    "docs/evidence/v03/final_offline/README.md": "1e80bf2608ee4a9840aea40a8dd736990ad9a4e2aab04919b2c3633d7c4c0aa2",
+    "tools/offline_appcontainer.cs": "7c654e6bece8c9ac68207b4eef554c267f1590a674f6d9b3ddb186f65b0355e7",
+    "tools/test_offline_appcontainer.ps1": "6083d67cdb011ebc2410f14f1ea20976d4af99d564999505e213670c2f099a5b",
+    "tools/verify.py": "53e598b594c401d6cb41b1d044a0b915325399a459af897dfa567c3fd56523f9"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source_archive": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\wave_fixed_20261211_193344_225134\\temporary-source.zip",
+  "source_archive_sha256": "d52255305573ff79fd8401c86859e96fbf026accdbf1b8913512666e5352496e",
+  "files_verified": 2018,
+  "extracted_root": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\wave_fixed_20261211_193344_225134\\A-Simple-Chess-Maybe",
+  "guarded_parent": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格",
+  "reference_exe": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.3.0-M5WaveFixed-Windows\\A-Simple-Chess-Maybe.exe",
+  "reference_exe_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "scope": "Clean production snapshot after actor rest-space wave fix; final docs may later be repackaged"
+}

@@ -1,0 +1,48 @@
+{
+  "before": {
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.backup.json": {
+      "bytes": 201810,
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "mtime_utc": "2026-12-11T11:52:31.1019507Z"
+    },
+    "tests/runtime/native_final/final_wave/profile_before_close.json": {
+      "bytes": 199219,
+      "sha256": "af337797baca915ab492a508309e6f6e15b64936916e37c6dc562447cc3d1eee",
+      "mtime_utc": "2026-12-11T11:51:41.8088662Z"
+    },
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.json": {
+      "bytes": 221181,
+      "sha256": "295d6fabcf069ff2bc868c4c84feb1a714f300859fb0da56a924caa5764d2385",
+      "mtime_utc": "2026-12-11T11:52:31.0999435Z"
+    },
+    "tests/runtime/native_final/final_wave/profile_after_resume.json": {
+      "bytes": 201810,
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "mtime_utc": "2026-12-11T11:52:24.9312526Z"
+    }
+  },
+  "after": {
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.backup.json": {
+      "bytes": 201810,
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "mtime_utc": "2026-12-11T11:52:31.1019507Z"
+    },
+    "tests/runtime/native_final/final_wave/profile_before_close.json": {
+      "bytes": 199219,
+      "sha256": "af337797baca915ab492a508309e6f6e15b64936916e37c6dc562447cc3d1eee",
+      "mtime_utc": "2026-12-11T11:51:41.8088662Z"
+    },
+    "tests/runtime/native_final/final_wave/appdata/TheLastCourtesy/demo_03/profile.json": {
+      "bytes": 221181,
+      "sha256": "295d6fabcf069ff2bc868c4c84feb1a714f300859fb0da56a924caa5764d2385",
+      "mtime_utc": "2026-12-11T11:52:31.0999435Z"
+    },
+    "tests/runtime/native_final/final_wave/profile_after_resume.json": {
+      "bytes": 201810,
+      "sha256": "58c01c75c02ca7218087e03879a9b804eed6959d4211aae2a89d209ece4f342f",
+      "mtime_utc": "2026-12-11T11:52:24.9312526Z"
+    }
+  },
+  "unchanged": true,
+  "exit_code": 0
+}

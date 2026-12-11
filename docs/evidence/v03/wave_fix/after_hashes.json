@@ -1,0 +1,5 @@
+{
+  "assets/shaders/surface.gdshader": "7055ed9ab7dc4beafd9f5173ddcbdee19e1061304154e9490615f8086f421646",
+  "scripts/flow/reveal_controller.gd": "040f8d66fe7ea7b3f06b2f41916739bfbdfa98174064eb420c729dd1ad56a6bb",
+  "tests/v03_reveal_test.gd": "0aa75f3a03224cf66deb6cb3f8b924dc4e120042e6f37598412d6881abd4d7f8"
+}

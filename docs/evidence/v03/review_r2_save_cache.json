@@ -1,0 +1,53 @@
+{
+	"cold_load_ms": [
+		579.603,
+		316.48,
+		315.48
+	],
+	"components": [
+		{
+			"body_sha_ms": 26.389,
+			"decode_old_cold_ms": 533.154,
+			"decode_old_warm_ms": 296.829,
+			"normalise_ms": 10.964,
+			"stringify_body_ms": 82.916,
+			"stringify_envelope_ms": 47.365,
+			"valid_profile_cold_ms": 349.225,
+			"valid_profile_warm_ms": 100.708
+		},
+		{
+			"body_sha_ms": 25.718,
+			"decode_old_cold_ms": 514.034,
+			"decode_old_warm_ms": 281.682,
+			"normalise_ms": 14.862,
+			"stringify_body_ms": 79.597,
+			"stringify_envelope_ms": 47.744,
+			"valid_profile_cold_ms": 330.255,
+			"valid_profile_warm_ms": 94.845
+		},
+		{
+			"body_sha_ms": 26.4,
+			"decode_old_cold_ms": 522.075,
+			"decode_old_warm_ms": 278.303,
+			"normalise_ms": 13.938,
+			"stringify_body_ms": 79.912,
+			"stringify_envelope_ms": 46.311,
+			"valid_profile_cold_ms": 332.204,
+			"valid_profile_warm_ms": 93.908
+		}
+	],
+	"failures": [],
+	"records": 8,
+	"save_frame_gap_ms": [
+		593.232,
+		346.351,
+		344.141
+	],
+	"save_ms": [
+		593.166,
+		346.287,
+		344.074
+	],
+	"source": "E:/my_code/Creative/chess/tests/runtime/review_r2_after/appdata/TheLastCourtesy/tests/flow/profile.json",
+	"source_bytes": 8172831
+}

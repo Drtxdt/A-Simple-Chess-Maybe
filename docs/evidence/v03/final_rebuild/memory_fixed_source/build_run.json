@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "-X",
+    "utf8",
+    "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\memory_fixed_20261211_184929_806131\\A-Simple-Chess-Maybe\\tools\\build.py"
+  ],
+  "cwd": "E:\\my_code\\Creative\\chess\\builds\\复建验收 有空格\\memory_fixed_20261211_184929_806131\\A-Simple-Chess-Maybe",
+  "seconds": 23.062144600000465,
+  "exit": 0,
+  "source_archive_sha256": "9f31be2938882d519ef99183fb3ae8ff5fdde47c2fa2ce6fe59c5ebd81d62188",
+  "parallel_cpu_work": "root full source validation and exported headless; not a performance measurement"
+}

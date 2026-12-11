@@ -1,0 +1,179 @@
+{
+  "build_sha256": "c88ff032b91ace85ca3be49f1a4efe5c2c0ca92056cdf6fecdc52ded1e1528cc",
+  "requested_window": "1280x720",
+  "observed": "Actual Windows click/drag play from new game, h2g1, lost rook, explicit local recovery, 3 hint levels, physical cannon selection and real checkmate.",
+  "known_findings": [
+    "Space shortcut did not advance; Return and mouse worked.",
+    "Rook/cannon candidate labels overlap at this scale.",
+    "Some rule text clips at the right."
+  ],
+  "inputs": [
+    {
+      "kind": "click",
+      "x": 103,
+      "y": 288,
+      "button": "left",
+      "time": "2026-12-11T08:18:07.746Z"
+    },
+    {
+      "kind": "key",
+      "key": "space",
+      "time": "2026-12-11T08:18:12.652Z"
+    },
+    {
+      "kind": "click",
+      "x": 764,
+      "y": 438,
+      "button": "left",
+      "time": "2026-12-11T08:18:33.645Z"
+    },
+    {
+      "kind": "key",
+      "key": "Return",
+      "time": "2026-12-11T08:19:00.154Z"
+    },
+    {
+      "kind": "click",
+      "x": 372,
+      "y": 280,
+      "button": "left",
+      "time": "2026-12-11T08:19:05.382Z"
+    },
+    {
+      "kind": "drag",
+      "from": [
+        410,
+        251
+      ],
+      "to": [
+        284,
+        340
+      ],
+      "time": "2026-12-11T08:19:17.246Z"
+    },
+    {
+      "kind": "click",
+      "x": 286,
+      "y": 342,
+      "button": "left",
+      "time": "2026-12-11T08:19:33.311Z"
+    },
+    {
+      "kind": "click",
+      "x": 722,
+      "y": 58,
+      "button": "left",
+      "time": "2026-12-11T08:19:42.830Z"
+    },
+    {
+      "kind": "click",
+      "x": 291,
+      "y": 160,
+      "button": "left",
+      "time": "2026-12-11T08:20:06.960Z"
+    },
+    {
+      "kind": "click",
+      "x": 329,
+      "y": 125,
+      "button": "left",
+      "time": "2026-12-11T08:20:21.158Z"
+    },
+    {
+      "kind": "click",
+      "x": 567,
+      "y": 160,
+      "button": "left",
+      "time": "2026-12-11T08:20:35.537Z"
+    },
+    {
+      "kind": "click",
+      "x": 291,
+      "y": 163,
+      "button": "left",
+      "time": "2026-12-11T08:20:44.167Z"
+    },
+    {
+      "kind": "click",
+      "x": 105,
+      "y": 166,
+      "button": "left",
+      "time": "2026-12-11T08:20:59.392Z"
+    },
+    {
+      "kind": "click",
+      "x": 342,
+      "y": 249,
+      "button": "left",
+      "time": "2026-12-11T08:21:26.589Z"
+    },
+    {
+      "kind": "click",
+      "x": 763,
+      "y": 439,
+      "button": "left",
+      "time": "2026-12-11T08:21:32.159Z"
+    },
+    {
+      "kind": "click",
+      "x": 85,
+      "y": 192,
+      "button": "left",
+      "time": "2026-12-11T08:21:38.685Z"
+    },
+    {
+      "kind": "click",
+      "x": 84,
+      "y": 192,
+      "button": "left",
+      "time": "2026-12-11T08:21:43.845Z"
+    },
+    {
+      "kind": "drag",
+      "from": [
+        566,
+        161
+      ],
+      "to": [
+        565,
+        358
+      ],
+      "time": "2026-12-11T08:21:52.458Z"
+    },
+    {
+      "kind": "click",
+      "x": 368,
+      "y": 359,
+      "button": "left",
+      "time": "2026-12-11T08:22:09.700Z"
+    },
+    {
+      "kind": "click",
+      "x": 291,
+      "y": 319,
+      "button": "left",
+      "time": "2026-12-11T08:22:15.370Z"
+    },
+    {
+      "kind": "click",
+      "x": 565,
+      "y": 358,
+      "button": "left",
+      "time": "2026-12-11T08:22:36.067Z"
+    },
+    {
+      "kind": "click",
+      "x": 594,
+      "y": 393,
+      "button": "left",
+      "time": "2026-12-11T08:22:41.962Z"
+    },
+    {
+      "kind": "click",
+      "x": 289,
+      "y": 358,
+      "button": "left",
+      "time": "2026-12-11T08:22:51.724Z"
+    }
+  ]
+}

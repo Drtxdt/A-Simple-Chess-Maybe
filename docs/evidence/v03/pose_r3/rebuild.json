@@ -1,0 +1,1040 @@
+{
+  "scope": "Full static scene/model/material generation in empty temporary directory; no production writes",
+  "stage": "E:\\my_code\\Creative\\chess\\tests\\runtime\\pose_r3\\rebuild_20261211_173930",
+  "checked": 172,
+  "mismatches": [],
+  "resources": [
+    {
+      "resource": "assets/fonts/Reading.tres",
+      "generated_sha256": "ac03b8ca38f711e71a53bb4bbcc984511d7ca1615ccd0943ed07a447523bcb91",
+      "production_sha256": "ac03b8ca38f711e71a53bb4bbcc984511d7ca1615ccd0943ed07a447523bcb91",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/black.tres",
+      "generated_sha256": "209083075f81f139a8e28f3559030123e558b658a5b3ff66723d143fb99d1f51",
+      "production_sha256": "209083075f81f139a8e28f3559030123e558b658a5b3ff66723d143fb99d1f51",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/dark.tres",
+      "generated_sha256": "ce89c1216e9d166f36d32abfbb6fc331a3d7e2210c518a8302ca4364be5cde3c",
+      "production_sha256": "ce89c1216e9d166f36d32abfbb6fc331a3d7e2210c518a8302ca4364be5cde3c",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/death_black.tres",
+      "generated_sha256": "ebbf8ac0faa0eb06eb7ee0bbdfbb9a6977645ba98bb7c6d545f0c684422a8c6e",
+      "production_sha256": "ebbf8ac0faa0eb06eb7ee0bbdfbb9a6977645ba98bb7c6d545f0c684422a8c6e",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/death_gold.tres",
+      "generated_sha256": "47f98ac5838f3503fbcce23f5b55449f1eaa15b742df403d5a646b009c0dc197",
+      "production_sha256": "47f98ac5838f3503fbcce23f5b55449f1eaa15b742df403d5a646b009c0dc197",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/death_white.tres",
+      "generated_sha256": "0c8c74c0fbbf05fdca884099cf6b7cd757c9964969f0d1f032973d0c6d14a25c",
+      "production_sha256": "0c8c74c0fbbf05fdca884099cf6b7cd757c9964969f0d1f032973d0c6d14a25c",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/glove.tres",
+      "generated_sha256": "27c25185226b275b61012346695a8ac77f8da64df4db83fd999b04acbde5f252",
+      "production_sha256": "27c25185226b275b61012346695a8ac77f8da64df4db83fd999b04acbde5f252",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/gold.tres",
+      "generated_sha256": "899a411c6afc248b8fa706a8f8d0cd21c1916825be8d5990d261bb0039ac03db",
+      "production_sha256": "899a411c6afc248b8fa706a8f8d0cd21c1916825be8d5990d261bb0039ac03db",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/hair.tres",
+      "generated_sha256": "83019168a23255d1b6778b171f8e5fb51790a6bcc8caad1ab1912835e5e97a42",
+      "production_sha256": "83019168a23255d1b6778b171f8e5fb51790a6bcc8caad1ab1912835e5e97a42",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/ink_black.tres",
+      "generated_sha256": "905cb55e0c5b683c15e0037e95049d9365bf5c2d84601667cc2e5d0fa682fd44",
+      "production_sha256": "905cb55e0c5b683c15e0037e95049d9365bf5c2d84601667cc2e5d0fa682fd44",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/ink_gold.tres",
+      "generated_sha256": "5a467e50f162bebf7c28ca484e092590f3ae49981249ab30e6dbcf09a42c6720",
+      "production_sha256": "5a467e50f162bebf7c28ca484e092590f3ae49981249ab30e6dbcf09a42c6720",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/ink_white.tres",
+      "generated_sha256": "51bb30c4792b4c7b2478a5ceb1e35e096d3e0603ac79b45a80af34be384877ca",
+      "production_sha256": "51bb30c4792b4c7b2478a5ceb1e35e096d3e0603ac79b45a80af34be384877ca",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/light.tres",
+      "generated_sha256": "784a08b996a490bbe69a1747aa4068dc8d4c89ebf927f0dac2d2032cf06ae7a7",
+      "production_sha256": "784a08b996a490bbe69a1747aa4068dc8d4c89ebf927f0dac2d2032cf06ae7a7",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/page.tres",
+      "generated_sha256": "b653d51bd877e18a148c9207b59e66d45cb7db8379693a88e9e0fbeb30abd512",
+      "production_sha256": "b653d51bd877e18a148c9207b59e66d45cb7db8379693a88e9e0fbeb30abd512",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/reed.tres",
+      "generated_sha256": "510dc13d37f7c0af81836b055a09b6a33ecd45ec147378f7743deb47530946a6",
+      "production_sha256": "510dc13d37f7c0af81836b055a09b6a33ecd45ec147378f7743deb47530946a6",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/robe.tres",
+      "generated_sha256": "87a3c7f7e94281fdce5a2b94cdf9e15a7c0f89ba77e0111c81da3acb737c6a8e",
+      "production_sha256": "87a3c7f7e94281fdce5a2b94cdf9e15a7c0f89ba77e0111c81da3acb737c6a8e",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/sash.tres",
+      "generated_sha256": "611b42297d960905f065bd5d3939d274e30e38c143c7a761938d87cb9ca5844c",
+      "production_sha256": "611b42297d960905f065bd5d3939d274e30e38c143c7a761938d87cb9ca5844c",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/skin.tres",
+      "generated_sha256": "a864d2f089e965c70bb79c3a5c3cd511414b1c134a7cc80888731a5b4ea0650e",
+      "production_sha256": "a864d2f089e965c70bb79c3a5c3cd511414b1c134a7cc80888731a5b4ea0650e",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/stone.tres",
+      "generated_sha256": "b8dee753618fdfe435bd9b8044b6eb4f46ea72388c7cef7c327fb6f6bac3c866",
+      "production_sha256": "b8dee753618fdfe435bd9b8044b6eb4f46ea72388c7cef7c327fb6f6bac3c866",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/white.tres",
+      "generated_sha256": "9ca0c25c453f7206123f79f00c894d4523f22c826cb79052236b9128e90966a0",
+      "production_sha256": "9ca0c25c453f7206123f79f00c894d4523f22c826cb79052236b9128e90966a0",
+      "identical": true
+    },
+    {
+      "resource": "assets/materials/wood.tres",
+      "generated_sha256": "c42ccd765888a18471887e2a20bcb79cf6f2fb2d5fee6cf43c8c77158c0ed5d0",
+      "production_sha256": "c42ccd765888a18471887e2a20bcb79cf6f2fb2d5fee6cf43c8c77158c0ed5d0",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_1_carving.obj",
+      "generated_sha256": "ab538324ff8ffbc42e80520cdbe08f1b17173f9eb4d07eab6311d6cb701781dc",
+      "production_sha256": "ab538324ff8ffbc42e80520cdbe08f1b17173f9eb4d07eab6311d6cb701781dc",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_1_inlay.obj",
+      "generated_sha256": "fa31ff843e3aa6d8c278822fdc76df1f8a0a9c08b20b7e0ebf1eeae0ff0ec23f",
+      "production_sha256": "fa31ff843e3aa6d8c278822fdc76df1f8a0a9c08b20b7e0ebf1eeae0ff0ec23f",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_2_carving.obj",
+      "generated_sha256": "47d49495b38c5886aa791f4fc8c28903a4c212ebabcb8a17e1160ee37dfa17b8",
+      "production_sha256": "47d49495b38c5886aa791f4fc8c28903a4c212ebabcb8a17e1160ee37dfa17b8",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_2_inlay.obj",
+      "generated_sha256": "afe54ca44f44271fa91d122e162d2408c4de41e588ee59b1379f1a912cae301f",
+      "production_sha256": "afe54ca44f44271fa91d122e162d2408c4de41e588ee59b1379f1a912cae301f",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_3_carving.obj",
+      "generated_sha256": "a7f262eef434d46cd555097d061453bce3afebce85cc795b3f70afd1cd2c7045",
+      "production_sha256": "a7f262eef434d46cd555097d061453bce3afebce85cc795b3f70afd1cd2c7045",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_3_inlay.obj",
+      "generated_sha256": "d02dffe22044e0038ca3cad875a770a921cf139f192d2ee5f572df33ab6b8fa7",
+      "production_sha256": "d02dffe22044e0038ca3cad875a770a921cf139f192d2ee5f572df33ab6b8fa7",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_4_carving.obj",
+      "generated_sha256": "9b514a61726dff5f96434e9203aad5eb9d08a30b7f61eddbf69d8031f918fe1c",
+      "production_sha256": "9b514a61726dff5f96434e9203aad5eb9d08a30b7f61eddbf69d8031f918fe1c",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_4_inlay.obj",
+      "generated_sha256": "41f7e67437f277c94537922c630b318b901c08981ba277e63f048b76602f6e70",
+      "production_sha256": "41f7e67437f277c94537922c630b318b901c08981ba277e63f048b76602f6e70",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_5_carving.obj",
+      "generated_sha256": "38805c2e16e501e42db0db72be4bb559d36a0106093747145771ca79952a52c3",
+      "production_sha256": "38805c2e16e501e42db0db72be4bb559d36a0106093747145771ca79952a52c3",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_5_inlay.obj",
+      "generated_sha256": "bbd124d14ac4efabda26489ad3a52bd5564bee03bc917d4664385b7f9dd93e84",
+      "production_sha256": "bbd124d14ac4efabda26489ad3a52bd5564bee03bc917d4664385b7f9dd93e84",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_6_carving.obj",
+      "generated_sha256": "6013ad5978fabe27ed6166f016a71b9c95c52c0443ff8900babb49115c323b34",
+      "production_sha256": "6013ad5978fabe27ed6166f016a71b9c95c52c0443ff8900babb49115c323b34",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_death_6_inlay.obj",
+      "generated_sha256": "dd2154e9fb44ad31912d776cd7dff4cfb2f2e158664189e1ff17015d211765de",
+      "production_sha256": "dd2154e9fb44ad31912d776cd7dff4cfb2f2e158664189e1ff17015d211765de",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_body_clasp.obj",
+      "generated_sha256": "9f31eeff8fc178e85242b4d9df59e8866afe1aa77ca31fc1d44848277f69239f",
+      "production_sha256": "9f31eeff8fc178e85242b4d9df59e8866afe1aa77ca31fc1d44848277f69239f",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_body_mantle.obj",
+      "generated_sha256": "c4b354432226e6aebd4a7113ffb3219ee543dd0ff0d5ed95c2fbe5c27ef528b7",
+      "production_sha256": "c4b354432226e6aebd4a7113ffb3219ee543dd0ff0d5ed95c2fbe5c27ef528b7",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_body_stole.obj",
+      "generated_sha256": "b1c43e39c85f286ac67e1b4f2866c5bc865ce5cb1fe78911afe99abf942e65f9",
+      "production_sha256": "b1c43e39c85f286ac67e1b4f2866c5bc865ce5cb1fe78911afe99abf942e65f9",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_head_halo.obj",
+      "generated_sha256": "c0ccea676b830e7810655bad9093185f5fb22d787d36eeca46080cd4c3ef353c",
+      "production_sha256": "c0ccea676b830e7810655bad9093185f5fb22d787d36eeca46080cd4c3ef353c",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_head_hood.obj",
+      "generated_sha256": "5eab90d1efc62933f425c246a108db25eb03e05ea94af8ea7fdf055dd5f1db59",
+      "production_sha256": "5eab90d1efc62933f425c246a108db25eb03e05ea94af8ea7fdf055dd5f1db59",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_head_lantern.obj",
+      "generated_sha256": "bd3d8b6b54e6253b425ee911c216d4ef5508097270d1adcd7d45877fd3cdf43b",
+      "production_sha256": "bd3d8b6b54e6253b425ee911c216d4ef5508097270d1adcd7d45877fd3cdf43b",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_head_veil.obj",
+      "generated_sha256": "b109978f6c006badbe35f284b275cf5bca852cdb6da01b5fa2e2da33ffa0e851",
+      "production_sha256": "b109978f6c006badbe35f284b275cf5bca852cdb6da01b5fa2e2da33ffa0e851",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_cuff.obj",
+      "generated_sha256": "308e60a4333db4cdcbb615fa1af16e20244662fec345d33cddef1cdf84309192",
+      "production_sha256": "308e60a4333db4cdcbb615fa1af16e20244662fec345d33cddef1cdf84309192",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_hand_index_finger.obj",
+      "generated_sha256": "f304d1a3c37f4e3b4dc4aebaee14d633150cae8efa8ff06e68d46facf6bf2a0f",
+      "production_sha256": "f304d1a3c37f4e3b4dc4aebaee14d633150cae8efa8ff06e68d46facf6bf2a0f",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_hand_little_finger.obj",
+      "generated_sha256": "cfd8f86cfc6063cd5b8bbec3698a4ab3bb3c941255c498bb62f14591e3af9cd7",
+      "production_sha256": "cfd8f86cfc6063cd5b8bbec3698a4ab3bb3c941255c498bb62f14591e3af9cd7",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_hand_middle_finger.obj",
+      "generated_sha256": "a0526854bde4b44ca092ed5e9b80ee9710c33f15382321f53d8998e0a2b1ea76",
+      "production_sha256": "a0526854bde4b44ca092ed5e9b80ee9710c33f15382321f53d8998e0a2b1ea76",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_hand_palm.obj",
+      "generated_sha256": "24a180d529f2972e97fe8dcc3060e9255a9a09fefee90de97097c9421ee290e5",
+      "production_sha256": "24a180d529f2972e97fe8dcc3060e9255a9a09fefee90de97097c9421ee290e5",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_hand_ring_finger.obj",
+      "generated_sha256": "5015962ff5257d9c287aba41ae0b54398de405693782d6b85811cdc7da135756",
+      "production_sha256": "5015962ff5257d9c287aba41ae0b54398de405693782d6b85811cdc7da135756",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_hand_signet.obj",
+      "generated_sha256": "e6476e1f799f6a8e011a8cb79e82c3405d36b42ac04ee4aa252aaa62aa510470",
+      "production_sha256": "e6476e1f799f6a8e011a8cb79e82c3405d36b42ac04ee4aa252aaa62aa510470",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_hand_thumb_finger.obj",
+      "generated_sha256": "e6a81f12fb7a89698804bf07c93288f8d37ca12abef65597185f2c36a6264937",
+      "production_sha256": "e6a81f12fb7a89698804bf07c93288f8d37ca12abef65597185f2c36a6264937",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_leftarm_sleeve.obj",
+      "generated_sha256": "f58a14c1d13f63fbe7871ed07ea9317367ede9a914fa35e61066332c1893b225",
+      "production_sha256": "f58a14c1d13f63fbe7871ed07ea9317367ede9a914fa35e61066332c1893b225",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_cuff.obj",
+      "generated_sha256": "c52bed9eb9038c2b56fa09ab01fdefa1c88e19e38de668885bbaaa4202ece518",
+      "production_sha256": "c52bed9eb9038c2b56fa09ab01fdefa1c88e19e38de668885bbaaa4202ece518",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_hand_index_finger.obj",
+      "generated_sha256": "41fff9a139da8fda9658980513bc53aadc183657c6189c12555e9c71f557e824",
+      "production_sha256": "41fff9a139da8fda9658980513bc53aadc183657c6189c12555e9c71f557e824",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_hand_little_finger.obj",
+      "generated_sha256": "e0a2dfeb6350858229349c43c7407cab1bce0919b99dc59bf671187b55e1e97e",
+      "production_sha256": "e0a2dfeb6350858229349c43c7407cab1bce0919b99dc59bf671187b55e1e97e",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_hand_middle_finger.obj",
+      "generated_sha256": "899b285fd11a95a8f8cee91efc5b1702b03d7e19c99b4116f766189fbf6c0578",
+      "production_sha256": "899b285fd11a95a8f8cee91efc5b1702b03d7e19c99b4116f766189fbf6c0578",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_hand_palm.obj",
+      "generated_sha256": "96927f68194535c30e5c42183b629c62643e5b89b2e31c3ca0878fad692ae29a",
+      "production_sha256": "96927f68194535c30e5c42183b629c62643e5b89b2e31c3ca0878fad692ae29a",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_hand_ring_finger.obj",
+      "generated_sha256": "c1e74c0e772164036b501ea0ef97704121d360fb029a752431feee83f937c681",
+      "production_sha256": "c1e74c0e772164036b501ea0ef97704121d360fb029a752431feee83f937c681",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_hand_signet.obj",
+      "generated_sha256": "e2acceff3b31dd4212c775e9c2455fdfb50f880d5a622ac588979d81bc49a2a5",
+      "production_sha256": "e2acceff3b31dd4212c775e9c2455fdfb50f880d5a622ac588979d81bc49a2a5",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_hand_thumb_finger.obj",
+      "generated_sha256": "3c542e8308cb8da128a93ef8c7e7ac3247f0cafdf0c8592194fe46c461f8bd14",
+      "production_sha256": "3c542e8308cb8da128a93ef8c7e7ac3247f0cafdf0c8592194fe46c461f8bd14",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ferryman_rightarm_sleeve.obj",
+      "generated_sha256": "9e8c158798b322af8fe366a2996f460ccba77b2b02b379bf7de2f0432a39666b",
+      "production_sha256": "9e8c158798b322af8fe366a2996f460ccba77b2b02b379bf7de2f0432a39666b",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_1_carving.obj",
+      "generated_sha256": "1773bee203d22a65454df79922e43da1456ec2434e1bda7465084ed7f5146604",
+      "production_sha256": "1773bee203d22a65454df79922e43da1456ec2434e1bda7465084ed7f5146604",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_1_inlay.obj",
+      "generated_sha256": "1d128a58b8ba05950851dce06d6b0bc397a34038dea8cb24a5d215d126d49f60",
+      "production_sha256": "1d128a58b8ba05950851dce06d6b0bc397a34038dea8cb24a5d215d126d49f60",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_2_carving.obj",
+      "generated_sha256": "3a4c9cf5002f0e025fb1d13e8257063de8c418e4f6e6615aa86e9175895fc216",
+      "production_sha256": "3a4c9cf5002f0e025fb1d13e8257063de8c418e4f6e6615aa86e9175895fc216",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_2_inlay.obj",
+      "generated_sha256": "7359a5d661863f7d697d610271722fc0fe1952b813efca8bb266ae3630f4b13a",
+      "production_sha256": "7359a5d661863f7d697d610271722fc0fe1952b813efca8bb266ae3630f4b13a",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_3_carving.obj",
+      "generated_sha256": "84284510e24978b6b613a2883cd6c04a5a950d2a4b5fd66244c2586af1f7e335",
+      "production_sha256": "84284510e24978b6b613a2883cd6c04a5a950d2a4b5fd66244c2586af1f7e335",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_3_inlay.obj",
+      "generated_sha256": "57bf38fc54aaae3c0815533fa7d4502932871711cd8ec93f15b7a97a67474462",
+      "production_sha256": "57bf38fc54aaae3c0815533fa7d4502932871711cd8ec93f15b7a97a67474462",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_4_carving.obj",
+      "generated_sha256": "8ff61926e37bbc1747575ba13c6c5a3b40a65ba814ae58bb1ebcede6397a3451",
+      "production_sha256": "8ff61926e37bbc1747575ba13c6c5a3b40a65ba814ae58bb1ebcede6397a3451",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_4_inlay.obj",
+      "generated_sha256": "4295ff2fc895733813c4342d7621ae52dc4979553823db7f95b05f25a4120432",
+      "production_sha256": "4295ff2fc895733813c4342d7621ae52dc4979553823db7f95b05f25a4120432",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_5_carving.obj",
+      "generated_sha256": "b2fb4b2baa766c3c282c0763c9e4594ae371fd6a95cadc0d31dc5f2735466c91",
+      "production_sha256": "b2fb4b2baa766c3c282c0763c9e4594ae371fd6a95cadc0d31dc5f2735466c91",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_5_inlay.obj",
+      "generated_sha256": "9fbd3883a9a6306956c0f5235fa5cd9e52031d830e1fb73db6c04c799e65bb08",
+      "production_sha256": "9fbd3883a9a6306956c0f5235fa5cd9e52031d830e1fb73db6c04c799e65bb08",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_6_carving.obj",
+      "generated_sha256": "942ec85088328ef37a90e6ed0a5671e0c1443d9fb3e9dfa44891da5b2378abbc",
+      "production_sha256": "942ec85088328ef37a90e6ed0a5671e0c1443d9fb3e9dfa44891da5b2378abbc",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_hall_6_inlay.obj",
+      "generated_sha256": "c2ac640b35cd5d2b489c0e076236265b07c52d9be0c8e6fef88afdc040ea5e38",
+      "production_sha256": "c2ac640b35cd5d2b489c0e076236265b07c52d9be0c8e6fef88afdc040ea5e38",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_1_carving.obj",
+      "generated_sha256": "5c9e475e4023bcdde5d028ff042dc4fdf62d568efbcb7a548a576c4c90bad3c5",
+      "production_sha256": "5c9e475e4023bcdde5d028ff042dc4fdf62d568efbcb7a548a576c4c90bad3c5",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_1_inlay.obj",
+      "generated_sha256": "af6e55a1f875d5ad6987280f92da39c4f1bca22a7b47c73613adbfdbf22de247",
+      "production_sha256": "af6e55a1f875d5ad6987280f92da39c4f1bca22a7b47c73613adbfdbf22de247",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_2_carving.obj",
+      "generated_sha256": "d4b49d98b285ddd850e5c69d948c93e68abced127232e3dec0711d9920791211",
+      "production_sha256": "d4b49d98b285ddd850e5c69d948c93e68abced127232e3dec0711d9920791211",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_2_inlay.obj",
+      "generated_sha256": "df73a6785bce3fb86f82a3875c076cfa6de6bd48bc6271573d5aeef8961a66f1",
+      "production_sha256": "df73a6785bce3fb86f82a3875c076cfa6de6bd48bc6271573d5aeef8961a66f1",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_3_carving.obj",
+      "generated_sha256": "a12783d6968a15ee8da4daafbbd583209b5549048278a8cb8708f35ca8fecd87",
+      "production_sha256": "a12783d6968a15ee8da4daafbbd583209b5549048278a8cb8708f35ca8fecd87",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_3_inlay.obj",
+      "generated_sha256": "31c410a920bba1dbea5416a393c0f7dc9b768649bd886a5fafd90c3e7c68eeb9",
+      "production_sha256": "31c410a920bba1dbea5416a393c0f7dc9b768649bd886a5fafd90c3e7c68eeb9",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_4_carving.obj",
+      "generated_sha256": "c482593401384e8ecf9e9d79189edb7a41f8fb861be5e8fae619e7a5715a140c",
+      "production_sha256": "c482593401384e8ecf9e9d79189edb7a41f8fb861be5e8fae619e7a5715a140c",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_4_inlay.obj",
+      "generated_sha256": "448b38b5bdc917e48c7b5c58e386f71161cc7942aa0d9e8181d66f818603ce8b",
+      "production_sha256": "448b38b5bdc917e48c7b5c58e386f71161cc7942aa0d9e8181d66f818603ce8b",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_5_carving.obj",
+      "generated_sha256": "84d9c2c8c06c1c8b6155de7835a0c84305a91470f36cce67f781a710b8710d4e",
+      "production_sha256": "84d9c2c8c06c1c8b6155de7835a0c84305a91470f36cce67f781a710b8710d4e",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_5_inlay.obj",
+      "generated_sha256": "274c3a84530d3ba7cf2cadcff8a12073927cfdd4de4894dbdd50777094cb785a",
+      "production_sha256": "274c3a84530d3ba7cf2cadcff8a12073927cfdd4de4894dbdd50777094cb785a",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_6_carving.obj",
+      "generated_sha256": "cfeacabeb46fc852edf947c5cffd55a53485ee3a0c3d7e4c7a2e5bfe0238c621",
+      "production_sha256": "cfeacabeb46fc852edf947c5cffd55a53485ee3a0c3d7e4c7a2e5bfe0238c621",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_ink_6_inlay.obj",
+      "generated_sha256": "8586577255ea3d6a6eb58fb5c1ab913564e8cc26287740d088e4cc33c573644c",
+      "production_sha256": "8586577255ea3d6a6eb58fb5c1ab913564e8cc26287740d088e4cc33c573644c",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_listener_reachforearm.obj",
+      "generated_sha256": "119ca317e09ec10afaeb749a5d0e83f50cc8efa097b4f7d890db47c3263ff95a",
+      "production_sha256": "119ca317e09ec10afaeb749a5d0e83f50cc8efa097b4f7d890db47c3263ff95a",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_listener_reachupper.obj",
+      "generated_sha256": "ea85abd84788c2552a14da26a23ff12692ae69b75b427644937051b7ef6073ed",
+      "production_sha256": "ea85abd84788c2552a14da26a23ff12692ae69b75b427644937051b7ef6073ed",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_body_clasp.obj",
+      "generated_sha256": "7b159b1acbf70fb5f84ab34239981dd653a26ad07caf52aaba811c66dc574837",
+      "production_sha256": "7b159b1acbf70fb5f84ab34239981dd653a26ad07caf52aaba811c66dc574837",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_body_mantle.obj",
+      "generated_sha256": "577c6d2f2bafbe3cd3aebc60138db4df63b50d6de37a27546b29732698a4494c",
+      "production_sha256": "577c6d2f2bafbe3cd3aebc60138db4df63b50d6de37a27546b29732698a4494c",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_body_stole.obj",
+      "generated_sha256": "16cba3ae6c93957bf5f0c18cb3429a1a302472f8d83e36a24a367a48c36e46a8",
+      "production_sha256": "16cba3ae6c93957bf5f0c18cb3429a1a302472f8d83e36a24a367a48c36e46a8",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_head_hatcord.obj",
+      "generated_sha256": "7cb3001691030567620f02b135117341dc9acea18545f72799a69fa0b1757fa5",
+      "production_sha256": "7cb3001691030567620f02b135117341dc9acea18545f72799a69fa0b1757fa5",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_head_reedhat.obj",
+      "generated_sha256": "a9c09a6580aa53f980bf35c74a20588dd812e6151b090ce12550b875d71d6917",
+      "production_sha256": "a9c09a6580aa53f980bf35c74a20588dd812e6151b090ce12550b875d71d6917",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_head_tassel.obj",
+      "generated_sha256": "d998eea67f0d1661f4221ed540164b6958fc00dcec0b848d302d8cd66008e2ff",
+      "production_sha256": "d998eea67f0d1661f4221ed540164b6958fc00dcec0b848d302d8cd66008e2ff",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_head_veil.obj",
+      "generated_sha256": "fa6b63dab5c252f4aee63c7822a87b29ea07e561b4286817233720307f72f111",
+      "production_sha256": "fa6b63dab5c252f4aee63c7822a87b29ea07e561b4286817233720307f72f111",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_cuff.obj",
+      "generated_sha256": "a0a66f765b1fee73b9dd850e97e1652283abfd66275d78c72abc33f0b7101d0f",
+      "production_sha256": "a0a66f765b1fee73b9dd850e97e1652283abfd66275d78c72abc33f0b7101d0f",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_hand_index_finger.obj",
+      "generated_sha256": "3897ab747824a62f0b30c46bf35fed6d38cc74daaa83d3fc7f27ace8f4edc561",
+      "production_sha256": "3897ab747824a62f0b30c46bf35fed6d38cc74daaa83d3fc7f27ace8f4edc561",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_hand_little_finger.obj",
+      "generated_sha256": "486aafad617283248424928618aacd31154abeb354c04e56936f12918cabe81b",
+      "production_sha256": "486aafad617283248424928618aacd31154abeb354c04e56936f12918cabe81b",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_hand_middle_finger.obj",
+      "generated_sha256": "7463da8f6ed2626d094bfdbefc1e936577fc08d4dfd6d8c72f329ee5bfc1c806",
+      "production_sha256": "7463da8f6ed2626d094bfdbefc1e936577fc08d4dfd6d8c72f329ee5bfc1c806",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_hand_palm.obj",
+      "generated_sha256": "3d2f6cc7f7f30c291d4d4a76fe77c9b1c627ed85e2b8b487f7723320096b5e02",
+      "production_sha256": "3d2f6cc7f7f30c291d4d4a76fe77c9b1c627ed85e2b8b487f7723320096b5e02",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_hand_ring_finger.obj",
+      "generated_sha256": "cdd7b7d1f5bd3ccf0a23bf682ea1b93a127b78ceaeaaddd55744575be5442748",
+      "production_sha256": "cdd7b7d1f5bd3ccf0a23bf682ea1b93a127b78ceaeaaddd55744575be5442748",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_hand_signet.obj",
+      "generated_sha256": "a4d80d55a9a6ed040a140cc69dafeebb181e551812c802f5604d18be9340c1b7",
+      "production_sha256": "a4d80d55a9a6ed040a140cc69dafeebb181e551812c802f5604d18be9340c1b7",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_hand_thumb_finger.obj",
+      "generated_sha256": "c3f8b7142a488dc02c03b08bf4345413b9de354517cd4a6dc5114976e07a52e8",
+      "production_sha256": "c3f8b7142a488dc02c03b08bf4345413b9de354517cd4a6dc5114976e07a52e8",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_leftarm_sleeve.obj",
+      "generated_sha256": "3843e4830c41717aa5195712f505af67b9fdee533db85bdd6fa0510cc60a62a5",
+      "production_sha256": "3843e4830c41717aa5195712f505af67b9fdee533db85bdd6fa0510cc60a62a5",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_cuff.obj",
+      "generated_sha256": "0719ae9318ddaca10a1ba9a4a45cd26ab0dc38defd1ca65bfb8dde078abef0a5",
+      "production_sha256": "0719ae9318ddaca10a1ba9a4a45cd26ab0dc38defd1ca65bfb8dde078abef0a5",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_hand_index_finger.obj",
+      "generated_sha256": "e3a35a9d2cde2accf688e93bbfeedeecf7cfc5a11b3b9d2ce036cad57b98c67b",
+      "production_sha256": "e3a35a9d2cde2accf688e93bbfeedeecf7cfc5a11b3b9d2ce036cad57b98c67b",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_hand_little_finger.obj",
+      "generated_sha256": "6cb57e3021f081e6b1fd6cb223576cf0293f7225f51672e13ccf951b805e2a8f",
+      "production_sha256": "6cb57e3021f081e6b1fd6cb223576cf0293f7225f51672e13ccf951b805e2a8f",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_hand_middle_finger.obj",
+      "generated_sha256": "0307d3f6a0a665f13e4e0cf3f683caea413253ebcb6af8985c498f38f89cb2f2",
+      "production_sha256": "0307d3f6a0a665f13e4e0cf3f683caea413253ebcb6af8985c498f38f89cb2f2",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_hand_palm.obj",
+      "generated_sha256": "e59c83ac505e1f187b4905fb97e3e203d3dd61f63adf1cd4df4127f29dc1ae73",
+      "production_sha256": "e59c83ac505e1f187b4905fb97e3e203d3dd61f63adf1cd4df4127f29dc1ae73",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_hand_ring_finger.obj",
+      "generated_sha256": "c426e4733095332187f894b855c9cce66b4c1fe2a3fa6eb38bb7141f62d4e3a7",
+      "production_sha256": "c426e4733095332187f894b855c9cce66b4c1fe2a3fa6eb38bb7141f62d4e3a7",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_hand_signet.obj",
+      "generated_sha256": "3c69513717817f36d65ea848b90deebb228186cc7a9ed4ced3dedc5a77635d95",
+      "production_sha256": "3c69513717817f36d65ea848b90deebb228186cc7a9ed4ced3dedc5a77635d95",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_hand_thumb_finger.obj",
+      "generated_sha256": "9a0d516b24b763b0ad1b8d4cfbcc5b1662da5bbd259e31629e624cab28169831",
+      "production_sha256": "9a0d516b24b763b0ad1b8d4cfbcc5b1662da5bbd259e31629e624cab28169831",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_mortal_rightarm_sleeve.obj",
+      "generated_sha256": "b4283882860188879dde90533881e6c918b68c07b15a0b219e7d882e1589fda1",
+      "production_sha256": "b4283882860188879dde90533881e6c918b68c07b15a0b219e7d882e1589fda1",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_seal_7_carving.obj",
+      "generated_sha256": "18610c49cca81b773bbd3dada6ec640e0cd03e31b40f5e65d2280ade45180018",
+      "production_sha256": "18610c49cca81b773bbd3dada6ec640e0cd03e31b40f5e65d2280ade45180018",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/carved_seal_7_inlay.obj",
+      "generated_sha256": "75854a6d3d58603c85c0111fa6130a5c3c2f0500a6103315bbd32b0ad2c7b709",
+      "production_sha256": "75854a6d3d58603c85c0111fa6130a5c3c2f0500a6103315bbd32b0ad2c7b709",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/scroll_Bank0.obj",
+      "generated_sha256": "082bbb5e15d7f7de02a98968a6246176e5d351316bb34009a994ecbd20af06cb",
+      "production_sha256": "082bbb5e15d7f7de02a98968a6246176e5d351316bb34009a994ecbd20af06cb",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/scroll_Bank1.obj",
+      "generated_sha256": "e6f68a1add34d5ee03f8693fa6eafeb1bb6f1d6595560108ee139659c61fa2ae",
+      "production_sha256": "e6f68a1add34d5ee03f8693fa6eafeb1bb6f1d6595560108ee139659c61fa2ae",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/scroll_Distant.obj",
+      "generated_sha256": "8e9b4a7b5a531a233480d496a86e3b5ca896d170e8aac0236caeab99b775a979",
+      "production_sha256": "8e9b4a7b5a531a233480d496a86e3b5ca896d170e8aac0236caeab99b775a979",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/scroll_Foothills.obj",
+      "generated_sha256": "d822f762b2596fc1c51f01c6d1f0d69b474cae681f4b4a4a57680e846494fa8d",
+      "production_sha256": "d822f762b2596fc1c51f01c6d1f0d69b474cae681f4b4a4a57680e846494fa8d",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/scroll_Middle.obj",
+      "generated_sha256": "a52142f8d04de7bb1b5a17ab6b275e79b6a0e5f74bdacc62d8df08a16477bad3",
+      "production_sha256": "a52142f8d04de7bb1b5a17ab6b275e79b6a0e5f74bdacc62d8df08a16477bad3",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/scroll_Shore0.obj",
+      "generated_sha256": "83aae6265692a0768a220768bb3f8bdfde2f107428e9fd0367454624bcd1f653",
+      "production_sha256": "83aae6265692a0768a220768bb3f8bdfde2f107428e9fd0367454624bcd1f653",
+      "identical": true
+    },
+    {
+      "resource": "assets/models/scroll_Shore1.obj",
+      "generated_sha256": "04738a491ca8749d299bfbb2e0319b6361f026ae2b2828462348ef60a1e268d9",
+      "production_sha256": "04738a491ca8749d299bfbb2e0319b6361f026ae2b2828462348ef60a1e268d9",
+      "identical": true
+    },
+    {
+      "resource": "scenes/effects/brush.tscn",
+      "generated_sha256": "a967d86501f7cf265f270a62d4ebb2ea52c7365b0f34f1c2fa4ec2f39702628a",
+      "production_sha256": "a967d86501f7cf265f270a62d4ebb2ea52c7365b0f34f1c2fa4ec2f39702628a",
+      "identical": true
+    },
+    {
+      "resource": "scenes/effects/burst.tscn",
+      "generated_sha256": "f3fa27ca7ef134c3516e5a1c0aa425f7f91e579ab313128602f21d71e01c3796",
+      "production_sha256": "f3fa27ca7ef134c3516e5a1c0aa425f7f91e579ab313128602f21d71e01c3796",
+      "identical": true
+    },
+    {
+      "resource": "scenes/effects/line.tscn",
+      "generated_sha256": "1d4ffe3b73edcbe4ff2ce733a9c96e82b4850a67faa4ee6e96688b388582910c",
+      "production_sha256": "1d4ffe3b73edcbe4ff2ce733a9c96e82b4850a67faa4ee6e96688b388582910c",
+      "identical": true
+    },
+    {
+      "resource": "scenes/effects/marker.tscn",
+      "generated_sha256": "bf411f08b6124e6a465d5f1a61d35ad7576d116837a30ea3a973463ea0a3cc19",
+      "production_sha256": "bf411f08b6124e6a465d5f1a61d35ad7576d116837a30ea3a973463ea0a3cc19",
+      "identical": true
+    },
+    {
+      "resource": "scenes/effects/rook_choice.tscn",
+      "generated_sha256": "d9e4cc0555762be5658cd3ddd4553e07837765389f6a12a9651963960048148c",
+      "production_sha256": "d9e4cc0555762be5658cd3ddd4553e07837765389f6a12a9651963960048148c",
+      "identical": true
+    },
+    {
+      "resource": "scenes/main.tscn",
+      "generated_sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7",
+      "production_sha256": "ed960b344fa870f1834c024d6806cd281428790bfb940a93403a3e76dd9df7e7",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/black_1.tscn",
+      "generated_sha256": "1161a6999e185086d6a9be145355667d6af2055eb731fbd33ff791ee6b74b194",
+      "production_sha256": "1161a6999e185086d6a9be145355667d6af2055eb731fbd33ff791ee6b74b194",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/black_2.tscn",
+      "generated_sha256": "38aa7b22fa3ed28492b37fd6889b719e2194171df3ab0a79b2b36e1dfc0e738a",
+      "production_sha256": "38aa7b22fa3ed28492b37fd6889b719e2194171df3ab0a79b2b36e1dfc0e738a",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/black_3.tscn",
+      "generated_sha256": "c3e7f1850d26831e8424eec66c20ef9b5cc77f657cf14a0e1b9f3de0be58add0",
+      "production_sha256": "c3e7f1850d26831e8424eec66c20ef9b5cc77f657cf14a0e1b9f3de0be58add0",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/black_4.tscn",
+      "generated_sha256": "a6cf2768eb9069896b5126b544664d6551d3eccdb326a41708dc92441c2dab8f",
+      "production_sha256": "a6cf2768eb9069896b5126b544664d6551d3eccdb326a41708dc92441c2dab8f",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/black_5.tscn",
+      "generated_sha256": "7c28a3522e8032cf96b5b8a245d41e175dc041593ae10993e0d2640d17f26bfa",
+      "production_sha256": "7c28a3522e8032cf96b5b8a245d41e175dc041593ae10993e0d2640d17f26bfa",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/black_6.tscn",
+      "generated_sha256": "e5a9f9d33981d11da6b05322fa863bf25189883484151e0e03944960a151f439",
+      "production_sha256": "e5a9f9d33981d11da6b05322fa863bf25189883484151e0e03944960a151f439",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/black_7.tscn",
+      "generated_sha256": "f11d715b1e07848b0ae141d87a8f02ac1ff41ac9fe3a0804ebc85f23b151141c",
+      "production_sha256": "f11d715b1e07848b0ae141d87a8f02ac1ff41ac9fe3a0804ebc85f23b151141c",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/black_1.tscn",
+      "generated_sha256": "18be507c0a5f46afba2bf39160044aaa8e7d99cf721ebcd507448985c9ad3908",
+      "production_sha256": "18be507c0a5f46afba2bf39160044aaa8e7d99cf721ebcd507448985c9ad3908",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/black_2.tscn",
+      "generated_sha256": "122bfd167f1b435fb26d47b3dc3991882b26bb22c3e07c2ea35bfd94a2108b3d",
+      "production_sha256": "122bfd167f1b435fb26d47b3dc3991882b26bb22c3e07c2ea35bfd94a2108b3d",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/black_3.tscn",
+      "generated_sha256": "4dbe68d7ee6a26a5fe4313435c8395b8e480a1f3d995f55a8fc738d859c34c6d",
+      "production_sha256": "4dbe68d7ee6a26a5fe4313435c8395b8e480a1f3d995f55a8fc738d859c34c6d",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/black_4.tscn",
+      "generated_sha256": "35e7faa29799850faa1ce65ef26941543b5676fa3bc58b358da53e3e73e2524b",
+      "production_sha256": "35e7faa29799850faa1ce65ef26941543b5676fa3bc58b358da53e3e73e2524b",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/black_5.tscn",
+      "generated_sha256": "997c312f367e8fc8863e4253f0ff8fbcc819cd6a15602edcdc8087ff45c45ade",
+      "production_sha256": "997c312f367e8fc8863e4253f0ff8fbcc819cd6a15602edcdc8087ff45c45ade",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/black_6.tscn",
+      "generated_sha256": "18aca54fe39ec83a8119cc4a22fb31e0b98a8fa2b533a13325ff9e82778766d9",
+      "production_sha256": "18aca54fe39ec83a8119cc4a22fb31e0b98a8fa2b533a13325ff9e82778766d9",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/black_7.tscn",
+      "generated_sha256": "3d8fb42875543fc8d39f1480f977eac892f3ede4b3e44cf00424dc5c1c3b9a67",
+      "production_sha256": "3d8fb42875543fc8d39f1480f977eac892f3ede4b3e44cf00424dc5c1c3b9a67",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/white_1.tscn",
+      "generated_sha256": "333e210e984317ff1bd66bbf5a405298fad9e0733612041e3cd488d3c1faa3e2",
+      "production_sha256": "333e210e984317ff1bd66bbf5a405298fad9e0733612041e3cd488d3c1faa3e2",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/white_2.tscn",
+      "generated_sha256": "74d006aa238e76f419d8aec6509e41f086f9fbbc906d3b291ebca30589247f14",
+      "production_sha256": "74d006aa238e76f419d8aec6509e41f086f9fbbc906d3b291ebca30589247f14",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/white_3.tscn",
+      "generated_sha256": "00f3b46eead88797c54f2906a5107ad1e880a756876de29bbd10d36ab9d76111",
+      "production_sha256": "00f3b46eead88797c54f2906a5107ad1e880a756876de29bbd10d36ab9d76111",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/white_4.tscn",
+      "generated_sha256": "4f58ca4a3cbde5237629c4c58844b5c73a99aadcf6631300ca83683e4bd9171c",
+      "production_sha256": "4f58ca4a3cbde5237629c4c58844b5c73a99aadcf6631300ca83683e4bd9171c",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/white_5.tscn",
+      "generated_sha256": "6c17ad1ec0633aed1dd1dd46afe6df73ea207c8dc7c126f32c05ab75e45e49ab",
+      "production_sha256": "6c17ad1ec0633aed1dd1dd46afe6df73ea207c8dc7c126f32c05ab75e45e49ab",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/white_6.tscn",
+      "generated_sha256": "fd0a3c265098e0c9c290ada8a3815e8a67b7caadfc96be52a765563ec691f0a3",
+      "production_sha256": "fd0a3c265098e0c9c290ada8a3815e8a67b7caadfc96be52a765563ec691f0a3",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/death/white_7.tscn",
+      "generated_sha256": "f191d29dd6ee2d0f2fa512b1c514ec92c71ac4f7f2158bd1e3fc18f88cc375f3",
+      "production_sha256": "f191d29dd6ee2d0f2fa512b1c514ec92c71ac4f7f2158bd1e3fc18f88cc375f3",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/black_1.tscn",
+      "generated_sha256": "280db123a830cf7f66a18873e7103e17c041d4d287ae4b26a13cfb795dded6a8",
+      "production_sha256": "280db123a830cf7f66a18873e7103e17c041d4d287ae4b26a13cfb795dded6a8",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/black_2.tscn",
+      "generated_sha256": "a15e4c20af46f211bc045fb4e65ebe19d97efe9b1775e514e0fa35b5e32a313f",
+      "production_sha256": "a15e4c20af46f211bc045fb4e65ebe19d97efe9b1775e514e0fa35b5e32a313f",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/black_3.tscn",
+      "generated_sha256": "876d5d9e904617f9f5e88b39b5e9e8e91f4f54e95cdce7265e43464ef1518a05",
+      "production_sha256": "876d5d9e904617f9f5e88b39b5e9e8e91f4f54e95cdce7265e43464ef1518a05",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/black_4.tscn",
+      "generated_sha256": "1be6d73b27cfef4bd84b57b5026024a79391a44b4692b9b63a3d3e72b05a001b",
+      "production_sha256": "1be6d73b27cfef4bd84b57b5026024a79391a44b4692b9b63a3d3e72b05a001b",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/black_5.tscn",
+      "generated_sha256": "da4ed3f4a715240582f7f5abe28133e3070e6d699c26e731d89f947a72218dbd",
+      "production_sha256": "da4ed3f4a715240582f7f5abe28133e3070e6d699c26e731d89f947a72218dbd",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/black_6.tscn",
+      "generated_sha256": "618e2a0340caeb3c7a4bc36232a7a2538a45b52062fc55b38a73b34af93b35da",
+      "production_sha256": "618e2a0340caeb3c7a4bc36232a7a2538a45b52062fc55b38a73b34af93b35da",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/black_7.tscn",
+      "generated_sha256": "41b2d327b8acd81480a59e4e9c1cc72b16ea9b142613c8e0a7f7ed1b93ec3651",
+      "production_sha256": "41b2d327b8acd81480a59e4e9c1cc72b16ea9b142613c8e0a7f7ed1b93ec3651",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/white_1.tscn",
+      "generated_sha256": "a5ebc5bb4746359ee37aeb1cfd06b642f4f8722371fa9e06e04346286cc44759",
+      "production_sha256": "a5ebc5bb4746359ee37aeb1cfd06b642f4f8722371fa9e06e04346286cc44759",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/white_2.tscn",
+      "generated_sha256": "d0b851cecf393625e70821a4e73f138ca8f2d8dc3b73cc4635afde2b86ebe953",
+      "production_sha256": "d0b851cecf393625e70821a4e73f138ca8f2d8dc3b73cc4635afde2b86ebe953",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/white_3.tscn",
+      "generated_sha256": "bafa5671682283ba2f3c233b9a6663742a9d66f5c474c175fa252c48774a62ea",
+      "production_sha256": "bafa5671682283ba2f3c233b9a6663742a9d66f5c474c175fa252c48774a62ea",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/white_4.tscn",
+      "generated_sha256": "2d5b5d4c5f79aef5263d8df7b9a2cc8029f6d941402e733a46000a53cc42bccd",
+      "production_sha256": "2d5b5d4c5f79aef5263d8df7b9a2cc8029f6d941402e733a46000a53cc42bccd",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/white_5.tscn",
+      "generated_sha256": "400b1b431d8972e9a9cfe2581c3876a34a3a71d794cb3cb51220c9bed7a12391",
+      "production_sha256": "400b1b431d8972e9a9cfe2581c3876a34a3a71d794cb3cb51220c9bed7a12391",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/white_6.tscn",
+      "generated_sha256": "20ed4724b457e2f2e480e8f886f362b2277714da33d32f71c97ef88176641784",
+      "production_sha256": "20ed4724b457e2f2e480e8f886f362b2277714da33d32f71c97ef88176641784",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/ink/white_7.tscn",
+      "generated_sha256": "3120de8b0f1e7fed161f98fbb2d8f258975cdbb6d105aadbdac523851861ca87",
+      "production_sha256": "3120de8b0f1e7fed161f98fbb2d8f258975cdbb6d105aadbdac523851861ca87",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/white_1.tscn",
+      "generated_sha256": "40414126f52895431e646acb6e22506685946f12a69dd5843dc3333afbfc45c5",
+      "production_sha256": "40414126f52895431e646acb6e22506685946f12a69dd5843dc3333afbfc45c5",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/white_2.tscn",
+      "generated_sha256": "01cfd3c1f076df233196d8738e50cdf4147d862fe9387ab525511f2a6cb204c7",
+      "production_sha256": "01cfd3c1f076df233196d8738e50cdf4147d862fe9387ab525511f2a6cb204c7",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/white_3.tscn",
+      "generated_sha256": "aed3ad6a0e199c5166c646672ee301381770e0fb4faa3b189238b71fd26916b5",
+      "production_sha256": "aed3ad6a0e199c5166c646672ee301381770e0fb4faa3b189238b71fd26916b5",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/white_4.tscn",
+      "generated_sha256": "e21768ae0eefade33d38b92769dd91681fab69e172e3f164113bb6e6ed99362a",
+      "production_sha256": "e21768ae0eefade33d38b92769dd91681fab69e172e3f164113bb6e6ed99362a",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/white_5.tscn",
+      "generated_sha256": "b4429c793f441aa50b05a03f2c4571e9f082df434c480a2cdcc333279f0939e6",
+      "production_sha256": "b4429c793f441aa50b05a03f2c4571e9f082df434c480a2cdcc333279f0939e6",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/white_6.tscn",
+      "generated_sha256": "bab4d9524a2d399bf940154d2f96df1ab193bc2790c20ef501244844a5e7bcf4",
+      "production_sha256": "bab4d9524a2d399bf940154d2f96df1ab193bc2790c20ef501244844a5e7bcf4",
+      "identical": true
+    },
+    {
+      "resource": "scenes/pieces/white_7.tscn",
+      "generated_sha256": "453aa54fd0f9e8817f75ea4465ee8dcb009af7f983e6400390165a27e8b0b9a5",
+      "production_sha256": "453aa54fd0f9e8817f75ea4465ee8dcb009af7f983e6400390165a27e8b0b9a5",
+      "identical": true
+    },
+    {
+      "resource": "scenes/ui/coach_table.tscn",
+      "generated_sha256": "7a2390b74745be4942b90b8e1cc045bfa1b89cc9ae2910c905f5b0a3e4d2705d",
+      "production_sha256": "7a2390b74745be4942b90b8e1cc045bfa1b89cc9ae2910c905f5b0a3e4d2705d",
+      "identical": true
+    },
+    {
+      "resource": "scenes/world/board.tscn",
+      "generated_sha256": "a89d515672ee127a6d6fb2d1364db83c7be091d221dcdd5eb885d2cb5caef23f",
+      "production_sha256": "a89d515672ee127a6d6fb2d1364db83c7be091d221dcdd5eb885d2cb5caef23f",
+      "identical": true
+    },
+    {
+      "resource": "scenes/world/listener.tscn",
+      "generated_sha256": "4c293a52535a48c25734f7f97b9a9ce04140a2ebaffa89f2ffd0ca4e650fc38d",
+      "production_sha256": "4c293a52535a48c25734f7f97b9a9ce04140a2ebaffa89f2ffd0ca4e650fc38d",
+      "identical": true
+    },
+    {
+      "resource": "tests/art/gallery.tscn",
+      "generated_sha256": "234771de0025fa753a3ab17d06cd9d23e102e8bfc4f4f7ff6de3701dc8499bca",
+      "production_sha256": "234771de0025fa753a3ab17d06cd9d23e102e8bfc4f4f7ff6de3701dc8499bca",
+      "identical": true
+    },
+    {
+      "resource": "tests/art/static_board.tscn",
+      "generated_sha256": "969960cc33010b10dcbc1ff2eda7660f4c1266436b83617f211aa8449a72aab9",
+      "production_sha256": "969960cc33010b10dcbc1ff2eda7660f4c1266436b83617f211aa8449a72aab9",
+      "identical": true
+    },
+    {
+      "resource": "tests/art/world.tscn",
+      "generated_sha256": "3fb4af864d56df14da6b82d5f9c2c8cb0926a375edd80d2757709e9f3e9a05d9",
+      "production_sha256": "3fb4af864d56df14da6b82d5f9c2c8cb0926a375edd80d2757709e9f3e9a05d9",
+      "identical": true
+    }
+  ]
+}

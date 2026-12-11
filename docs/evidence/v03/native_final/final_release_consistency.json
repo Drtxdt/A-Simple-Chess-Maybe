@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "checks": 43,
+  "failures": [],
+  "exe_sha256": "caa4fe21bf996d59c8a10b2fce96455e7a0e66c39978f4fc86631319dfd57c39",
+  "scope": "Read-only native-launch metadata and existing saved-profile comparison. Chess legality and exact record reconstruction are supplied by final_release_save_audit.json. No game process or save mutation.",
+  "source_before": {
+    "profile.json": {
+      "sha256": "9b8cffa4faa8127eed5df445dafb53a68adbae606266706a6df8f4d23db4649f",
+      "mtime_ns": 1796987257303071700,
+      "bytes": 221705
+    },
+    "profile.backup.json": {
+      "sha256": "45aab8323edbfd9fcd64a565569f46885ac5276493a7a170873bb48ef786ea30",
+      "mtime_ns": 1796987257305128200,
+      "bytes": 202190
+    }
+  },
+  "source_after": {
+    "profile.json": {
+      "sha256": "9b8cffa4faa8127eed5df445dafb53a68adbae606266706a6df8f4d23db4649f",
+      "mtime_ns": 1796987257303071700,
+      "bytes": 221705
+    },
+    "profile.backup.json": {
+      "sha256": "45aab8323edbfd9fcd64a565569f46885ac5276493a7a170873bb48ef786ea30",
+      "mtime_ns": 1796987257305128200,
+      "bytes": 202190
+    }
+  },
+  "read_only": true,
+  "first_exit_primary_sha256": "45aab8323edbfd9fcd64a565569f46885ac5276493a7a170873bb48ef786ea30",
+  "second_exit_primary_sha256": "9b8cffa4faa8127eed5df445dafb53a68adbae606266706a6df8f4d23db4649f",
+  "close_semantics_equal": true,
+  "changed_profile_paths": [
+    "/guide/hint_levels/4419fb0b72f16d24d89c3e07dece2319dcb894836aceba26c985d664d60dd85c",
+    "/session/coach_history/checkpoint/proof/elapsed_ms",
+    "/session/coach_history/checkpoint/proof/fallback_move",
+    "/session/coach_history/checkpoint/proof/job_ms",
+    "/session/coach_history/checkpoint/proof/line/0",
+    "/session/coach_history/checkpoint/proof/line/1",
+    "/session/coach_history/checkpoint/proof/line/2",
+    "/session/coach_history/checkpoint/proof/line/3",
+    "/session/coach_history/checkpoint/proof/line/4",
+    "/session/coach_history/checkpoint/proof/line/5",
+    "/session/coach_history/checkpoint/proof/line/6",
+    "/session/coach_history/checkpoint/proof/move/from",
+    "/session/coach_history/checkpoint/proof/move/to",
+    "/session/coach_history/checkpoint/proof/nodes",
+    "/session/coach_history/checkpoint/proof/reason",
+    "/session/coach_history/checkpoint/proof/source",
+    "/session/coach_history/nearest_anchor/proof/elapsed_ms",
+    "/session/coach_history/snapshots/0/proof/elapsed_ms",
+    "/session/coach_history/snapshots/0/proof/fallback_move",
+    "/session/coach_history/snapshots/0/proof/job_ms",
+    "/session/coach_history/snapshots/0/proof/line/0",
+    "/session/coach_history/snapshots/0/proof/line/1",
+    "/session/coach_history/snapshots/0/proof/line/2",
+    "/session/coach_history/snapshots/0/proof/line/3",
+    "/session/coach_history/snapshots/0/proof/line/4",
+    "/session/coach_history/snapshots/0/proof/line/5",
+    "/session/coach_history/snapshots/0/proof/line/6",
+    "/session/coach_history/snapshots/0/proof/move/from",
+    "/session/coach_history/snapshots/0/proof/move/to",
+    "/session/coach_history/snapshots/0/proof/nodes",
+    "/session/coach_history/snapshots/0/proof/reason",
+    "/session/coach_history/snapshots/0/proof/source",
+    "/session/coach_history/snapshots/1/proof/elapsed_ms"
+  ],
+  "new_hint_entries": {
+    "4419fb0b72f16d24d89c3e07dece2319dcb894836aceba26c985d664d60dd85c": 0
+  },
+  "actual_memory": {
+    "prior_record_hash": "f5dcfebcc414067788e9902cce82b2a842e0f9ee488ee704384edea886a3dff2",
+    "next_record_hash": "9da8aefbdf83b8a2080412a2c338728ecaf5f47884ed6bdffee728745349265e",
+    "variant": "A",
+    "actual_score": [
+      "e4h7",
+      "b7h7c",
+      "h2g3",
+      "h7g7",
+      "a2h2",
+      "e6h3",
+      "g3h3",
+      "g7g1",
+      "h2g2",
+      "g1a1",
+      "g2g5"
+    ],
+    "trial_moves_absent": true
+  },
+  "ledger": {
+    "deaths": 1.0,
+    "debt_unlocked": true,
+    "debts": 0.0,
+    "failures": 0.0,
+    "repaid": 1.0,
+    "retries": 2.0,
+    "revivals": 0.0
+  },
+  "first_fate": "execute",
+  "permanent_relic": true,
+  "current_match": {
+    "id": "table-000005",
+    "settled": false,
+    "moves": [
+      "e4h7",
+      "b7h7c",
+      "f7h6",
+      "e6d5"
+    ]
+  },
+  "input_events": 90,
+  "screenshots": 24,
+  "checked_conditions": [
+    "profile.json uses v3",
+    "profile.json exact envelope payload hash",
+    "profile.backup.json uses v3",
+    "profile.backup.json exact envelope payload hash",
+    "Both actual launches used the final caa4 executable",
+    "Both native closes exited successfully",
+    "Current backup preserves the exact first-close primary bytes",
+    "Second launch recorded the same backup snapshot",
+    "Current primary is the exact second-close snapshot",
+    "Production rules/EncounterMemory audit belongs to this exact final primary",
+    "Both close snapshots retain identical session/board",
+    "Both close snapshots retain identical session/move_log",
+    "Both close snapshots retain identical session/intent",
+    "Both close snapshots retain identical session/phase",
+    "Both close snapshots retain identical session/theme",
+    "Both close snapshots retain identical session/narrative",
+    "Both close snapshots retain identical campaign",
+    "Both close snapshots retain identical ledger",
+    "Both close snapshots retain identical fate",
+    "Both close snapshots retain identical relic",
+    "Both close snapshots retain identical settings",
+    "Both close snapshots retain identical tutorial_done",
+    "Both close snapshots retain identical practice",
+    "Serialization differences are confined to rebuilt coaching proof/hint data",
+    "New restored hint bookkeeping does not advance a hint level",
+    "Only the four actual terminals are settled",
+    "The actual loss and three actual wins retain their proper outcomes",
+    "Actual B alternate-branch defeat selected the repaired A rematch",
+    "A record contains the actual g1 retreat and ordinary rook solution",
+    "Old final move and its preview escape were not committed to the A game",
+    "One memory change names the real preceding B defeat",
+    "Old losing white move belongs to the actual previous position",
+    "Actual next white move uses that identical remembered position",
+    "Memory performance is recorded once for the correct rematch and source record",
+    "Later spare/release verdicts do not overwrite the first permanent execute reward",
+    "One death and one loan produce exactly one repayment and no remaining debt",
+    "The following live match remains unsettled after both closes",
+    "Explicit checkpoint return and the real f7h6/e6d5 position survive restart",
+    "Earlier fourth-match evasion is only a discarded nonterminal branch",
+    "Recorded loan cancellation leaves the original snapshot SHA unchanged",
+    "Recorded native input order connects actual memory, cancelled preview, mate, readonly replay and restart",
+    "All 24 actual window captures are retained",
+    "Read-only comparison preserves primary and backup hashes, sizes and mtimes"
+  ]
+}

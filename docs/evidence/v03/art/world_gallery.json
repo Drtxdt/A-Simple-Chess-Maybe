@@ -1,0 +1,61 @@
+{
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"frames": [
+		{
+			"angle": "world_seated",
+			"family": "hall",
+			"name": "world_hall_seated_1920",
+			"render_target": "(1920, 1080)"
+		},
+		{
+			"angle": "world_overhead",
+			"family": "hall",
+			"name": "world_hall_overhead_1920",
+			"render_target": "(1920, 1080)"
+		},
+		{
+			"angle": "world_seated",
+			"family": "ink",
+			"name": "world_ink_seated_1920",
+			"render_target": "(1920, 1080)"
+		},
+		{
+			"angle": "world_overhead",
+			"family": "ink",
+			"name": "world_ink_overhead_1920",
+			"render_target": "(1920, 1080)"
+		},
+		{
+			"angle": "world_seated",
+			"family": "death",
+			"name": "world_death_seated_1920",
+			"render_target": "(1920, 1080)"
+		},
+		{
+			"angle": "world_overhead",
+			"family": "death",
+			"name": "world_death_overhead_1920",
+			"render_target": "(1920, 1080)"
+		},
+		{
+			"angle": "world_seated",
+			"family": "hall",
+			"name": "world_hall_seated_1024",
+			"render_target": "(1024, 576)"
+		},
+		{
+			"angle": "world_seated",
+			"family": "ink",
+			"name": "world_ink_seated_1024",
+			"render_target": "(1024, 576)"
+		},
+		{
+			"angle": "world_seated",
+			"family": "death",
+			"name": "world_death_seated_1024",
+			"render_target": "(1024, 576)"
+		}
+	]
+}

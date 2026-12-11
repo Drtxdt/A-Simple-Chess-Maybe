@@ -1,0 +1,155 @@
+{
+  "actual_reply": "g7g6",
+  "checks": 214,
+  "chosen_variant": "D",
+  "copied_finish_outcome": "black_win",
+  "failures": [
+    "Actual g7g6 defeat takes precedence over previous B/C variant rotation",
+    "New intent remembers the actual chosen branch and a real alternative",
+    "Memory aligns old g6 and legal new g1 to the actual native record",
+    "Production white actually avoids the remembered losing square",
+    "Copying the actual old final king move only checks, not mates",
+    "Actual g7g6 evidence also wins over a prior C label",
+    "Restored production white retains the actual alternative 0",
+    "Restored production white retains the actual alternative 1",
+    "Restored production white retains the actual alternative 2"
+  ],
+  "games": [
+    {
+      "label": "native-free-loss",
+      "mode": "free",
+      "moves": [
+        "e4h7",
+        "b7h7c",
+        "h2g2",
+        "h5h4",
+        "g2g1",
+        "e6a2",
+        "d6g3",
+        "h4g3",
+        "f7h8",
+        "a2c4",
+        "h8g6",
+        "h7d7",
+        "g6e5",
+        "d7g7",
+        "g1h1",
+        "c4b5",
+        "e5f7",
+        "b5c6"
+      ],
+      "outcome": "white_win",
+      "variant": "first"
+    },
+    {
+      "label": "native-ordinary-first-win",
+      "mode": "guided",
+      "moves": [
+        "e4h7",
+        "b7h7c",
+        "h2g2",
+        "h5h4",
+        "a2a5",
+        "e6g4",
+        "d6g3"
+      ],
+      "outcome": "black_win",
+      "variant": "first"
+    },
+    {
+      "label": "native-B-changed-branch",
+      "mode": "guided",
+      "moves": [
+        "e4h7",
+        "b7h7c",
+        "h2g3",
+        "h7g7",
+        "a2h2",
+        "e6h3",
+        "g3h3",
+        "g7g6",
+        "h3g3"
+      ],
+      "outcome": "black_win",
+      "variant": "B"
+    },
+    {
+      "label": "canonical-B",
+      "mode": "guided",
+      "moves": [
+        "e4h7",
+        "b7h7c",
+        "h2g2",
+        "e6f5",
+        "a2b2c",
+        "h5h4",
+        "b2b4",
+        "h7h5",
+        "d6f4",
+        "f5g4",
+        "f4g3"
+      ],
+      "outcome": "black_win",
+      "variant": "B"
+    },
+    {
+      "label": "canonical-C",
+      "mode": "guided",
+      "moves": [
+        "e4h7",
+        "b7h7c",
+        "h2g1",
+        "h5h4",
+        "a2a4c",
+        "h7h5",
+        "d6f4",
+        "h4h3",
+        "f7g5"
+      ],
+      "outcome": "black_win",
+      "variant": "C"
+    },
+    {
+      "label": "C-actual-g6-defeat",
+      "mode": "guided",
+      "moves": [
+        "e4h7",
+        "b7h7c",
+        "h2g3",
+        "h7g7",
+        "a2h2",
+        "e6h3",
+        "g3h3",
+        "g7g6",
+        "h3g3"
+      ],
+      "outcome": "black_win",
+      "variant": "C"
+    }
+  ],
+  "memory_changes": 0,
+  "memory_source_sha256": "07450f03cdcd941fa37c9c41a10a69b56cf12e51e660d059193b090520d15fac",
+  "native_source": {
+    "available": true,
+    "moves": [
+      "e4h7",
+      "b7h7c",
+      "h2g3",
+      "h7g7",
+      "a2h2",
+      "e6h3",
+      "g3h3",
+      "g7g6",
+      "h3g3"
+    ],
+    "profile_sha256": "96ba7b6a145c631a976010d94592062f8691ab200196ac0fc90be8fb5cc898a4",
+    "record_hash": "f5dcfebcc414067788e9902cce82b2a842e0f9ee488ee704384edea886a3dff2",
+    "record_variant": "B"
+  },
+  "new_proof": [
+    "h2h1c"
+  ],
+  "prior_record_hash": "f5dcfebcc414067788e9902cce82b2a842e0f9ee488ee704384edea886a3dff2",
+  "prior_variant": "B",
+  "scope": "actual native debt sequence replayed through production policy and pure campaign transactions; native source is read-only; all new persistence uses isolated test storage"
+}

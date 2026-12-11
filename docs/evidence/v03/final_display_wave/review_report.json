@@ -1,0 +1,27 @@
+{
+  "status": "passed_with_documented_visual_limits",
+  "pack_sha256": "bb46a095f9dce4df0e06cda61973c95e98828358d42c4c3a14354c2e68f3ee4f",
+  "numeric_checks": 13068,
+  "expected_modal_checks": 92,
+  "failures": 0,
+  "png_count": 46,
+  "direct_png_reviews": 16,
+  "prior_review_reused_for_identical_pngs": 30,
+  "actual_dpi": 144,
+  "tested_windows": [
+    "(1024, 576)",
+    "(1280, 720)",
+    "(1920, 1080)",
+    "(2560, 1440)"
+  ],
+  "gpu_processes_exited": true,
+  "limits": [
+    "Official same-version console engine loads exact embedded release pack; not release-template runtime input validation.",
+    "Windows DPI 150% only; 100% and 125% not tested.",
+    "No FPS or latency claim from display fixtures.",
+    "Hall overhead ledger overlaps outer a-file edge/rank 5/6 labels but not square centers, bodies or legal pick targets.",
+    "Smallest UI text is 18 logical units / 11.52 pixels at 1024 width; human comfort is unverified.",
+    "Death black-piece contrast and novice silhouette recognition need human testing.",
+    "Protected-cannon and modal arrangements are labeled fixtures, not continuous play."
+  ]
+}

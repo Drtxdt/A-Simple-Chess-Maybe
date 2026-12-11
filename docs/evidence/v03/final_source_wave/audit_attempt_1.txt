@@ -1,0 +1,1 @@
+Read-only evidence-audit helper stopped before writing results: first_import completion marker comparison did not strip ANSI terminal escapes. This was an audit-helper parsing issue, not a test/game failure. Original logs remain unchanged.
