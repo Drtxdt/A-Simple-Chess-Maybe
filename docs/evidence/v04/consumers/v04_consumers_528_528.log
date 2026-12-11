@@ -1,0 +1,36 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+v04 consumers 16/528 last=543 failures=0 elapsed_ms=2110
+v04 consumers 32/528 last=559 failures=0 elapsed_ms=8465
+v04 consumers 48/528 last=575 failures=0 elapsed_ms=16659
+v04 consumers 64/528 last=591 failures=0 elapsed_ms=21871
+v04 consumers 80/528 last=607 failures=0 elapsed_ms=40246
+v04 consumers 96/528 last=623 failures=0 elapsed_ms=48688
+v04 consumers 112/528 last=639 failures=0 elapsed_ms=52009
+v04 consumers 128/528 last=655 failures=0 elapsed_ms=58511
+v04 consumers 144/528 last=671 failures=0 elapsed_ms=66993
+v04 consumers 160/528 last=687 failures=0 elapsed_ms=74312
+v04 consumers 176/528 last=703 failures=0 elapsed_ms=86304
+v04 consumers 192/528 last=719 failures=0 elapsed_ms=88989
+v04 consumers 208/528 last=735 failures=0 elapsed_ms=92993
+v04 consumers 224/528 last=751 failures=0 elapsed_ms=99381
+v04 consumers 240/528 last=767 failures=0 elapsed_ms=102494
+v04 consumers 256/528 last=783 failures=0 elapsed_ms=106885
+v04 consumers 272/528 last=799 failures=0 elapsed_ms=115095
+v04 consumers 288/528 last=815 failures=0 elapsed_ms=119701
+v04 consumers 304/528 last=831 failures=0 elapsed_ms=123245
+v04 consumers 320/528 last=847 failures=0 elapsed_ms=130171
+v04 consumers 336/528 last=863 failures=0 elapsed_ms=136258
+v04 consumers 352/528 last=879 failures=0 elapsed_ms=143865
+v04 consumers 368/528 last=895 failures=0 elapsed_ms=150313
+v04 consumers 384/528 last=911 failures=0 elapsed_ms=153141
+v04 consumers 400/528 last=927 failures=0 elapsed_ms=156492
+v04 consumers 416/528 last=943 failures=0 elapsed_ms=160682
+v04 consumers 432/528 last=959 failures=0 elapsed_ms=176569
+v04 consumers 448/528 last=975 failures=0 elapsed_ms=182970
+v04 consumers 464/528 last=991 failures=0 elapsed_ms=188601
+v04 consumers 480/528 last=1007 failures=0 elapsed_ms=190812
+v04 consumers 496/528 last=1023 failures=0 elapsed_ms=196818
+v04 consumers 512/528 last=1039 failures=0 elapsed_ms=201275
+v04 consumers 528/528 last=1055 failures=0 elapsed_ms=208294
+{"checks":31019,"elapsed_ms":208322,"failures":[],"processed":528,"summary":{"consumer_returns":181,"free_ai":460,"guided_ai":460,"hint_fallbacks":207,"hint_proven":28,"hint_terminal":68,"hint_timeout":207,"hint_unresolved":432,"king_losses":0,"malformed_return_shapes":0,"mutations":0,"preview_calls":1408,"preview_returns":288,"proof_plies":28,"stall_actions":80,"ticket_signatures":528,"white_policy":225},"timing":{"free_ai":{"calls":528,"max_ms":266.869,"median_ms":8.252,"p95_ms":34.701},"guided_ai":{"calls":528,"max_ms":266.157,"median_ms":12.183,"p95_ms":57.062},"hint":{"calls":528,"max_ms":5408.61,"median_ms":3.598,"p95_ms":696.528},"preview":{"calls":1408,"max_ms":105.282,"median_ms":4.644,"p95_ms":12.828},"white_policy":{"calls":263,"max_ms":12232.983,"median_ms":80.421,"p95_ms":986.138}}}
