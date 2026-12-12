@@ -108,7 +108,7 @@ def renderer_cache(slot: Path):
                 continue
             sizes = [p.stat().st_size for p in path.rglob("*") if p.is_file()]
             if sizes:
-                entries[f"{profile}/{directory}"] = {"files": len(sizes), "bytes": sum(sizes)}
+                entries[path.relative_to(slot).as_posix()] = {"files": len(sizes), "bytes": sum(sizes)}
     return entries
 
 

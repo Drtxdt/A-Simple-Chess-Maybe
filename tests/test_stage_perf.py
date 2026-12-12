@@ -4,7 +4,8 @@ from pathlib import Path
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from stage_perf import align, measure_segment, stats
+from stage_perf import align, measure_segment, stats, renderer_cache
+from tempfile import TemporaryDirectory
 
 
 def example(lag=1, scale=1_000_000):
@@ -23,6 +24,17 @@ def example(lag=1, scale=1_000_000):
 
 
 class Tests(unittest.TestCase):
+    def test_warm_paths_do_not_copy_books(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("appdata/TheLastCourtesy/vulkan", "local/TheLastCourtesy/shader_cache",
+                         "appdata/TheLastCourtesy/qa_06", "appdata/other"):
+                (root / name).mkdir(parents=True)
+                (root / name / "fixture").write_bytes(b"demo")
+            paths = renderer_cache(root)
+            self.assertEqual(set(paths), {"appdata/TheLastCourtesy/vulkan", "local/TheLastCourtesy/shader_cache"})
+            self.assertTrue(all((root / relative).is_dir() for relative in paths))
+
     def test_known_lag(self):
         for lag in (0, 1, 2):
             for scale in (1_000, 1_000_000):

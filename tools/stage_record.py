@@ -12,6 +12,8 @@ parser.add_argument("milestone")
 parser.add_argument("name")
 parser.add_argument("--probe", default="tests/probes/stage_reels.gd")
 parser.add_argument("--resolution",default="1280x720")
+parser.add_argument("--books",help="QA route directory directly under tests/runtime/review")
+parser.add_argument("--scores",action="store_true",help="Use the six-table JSON from the versioned evidence directory")
 parser.add_argument("--headless",action="store_true")
 parser.add_argument("--play",action="store_true",help="Use the built-in game QA driver instead of an external probe")
 parser.add_argument("--flags",nargs="*",default=[])
@@ -21,6 +23,8 @@ assert out.is_relative_to(ROOT/"tests/output")
 out.mkdir(parents=True,exist_ok=False)
 slot = ROOT/"tests/runtime/stage"/a.name
 pack = ROOT/("builds/A-Simple-Chess-Maybe-0.7.0-Stagecraft"+a.milestone+"-Windows")
+if a.milestone=="LastSeatRC5":
+    pack = ROOT/"builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC5-Windows"
 exe = pack/"A-Simple-Chess-Maybe.exe"
 src = ROOT/a.probe
 manifest = json.loads((pack/"build.json").read_text(encoding="utf-8"))
@@ -39,6 +43,14 @@ cmd+=(["--headless"] if a.headless else ["--windowed","--position","-32000,-3200
 if a.play: src = ROOT/"scripts/qa/stage_player.gd"
 else: cmd+=["--script",str(src)]
 cmd+=(["--","--qa","--stage-show"] if a.play else ["--","--qa"])+["--out="+out.as_posix()]+["--"+f for f in a.flags]
+if a.books:
+    folder=(ROOT/"tests/runtime/review"/a.books).resolve()
+    assert folder.parent==ROOT/"tests/runtime/review"
+    for k in ("successor","joint"):
+        books=list((folder/k).rglob("book-000002/profile.json"))
+        assert len(books)==1
+        cmd.append("--book="+books[0].parent.as_posix())
+if a.scores: cmd.append("--input="+(ROOT/"docs/evidence/v07/gameplay").as_posix())
 with (out/"renderer.log").open("w",encoding="utf8") as log:
     proc=subprocess.run(cmd,cwd=pack,env=env,stdout=log,stderr=subprocess.STDOUT,
                         startupinfo=start,creationflags=subprocess.CREATE_NO_WINDOW,timeout=720)
