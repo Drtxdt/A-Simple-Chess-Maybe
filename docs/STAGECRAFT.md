@@ -9,3 +9,12 @@
 - [迁移前 SHA-256](evidence/v07/m0/legacy_inputs.json) 来自原版 EXE 在隔离 QA 目录跑出的六条路线。对照 [结果](evidence/v07/m0/summary.json)，用同版本控制台加载 M0 导出包，脚本 `tests/probes/scorebook_archive.gd` 只复制 QA 正本到临时目录，在界面逐谱回放到终局、按类型重摆、回原册。11 册、173 条、474 手、16 类重摆，封签、母册与亲邀资格保持。24 份输入与备份未变。未打开玩家个人档。
 - `tests/stagecraft_coda.gd` 在源工程关闭 QA 快进，真实鼠标按钮和键盘事件走 Viewport。20 秒为注入的游戏时间，另测 0.25 秒后继续、长按重复、Esc、H、重看、两种动态和两种陪伴。每段到姿势即停。演出没有签收权。原有 ending(t) 仅供旧画面探针和标题。
 - M0 EXE 重走普通、千秋、白方先行、各守半夜、最后的礼节和附局，均正常。自动路线检查正案流程，不能度量新手难度。另用 Godot 控制台加载同一导出包，`python tools/stage_record.py M0 m0_new --flags all`，通过 Coda 输入与时钟拍摄 46 张动作与停留图，留存[取样索引](evidence/v07/m0/log.json)和七张重点图。该组使用构造的首判上下文。尚待改善末客额头出框、纸面与印的材质、其他结局专属物件。
+
+## M1　陈嫂和厨房
+
+Windows x64 M1 · `1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d`。从这版起，新开的第六桌采用 v07-kitchen。旧桌仍用 v06。
+
+- [校准台、形体对比与表情](evidence/v07/art/README.md)。陈嫂选 B，横向头巾留出了眉眼。程序化雕刻为形体源，Wardrobe.blend 是可检查的生成结果。远处能分辨面粉与铜擦痕，纸帘纹比近景弱。
+- [厨房实拍](evidence/v07/m1/report.json)。实际 EXE 在隔离私稿中，从 g5 应将开始，白方下 d4，斜线 b6、c5、d4、e3 截断。以 0.001 归一化时间步追踪，掰下的馍在手中与 Grip 距离为零，离手后至 d4 最大步移 0.0131 以下。暂停和回看不会再下这手。用 `python tools/stage_record.py M1 m1_new --play` 复拍。
+- [危险](evidence/v07/m1/help1.png)、[两条路](evidence/v07/m1/help2.png)、[下一手](evidence/v07/m1/help3.png)。H 在独立副本上计算，只在本人回合按需展开。正册确认后重开未签的一桌，沿用相同开局和选项，另给局号。压签后保留承诺。私稿可退回上次决策前，写入端也校验隔离存储。末席只保留棋规。
+- [六路线](evidence/v07/m1/routes.json)与[旧谱](evidence/v07/m1/legacy.json)均过。厨房双解和求助是程序验证，尚无真人难度样本。陈嫂近景的笼屉刻意暂时遮住左半棋盘，落点阶段撤出。

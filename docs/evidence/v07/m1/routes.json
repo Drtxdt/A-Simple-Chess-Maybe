@@ -1,0 +1,56 @@
+{
+  "ordinary": {
+    "passed": true,
+    "seconds": 12.141,
+    "exit_code": 0,
+    "checks": 258,
+    "exe_sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+    "seal": "ordinary",
+    "count": 15
+  },
+  "forever": {
+    "passed": true,
+    "seconds": 20.174,
+    "exit_code": 0,
+    "checks": 494,
+    "exe_sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+    "seal": "forever",
+    "count": 15
+  },
+  "successor": {
+    "passed": true,
+    "seconds": 20.73,
+    "exit_code": 0,
+    "checks": 500,
+    "exe_sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+    "seal": "successor",
+    "count": 15
+  },
+  "joint": {
+    "passed": true,
+    "seconds": 19.046,
+    "exit_code": 0,
+    "checks": 517,
+    "exe_sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+    "seal": "joint",
+    "count": 15
+  },
+  "courtesy": {
+    "passed": true,
+    "seconds": 21.754,
+    "exit_code": 0,
+    "checks": 540,
+    "exe_sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+    "seal": "courtesy",
+    "count": 15
+  },
+  "witness": {
+    "passed": true,
+    "seconds": 20.349,
+    "exit_code": 0,
+    "checks": 540,
+    "exe_sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+    "seal": "courtesy",
+    "count": 15
+  }
+}

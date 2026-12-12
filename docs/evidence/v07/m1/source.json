@@ -1,0 +1,10 @@
+{
+  "exe_sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+  "milestone": "M1",
+  "probe": "scripts/qa/stage_player.gd",
+  "probe_sha256": "c54dc76f2c150c4a4b446b7d1481f9de5bf95580eb0dc2e3a35a9c74cabcb595",
+  "resolution": "1280x720",
+  "engine": false,
+  "headless": false,
+  "flags": []
+}

@@ -1,0 +1,34 @@
+{
+  "checks": 22,
+  "events": [
+    {
+      "event": "bread",
+      "item": "study/2",
+      "largest_step": 0.0130221992731094,
+      "move": "B@d4",
+      "route": [
+        41,
+        34,
+        27,
+        20
+      ],
+      "side": 1,
+      "socket_error": 0.0
+    }
+  ],
+  "failures": [],
+  "qa_mode": false,
+  "shots": [
+    "help1",
+    "help2",
+    "help3",
+    "bread_1",
+    "bread_2",
+    "bread_3",
+    "bread_4",
+    "bread_5",
+    "bread_6",
+    "bread_7",
+    "bread_return"
+  ]
+}
