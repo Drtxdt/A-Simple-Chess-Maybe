@@ -20,6 +20,9 @@ var slip: Button
 var game: Node
 var panel: Control
 var stage: Node3D
+var tokens: Node3D
+var margin: Control
+var key_focus := false
 var info := {}
 var page := ""
 var player := -1
@@ -58,7 +61,9 @@ func _init(root: Node) -> void:
 	ferry = Ferry.new(self)
 	slip.pressed.connect(ferry.press)
 	panel = game.ui.get_node("SeatDesk")
+	margin = panel.get_node("Margin")
 	stage = root.get_node("World/SeatStage")
+	tokens = root.get_node("World/Mementos")
 	for i in 10: panel.get_node("Right/Act"+str(i)).pressed.connect(press.bind(i))
 	for i in 4: panel.get_node("Left/Paper"+str(i)).pressed.connect(press.bind(i,true))
 
@@ -149,6 +154,7 @@ func exit() -> void:
 	running = false
 	game.busy = false
 	panel.hide()
+	tokens.reset()
 	performance.leave()
 	stage.clear_stage()
 	game.view.face_white(false)
@@ -300,6 +306,8 @@ func _page(name: String, save: bool=true) -> void:
 	refresh()
 
 func _clear() -> void:
+	margin.clear()
+	key_focus = false
 	counsel.dismiss()
 	counsel.focus_cell = -1
 	selected = -1
@@ -351,8 +359,12 @@ func _crossroads(label: String, first: String, second: String, one: Callable, tw
 
 func refresh() -> void:
 	if not running: return
+	margin.clear()
 	keys.clear()
 	papers.clear()
+	if coda.running=="" and page in ["intro","signed","bridge"] and paper.reading.is_empty() and not ferry.is_witness() and game.audience.study=="":
+		tokens.present(stage,node,page,game.profile.seat.facts,info.get("outcome",""),game.profile.settings.overhead)
+	else: tokens.reset()
 	panel.get_node("Left/Stake").text = line("who")+"　·　"+line("stake")
 	_story("")
 	_turn("")
@@ -798,6 +810,12 @@ func tick(delta: float) -> void:
 		if running and job.epoch == epoch and MovePreview.signature(game.board)==job.signature:
 			job.answer = answer
 	if not running or game.closing or game.paused or game.modal_open: return
+	if tokens.visible:
+		tokens.overhead = game.profile.settings.overhead
+		tokens.tick(stage,delta)
+	if page=="play":
+		var target: int = cursor if key_focus else game.view.plane_pick(game.camera,game.get_viewport().get_mouse_position())
+		margin.update_for(self,target)
 	if coda.running!="":
 		coda.tick(delta)
 		return
@@ -904,6 +922,7 @@ func consume(event: InputEvent) -> bool:
 			if cell>=0:
 				exchange.clock_pick(cell)
 				return true
+	if event is InputEventMouseMotion or event is InputEventMouseButton: key_focus = false
 	if event is InputEventKey and event.pressed:
 		if event.keycode in range(KEY_0,KEY_9+1) and not event.ctrl_pressed and not event.alt_pressed:
 			press((event.keycode-KEY_0+9)%10,event.shift_pressed)
@@ -936,6 +955,7 @@ func consume(event: InputEvent) -> bool:
 			pick(cursor)
 			return true
 		if event.keycode in [KEY_LEFT,KEY_RIGHT,KEY_UP,KEY_DOWN] and (page in ["play","duel"] or paper.menu in ["ink","lesson"]) and not game.busy:
+			key_focus = true
 			if cursor<0: cursor = game.view.state.cells.find(player*ChessRules.KING)
 			var x := int(event.keycode==KEY_LEFT)-int(event.keycode==KEY_RIGHT)
 			var y := int(event.keycode==KEY_DOWN)-int(event.keycode==KEY_UP)

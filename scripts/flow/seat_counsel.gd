@@ -65,7 +65,7 @@ func open() -> void:
 	generation += 1
 	level = 1
 	declined = true
-	var target: int = d.cursor if d.cursor>=0 else d.hovered
+	var target: int = d.cursor if d.key_focus else d.hovered
 	if focus_cell>=0: target = focus_cell
 	request = {"epoch":d.epoch,"signature":MovePreview.signature(d.game.board),"state":d.game.board.copy(),
 		"intent":d.info.intent.duplicate(true),"source":d.selected,"target":target}

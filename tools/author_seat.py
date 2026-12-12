@@ -12,6 +12,7 @@ for name, parent, asset in [
     ('Tactics','UI/Root','ui/tactics'),
     ('SeatStage','World','SeatStage'),
     ('Afterword','World','world/afterword'),
+    ('Mementos','World','world/mementos'),
     ('Tray','World','world/six_guests'),
     ('FirstShoes','World','effects/first_shoes'),
     ('Shoal','World/Water','../assets/seat_art/ferry/shoal'),
@@ -37,6 +38,7 @@ alignment = 0
 
 # Typeset a low-contrast, keyboard-accessible gutter on each side of the board.
 desk = """[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/view/seat_margin.gd" id="margin"]
 
 [sub_resource type="StyleBoxFlat" id="on"]
 bg_color = Color(0.18,0.12,0.06,0.66)
@@ -125,6 +127,19 @@ theme_override_styles/normal = SubResource("still")
 theme_override_styles/hover = SubResource("on")
 theme_override_styles/focus = SubResource("on")
 theme_override_styles/pressed = SubResource("on")
+"""
+desk+="""
+[node name="Margin" type="Control" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("margin")
+
+[node name="Note" type="Label" parent="Margin"]
+mouse_filter = 2
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1,1,1,1)
 """
 (root/'scenes/ui/seat_desk.tscn').write_text(desk,encoding='utf8',newline='\n')
 

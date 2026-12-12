@@ -1,0 +1,1536 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/seat_art/surface.tres" id="surface"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_6.tscn" id="white6"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_5.tscn" id="white5"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_4.tscn" id="white4"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_3.tscn" id="white3"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_2.tscn" id="white2"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_1.tscn" id="white1"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_6.tscn" id="black6"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_5.tscn" id="black5"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_4.tscn" id="black4"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_3.tscn" id="black3"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_2.tscn" id="black2"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_1.tscn" id="black1"]
+[ext_resource type="Material" path="res://assets/materials/laid_paper.tres" id="paper"]
+[ext_resource type="Font" path="res://assets/fonts/Display.tres" id="display"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Fatigues.res" id="Fatigues"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuardBoot.res" id="GuardBoot"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Stamp.res" id="Stamp"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Lid.res" id="Lid"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Wax.res" id="Wax"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Type.res" id="Type"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FirstPawn.res" id="FirstPawn"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer0.res" id="Signer0"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff0.res" id="Cuff0"]
+[sub_resource type="StandardMaterial3D" id="ink"]
+albedo_color = Color(0.1529,0.0863,0.0706,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="red"]
+albedo_color = Color(0.5294,0.1843,0.1294,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="seal"]
+albedo_color = Color(0.6902,0.1922,0.1216,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="oil"]
+albedo_color = Color(0.6196,0.3373,0.1098,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(0.7882,0.5412,0.2196,1)
+metallic = 0.71
+roughness = 0.34
+
+[sub_resource type="StandardMaterial3D" id="brass"]
+albedo_color = Color(0.5294,0.3922,0.1843,1)
+metallic = 0.71
+roughness = 0.34
+
+[sub_resource type="StandardMaterial3D" id="wood"]
+albedo_color = Color(0.3922,0.1922,0.1137,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="edge"]
+albedo_color = Color(0.2314,0.1255,0.0941,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="walnut"]
+albedo_color = Color(0.5686,0.3216,0.1922,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="blue"]
+albedo_color = Color(0.2039,0.5412,0.7255,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="sky"]
+albedo_color = Color(0.5882,0.8275,0.9294,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="black"]
+albedo_color = Color(0.1137,0.1255,0.1569,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="cream"]
+albedo_color = Color(0.8863,0.7804,0.5922,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="white"]
+albedo_color = Color(1.0000,0.9294,0.7686,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="glass"]
+albedo_color = Color(0.1373,0.2510,0.3608,1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="BoxMesh" id="m0"]
+material = SubResource("wood")
+size = Vector3(0.616000,0.118000,0.367000)
+
+[sub_resource type="BoxMesh" id="m1"]
+material = SubResource("walnut")
+size = Vector3(0.628000,0.058000,0.026000)
+
+[sub_resource type="BoxMesh" id="m2"]
+material = SubResource("walnut")
+size = Vector3(0.026000,0.058000,0.327000)
+
+[sub_resource type="BoxMesh" id="m3"]
+material = SubResource("brass")
+size = Vector3(0.048000,0.080000,0.010000)
+
+[sub_resource type="BoxMesh" id="m4"]
+material = SubResource("edge")
+size = Vector3(0.013000,0.032000,0.333000)
+
+[sub_resource type="BoxMesh" id="m5"]
+material = SubResource("gold")
+size = Vector3(0.106000,0.056000,0.013000)
+
+[sub_resource type="TorusMesh" id="m6"]
+material = SubResource("brass")
+inner_radius = 0.0315
+outer_radius = 0.040499999999999994
+rings = 48
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="m7"]
+material = SubResource("blue")
+inner_radius = 0.0695
+outer_radius = 0.0965
+rings = 48
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="m8"]
+material = SubResource("sky")
+inner_radius = 0.079
+outer_radius = 0.08700000000000001
+rings = 48
+ring_segments = 12
+
+[sub_resource type="BoxMesh" id="m9"]
+material = SubResource("blue")
+size = Vector3(0.077000,0.029000,0.009000)
+
+[sub_resource type="BoxMesh" id="m10"]
+material = ExtResource("paper")
+size = Vector3(0.774000,0.012000,0.282000)
+
+[sub_resource type="BoxMesh" id="m11"]
+material = SubResource("red")
+size = Vector3(0.004000,0.003000,0.222000)
+
+[sub_resource type="BoxMesh" id="m12"]
+material = SubResource("red")
+size = Vector3(0.714000,0.003000,0.005000)
+
+[sub_resource type="BoxMesh" id="m13"]
+material = ExtResource("paper")
+size = Vector3(0.729000,0.012000,0.241000)
+
+[sub_resource type="BoxMesh" id="m14"]
+material = SubResource("red")
+size = Vector3(0.004000,0.003000,0.181000)
+
+[sub_resource type="BoxMesh" id="m15"]
+material = SubResource("red")
+size = Vector3(0.669000,0.003000,0.005000)
+
+[sub_resource type="BoxMesh" id="m16"]
+material = SubResource("glass")
+size = Vector3(1.451000,0.940000,0.037000)
+
+[sub_resource type="BoxMesh" id="m17"]
+material = SubResource("wood")
+size = Vector3(0.044000,0.913000,0.077000)
+
+[sub_resource type="BoxMesh" id="m18"]
+material = SubResource("wood")
+size = Vector3(1.465000,0.044000,0.074000)
+
+[sub_resource type="CylinderMesh" id="m19"]
+material = SubResource("white")
+top_radius = 0.128
+bottom_radius = 0.128
+height = 0.009
+radial_segments = 40
+rings = 1
+
+[sub_resource type="CylinderMesh" id="m20"]
+material = SubResource("brass")
+top_radius = 0.249
+bottom_radius = 0.249
+height = 0.052
+radial_segments = 40
+rings = 1
+
+[sub_resource type="CylinderMesh" id="m21"]
+material = SubResource("cream")
+top_radius = 0.227
+bottom_radius = 0.227
+height = 0.009
+radial_segments = 40
+rings = 1
+
+[sub_resource type="BoxMesh" id="m22"]
+material = SubResource("walnut")
+size = Vector3(0.010000,0.007000,0.044000)
+
+[sub_resource type="BoxMesh" id="m23"]
+material = SubResource("ink")
+size = Vector3(0.016000,0.009000,0.137000)
+
+[sub_resource type="BoxMesh" id="m24"]
+material = SubResource("ink")
+size = Vector3(0.012000,0.010000,0.184000)
+
+[sub_resource type="CylinderMesh" id="m25"]
+material = SubResource("gold")
+top_radius = 0.024
+bottom_radius = 0.024
+height = 0.016
+radial_segments = 40
+rings = 1
+
+[sub_resource type="CylinderMesh" id="m26"]
+material = SubResource("brass")
+top_radius = 0.008
+bottom_radius = 0.008
+height = 0.247
+radial_segments = 40
+rings = 1
+
+[sub_resource type="CylinderMesh" id="m27"]
+material = SubResource("gold")
+top_radius = 0.045
+bottom_radius = 0.045
+height = 0.041
+radial_segments = 40
+rings = 1
+
+[sub_resource type="BoxMesh" id="m28"]
+material = SubResource("cream")
+size = Vector3(1.250000,0.014000,0.100000)
+
+[sub_resource type="BoxMesh" id="m29"]
+material = SubResource("red")
+size = Vector3(0.004000,0.003000,0.059000)
+
+[sub_resource type="BoxMesh" id="m30"]
+material = SubResource("ink")
+size = Vector3(0.004000,0.003000,0.031000)
+
+[sub_resource type="BoxMesh" id="m31"]
+material = SubResource("brass")
+size = Vector3(0.034000,0.024000,0.106000)
+
+[sub_resource type="CylinderMesh" id="m32"]
+material = SubResource("cream")
+top_radius = 0.138
+bottom_radius = 0.138
+height = 0.103
+radial_segments = 40
+rings = 1
+
+[sub_resource type="TorusMesh" id="m33"]
+material = SubResource("walnut")
+inner_radius = 0.0535
+outer_radius = 0.0565
+rings = 48
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="m34"]
+material = SubResource("walnut")
+inner_radius = 0.0775
+outer_radius = 0.0805
+rings = 48
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="m35"]
+material = SubResource("walnut")
+inner_radius = 0.1015
+outer_radius = 0.10450000000000001
+rings = 48
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="m36"]
+material = SubResource("walnut")
+inner_radius = 0.1255
+outer_radius = 0.1285
+rings = 48
+ring_segments = 12
+
+[sub_resource type="BoxMesh" id="m37"]
+material = SubResource("wood")
+size = Vector3(0.441000,0.153000,0.071000)
+
+[sub_resource type="BoxMesh" id="m38"]
+material = SubResource("brass")
+size = Vector3(0.477000,0.213000,0.029000)
+
+[sub_resource type="BoxMesh" id="m39"]
+material = SubResource("brass")
+size = Vector3(0.192000,0.029000,0.026000)
+
+[sub_resource type="BoxMesh" id="m40"]
+material = SubResource("walnut")
+size = Vector3(1.596000,0.080000,0.244000)
+
+[sub_resource type="BoxMesh" id="m41"]
+material = SubResource("wood")
+size = Vector3(0.287000,0.088000,3.500000)
+
+[sub_resource type="BoxMesh" id="m42"]
+material = SubResource("walnut")
+size = Vector3(0.287000,0.088000,3.500000)
+
+[sub_resource type="BoxMesh" id="m43"]
+material = SubResource("wood")
+size = Vector3(0.115000,1.027000,0.136000)
+
+[sub_resource type="BoxMesh" id="m44"]
+material = SubResource("brass")
+size = Vector3(0.130000,0.071000,0.150000)
+
+[sub_resource type="BoxMesh" id="m45"]
+material = SubResource("edge")
+size = Vector3(1.461000,0.306000,0.819000)
+
+[sub_resource type="BoxMesh" id="m46"]
+material = SubResource("walnut")
+size = Vector3(1.343000,0.159000,0.144000)
+
+[sub_resource type="CylinderMesh" id="m47"]
+material = SubResource("wood")
+top_radius = 0.009
+bottom_radius = 0.009
+height = 0.568
+radial_segments = 40
+rings = 1
+
+[sub_resource type="TorusMesh" id="m48"]
+material = SubResource("gold")
+inner_radius = 0.028999999999999998
+outer_radius = 0.045
+rings = 48
+ring_segments = 12
+
+[sub_resource type="BoxMesh" id="m49"]
+material = SubResource("red")
+size = Vector3(0.040000,0.022000,0.043000)
+
+[sub_resource type="BoxMesh" id="m50"]
+material = SubResource("wood")
+size = Vector3(1.115000,0.044000,1.115000)
+
+[sub_resource type="BoxMesh" id="m51"]
+material = SubResource("brass")
+size = Vector3(0.005000,0.002000,1.080000)
+
+[sub_resource type="BoxMesh" id="m52"]
+material = SubResource("brass")
+size = Vector3(1.080000,0.002000,0.005000)
+
+[sub_resource type="BoxMesh" id="m53"]
+material = SubResource("cream")
+size = Vector3(0.127000,0.005000,0.127000)
+
+[sub_resource type="BoxMesh" id="m54"]
+material = SubResource("edge")
+size = Vector3(0.127000,0.005000,0.127000)
+
+[node name="Supper" type="Node3D"]
+visible = false
+
+[node name="Lid" type="MeshInstance3D" parent="."]
+scale = Vector3(1.000000,1.000000,1.000000)
+mesh = ExtResource("Lid")
+material_override = ExtResource("surface")
+
+[node name="Typecase" type="Node3D" parent="."]
+
+[node name="Tray" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m0")
+
+[node name="Rim-1" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.000000,0.058000,-0.174000)
+mesh = SubResource("m1")
+
+[node name="Rail-1" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.299000,0.058000,0.000000)
+mesh = SubResource("m2")
+
+[node name="Corner-1" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.271000,0.000000,0.186000)
+mesh = SubResource("m3")
+
+[node name="Rim1" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.000000,0.058000,0.174000)
+mesh = SubResource("m1")
+
+[node name="Rail1" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.299000,0.058000,0.000000)
+mesh = SubResource("m2")
+
+[node name="Corner1" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.271000,0.000000,0.186000)
+mesh = SubResource("m3")
+
+[node name="Slat0" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.195000,0.065000,0.000000)
+mesh = SubResource("m4")
+
+[node name="Letter00" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.243000,0.061000,-0.092000)
+rotation = Vector3(0.000000,0.040000,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter01" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.243000,0.061000,0.000000)
+rotation = Vector3(0.000000,0.021612,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter02" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.243000,0.061000,0.092000)
+rotation = Vector3(0.000000,-0.016646,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Slat1" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.111000,0.065000,0.000000)
+mesh = SubResource("m4")
+
+[node name="Letter10" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.159000,0.061000,-0.092000)
+rotation = Vector3(0.000000,0.030156,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter11" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.159000,0.061000,0.000000)
+rotation = Vector3(0.000000,-0.005820,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter12" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.159000,0.061000,0.092000)
+rotation = Vector3(0.000000,-0.036445,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Slat2" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.027000,0.065000,0.000000)
+mesh = SubResource("m4")
+
+[node name="Letter20" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.075000,0.061000,-0.092000)
+rotation = Vector3(0.000000,0.005469,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter21" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.075000,0.061000,0.000000)
+rotation = Vector3(0.000000,-0.030388,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter22" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(-0.075000,0.061000,0.092000)
+rotation = Vector3(0.000000,-0.038306,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Slat3" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.057000,0.065000,0.000000)
+mesh = SubResource("m4")
+
+[node name="Letter30" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.009000,0.061000,-0.092000)
+rotation = Vector3(0.000000,-0.021909,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter31" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.009000,0.061000,0.000000)
+rotation = Vector3(0.000000,-0.039998,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Letter32" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.009000,0.061000,0.092000)
+rotation = Vector3(0.000000,-0.021313,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Slat4" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.141000,0.065000,0.000000)
+mesh = SubResource("m4")
+
+[node name="Letter40" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.093000,0.061000,-0.092000)
+rotation = Vector3(0.000000,-0.038504,0.000000)
+scale = Vector3(0.630000,0.630000,0.630000)
+mesh = ExtResource("Type")
+material_override = ExtResource("surface")
+
+[node name="Catch" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.000000,0.000000,0.191000)
+mesh = SubResource("m5")
+
+[node name="Handle" type="MeshInstance3D" parent="Typecase"]
+position = Vector3(0.000000,-0.032000,0.206000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+mesh = SubResource("m6")
+
+[node name="Loop" type="Node3D" parent="."]
+
+[node name="Paper" type="MeshInstance3D" parent="Loop"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m7")
+
+[node name="Lip" type="MeshInstance3D" parent="Loop"]
+position = Vector3(0.000000,0.013000,0.000000)
+mesh = SubResource("m8")
+
+[node name="Join" type="MeshInstance3D" parent="Loop"]
+position = Vector3(0.034000,0.000000,0.081000)
+rotation = Vector3(0.000000,0.350000,0.000000)
+mesh = SubResource("m9")
+
+[node name="Leaf" type="Node3D" parent="."]
+
+[node name="Paper" type="MeshInstance3D" parent="Leaf"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m10")
+
+[node name="Side-1" type="MeshInstance3D" parent="Leaf"]
+position = Vector3(-0.354000,0.008000,0.000000)
+mesh = SubResource("m11")
+
+[node name="Bar-1" type="MeshInstance3D" parent="Leaf"]
+position = Vector3(0.000000,0.008000,-0.111000)
+mesh = SubResource("m12")
+
+[node name="Side1" type="MeshInstance3D" parent="Leaf"]
+position = Vector3(0.354000,0.008000,0.000000)
+mesh = SubResource("m11")
+
+[node name="Bar1" type="MeshInstance3D" parent="Leaf"]
+position = Vector3(0.000000,0.008000,0.111000)
+mesh = SubResource("m12")
+
+[node name="Notice" type="Label3D" parent="Leaf"]
+position = Vector3(0.000000,0.012000,0.000000)
+rotation = Vector3(-1.570796,0.000000,0.000000)
+pixel_size = 0.000730
+font = ExtResource("display")
+font_size = 100
+outline_size = 0
+modulate = Color(0.125,0.052,0.035,1)
+text = "~staging.lineage"
+
+[node name="Debt" type="Node3D" parent="."]
+
+[node name="Paper" type="MeshInstance3D" parent="Debt"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m13")
+
+[node name="Side-1" type="MeshInstance3D" parent="Debt"]
+position = Vector3(-0.331500,0.008000,0.000000)
+mesh = SubResource("m14")
+
+[node name="Bar-1" type="MeshInstance3D" parent="Debt"]
+position = Vector3(0.000000,0.008000,-0.090500)
+mesh = SubResource("m15")
+
+[node name="Side1" type="MeshInstance3D" parent="Debt"]
+position = Vector3(0.331500,0.008000,0.000000)
+mesh = SubResource("m14")
+
+[node name="Bar1" type="MeshInstance3D" parent="Debt"]
+position = Vector3(0.000000,0.008000,0.090500)
+mesh = SubResource("m15")
+
+[node name="Owed" type="Label3D" parent="Debt"]
+position = Vector3(0.000000,0.012000,0.000000)
+rotation = Vector3(-1.570796,0.000000,0.000000)
+pixel_size = 0.000850
+font = ExtResource("display")
+font_size = 100
+outline_size = 0
+modulate = Color(0.95,0.89,0.69,1)
+text = "~staging.uninvited"
+
+[node name="Window" type="Node3D" parent="."]
+
+[node name="Pane" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m16")
+
+[node name="Post-2" type="MeshInstance3D" parent="Window"]
+position = Vector3(-0.700000,0.000000,0.055000)
+mesh = SubResource("m17")
+
+[node name="Post-1" type="MeshInstance3D" parent="Window"]
+position = Vector3(-0.350000,0.000000,0.055000)
+mesh = SubResource("m17")
+
+[node name="Post0" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.000000,0.000000,0.055000)
+mesh = SubResource("m17")
+
+[node name="Post1" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.350000,0.000000,0.055000)
+mesh = SubResource("m17")
+
+[node name="Post2" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.700000,0.000000,0.055000)
+mesh = SubResource("m17")
+
+[node name="Beam-1" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.000000,-0.450000,0.066000)
+mesh = SubResource("m18")
+
+[node name="Beam0" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.000000,0.000000,0.066000)
+mesh = SubResource("m18")
+
+[node name="Beam1" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.000000,0.450000,0.066000)
+mesh = SubResource("m18")
+
+[node name="Moon" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.205000,0.239000,0.036000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+mesh = SubResource("m19")
+
+[node name="Clock" type="Node3D" parent="."]
+
+[node name="Frame" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m20")
+
+[node name="Face" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.000000,0.027000,0.000000)
+mesh = SubResource("m21")
+
+[node name="Tick0" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.000000,0.037000,0.191000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick1" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.095500,0.037000,0.165411)
+rotation = Vector3(0.000000,0.523599,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick2" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.165411,0.037000,0.095500)
+rotation = Vector3(0.000000,1.047198,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick3" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.191000,0.037000,0.000000)
+rotation = Vector3(0.000000,1.570796,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick4" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.165411,0.037000,-0.095500)
+rotation = Vector3(0.000000,2.094395,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick5" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.095500,0.037000,-0.165411)
+rotation = Vector3(0.000000,2.617994,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick6" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.000000,0.037000,-0.191000)
+rotation = Vector3(0.000000,3.141593,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick7" type="MeshInstance3D" parent="Clock"]
+position = Vector3(-0.095500,0.037000,-0.165411)
+rotation = Vector3(0.000000,3.665191,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick8" type="MeshInstance3D" parent="Clock"]
+position = Vector3(-0.165411,0.037000,-0.095500)
+rotation = Vector3(0.000000,4.188790,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick9" type="MeshInstance3D" parent="Clock"]
+position = Vector3(-0.191000,0.037000,-0.000000)
+rotation = Vector3(0.000000,4.712389,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick10" type="MeshInstance3D" parent="Clock"]
+position = Vector3(-0.165411,0.037000,0.095500)
+rotation = Vector3(0.000000,5.235988,0.000000)
+mesh = SubResource("m22")
+
+[node name="Tick11" type="MeshInstance3D" parent="Clock"]
+position = Vector3(-0.095500,0.037000,0.165411)
+rotation = Vector3(0.000000,5.759587,0.000000)
+mesh = SubResource("m22")
+
+[node name="Hour" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.049000,0.045000,-0.040000)
+rotation = Vector3(0.000000,-0.881000,0.000000)
+mesh = SubResource("m23")
+
+[node name="Minute" type="MeshInstance3D" parent="Clock"]
+position = Vector3(-0.007000,0.054000,-0.084000)
+rotation = Vector3(0.000000,0.083000,0.000000)
+mesh = SubResource("m24")
+
+[node name="Pin" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.000000,0.064000,0.000000)
+mesh = SubResource("m25")
+
+[node name="Pendulum" type="Node3D" parent="."]
+
+[node name="Bar" type="MeshInstance3D" parent="Pendulum"]
+position = Vector3(0.000000,-0.121000,0.000000)
+mesh = SubResource("m26")
+
+[node name="Weight" type="MeshInstance3D" parent="Pendulum"]
+position = Vector3(0.000000,-0.250000,0.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+mesh = SubResource("m27")
+
+[node name="Tape" type="Node3D" parent="."]
+
+[node name="Strip" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m28")
+
+[node name="Mark0" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.600000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark1" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.575000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark2" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.550000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark3" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.525000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark4" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.500000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark5" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.475000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark6" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.450000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark7" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.425000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark8" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.400000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark9" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.375000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark10" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.350000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark11" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.325000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark12" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.300000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark13" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.275000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark14" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.250000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark15" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.225000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark16" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.200000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark17" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.175000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark18" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.150000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark19" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.125000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark20" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.100000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark21" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.075000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark22" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.050000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark23" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.025000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark24" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.000000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark25" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.025000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark26" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.050000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark27" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.075000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark28" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.100000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark29" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.125000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark30" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.150000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark31" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.175000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark32" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.200000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark33" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.225000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark34" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.250000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark35" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.275000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark36" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.300000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark37" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.325000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark38" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.350000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark39" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.375000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark40" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.400000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark41" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.425000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark42" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.450000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark43" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.475000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark44" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.500000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="Mark45" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.525000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark46" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.550000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark47" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.575000,0.009000,-0.013000)
+mesh = SubResource("m30")
+
+[node name="Mark48" type="MeshInstance3D" parent="Tape"]
+position = Vector3(0.600000,0.009000,-0.013000)
+mesh = SubResource("m29")
+
+[node name="End" type="MeshInstance3D" parent="Tape"]
+position = Vector3(-0.622000,0.006000,0.000000)
+mesh = SubResource("m31")
+
+[node name="Roll" type="MeshInstance3D" parent="."]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m32")
+
+[node name="Rim0" type="MeshInstance3D" parent="Roll"]
+position = Vector3(0.000000,0.052000,0.000000)
+mesh = SubResource("m33")
+
+[node name="Rim1" type="MeshInstance3D" parent="Roll"]
+position = Vector3(0.000000,0.052000,0.000000)
+mesh = SubResource("m34")
+
+[node name="Rim2" type="MeshInstance3D" parent="Roll"]
+position = Vector3(0.000000,0.052000,0.000000)
+mesh = SubResource("m35")
+
+[node name="Rim3" type="MeshInstance3D" parent="Roll"]
+position = Vector3(0.000000,0.052000,0.000000)
+mesh = SubResource("m36")
+
+[node name="Base" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.000000,-0.019000,0.197000)
+mesh = SubResource("m37")
+
+[node name="Foot" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.000000,-0.026000,0.231000)
+mesh = SubResource("m38")
+
+[node name="Hook" type="MeshInstance3D" parent="Clock"]
+position = Vector3(0.269000,0.007000,0.000000)
+mesh = SubResource("m39")
+
+[node name="Ledge" type="MeshInstance3D" parent="Window"]
+position = Vector3(0.000000,-0.472000,0.071000)
+mesh = SubResource("m40")
+
+[node name="Knock" type="Node3D" parent="."]
+
+[node name="Arm0" type="MeshInstance3D" parent="Knock"]
+scale = Vector3(1.000000,1.000000,1.000000)
+mesh = ExtResource("Cuff0")
+material_override = ExtResource("surface")
+
+[node name="Tip0" type="MeshInstance3D" parent="Knock"]
+scale = Vector3(1.000000,1.000000,1.000000)
+mesh = ExtResource("Signer0")
+material_override = ExtResource("surface")
+
+[node name="Under" type="Node3D" parent="."]
+
+[node name="Board0" type="MeshInstance3D" parent="Under"]
+position = Vector3(-1.450000,-0.046000,0.000000)
+mesh = SubResource("m41")
+
+[node name="Board1" type="MeshInstance3D" parent="Under"]
+position = Vector3(-1.160000,-0.046000,0.000000)
+mesh = SubResource("m42")
+
+[node name="Board2" type="MeshInstance3D" parent="Under"]
+position = Vector3(-0.870000,-0.046000,0.000000)
+mesh = SubResource("m41")
+
+[node name="Board3" type="MeshInstance3D" parent="Under"]
+position = Vector3(-0.580000,-0.046000,0.000000)
+mesh = SubResource("m42")
+
+[node name="Board4" type="MeshInstance3D" parent="Under"]
+position = Vector3(-0.290000,-0.046000,0.000000)
+mesh = SubResource("m41")
+
+[node name="Board5" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.000000,-0.046000,0.000000)
+mesh = SubResource("m42")
+
+[node name="Board6" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.290000,-0.046000,0.000000)
+mesh = SubResource("m41")
+
+[node name="Board7" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.580000,-0.046000,0.000000)
+mesh = SubResource("m42")
+
+[node name="Board8" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.870000,-0.046000,0.000000)
+mesh = SubResource("m41")
+
+[node name="Board9" type="MeshInstance3D" parent="Under"]
+position = Vector3(1.160000,-0.046000,0.000000)
+mesh = SubResource("m42")
+
+[node name="Board10" type="MeshInstance3D" parent="Under"]
+position = Vector3(1.450000,-0.046000,0.000000)
+mesh = SubResource("m41")
+
+[node name="Leg-1" type="MeshInstance3D" parent="Under"]
+position = Vector3(-0.653000,0.493000,-0.431000)
+mesh = SubResource("m43")
+
+[node name="Brass-1" type="MeshInstance3D" parent="Under"]
+position = Vector3(-0.653000,0.061000,-0.431000)
+mesh = SubResource("m44")
+
+[node name="Leg1" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.653000,0.493000,-0.431000)
+mesh = SubResource("m43")
+
+[node name="Brass1" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.653000,0.061000,-0.431000)
+mesh = SubResource("m44")
+
+[node name="Chair" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.000000,0.928000,-0.563000)
+mesh = SubResource("m45")
+
+[node name="Apron" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.000000,0.846000,-0.070000)
+mesh = SubResource("m46")
+
+[node name="Shoe-1" type="MeshInstance3D" parent="Under"]
+position = Vector3(-0.227000,0.010000,-0.025000)
+rotation = Vector3(0.000000,-0.096000,0.000000)
+scale = Vector3(0.720000,0.720000,0.720000)
+mesh = ExtResource("GuardBoot")
+material_override = ExtResource("surface")
+
+[node name="Legging-1" type="MeshInstance3D" parent="Under"]
+position = Vector3(-0.227000,0.000000,-0.025000)
+scale = Vector3(0.720000,0.720000,0.720000)
+mesh = ExtResource("Fatigues")
+material_override = ExtResource("surface")
+
+[node name="Loop-1" type="MeshInstance3D" parent="."]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m47")
+
+[node name="Shoe1" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.227000,0.010000,-0.025000)
+rotation = Vector3(0.000000,0.096000,0.000000)
+scale = Vector3(0.720000,0.720000,0.720000)
+mesh = ExtResource("GuardBoot")
+material_override = ExtResource("surface")
+
+[node name="Legging1" type="MeshInstance3D" parent="Under"]
+position = Vector3(0.227000,0.000000,-0.025000)
+scale = Vector3(0.720000,0.720000,0.720000)
+mesh = ExtResource("Fatigues")
+material_override = ExtResource("surface")
+
+[node name="Loop1" type="MeshInstance3D" parent="."]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m47")
+
+[node name="Lamp" type="OmniLight3D" parent="Under"]
+position = Vector3(0.316000,1.142000,1.084000)
+omni_range = 3.1
+light_color = Color(1, 0.7, 0.41, 1)
+light_energy = 1.86
+shadow_enabled = true
+
+[node name="Ring" type="MeshInstance3D" parent="."]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m48")
+
+[node name="Stone" type="MeshInstance3D" parent="Ring"]
+position = Vector3(0.000000,0.039000,0.000000)
+mesh = SubResource("m49")
+
+[node name="OldBoot" type="MeshInstance3D" parent="."]
+scale = Vector3(1.000000,1.000000,1.000000)
+mesh = ExtResource("GuardBoot")
+material_override = ExtResource("surface")
+
+[node name="Second" type="MeshInstance3D" parent="."]
+scale = Vector3(1.000000,1.000000,1.000000)
+mesh = ExtResource("GuardBoot")
+material_override = ExtResource("surface")
+
+[node name="Board" type="Node3D" parent="."]
+
+[node name="Frame" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("m50")
+
+[node name="Edge-1" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.536000,0.023000,0.000000)
+mesh = SubResource("m51")
+
+[node name="Trim-1" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.000000,0.023000,-0.536000)
+mesh = SubResource("m52")
+
+[node name="Edge1" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.536000,0.023000,0.000000)
+mesh = SubResource("m51")
+
+[node name="Trim1" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.000000,0.023000,0.536000)
+mesh = SubResource("m52")
+
+[node name="Tile00" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,-0.448000)
+mesh = SubResource("m53")
+
+[node name="Tile01" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,-0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile02" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,-0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile03" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,-0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile04" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile05" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile06" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile07" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.448000,0.023000,0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile10" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,-0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile11" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,-0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile12" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,-0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile13" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,-0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile14" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile15" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile16" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile17" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.320000,0.023000,0.448000)
+mesh = SubResource("m53")
+
+[node name="Tile20" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,-0.448000)
+mesh = SubResource("m53")
+
+[node name="Tile21" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,-0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile22" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,-0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile23" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,-0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile24" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile25" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile26" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile27" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.192000,0.023000,0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile30" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,-0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile31" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,-0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile32" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,-0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile33" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,-0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile34" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile35" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile36" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile37" type="MeshInstance3D" parent="Board"]
+position = Vector3(-0.064000,0.023000,0.448000)
+mesh = SubResource("m53")
+
+[node name="Tile40" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,-0.448000)
+mesh = SubResource("m53")
+
+[node name="Tile41" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,-0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile42" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,-0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile43" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,-0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile44" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile45" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile46" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile47" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.064000,0.023000,0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile50" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,-0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile51" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,-0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile52" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,-0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile53" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,-0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile54" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile55" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile56" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile57" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.192000,0.023000,0.448000)
+mesh = SubResource("m53")
+
+[node name="Tile60" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,-0.448000)
+mesh = SubResource("m53")
+
+[node name="Tile61" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,-0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile62" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,-0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile63" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,-0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile64" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile65" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile66" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile67" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.320000,0.023000,0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile70" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,-0.448000)
+mesh = SubResource("m54")
+
+[node name="Tile71" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,-0.320000)
+mesh = SubResource("m53")
+
+[node name="Tile72" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,-0.192000)
+mesh = SubResource("m54")
+
+[node name="Tile73" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,-0.064000)
+mesh = SubResource("m53")
+
+[node name="Tile74" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,0.064000)
+mesh = SubResource("m54")
+
+[node name="Tile75" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,0.192000)
+mesh = SubResource("m53")
+
+[node name="Tile76" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,0.320000)
+mesh = SubResource("m54")
+
+[node name="Tile77" type="MeshInstance3D" parent="Board"]
+position = Vector3(0.448000,0.023000,0.448000)
+mesh = SubResource("m53")
+
+[node name="black0" parent="Board" instance=ExtResource("black4")]
+position = Vector3(-0.448000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black1" parent="Board" instance=ExtResource("black2")]
+position = Vector3(-0.320000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black2" parent="Board" instance=ExtResource("black3")]
+position = Vector3(-0.192000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black3" parent="Board" instance=ExtResource("black5")]
+position = Vector3(-0.064000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black4" parent="Board" instance=ExtResource("black6")]
+position = Vector3(0.064000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black5" parent="Board" instance=ExtResource("black3")]
+position = Vector3(0.192000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black6" parent="Board" instance=ExtResource("black2")]
+position = Vector3(0.320000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black7" parent="Board" instance=ExtResource("black4")]
+position = Vector3(0.448000,0.026000,-0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black8" parent="Board" instance=ExtResource("black1")]
+position = Vector3(-0.448000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black9" parent="Board" instance=ExtResource("black1")]
+position = Vector3(-0.320000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black10" parent="Board" instance=ExtResource("black1")]
+position = Vector3(-0.192000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black11" parent="Board" instance=ExtResource("black1")]
+position = Vector3(-0.064000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black12" parent="Board" instance=ExtResource("black1")]
+position = Vector3(0.064000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black13" parent="Board" instance=ExtResource("black1")]
+position = Vector3(0.192000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black14" parent="Board" instance=ExtResource("black1")]
+position = Vector3(0.320000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="black15" parent="Board" instance=ExtResource("black1")]
+position = Vector3(0.448000,0.026000,-0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white0" parent="Board" instance=ExtResource("white4")]
+position = Vector3(-0.448000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white1" parent="Board" instance=ExtResource("white2")]
+position = Vector3(-0.320000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white2" parent="Board" instance=ExtResource("white3")]
+position = Vector3(-0.192000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white3" parent="Board" instance=ExtResource("white5")]
+position = Vector3(-0.064000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white4" parent="Board" instance=ExtResource("white6")]
+position = Vector3(0.064000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white5" parent="Board" instance=ExtResource("white3")]
+position = Vector3(0.192000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white6" parent="Board" instance=ExtResource("white2")]
+position = Vector3(0.320000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white7" parent="Board" instance=ExtResource("white4")]
+position = Vector3(0.448000,0.026000,0.448000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white8" parent="Board" instance=ExtResource("white1")]
+position = Vector3(-0.448000,0.026000,0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white9" parent="Board" instance=ExtResource("white1")]
+position = Vector3(-0.320000,0.026000,0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white10" parent="Board" instance=ExtResource("white1")]
+position = Vector3(-0.192000,0.026000,0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white11" parent="Board" instance=ExtResource("white1")]
+position = Vector3(-0.064000,0.026000,0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white13" parent="Board" instance=ExtResource("white1")]
+position = Vector3(0.192000,0.026000,0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white14" parent="Board" instance=ExtResource("white1")]
+position = Vector3(0.320000,0.026000,0.320000)
+scale = Vector3(0.183,0.183,0.183)
+
+[node name="white15" parent="Board" instance=ExtResource("white1")]
+position = Vector3(0.448000,0.026000,0.320000)
+scale = Vector3(0.183,0.183,0.183)

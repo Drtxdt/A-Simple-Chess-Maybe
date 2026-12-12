@@ -29,6 +29,7 @@ func run() -> void:
 	while game.booting: await process_frame
 	game.qa_mode = false
 	game.set_process(false)
+	game.qa_runner = RefCounted.new()
 	game.profile.north = {"duty":"king"}
 	game.profile.fate = "execute" if "--alone" in args else "release"
 	game.profile.settings.reduced_motion = "--reduced" in args
@@ -44,7 +45,10 @@ func run() -> void:
 		await process_frame
 		await process_frame
 		for i in (3 if kind=="welcome" else 4):
-			if d.coda.beat!=i: quit(3); return
+			if d.coda.beat!=i:
+				printerr([kind,i,d.coda.beat,d.coda.time,game.busy,game.modal_open,game.paused,d.keys.size(),d.next_input.is_valid()])
+				quit(3)
+				return
 			var prefix: String = kind+"_"+str(i+1)
 			d.tick(d.coda.duration*.57)
 			await shot(prefix+"_in")

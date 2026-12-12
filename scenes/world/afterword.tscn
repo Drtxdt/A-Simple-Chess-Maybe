@@ -9,12 +9,11 @@
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuardBoot.res" id="boot"]
 [ext_resource type="Font" path="res://assets/fonts/Display.tres" id="display"]
 
-[sub_resource type="StandardMaterial3D" id="paper"]
-albedo_color = Color(0.89, 0.727, 0.419, 1)
-roughness = 0.9
+[ext_resource type="Material" path="res://assets/materials/laid_paper.tres" id="paper"]
+[ext_resource type="PackedScene" path="res://scenes/world/supper_details.tscn" id="details"]
 
 [sub_resource type="BoxMesh" id="sheet"]
-material = SubResource("paper")
+material = ExtResource("paper")
 size = Vector3(0.84,0.012,0.478)
 
 [sub_resource type="StandardMaterial3D" id="gold"]
@@ -96,3 +95,5 @@ material_override = ExtResource("surface")
 [node name="Boot" type="MeshInstance3D" parent="."]
 mesh = ExtResource("boot")
 material_override = ExtResource("surface")
+
+[node name="Details" parent="." instance=ExtResource("details")]
