@@ -1,0 +1,98 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/view/afterword.gd" id="director"]
+[ext_resource type="Material" path="res://assets/seat_art/surface.tres" id="surface"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff0.res" id="cuff"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer0.res" id="signer"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Stamp.res" id="stamp"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Wax.res" id="ink"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuardBoot.res" id="boot"]
+[ext_resource type="Font" path="res://assets/fonts/Display.tres" id="display"]
+
+[sub_resource type="StandardMaterial3D" id="paper"]
+albedo_color = Color(0.89, 0.727, 0.419, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="sheet"]
+material = SubResource("paper")
+size = Vector3(0.84,0.012,0.478)
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(0.544, 0.162, 0.035, 1)
+metallic = 0.46
+roughness = 0.39
+
+[sub_resource type="BoxMesh" id="rule"]
+material = SubResource("gold")
+size = Vector3(0.74,0.003,0.005)
+
+[node name="Afterword" type="Node3D"]
+visible = false
+script = ExtResource("director")
+
+[node name="Order" type="Node3D" parent="."]
+
+[node name="Page" type="MeshInstance3D" parent="Order"]
+mesh = SubResource("sheet")
+
+[node name="Rule" type="MeshInstance3D" parent="Order"]
+position = Vector3(0,0.008,-0.071)
+mesh = SubResource("rule")
+
+[node name="Lower" type="MeshInstance3D" parent="Order"]
+position = Vector3(0,0.008,0.164)
+mesh = SubResource("rule")
+
+[node name="Heading" type="Label3D" parent="Order"]
+position = Vector3(0,0.011,-0.144)
+rotation = Vector3(-1.570796,0,0)
+pixel_size = 0.001
+font = ExtResource("display")
+font_size = 68
+outline_size = 0
+modulate = Color(0.52,0.107,0.061,1)
+text = "~seat.order_crest"
+
+[node name="Clause" type="Label3D" parent="Order"]
+position = Vector3(-0.052,0.011,0.038)
+rotation = Vector3(-1.570796,0,0)
+pixel_size = 0.001
+font = ExtResource("display")
+font_size = 76
+outline_size = 0
+modulate = Color(0.21,0.092,0.06,1)
+text = "~seat.order_old"
+
+[node name="Stop" type="Label3D" parent="Order"]
+position = Vector3(0.304,0.013,0.035)
+rotation = Vector3(-1.570796,0,0)
+pixel_size = 0.001
+font = ExtResource("display")
+font_size = 106
+outline_size = 0
+modulate = Color(0.65,0.068,0.046,1)
+text = "~seat.order_last"
+
+[node name="Wax" type="MeshInstance3D" parent="Order"]
+position = Vector3(0.316,0.011,0.131)
+scale = Vector3(0.64,0.64,0.64)
+mesh = ExtResource("ink")
+material_override = ExtResource("surface")
+
+[node name="Stamp" type="MeshInstance3D" parent="."]
+mesh = ExtResource("stamp")
+material_override = ExtResource("surface")
+
+[node name="Hand" type="Node3D" parent="."]
+
+[node name="Arm0" type="MeshInstance3D" parent="Hand"]
+mesh = ExtResource("cuff")
+material_override = ExtResource("surface")
+
+[node name="Tip0" type="MeshInstance3D" parent="Hand"]
+mesh = ExtResource("signer")
+material_override = ExtResource("surface")
+
+[node name="Boot" type="MeshInstance3D" parent="."]
+mesh = ExtResource("boot")
+material_override = ExtResource("surface")

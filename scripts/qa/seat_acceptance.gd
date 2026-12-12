@@ -228,15 +228,28 @@ func school() -> bool:
 			if not await finale(): return false
 	return await ending(route)
 
+func read_beats(kind: String, prefix: String) -> bool:
+	var count := 3 if kind=="welcome" else 4
+	for index in count:
+		if not demand(table.coda.running==kind and table.coda.beat==index,"cue %s.%d"%[kind,index]): return false
+		if capture and prefix!="":
+			if index==0: await shot(prefix+"_start")
+			var timeout := Time.get_ticks_msec()+15000
+			while not table.coda.finished():
+				if Time.get_ticks_msec()>timeout: return demand(false,"stalled "+kind)
+				await game.get_tree().process_frame
+			await shot(prefix+"_%d"%(index+1))
+			if index==1: await shot(prefix+"_peak")
+			if index+1==count: await shot(prefix+"_end")
+		elif not table.coda.finished():
+			if not await tap(0): return false
+			if not demand(table.coda.beat==index,"complete just one cue"): return false
+		if not await tap(0): return false
+	return true
+
 func finale() -> bool:
 	if not demand(table.node==20 and table.page=="welcome" and not game.profile.relic,"last guest without a box"): return false
-	if capture:
-		await shot("20_cup_start")
-		while table.coda.time<3.6 and not game.profile.settings.reduced_motion: await game.get_tree().process_frame
-		await shot("20_cup_peak")
-	for i in 3:
-		if not await tap(0): return false
-	await shot("20_cup_end")
+	if not await read_beats("welcome","20_cup"): return false
 	if not await tap(0): return false
 	var unplayed := MovePreview.signature(game.board)
 	table._toggle_trial()
@@ -257,8 +270,7 @@ func finale() -> bool:
 	if not demand(table.page=="signed" and not SeatLedger.handover(game.profile.seat.records[old]) and game.profile.seat.ending.is_empty(),"queen wins a real game"): return false
 	await shot("20_unbound")
 	if not await tap(0): return false
-	for i in 4:
-		if not await tap(0): return false
+	if not await read_beats("welcome","") or not await tap(0): return false
 	if not await tap(0,true) or not await tap(0): return false
 	if not demand(game.view.state.castling!=0,"history retains rights"): return false
 	table.paper.close()
@@ -270,16 +282,9 @@ func finale() -> bool:
 func ending(kind: String) -> bool:
 	if not demand(table.page=="ending" and SeatLedger.valid_seal(game.profile) and game.profile.seat.ending.name==kind,"verified "+kind+" / "+str([table.page,game.phase,game.store.diagnostic])): return false
 	chapter_report[kind] = {"scores":game.profile.seat.records.duplicate(true),"ledger":game.profile.seat.facts.duplicate(),"seal":game.profile.seat.ending.duplicate(true),"mother":game.profile.seat.mother.duplicate()}
-	if capture:
-		await shot(kind+"_start")
-		while table.coda.time < 3.4 and not game.profile.settings.reduced_motion and not game.qa_mode: await game.get_tree().process_frame
-		await shot(kind+"_peak")
 	if not await reopen("seat_ending"): return false
 	if not demand(SeatLedger.valid_seal(game.profile) and table.coda.running==kind,"read sealed volume"): return false
-	for i in 3:
-		if not await tap(0): return false
-	await shot(kind+"_end")
-	if not await tap(0) or not await tap(0): return false
+	if not await read_beats(kind,kind) or not await tap(0): return false
 	await shot(kind+"_title")
 	if not demand(game.in_menu and game.choices.size()==5,"return to five title actions"): return false
 	if performance_only: return true

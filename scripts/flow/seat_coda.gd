@@ -10,6 +10,17 @@ var beat := 0
 var time := 0.0
 var held := false
 var roll := -1
+# Duration, action that follows the held pose. A cue never schedules its neighbour.
+const CUES := {
+	"welcome":[[2.35,"next_seat"],[3.6,"carry_on"],[3.05,"start_game"]],
+	"ordinary":[[1.95,"today_stamp"],[3.42,"reverse_leaf"],[2.20,"blank_card"],[1.6,"credits"]],
+	"forever":[[3.8,"carry_on"],[1.7,"carry_on"],[2.46,"dawn"],[2.65,"credits"]],
+	"successor":[[3.78,"carry_on"],[2.62,"carry_on"],[2.08,"carry_on"],[1.74,"credits"]],
+	"joint":[[2.52,"carry_on"],[2.91,"carry_on"],[2.26,"turn_light"],[2.90,"credits"]],
+	"courtesy":[[3.1,"leave_table"],[2.91,"step_through"],[4.05,"sit_once"],[3.37,"credits"]]
+}
+var duration := 0.0
+var progress := 0.0
 
 func _init(director: RefCounted) -> void:
 	owner = weakref(director)
@@ -25,6 +36,8 @@ func reset() -> void:
 	beat = 0
 	held = false
 	time = 0.0
+	duration = 0.0
+	progress = 0.0
 
 func intro() -> void:
 	var choice: String = d.game.profile.fate
@@ -249,43 +262,65 @@ func play_scene(kind: String) -> void:
 	context.alive = g.profile.fate!="execute"
 	context.duty = g.profile.north.duty
 	d.stage.show_ending(kind,context)
-	draw(1.0 if g.qa_mode else 0.0)
+	_enter(0)
+
+func _enter(index: int) -> void:
+	beat = index
+	held = false
+	time = 0.0
+	if beat>=CUES[running].size():
+		if running=="welcome":
+			reset()
+			d.game.apply_camera(false)
+			d.game.get_node("World/PlayerHands").show()
+			d.game.ui.get_node("TopActions/View").show()
+			d._room()
+			d._page("wager")
+		else:
+			d.refresh()
+		return
+	duration = float(CUES[running][beat][0])
+	if d.game.profile.settings.reduced_motion: duration = minf(.86,duration*.31)
+	# Headless route fixtures can deal the held pose immediately. Integration
+	# tests of the performance explicitly use the production clock.
+	if d.game.qa_mode: time = duration
+	_draw()
 	d.refresh()
 
-func draw(value: float) -> void:
-	d.stage.ending_camera(d.game.camera,value)
-	d.stage.ending(value)
+func _draw() -> void:
+	progress = clampf(time/duration,0.,1.)
+	d.stage.play_beat(d.game.camera,beat,progress)
+
+func finished() -> bool:
+	return running=="" or beat>=CUES[running].size() or time>=duration
 
 func tick(delta: float) -> void:
-	if running=="" or held or d.game.qa_mode: return
-	var duration := 2.0 if d.game.profile.settings.reduced_motion else 7.5
-	if time>=duration or beat>0: return
-	time = minf(time+delta,duration)
-	draw(clampf(time/duration,0.,1.))
+	if held or finished() or d.game.paused or d.game.modal_open: return
+	time = minf(time+maxf(delta,0.),duration)
+	_draw()
+	if finished(): d.refresh()
 
 func next() -> void:
-	if running=="": return
-	if beat==0: draw(1.0)
-	beat += 1
-	held = false
-	if running=="welcome" and beat==3:
-		reset()
-		d.game.apply_camera(false)
-		d.game.get_node("World/PlayerHands").show()
-		d.game.ui.get_node("TopActions/View").show()
-		d._room()
-		d._page("wager")
-	else: d.refresh()
+	if running=="" or d.game.paused or d.game.modal_open or beat>=CUES[running].size(): return
+	if held:
+		toggle()
+	elif not finished():
+		time = duration
+		_draw()
+		d.refresh()
+	else:
+		_enter(beat+1)
 
 func toggle() -> void:
+	if finished(): return
 	held = not held
 	d.refresh()
 
 func controls() -> void:
 	if running=="": return
 	d.panel.get_node("Left/Stake").text = ""
-	if beat>=4:
-		d._story(t("roll_credits"),t(running+"4"))
+	if beat>=CUES[running].size():
+		d._story(t("roll_credits"),t("ordinary_note") if running=="ordinary" else "")
 		d._button(t("closing"),d.game.return_to_menu)
 		d._button(t("after_seal"),play_scene.bind(running),true)
 		return
@@ -293,9 +328,11 @@ func controls() -> void:
 	if running=="ordinary" and beat==1:
 		for score: Dictionary in d.game.profile.seat.records.values():
 			if score.node==20 and score.outcome=="black_win": caption = t("watermark")
-	if running=="ordinary" and beat>=2: caption = t("ordinary_water" if beat==2 else "ordinary_note")
+	if running=="ordinary" and beat==2: caption = t("ordinary_water")
 	if running=="courtesy" and beat==2: caption = t("shoes_both" if d.game.profile.fate!="execute" else "shoes_one")
 	if running=="courtesy" and beat==1 and d.game.profile.ledger.debts>0: caption = t("due_latest")
 	d._story(t(running+str(beat+1)),caption)
-	d._button(t("blank_card" if running=="ordinary" and beat==2 else ("credits" if beat==3 else "next_page")),next)
-	if beat==0: d._button(t("continue" if held else "paused"),toggle,true)
+	d._turn(t("paragraph")%[beat+1,CUES[running].size()])
+	var action: String = CUES[running][beat][1] if finished() else ("resume_beat" if held else "finish_beat")
+	d._button(t(action),next)
+	if not finished() and not held: d._button(t("paused"),toggle,true)

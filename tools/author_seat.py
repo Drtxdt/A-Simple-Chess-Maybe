@@ -11,6 +11,7 @@ for name, parent, asset in [
     ('Coverage','World/Board','effects/coverage'),
     ('Tactics','UI/Root','ui/tactics'),
     ('SeatStage','World','SeatStage'),
+    ('Afterword','World','world/afterword'),
     ('FirstShoes','World','effects/first_shoes'),
     ('Shoal','World/Water','../assets/seat_art/ferry/shoal'),
     ('SeatDesk','UI/Root','ui/seat_desk'),

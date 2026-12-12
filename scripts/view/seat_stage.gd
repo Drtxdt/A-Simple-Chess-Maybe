@@ -47,6 +47,8 @@ func show_seat(number: int, context: Dictionary = {}) -> void:
 	reveal(0.,-1)
 
 func clear_stage() -> void:
+	if _ending!="" and has_node("../Afterword"):
+		get_node("../Afterword").clear($Dinner)
 	_hand_over(false)
 	hide()
 	seat = 0
@@ -681,11 +683,17 @@ func ending_camera(lens: Camera3D, t: float=0.) -> void:
 		lens.fov+=4.987*rise
 		lens.look_at(Vector3(.0,.13+.654*rise,.15-.291*rise))
 
+func play_beat(lens: Camera3D, beat: int, amount: float) -> void:
+	get_node("../Afterword").play(self,lens,_ending,beat,amount)
+
 func ending(t: float) -> void:
 	if _room!=$Dinner: return
 	_progress=clampf(t,0.,1.)
 	var p := _progress
 	if reduced: p=0. if t<.28 else (.573 if t<.76 else 1.)
+	_dinner(t,p)
+
+func _dinner(t: float,p: float) -> void:
 	_doors(.061)
 	var front := _ending!="successor" or t<.569
 	for prop in ["World","Door-1","Door1","Throne"]:
