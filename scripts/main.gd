@@ -46,6 +46,7 @@ var skip_reveal: bool = false
 var qa_mode: bool = false
 var move_log: Array = []
 var qa_runner: RefCounted
+var qa_perf: RefCounted
 var coach: CoachController
 var lessons: LessonController
 var narrative: NarrativeController
@@ -73,6 +74,9 @@ var seats: SeatDirector
 @onready var captured_pawn: Node3D = $World/CapturedPawn
 
 func _ready() -> void:
+	if "--qa" in OS.get_cmdline_user_args() and "--stage-perf" in OS.get_cmdline_user_args():
+		qa_perf = load("res://scripts/qa/stage_perf.gd").new()
+		qa_perf.start(self)
 	CourtText.apply_labels(self)
 	qa_mode = "--qa" in OS.get_cmdline_user_args()
 	if qa_mode and "--legacy-contract" in OS.get_cmdline_user_args():
@@ -108,11 +112,12 @@ func _ready() -> void:
 	booting = false
 	if closing: return
 	show_main_menu()
+	if qa_perf: qa_perf.mark("title")
 	if store.recovered:
 		toast(CourtText.line("menu.ready_02"))
 	elif audience and store.diagnostic == "no_valid_profile":
 		toast(CourtText.line("court.resume_01"))
-	if qa_mode and "--stage-show" in OS.get_cmdline_user_args():
+	if qa_mode and ("--stage-show" in OS.get_cmdline_user_args() or qa_perf):
 		qa_runner = load("res://scripts/qa/stage_player.gd").new()
 		qa_runner.call_deferred("run",self)
 	elif qa_mode and ("--acceptance" in OS.get_cmdline_user_args() or "--capture" in OS.get_cmdline_user_args()):
