@@ -283,7 +283,9 @@ func finale() -> bool:
 	await shot("20_unbound")
 	if not await tap(0): return false
 	if not await read_beats("welcome","") or not await tap(0): return false
-	if not await tap(0,true) or not await tap(0): return false
+	if not await tap(0,true): return false
+	if not demand(not table.paper.reading.is_empty(),"six-move history still precedes replay"): return false
+	if not await tap(0): return false
 	if not demand(game.view.state.castling!=0,"history retains rights"): return false
 	table.paper.close()
 	await shot("20_another")

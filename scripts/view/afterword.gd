@@ -1,6 +1,7 @@
 extends Node3D
 ## Each call poses a single beat, even after a seek. This node has no reference
 ## to the ledger, the profile, the input queue or a previous playback time.
+const Performer = preload("res://scripts/view/seat_performer.gd")
 const CUTS := {
 	"ordinary":[0.,.095,.515,.902,1.],
 	"forever":[0.,.768,.88,.932,1.],
@@ -10,6 +11,7 @@ const CUTS := {
 
 func clear(room: Node3D) -> void:
 	hide()
+	Performer.gloves(room.get_node("Welcome/Visitor"),0.)
 	room.get_node("Welcome/Signature").show()
 	room.get_node("Successor/Boot").show()
 	room.get_node("Welcome/Glove").rotation = Vector3.ZERO
@@ -101,7 +103,7 @@ func _courtesy(stage, room: Node3D, lens: Camera3D, index: int, u: float) -> voi
 			stage.ending_camera(lens,.38)
 			stage._steps(u*.936)
 		3:
-			stage.ending_camera(lens,1.)
+			_frame(lens,Vector3(.382,2.496,3.534),Vector3(0.,.739,-.286),47.38)
 			stage._steps(.75+.25*u)
 			guest.show()
 			guest.position = Vector3(.0,.0,-1.727)
@@ -128,6 +130,7 @@ func _welcome(stage, room: Node3D, lens: Camera3D, index: int, u: float) -> void
 	if index>0: _frame(lens,Vector3(-.135,1.836,1.985),Vector3(0.,.882,-1.362),43.)
 	stage._doors(.14+.626*catch)
 	room.get_node("Salt").visible = index<2
+	Performer.gloves(guest,1.-peel)
 	guest.show()
 	guest.position = Vector3(.0,.238*(1.-sit),-2.446+.531*catch+.188*sit)
 	guest.get_node("Head").rotation = Vector3(-.296+.131*sit+.187*sting,-.27*(1.-peel)+.09*lift,.073*sting)
@@ -136,8 +139,8 @@ func _welcome(stage, room: Node3D, lens: Camera3D, index: int, u: float) -> void
 	var wrist := Vector3(-.752,.527,guest.position.z+.27).lerp(cup.position+Vector3(-.107,.192,-.171),catch)
 	wrist = wrist.lerp(Vector3(-.669,.242,-1.304),peel)
 	stage._pose_arm(guest,-1,wrist,.91*catch-.61*peel)
-	glove.visible = index>0 and peel>.015
-	glove.position = wrist.lerp(Vector3(-.999,.126,-.892),peel)
+	glove.visible = index>0 and peel>.247
+	glove.position = (wrist+Vector3(.0,-.051,.139)).lerp(Vector3(-.999,.126,-.892),smoothstep(.31,.94,peel))
 	glove.rotation = Vector3(.18*sin(peel*PI),-.42*peel,.2*sin(peel*PI))
 	soup.rotation.z = -.113*lift+.06*sting
 	soup.position = Vector3(.0,.144+.498*lift-.071*sting,-.794-.29*lift)

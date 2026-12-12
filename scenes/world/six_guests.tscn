@@ -1,0 +1,90 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_1.tscn" id="oak1"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_2.tscn" id="oak2"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_3.tscn" id="oak3"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_4.tscn" id="oak4"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_5.tscn" id="oak5"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_6.tscn" id="oak6"]
+[ext_resource type="PackedScene" path="res://assets/seat_art/ferry/black_1.tscn" id="salt1"]
+[ext_resource type="PackedScene" path="res://assets/seat_art/ferry/black_2.tscn" id="salt2"]
+[ext_resource type="PackedScene" path="res://assets/seat_art/ferry/black_3.tscn" id="salt3"]
+[ext_resource type="PackedScene" path="res://assets/seat_art/ferry/black_4.tscn" id="salt4"]
+[ext_resource type="PackedScene" path="res://assets/seat_art/ferry/black_5.tscn" id="salt5"]
+[ext_resource type="PackedScene" path="res://assets/seat_art/ferry/black_6.tscn" id="salt6"]
+[ext_resource type="Script" path="res://scripts/view/six_guests.gd" id="wave"]
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="gilt"]
+[ext_resource type="Material" path="res://assets/materials/black.tres" id="black"]
+[sub_resource type="BoxMesh" id="base"]
+size = Vector3(1.406,0.048,0.28)
+material = ExtResource("black")
+[sub_resource type="BoxMesh" id="edge"]
+size = Vector3(1.41,0.009,0.018)
+material = ExtResource("gilt")
+[sub_resource type="CylinderMesh" id="seat"]
+height = 0.008
+top_radius = 0.086
+bottom_radius = 0.09
+material = ExtResource("gilt")
+[node name="Tray" type="Node3D"]
+script = ExtResource("wave")
+visible = false
+position = Vector3(0,0.119,1.364)
+[node name="Wood" type="MeshInstance3D" parent="."]
+mesh = SubResource("base")
+[node name="Rim" type="MeshInstance3D" parent="."]
+mesh = SubResource("edge")
+position = Vector3(0,0.025,0.129)
+[node name="Ring1" type="MeshInstance3D" parent="."]
+mesh = SubResource("seat")
+position = Vector3(-0.5650,0.024,0)
+[node name="oak1" parent="." instance=ExtResource("oak1")]
+position = Vector3(-0.5650,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="salt1" parent="." instance=ExtResource("salt1")]
+position = Vector3(-0.5650,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="Ring2" type="MeshInstance3D" parent="."]
+mesh = SubResource("seat")
+position = Vector3(-0.3390,0.024,0)
+[node name="oak2" parent="." instance=ExtResource("oak2")]
+position = Vector3(-0.3390,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="salt2" parent="." instance=ExtResource("salt2")]
+position = Vector3(-0.3390,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="Ring3" type="MeshInstance3D" parent="."]
+mesh = SubResource("seat")
+position = Vector3(-0.1130,0.024,0)
+[node name="oak3" parent="." instance=ExtResource("oak3")]
+position = Vector3(-0.1130,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="salt3" parent="." instance=ExtResource("salt3")]
+position = Vector3(-0.1130,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="Ring4" type="MeshInstance3D" parent="."]
+mesh = SubResource("seat")
+position = Vector3(0.1130,0.024,0)
+[node name="oak4" parent="." instance=ExtResource("oak4")]
+position = Vector3(0.1130,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="salt4" parent="." instance=ExtResource("salt4")]
+position = Vector3(0.1130,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="Ring5" type="MeshInstance3D" parent="."]
+mesh = SubResource("seat")
+position = Vector3(0.3390,0.024,0)
+[node name="oak5" parent="." instance=ExtResource("oak5")]
+position = Vector3(0.3390,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="salt5" parent="." instance=ExtResource("salt5")]
+position = Vector3(0.3390,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="Ring6" type="MeshInstance3D" parent="."]
+mesh = SubResource("seat")
+position = Vector3(0.5650,0.024,0)
+[node name="oak6" parent="." instance=ExtResource("oak6")]
+position = Vector3(0.5650,0.028,0)
+scale = Vector3(0.291,0.291,0.291)
+[node name="salt6" parent="." instance=ExtResource("salt6")]
+position = Vector3(0.5650,0.028,0)
+scale = Vector3(0.291,0.291,0.291)

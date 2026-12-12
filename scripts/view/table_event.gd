@@ -7,6 +7,10 @@ var origin := -1
 var target := -1
 var item := ""
 var effect := ""
+var action := {}
+var card := ""
+var surrendered := ""
+var continuing := false
 var before: BoardState
 var after: BoardState
 var route: Array[int] = []
@@ -22,7 +26,8 @@ func capture(board: BoardState, result: Dictionary, identity: String) -> void:
 	origin = result.action.get("from",-1)
 	target = result.action.to
 	item = identity
-	move = ChessRules.uci(result.action)
+	action = result.action.duplicate(true)
+	move = ChessRules.uci(action)
 
 func bread() -> void:
 	scene = "bread"
@@ -40,3 +45,21 @@ func bread() -> void:
 			if score>rank:
 				rank = score
 				route = path
+
+func printing() -> void:
+	scene = "print"
+	surrendered = before.seat.get("carbon","")
+	effect = ("use" if action.copy else "issue") if action.kind=="card" else "expire"
+	card = after.seat.carbon if effect=="issue" else surrendered
+	impact = .716 if effect=="issue" else .763
+	seconds = 4.92 if effect=="issue" else 2.68
+
+func guest(board: BoardState, identity: String) -> void:
+	scene = "guest"
+	item = identity
+	side = 1
+	before = board.copy()
+	after = board.copy()
+	effect = "death"
+	impact = .693
+	seconds = 6.44

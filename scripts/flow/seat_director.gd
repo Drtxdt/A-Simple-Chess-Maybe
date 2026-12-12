@@ -105,6 +105,7 @@ func _prepare() -> void:
 	running = true
 
 func _room() -> void:
+	performance.leave()
 	player = 1 if node==18 else -1
 	game.tactics.seat_side = player
 	game.view.face_white(player==1)
@@ -148,6 +149,7 @@ func exit() -> void:
 	running = false
 	game.busy = false
 	panel.hide()
+	performance.leave()
 	stage.clear_stage()
 	game.view.face_white(false)
 	paper.reset()
@@ -232,6 +234,7 @@ func study(proof: Dictionary,at: int=-1) -> void:
 	_clear()
 	if node==15: stage.options.new_page=true
 	stage.reveal(1.,-1)
+	if node==20: performance.seated()
 	_page("play",false)
 	if at>=0:
 		paper.read_score(line("name"),game.board,proof.moves,at)
@@ -273,6 +276,7 @@ func restore(data: Dictionary) -> void:
 	_clear()
 	if info.has("origin") and not ferry.is_witness():
 		stage.reveal(1.,-1)
+		if node==20 and data.phase!="seat_ending": performance.seated()
 	_page(str(data.phase).trim_prefix("seat_"),false)
 	if page in Ferry.PAGES: ferry.show_water()
 	elif page=="play": _settled_turn()
@@ -515,6 +519,9 @@ func begin() -> void:
 	_room()
 	if node==15: stage.options.new_page = true
 	_page("play")
+	if node==20:
+		performance.sit()
+		return
 	if not ferry.is_witness() and node in [7,8,9,10,11,12,13,15,16,17,18,19] and not game.qa_mode:
 		animation = {"elapsed":0.0,"cell":-1,"duration":2.0 if game.profile.settings.reduced_motion else 7.5}
 		game.busy = true
@@ -553,10 +560,10 @@ func _play_controls() -> void:
 	if board.seat.has("carbon"): paper.actions()
 	if game.move_log.size()>0 and preview.is_empty():
 		_button(text("last_turn"),_recent,true)
-	performance.link()
 	var claim := ChessRules.draw_claim(board)
 	if not claim.is_empty(): _button(text("draw") if claim.current else text("intend_draw")%ChessRules.uci(claim.move),_finish.bind("claimed_draw"))
 	if node==20: _button(text("book_turn"),coda.new_history,true)
+	performance.link()
 	_button(text("in_trial" if trial else "trial"),_toggle_trial)
 	_button(text("rules") if node==20 else Counsel.t("open"),_help)
 	if counsel.suggest():
@@ -601,6 +608,12 @@ func select_action(kind: String, card: String="", copy: bool=false) -> void:
 		return
 	game.view.highlight(-1,candidates)
 	_turn(text("choose"),text("rule_"+card) if card!="" else line("rule"))
+	if kind=="card":
+		var right := text(card)
+		var sentence := PerformanceScene.t("will_spend" if copy else "will_issue")%right
+		var old: String = game.board.seat.carbon
+		if not copy and old!="": sentence += "\n"+PerformanceScene.t("put_away")%text(old)
+		_story(sentence,paper.names(game.board))
 
 func pick(index: int) -> void:
 	if counsel.level!=0: return

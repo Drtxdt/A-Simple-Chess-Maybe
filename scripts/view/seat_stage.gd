@@ -496,6 +496,33 @@ func _hand_over(enabled: bool) -> void:
 		_hide_hand.show()
 		_hide_hand = null
 
+func print_page(event, t: float) -> void:
+	_progress = t
+	_current_cell = event.target
+	_rest()
+	var pair := $Room14/Contract
+	if t>=1.:
+		_hand_over(false)
+		Performer.tear(pair.get_node("Original"),pair.get_node("Carbon"),0.,0.)
+		set_obstacles(event.after)
+		return
+	_last = event.action.duplicate(true)
+	_next_side = event.after.turn
+	_terrain = event.after.seat.duplicate(true)
+	Performer.face(_visitor,seat,&"prop" if t<.783 else &"withdraw",_point(event.target),_time,reduced)
+	if event.effect=="expire":
+		_terrain.carbon = event.surrendered
+		_next_side = event.side
+		_counterpart(1.,-1)
+		var carbon := pair.get_node("Carbon") as MeshInstance3D
+		var fold := smoothstep(.228,.895,t)
+		carbon.rotation.x = -.62*sin(PI*fold)
+		carbon.position.y += .34*sin(PI*fold)
+		carbon.position.z += (.48 if event.side<0 else -.48)*fold
+		carbon.scale.z = 1.-.999*fold
+		carbon.visible = fold<1.
+	else: _counterpart(t,event.target)
+
 func _counterpart(t: float, cell: int) -> void:
 	var tray := _room.get_node("Contract") as Node3D
 	var pending: String = _terrain.get("carbon","")
@@ -506,9 +533,11 @@ func _counterpart(t: float, cell: int) -> void:
 	lint.hide()
 	var near: bool = (_next_side>0)==(seat==18)
 	var player_issue := (near==copy)
-	var final_pos := Vector3(1.31,.157,.641)
+	var final_pos := Vector3(1.31,.157,.641 if near else -.641)
+	if playing and copy: final_pos.z *= -1.
+	if seat==14: Performer.tear(tray.get_node("Original"),tray.get_node("Carbon"),0.,0.)
 	var prepare := smoothstep(.022,.358,t) if not copy else 1.
-	var rip := Gesture.pose(Gesture.TEAR,t)
+	var rip := smoothstep(.592,.752,t) if seat==14 else Gesture.pose(Gesture.TEAR,t)
 	var lower := smoothstep(.701,.976,t)
 	var available := prepare*(1.-lower)
 	var writing := tray.get_node("Writ") as Node3D
@@ -569,13 +598,22 @@ func _counterpart(t: float, cell: int) -> void:
 			var hold := Vector3(.753,.209,-1.239).lerp(grip+Vector3(.065,.139,-.14),catch)
 			_pose_arm(_visitor,1,hold,catch*.848)
 			_visitor.get_node("Head").rotation.y = .16*catch
-	if not playing or copy or reduced or t<.467 or t>.804: return
+	var fibre_at := Vector3(.0,.961,-.759)
+	if seat==14 and playing:
+		if copy:
+			var travel := smoothstep(.05,.315,t)-smoothstep(.419,.589,t)
+			var hand := Vector3(.524,.438,-.813).lerp(final_pos+Vector3(-.041,.147,-.189),travel)
+			if not player_issue: _pose_arm(_visitor,1,hand,.25+.51*travel)
+		elif not reduced:
+			var start := smoothstep(.378,.642,t)
+			fibre_at = to_local(Performer.tear(tray.get_node("Original"),tray.get_node("Carbon"),start,1.))
+	if not playing or copy or reduced or t<.387 or t>.809: return
 	lint.show()
 	for i in range(lint.get_child_count()):
 		var mote := lint.get_child(i) as Node3D
-		var x := clampf((t-.467-i*.006)/.236,0.,1.)
+		var x := clampf((t-.387-i*.008)/.236,0.,1.)
 		mote.visible = x>0. and x<1.
-		mote.position = Vector3(sin(i*1.686)*x*.425,.961-i*.019+.44*x-1.17*x*x,-.759+.035*i+.17*x)
+		mote.position = fibre_at+Vector3(sin(i*1.686)*x*.267,.221*x-1.17*x*x,.017*i+.17*x)
 		mote.rotation = Vector3(sin(i*1.74)*x*TAU*.8,x*PI,x*TAU)
 		mote.scale = Vector3.ONE*(1.-x)
 

@@ -12,6 +12,7 @@ for name, parent, asset in [
     ('Tactics','UI/Root','ui/tactics'),
     ('SeatStage','World','SeatStage'),
     ('Afterword','World','world/afterword'),
+    ('Tray','World','world/six_guests'),
     ('FirstShoes','World','effects/first_shoes'),
     ('Shoal','World/Water','../assets/seat_art/ferry/shoal'),
     ('SeatDesk','UI/Root','ui/seat_desk'),
@@ -126,3 +127,38 @@ theme_override_styles/focus = SubResource("on")
 theme_override_styles/pressed = SubResource("on")
 """
 (root/'scenes/ui/seat_desk.tscn').write_text(desk,encoding='utf8',newline='\n')
+
+# Six spare men in a shallow case, always outside the playable eight ranks.
+tray = "[gd_scene format=3]\n"
+for style,folder in [("oak","scenes/pieces"),("salt","assets/seat_art/ferry")]:
+    for i in range(1,7):
+        tray += f'[ext_resource type="PackedScene" path="res://{folder}/black_{i}.tscn" id="{style}{i}"]\n'
+tray += """[ext_resource type="Script" path="res://scripts/view/six_guests.gd" id="wave"]
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="gilt"]
+[ext_resource type="Material" path="res://assets/materials/black.tres" id="black"]
+[sub_resource type="BoxMesh" id="base"]
+size = Vector3(1.406,0.048,0.28)
+material = ExtResource("black")
+[sub_resource type="BoxMesh" id="edge"]
+size = Vector3(1.41,0.009,0.018)
+material = ExtResource("gilt")
+[sub_resource type="CylinderMesh" id="seat"]
+height = 0.008
+top_radius = 0.086
+bottom_radius = 0.09
+material = ExtResource("gilt")
+[node name="Tray" type="Node3D"]
+script = ExtResource("wave")
+visible = false
+position = Vector3(0,0.119,1.364)
+[node name="Wood" type="MeshInstance3D" parent="."]
+mesh = SubResource("base")
+[node name="Rim" type="MeshInstance3D" parent="."]
+mesh = SubResource("edge")
+position = Vector3(0,0.025,0.129)
+"""
+for i in range(1,7):
+    tray += f'[node name="Ring{i}" type="MeshInstance3D" parent="."]\nmesh = SubResource("seat")\nposition = Vector3({(i-3.5)*.226:.4f},0.024,0)\n'
+    for style in ["oak","salt"]:
+        tray += f'[node name="{style}{i}" parent="." instance=ExtResource("{style}{i}")]\nposition = Vector3({(i-3.5)*.226:.4f},0.028,0)\nscale = Vector3(0.291,0.291,0.291)\n'
+(root/"scenes/world/six_guests.tscn").write_text(tray,encoding="utf8",newline="\n")

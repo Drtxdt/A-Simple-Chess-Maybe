@@ -34,6 +34,8 @@ func run(game: Node) -> void:
 	g.set_process(false)
 	record = "--film" in args
 	await kitchen()
+	await printing()
+	await crossing()
 	var report := {"checks":checks,"failures":failures,"events":log,"shots":captures,"qa_mode":g.qa_mode}
 	if out!="": FileAccess.open(out.path_join("report.json"),FileAccess.WRITE).store_string(JSON.stringify(report,"  "))
 	print(JSON.stringify(report))
@@ -131,3 +133,54 @@ func sample(label: String, points: Array) -> void:
 		var delta := maxf(0.,a.duration*float(points[i])-a.elapsed)
 		d.tick(delta+.00001)
 		await shot(label+"_"+str(i+1))
+
+func printing() -> void:
+	await deal(14,{"cards":["bun","archive"]})
+	var tray := d.stage.get_node("Room14/Contract")
+	d.select_action("card","bun")
+	await shot("press_before")
+	g.select_square(ChessRules.square("e5"))
+	if not await expect_event("print"): return
+	var e = d.performance.event
+	check(e.card=="bun" and e.effect=="issue" and e.after.seat.carbon=="bun","right issued")
+	log.append({"event":e.scene,"item":e.item,"side":e.side,"move":e.move,"effect":e.effect})
+	await sample("press",[.084,.35,.506,.648,.78,.975,1.])
+	if not await expect_event("print"): return
+	var used = d.performance.event
+	check(used.item==e.item and used.side==-e.side and used.effect=="use" and used.after.seat.carbon=="","consumed once")
+	log.append({"event":used.scene,"item":used.item,"side":used.side,"move":used.move,"effect":used.effect})
+	await sample("copy",[.116,.394,.69,.853,1.])
+	check(d.animation.waiting and not tray.get_node("Carbon").visible,"paper collected")
+	key(KEY_SPACE)
+	await shot("copy_return")
+	var held := MovePreview.signature(g.board)
+	d.performance.replay()
+	for i in 4: key(KEY_SPACE)
+	check(held==MovePreview.signature(g.board) and g.move_log.size()==2 and not d.game.busy,"replay the pair")
+
+func crossing() -> void:
+	await deal(20)
+	d.performance.leave()
+	var board: Dictionary = g.board.to_dict()
+	var tray := g.get_node("World/Tray")
+	d.performance.sit()
+	var moments := [.096,.246,.331,.412,.479,.567,.64,.773,.921,1.]
+	var order := []
+	for i in moments.size():
+		var a: Dictionary = d.animation
+		d.tick(maxf(0.,moments[i]*a.duration-a.elapsed)+.00001)
+		order.append(tray.count)
+		if i in [0,2,4,6,7,8,9]: await shot("guest_"+str(i))
+		check(SeatLedger._exact(board,g.board.to_dict()),"five men stay put")
+	if not d.stage.reduced: check(order==[0,1,2,3,4,5,6,6,6,6],"six spare men in order "+str(order))
+	log.append({"event":"guest","rack_counts":order,"board":ChessRules.position_key(g.board)})
+	check(d.animation.waiting and g.view.pieces.size()==5 and g.view.get_node("Ossuary").visible,"dark board holds")
+	key(KEY_SPACE)
+	check(not g.busy and g.view.family=="death" and g.move_log.is_empty(),"return unchanged")
+	await shot("guest_return")
+	d.performance.replay()
+	key(KEY_SPACE)
+	key(KEY_SPACE)
+	check(not d.game.busy and g.view.family=="death" and SeatLedger._exact(board,g.board.to_dict()),"replay on unchanged board")
+	d.performance.leave()
+	check(g.view.family=="hall" and not tray.visible,"return from last seat")

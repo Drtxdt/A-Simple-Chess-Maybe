@@ -99,7 +99,14 @@ void fragment() {
     vec3 timber = base_color.rgb*surface;
     vec3 paper = ink_color.rgb*(.92+.055*fibers+.045*broad+.022*feather);
     vec3 bone = ferryman_color.rgb*(.89+.14*patina);
-    vec3 hue = mix(mix(timber,paper,reveal),bone,death_blend);
+    // Only the last guest animates this uniform. At either endpoint all
+    // materials (including the ferry and the old audience) are unchanged.
+    float tide = death_blend;
+    if (tide>0.0 && tide<1.0) {
+        float reach = length(p-vec2(-1.308,-.612))+.055*(broad-.5);
+        tide = smoothstep(-.24,.24,death_blend*4.07-.26-reach);
+    }
+    vec3 hue = mix(mix(timber,paper,reveal),bone,tide);
     float press = 0.;
     if (archive_reveal < .99999) {
         // Two irregular advancing lines, the bleached pressure line and the
@@ -121,7 +128,7 @@ void fragment() {
     float glancing = (1.-smoothstep(.08,.62,facing))*(.42+.58*patina);
     float polished = carved*glancing*(1.-reveal);
     vec3 reflection = mix(vec3(.113,.137,.151),vec3(.193,.126,.061),worn);
-    EMISSION = hue*(reveal*.16+death_blend*.035)+polished*reflection*.78;
+    EMISSION = hue*(reveal*.16+tide*.035)+polished*reflection*.78;
     EMISSION += vec3(.13,.267,.287)*press;
     if (material_kind == 3) {
         EMISSION += glancing*vec3(.026,.031,.036)*(1.-.61*reveal);

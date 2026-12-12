@@ -246,6 +246,7 @@ func seal(kind: String, id: String="") -> void:
 
 func play_scene(kind: String) -> void:
 	var g: Node = d.game
+	d.performance.leave()
 	running = kind
 	beat = 0
 	held = false

@@ -26,18 +26,45 @@ func reset() -> void:
 
 func prepare(step: Dictionary) -> Event:
 	if d.ferry.is_witness(): return null
-	if d.node!=6 or step.action.kind!="bun": return null
+	var kitchen: bool = d.node==6 and step.action.kind=="bun"
+	var pressroom: bool = d.node==14 and (step.action.kind=="card" or d.game.board.seat.carbon!="")
+	if not kitchen and not pressroom: return null
 	var e := Event.new()
-	e.capture(d.game.board,step,"%s/%d"%[d.info.id,d.game.move_log.size()+1])
-	e.bread()
-	e.short = e.side==d.player or d.info.revealed
+	var ply: int = d.game.move_log.size()+1
+	e.capture(d.game.board,step,"%s/%d"%[d.info.id,ply])
+	if kitchen:
+		e.bread()
+		e.short = e.side==d.player or d.info.revealed
+	else:
+		e.printing()
+		if e.effect!="issue":
+			e.item = "%s/%d"%[d.info.id,ply-1]
+			e.short = history.is_empty() or history.back().item!=e.item or history.back().short
+		else:
+			e.short = d.info.revealed
+			e.continuing = e.side==d.player
 	return e
+
+func sit() -> void:
+	var e := Event.new()
+	e.guest(d.game.board,d.info.id+"/chair")
+	d.info.revealed = true
+	d.game.queue_game_save()
+	start(e)
+
+func seated() -> void:
+	d.game.get_node("World/Tray").finish(d.stage,d.game.view)
+
+func leave() -> void:
+	d.game.get_node("World/Tray").leave(d.stage,d.game.view)
 
 func start(e: Event, replay: bool=false) -> void:
 	event = e
 	replaying = replay
 	if not replay:
-		if not e.short: history.assign([e])
+		if e.scene=="print" and e.effect!="issue" and not history.is_empty() and e.item==history.back().item:
+			history.append(e)
+		elif e.scene!="bread" or not e.short: history.assign([e])
 	var fast := e.short and not replay
 	var secs := 1.12 if fast else e.seconds
 	if d.stage.reduced: secs = .55 if fast else 2.03
@@ -63,6 +90,13 @@ func sample(amount: float) -> void:
 	cue = beat
 	if d.stage.reduced: u = [0.11,.492,.701,.88,1.][beat]
 	var state_index := int(u>=event.impact)
+	if event.scene=="guest":
+		if visible_side<0:
+			d.game.view.present(event.before)
+			visible_side = 0
+		d.game.get_node("World/Tray").show_wave(d.stage,d.game.view,u)
+		if previous!=beat: d.refresh()
+		return
 	if visible_side!=state_index:
 		visible_side = state_index
 		var view: BoardView = d.game.view
@@ -73,7 +107,8 @@ func sample(amount: float) -> void:
 			var end := event.route.find(event.target) if state_index==1 else event.route.size()-1
 			view.line(event.route[0],event.route[end],Color("#e99d46" if state_index else "#ae5537"))
 		if state_index==1: view.marker(event.target,Color("#ffc373"),true,1.12)
-	d.stage.bread(u,event.target,event.side==d.player)
+	if event.scene=="bread": d.stage.bread(u,event.target,event.side==d.player)
+	else: d.stage.print_page(event,u)
 	if previous!=beat: d.refresh()
 
 func tick(delta: float) -> void:
@@ -84,7 +119,7 @@ func tick(delta: float) -> void:
 	if a.elapsed>=a.duration: arrive()
 
 func arrive() -> void:
-	if d.animation.quick: finish()
+	if d.animation.quick or (event.continuing and not replaying): finish()
 	else:
 		d.animation.waiting = true
 		d.halt = false
@@ -101,13 +136,20 @@ func advance() -> void:
 		arrive()
 
 func finish() -> void:
-	d.stage.bread(1.,event.target,event.side==d.player)
+	match event.scene:
+		"bread": d.stage.bread(1.,event.target,event.side==d.player)
+		"print": d.stage.print_page(event,1.)
+		"guest": seated()
 	d.game.view.present(d.game.board)
 	d.stage.set_obstacles(d.game.board)
 	d.animation.clear()
 	d.halt = false
 	event = null
 	if replaying:
+		replay_index += 1
+		if replay_index<history.size():
+			start(history[replay_index],true)
+			return
 		replaying = false
 		d.game.busy = false
 		d.refresh()
@@ -115,15 +157,30 @@ func finish() -> void:
 
 func controls() -> void:
 	var a: Dictionary = d.animation
-	var line := t("served") if event.side==d.player else t("bread"+str(cue))
-	if cue>=3 and event.route.size()>1:
-		line += "\n"+t("blocked")%[ChessRules.coord(event.route[0]),ChessRules.coord(event.target),ChessRules.coord(event.route.back())]
+	var line := ""
+	var square := ChessRules.coord(event.target) if event.target>=0 else ""
+	match event.scene:
+		"bread":
+			line = t("served") if event.side==d.player else t("bread"+str(cue))
+			if cue>=3 and event.route.size()>1:
+				line += "\n"+t("blocked")%[ChessRules.coord(event.route[0]),square,ChessRules.coord(event.route.back())]
+		"print":
+			var holder: String = d.text("me" if event.after.turn==d.player else "enemy")
+			var card: String = d.text(event.card)
+			var user: String = d.text("me" if event.side==d.player else "enemy")
+			match event.effect:
+				"issue":
+					line = t("press"+str(cue))%[user,card,holder]
+					if event.surrendered!="": line = t("put_away")%d.text(event.surrendered)+"\n"+line
+				"use": line = t("copy_used")%[user,card,square]
+				"expire": line = t("copy_lost")%[user,card]
+		"guest": line = t("guest"+str(cue))
 	d._story(line,t("replay") if replaying else "")
-	d._turn(t("bread_title"),ChessRules.coord(event.target))
+	d._turn(t(event.scene+"_title"),square)
 	if a.waiting: d._button(t("resume"),advance)
 	else:
 		d._button(d.text("continue" if d.halt else "paused"),d._pause_animation)
-		d._button(t("finish"),advance)
+		d._button(t("settle" if event.scene=="guest" else "finish"),advance)
 
 func link() -> void:
 	if not history.is_empty() and d.papers.size()<4:
