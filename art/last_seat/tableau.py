@@ -164,7 +164,7 @@ def hair_block(key,Vn,O,simple=False):
             for s in [-1,1]:
                 rod('bisque',p(s*.236,.195,.004),p(s*.536,.479,-.218),.069,.004)
         elif Vn=='C':
-            profile('midnight',p(.043,.069,-.006),[(.686,-.174,.541),(.38,.123,.356),(.183,.243,.153),(.01,.41,.048)],14,smooth=False)
+            profile('midnight',p(.043,.392,-.056),[(.686,-.188,.459),(.38,.058,.356),(.183,.103,.153),(.01,.189,.048)],14,smooth=False)
 
 def cuts():
     for k in SPEC:
@@ -201,10 +201,10 @@ def sleeves(key,version):
     ghost=key=='Caller'
     scale={'Cook':1.17,'Binder':.786,'Caller':.953}[key]
     if version=='A': scale*=.901 if cook else 1.115
-    coat={'Cook':'smock','Binder':'wool','Caller':'midnight'}[key]
+    coat={'Cook':'smock','Binder':'wool','Caller':'woolen'}[key]
     trim={'Cook':'piping','Binder':'tabasco','Caller':'oxidized'}[key]
     base={'Cook':'burnish','Binder':'honey','Caller':'bisque'}[key]
-    palm={'Cook':'maple2','Binder':'cracker','Caller':'umberbone'}[key]
+    palm={'Cook':'maple2','Binder':'cracker','Caller':'bisque'}[key]
     for seg in ('Upper','Fore'):
         up=seg=='Upper'
         section(key,seg,shoulder if up else (.819,.627,.271))
@@ -213,7 +213,7 @@ def sleeves(key,version):
                    (.174,.287),(.151,.328),(.151,.372),(.179,.402),(.17,.428),(.142,.452),(.126,.541),(.11,.561)]
         else:
             curve=[(.087,-.078),(.134,-.023),(.146,.037),(.149,.117),(.129,.192),(.121,.244),
-                  (.136,.267),(.143,.288),(.123,.313),(.123,.381),(.076,.437),(.066,.478)]
+                  (.136,.267),(.143,.288),(.123,.313),(.123,.381),(.067,.414),(.053,.43)]
         if ghost and up:
             curve=[(.08,.087),(.102,.103),(.113,.159),(.143,.315),(.161,.376),(.117,.513),(.086,.551)]
         if ghost and not up:
@@ -238,7 +238,7 @@ def sleeves(key,version):
                 continue
             profile('calico' if cook else 'rag',(0,0,0),
                     [(r*scale,y) for r,y in ((.13,.318),(.142,.328),(.145,.36),(.131,.39),
-                    (.153,.412),(.148,.437),(.118,.449),(.074,.455))],37,whirl=.033)
+                    (.153,.412),(.148,.437),(.112,.443),(.066,.446))],37,whirl=.033)
             for h,r in ((.349,.146),(.398,.142),(.421,.151)):
                 ring(trim,(0,h,0),scale*r,.0049,n=38)
             for j in range(17):
@@ -266,6 +266,7 @@ def sleeves(key,version):
     for j in range(4):
         x=(j-1.5)*span
         orb(base,(x,.002,knuckle),span*.516,span*.584,span*.51,n=16,l=8)
+
         # Pale rubbed ridges where the hand bends.
         wire('bisque' if ghost else 'wax',[(x*.686,.049*scale,.052),(x*.902,.051*scale,.091),(x,.031*scale,.14)],.0029)
         if cook:
@@ -397,10 +398,10 @@ def eyes(key,version):
                 orb('terry',local(-s*.017-.006,.014,.035),.005,n=8,l=4)
     for shy in [False,True]:
         section(key,'Hush' if shy else 'Smile',O)
-        pos=V((.0,-.183,.382) if cook else (-.009,-.198,.272))
+        pos=V((.0,-.183,.382) if cook else (-.009,-.196,.306))
         span=.138 if cook else .078
         def arc_p(t):
-            return pos+V((span*t,(.039*t*t-.021 if not shy else .006-.017*t*t)+.013*t,-.029*t*t))
+            return pos+V((span*t,((.039*t*t-.021 if not shy else .006-.017*t*t) if cook else (.016*t*t-.011 if not shy else .003-.012*t*t))+.013*t,-.029*t*t))
         wire('musk' if shy else 'inknut',[arc_p(j/10) for j in range(-10,11)],[.006+.008*(1.-(j*.1)**2) for j in range(-10,11)],10)
         wire('lipWood',[arc_p(j/10)+V((0,-.017,-.004)) for j in range(-7,8)],.009)
         for s in [-1,1]:
@@ -418,4 +419,161 @@ def cast_members(study):
     import kitchen
     kitchen.bamboo(split=True)
     puppet('Cook','A' if study=='cook-A' else 'B')
+    puppet('Binder','A' if study=='costumes-A' else 'B')
+    puppet('Caller','C' if study=='costumes-A' else 'B')
+    import crossing
+    crossing.build()
 
+
+palette(dict(dryBark='483847',sealBrown='784035',violetInk='1f2540',mulberry='8e3d44',fiber='eace95',gum='cba475',mothGrey='778399'),.687,.0,4)
+palette(dict(hemp='ebd59e',indigoSheet='bfdeed',jute='94724C',softRed='CE4632'),.794,0.,9)
+palette(dict(fog='38445a',silt='1c2736',wetsleeve='142132',indigo='264664',woolen='334c65',duck='182434',gloveKid='211f2a'),.784,.0,4)
+palette(dict(printerDye='151838',stamp='b4392e',bleed='273c54'),.531,.0,1)
+
+def features_binder(version):
+    # Narrow temples, the high plane of the brow, one tarnished fold-down lens.
+    for s in (-1,1):
+        tx=.293 if version=='B' else .331
+        wire('blackTea',[(s*tx,-.078,.08),(s*tx*.879,.082,.176),(s*tx*.73,.208,.166)],
+             [.018,.043,.087],12)
+        wire('sealBrown',[(s*.054,.073,.266),(s*.115,.067-.012*s,.263),(s*.19,.057,.234)],.009,8)
+        wire('burnish',[(s*.121,-.045,.286),(s*.18,-.054-.023*s,.254),(s*.22,-.047,.214)],.006,9)
+        wire('musk',[(s*.174,-.069,.259),(s*.189,-.076,.254),(s*.205,-.076,.241)],.0031,7)
+        disc('oxidized',(s*(tx+.022),-.053,.079),.021,.016,n=11)
+        disc('mellow',(s*(tx+.022),-.053,.093),.008,.009,n=12)
+        arc('honey',(s*(tx+.016),-.024,.083),.027,.055,.306,2.96,.006)
+    # The bridge is whittled into a downward wedge.
+    profile('wax',(-.016,-.07,.26),[(.019,-.094,.026,-.002,.059),(.047,-.069,.057,-.004,.073),
+            (.069,-.049,.074,.0,.063),(.033,.039,.051,.014,.026),(.018,.141,.047,.028,-.015)],10,phase=.251,smooth=False)
+    for s in [-1,1]:
+        orb('musk',(.029*s-.012,-.13,.341),.011,.007,.01,n=10,l=6)
+    if version=='B':
+        # Side combing follows the printmaker's part.
+        for i in range(8):
+            x=-.283+.061*i
+            wire('blackTea',[(x,.367,.071),(x+.024,.278,.216),(x+.059,.234,.268),(x+.112,.196,.26-.059*sin(i*.971))],
+                [.018,.038,.041,.01],n=8)
+            wire('malt',[(x,.331,.161),(x+.02,.273,.259),(x+.104,.212,.278)],.005)
+        wire('cocoa',[(.141,.115,.24),(.038,.093,.289),(-.079,.117,.284)],.0048)
+        for i in range(5):
+            rod('printerDye',(.311+.002*i,.291,.065+.004*i),(.352+.002*i,.41,.032),.0023,n=6)
+        # Copper rule, two strata of worn impression pads.
+        wire('sealBrown',[(.092,.14,.277),(.128,.152,.264),(.143,.173,.242)],.0031)
+        # Ink on the side of his jaw where he rests his thumb.
+        for i in range(4):
+            orb('printerDye',(.153+.012*sin(i*2.3),-.093-.019*i,.277-.006*i),
+               .006,.011 if i==2 else .005,.007,n=9,l=5)
+    else:
+        for i in range(5):
+            orb('pitch',(.101-.056*i,.249+.061*sin(i),.269),.107,.103,.082,turn(z=i*.26),n=18,l=9)
+    ring('oxidized',(-.124,-.01,.338),.118,.011,turn(pi/2,-.247,-.092),n=42)
+    ring('mellow',(-.124,-.01,.347),.122,.0048,turn(pi/2,-.247,-.092),n=42)
+    wire('oxidized',[(-.244,.002,.312),(-.306,.017,.162),(-.328,.031,.019)],.0098)
+    wire('coin',[(-.231,-.068,.305),(-.264,-.144,.279),(-.283,-.191,.147),(-.279,-.146,.047),(-.294,-.072,.046)],.004)
+    for j in range(4):
+        ring('mellow',(-.231-.012*j,-.065-.028*j,.312-.017*j),.012,.003,turn(pi/2),n=12)
+
+def layers(key,version):
+    if key=='Binder':
+        # Off-axis lapels fold over a rigid inked apron. Blank receipt in pocket.
+        profile('mulberry',(.032,1.266,.081),[(.174,-.05,.167),(.174,.028,.166),
+            (.137,.071,.147),(.138,.12,.131)],32,turn(z=-.139),whirl=.055)
+        for j in range(3):
+            ring('fiber',(.032,1.259+.029*j,.071),.171-j*.009,.0051,turn(z=-.139),n=31)
+        for s in [-1,1]:
+            wire('indigo',[(s*.211,1.244,.198),(s*.256,1.136,.232),(s*.163,.963,.308),(s*.109,.889,.324)],
+                    [.062,.076,.048,.04],n=12)
+            wire('selvedge',[(s*.215,1.244,.231),(s*.246,1.136,.291),(s*.172,.955,.349),(s*.129,.881,.352)],.01)
+        def apron(u,t):
+            return V((u*(.307-.114*t)+.062*t-.041,.143+.834*t-.032*u,
+                 .357+.049*t-.072*u*u+.011*sin(10*u+1.74*t)))
+        grid('fawn',[[apron(i/18,j/21) for i in range(-18,19)] for j in range(22)],False)
+        for s in [-1,1]:
+            wire('khaki',[apron(s,j/17) for j in range(18)],.012)
+            p=apron(.87*s,1.)
+            wire('moth',[p,(s*.24+.01,1.164,.221),(s*.196,1.232,.024)],.0244)
+            disc('coin',p+V((0,.007,.019)),.026,.014)
+            disc('oxidized',p+V((0,.007,.029)),.011,.009)
+        for i in range(5):
+            wire('printerDye' if i<3 else 'mulberry',[apron(.124+i*.073,.842)-V((0,0,-.019)),
+                apron(.089+i*.063,.773)-V((0,0,-.019)),apron(-.139+i*.062,.714-.026*i)-V((0,0,-.022))],
+                [.006,.0095,.0022],7)
+        block('rag',(-.087,.547,.431),(.158,.209,.012),.005,turn(z=-.196))
+        block('tabasco',(-.075,.604,.443),(.101,.008,.004),.001,turn(z=-.196))
+        block('dryBark',(-.114,.431,.449),(.244,.211,.021),.021,turn(z=.087))
+        for j in range(9):
+            wire('calico',[(-.224+.025*j,.511+.002*j,.461),(-.211+.025*j,.512+.002*j,.461)],.0027)
+        for j in range(2):
+            rod('mellow',(-.174+j*.018,.514,.448),(-.228+j*.036,.713,.432),.009,n=9)
+    if key=='Caller':
+        # Separate shoulder plates end before the sleeve. The frame stays open.
+        for i in range(5):
+            y=.403+i*.18
+            r=.224+i*.038
+            def edge(q,a,j):
+                q.y+=.099*sin(a*-3.1+.627*i)*(.79 if j==0 else .536)
+                return q
+            profile('fog' if i%2==0 else 'wetsleeve',(0,y,.03),
+                    [(r+.052,-.147,.264),(r+.086,-.058,.282),(r+.071,.117,.266),(r,.18,.249)],23,
+                    turn(z=.163*(-1)**i),drift=edge,smooth=False,caps=False)
+        for s in [-1,1]:
+            ribbon=[V((s*x,y,z)) for x,y,z in ((.173,1.317,.189),(.348,1.17,.234),(.254,1.062,.271),(.176,.891,.319),(.077,.738,.357),(.011,.65,.347))]
+            wire('fog',ribbon,[.029,.073,.069,.048,.041,.009])
+            wire('oxidized',[p+V((0,0,.037)) for p in ribbon],.009)
+            for i in range(4):
+                p=ribbon[i+1]+V((0,0,.071))
+                disc('mellow',p,.017,n=12)
+            wire('silt',[(s*.079,1.311,.134),(s*.276,1.296,.105),(s*.395,1.219,.086)],.079)
+        ring('nickel',(0,.919,.37),.106,.012,turn(pi/2),n=42,arc=5.27,start=.349)
+        wire('bisque',[(0,.952,.391),(.026,.897,.397),(-.029,.785,.39)],[.018,.021,.005])
+        wire('mellow',[(0,.965,.391),(-.026,.927,.397),(.013,.883,.39)],.0058)
+        for i in range(5):
+            disc('oxidized',(0,.618-.069*i,.351),.015,.017,n=12)
+
+def mask(version):
+    # Split ivory shells. The empty space between them stays dark at all times.
+    section('Caller','Mask',SPEC['Caller'][0])
+    for s in (-1,1):
+        coordinates=[
+            (.0,.312,.24),(.121,.238,.289),(.231,.224,.247),(.32,.177,.172),(.282,.052,.235),
+            (.214,.034,.321),(.092,-.028,.384),(.071,-.043,.4),(.084,-.092,.384),(.236,-.021,.299),
+            (.197,-.112,.29),(.148,-.203,.247),(.11,-.238,.265),(.066,-.302,.284),(.028,-.381,.237),
+            (.027,-.137,.378),(.0,.01,.408),(.0,.121,.369)]
+        verts=[(s*x,y,z+.03) for x,y,z in coordinates]
+        front=[(0,1,17),(1,2,17),(2,3,4,5),(17,2,5,6),(17,6,7,16),(16,7,8,15),
+               (8,9,10,11),(8,11,12,15),(15,12,13,14)]
+        n=len(verts)
+        side=[(i,(i+1)%n,(i+1)%n+n,i+n) for i in range(n)]
+        verts+=[(x*.976,y*.993,z-.031) for x,y,z in verts]
+        mesh('bisque',verts,front+[tuple(n+j for j in f[::-1]) for f in front]+side,False)
+        # Broken cheek rim and a dark brow sweep, both silhouette-readable.
+        wire('oxidized',[(s*.293,.169,.244),(s*.279,.066,.287),(s*.135,.017,.384),(s*.082,-.022,.416)],
+             [.009,.018,.012,.007])
+        wire('mellow',[(s*.221,-.036,.327),(s*.164,-.112,.317),(s*.129,-.203,.295),
+             (s*.06,-.301,.318)],[.009,.011,.006,.002])
+        for i in range(3):
+            disc('oxidized',(s*(.104+.052*i),.165+.009*i,.373-.031*i),.008,.012,n=11)
+        if s>0:
+            wire('umberbone',[(.157,.215,.323),(.134,.181,.353),(.159,.139,.354),(.112,.106,.377)],.0037)
+    wire('oxidized',[(0,.352,.266),(0,.298,.298),(0,.146,.384),(0,.03,.426),(0,-.124,.418)],
+         [.008,.032,.02,.009,.003])
+    block('jade',(0,.246,.336),(.059,.059,.028),.012,turn(z=pi/4))
+    section('Caller','Head',SPEC['Caller'][0])
+    if version=='B':
+        # A lightly hammered officer's measuring hoop, never a luminous disk.
+        for i in range(18):
+            a=tau*i/18
+            p=V((.527*cos(a),.025+.527*sin(a),-.319))
+            rod('coin',p+V((.017*cos(a),.017*sin(a),.0)),p+V((.043*cos(a),.043*sin(a),.0)),.0076,n=7)
+            if i%3==1: disc('nickel',p+V((.0,.0,.026)),.013,.012,n=10)
+        ring('nickel',(0,.025,-.328),.467,.008,turn(pi/2),n=57,arc=5.331,start=-1.071)
+    else:
+        ring('tarnish',(.043,.204,-.056),.679,.017,aspect=.672)
+    for s in [-1,1]:
+        wire('fog',[(s*.041,.449,.029),(s*.182,.296,.206),(s*.316,.077,.238),(s*.26,-.172,.211),(s*.128,-.368,.139)],
+             [.038,.061,.053,.092,.027])
+        wire('silt',[(s*.041,.431,.072),(s*.184,.279,.232),(s*.311,.074,.278),(s*.254,-.149,.267),(s*.137,-.344,.178)],
+             [.043,.039,.034,.033,.01])
+        for j in range(3):
+            y=-.149-j*.037
+            ring('coin',(s*.253,y,.203),.018,.004,turn(pi/2),n=11)

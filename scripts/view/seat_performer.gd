@@ -100,17 +100,17 @@ static func pose(stage: Node, actor: Node3D, seat: int, cue: StringName, gaze: V
 			lg=.361 if intent else .087
 			rg=.72 if use else (.518 if change else .31)
 		&"Binder":
-			left=Vector3(-.312,.229,-.976)
-			right=Vector3(.524,.438,-1.013)
-			if down: left=Vector3(-.249,.321,-.813)
+			left=Vector3(-.389,.31,-1.346)
+			right=Vector3(.623,.429,-1.262)
+			if down: left=Vector3(-.251,.351,-1.331)
 			if intent: right=Vector3(.218,.699,-.813)
 			if change: left=Vector3(-.173,.531,-.732)
 			if use: right=Vector3(.284,.757,-.684)
-			if end: left=Vector3(-.628,.263,-1.148)
+			if end: left=Vector3(-.688,.263,-1.298)
 			lg=.1 if not change else .38
 			rg=.466 if use else .267
 		&"Caller":
-			left=Vector3(-.716,.204,-1.271)
+			left=Vector3(-.746,.211,-1.319)
 			right=Vector3(.796,.199,-1.301)
 			if down: left.y+=.043
 			if intent: right=Vector3(.649,.297,-1.103)
@@ -124,3 +124,32 @@ static func pose(stage: Node, actor: Node3D, seat: int, cue: StringName, gaze: V
 	stage._pose_arm(actor,-1,left,lg)
 	stage._pose_arm(actor,1,right,rg)
 	return true
+
+## Paper is .424 along z. The tear starts at the far edge and stops
+## at the near edge. A pose can be replayed in any order.
+static func tear(original: MeshInstance3D, carbon: MeshInstance3D, openness: float, spread: float) -> Vector3:
+	var at := clampf(openness,0.,1.)
+	var along := lerpf(-.212,.212,at)
+	var pull := clampf(spread,0.,1.)*smoothstep(0.,.12,at)*(1.-smoothstep(.912,1.,at))
+	original.set_instance_shader_parameter("seam",at)
+	carbon.set_instance_shader_parameter("seam",at)
+	original.set_instance_shader_parameter("pull",-pull)
+	carbon.set_instance_shader_parameter("pull",pull)
+	var a := original.to_global(Vector3(.137,.006,along))
+	var b := carbon.to_global(Vector3(-.137,.006,along))
+	return a.lerp(b,.5)
+
+## Pull a glove off from its cuff. side = -1 (West), +1 (East) or 0 (both).
+## Geometry remains articulated throughout the handover.
+static func gloves(actor: Node3D, amount: float, side: int=0) -> void:
+	if actor.get_meta(&"portrait",&"")!=&"Caller": return
+	var at := clampf(amount,0.,1.)
+	for s in [-1,1]:
+		if side!=0 and side!=s: continue
+		var palm:=actor.get_node("West/Palm" if s<0 else "East/Palm") as MeshInstance3D
+		palm.set_instance_shader_parameter("gloved",smoothstep(.51,.97,at))
+		for i in range(5):
+			var joint:=palm.get_node("Finger"+str(i)) as MeshInstance3D
+			joint.set_instance_shader_parameter("gloved",smoothstep(.28,.643,at))
+			var tip:=joint.get_node("Tip") as MeshInstance3D
+			tip.set_instance_shader_parameter("gloved",smoothstep(.0,.356,at))

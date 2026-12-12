@@ -120,8 +120,41 @@ func actor() -> void:
     var aim:=hand.to_global(Vector3(0,.012,.106))
     lens.position=aim+Vector3(-.231,.521,.419)
     lens.look_at(aim)
-    lens.fov=30.
+    lens.fov=37.5
     await shot("hand","Finger, wrist and sleeve detail.")
+    if number==20:
+        control.gloves(cast,1.)
+        await shot("gloved","Wearing the glove")
+        control.gloves(cast,.416)
+        await shot("peel","Glove pulled over the knuckles")
+        control.gloves(cast,.0)
+        var glove:=stage.get_node("Room20/Glove1") as MeshInstance3D
+        lens.position=glove.global_position+Vector3(-.193,.481,-.431)
+        lens.look_at(glove.global_position+Vector3(.0,.024,.044))
+        lens.fov=33.
+        await shot("empty","Five fingered glove, wrist open")
+    if number==14:
+        control.pose(stage,cast,number,&"wait",stage._point(19),.137,false)
+        var original:=stage.get_node("Room14/Contract/Original") as MeshInstance3D
+        var carbon:=stage.get_node("Room14/Contract/Carbon") as MeshInstance3D
+        var middle:=Vector3(0.,.766,-.511)
+        for sheet in [original,carbon]:
+            sheet.show()
+            sheet.position=middle+Vector3(-.222 if sheet==original else .222,0,0)
+            sheet.rotation=Vector3(.615,0,0)
+            sheet.scale=Vector3.ONE*1.62
+            sheet.get_node("Bun").show()
+        lens.position=middle+Vector3(0,.986,1.131)
+        lens.fov=31.
+        lens.look_at(middle)
+        for f in [0.,.33,.632,.882]:
+            var hit: Vector3 = control.tear(original,carbon,f,1.)
+            var expected:=original.to_global(Vector3(.137,.006,-.212+.424*f))
+            assert(hit.distance_to(expected)<.0008)
+            await shot("tear"+str(roundi(f*100)),"Deforming edge, continuous static shader sample")
+        control.tear(original,carbon,1.,0.)
+        original.hide()
+        carbon.hide()
     control.pose(stage,cast,number,&"wait",stage._point(19),.137,false)
     var head:=cast.get_node("Head") as Node3D
     lens.position=head.global_position+Vector3(.33,.273,1.691)
@@ -196,4 +229,3 @@ func cuts() -> void:
                 stock[j].mesh=load("res://assets/seat_art/mesh/Draft"+person+"ABC"[j]+".res") as ArrayMesh
                 stock[j].material_override=black() if style=="solid" else clay
             await shot(person+"_"+style,"A, B, C. Rough volume study. Constant stance within each cast.")
-

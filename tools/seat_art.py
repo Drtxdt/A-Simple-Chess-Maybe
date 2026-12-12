@@ -43,10 +43,17 @@ class Scene:
         if extras: self.lines.append(extras)
         return parent+'/'+name if parent else name
     def mesh(self,parent,name,key,pos=None,extras='',shadow=True):
+        if 'Binder' in self.cast.values():
+            key={'Original':'Deckle','Carbon':'CarbonBlue','Glove':'TossedGlove'}.get(key,key)
+            if key=='PaleHall' and parent=='Room20': key='Mooring'
         asset=self.extref('ArrayMesh','assets/seat_art/mesh/'+key+'.res',key)
-        painted = key.startswith(('Cook','Binder','Caller')) or key in ('Loaf','Steamer')
+        painted = key.startswith(('Cook','Binder','Caller')) or key in ('Loaf','Steamer','Deckle','CarbonBlue','TossedGlove')
         style = 'workwear' if painted else 'surface'
         mat=self.extref('Material','assets/seat_art/'+style+'.tres',style)
+        if key=='Impression':
+            extras+='\ninstance_shader_parameters/finish_tint = Vector4(0.289,0.243,0.231,0.046)\ninstance_shader_parameters/flame = 0.354'
+        elif key=='Mooring':
+            extras+='\ninstance_shader_parameters/finish_tint = Vector4(0.338,0.471,0.573,0.075)\ninstance_shader_parameters/flame = 0.411'
         extra=f'mesh = {asset}\nmaterial_override = {mat}'
         if not shadow: extra+='\ncast_shadow = 0'
         if extras: extra+='\n'+extras

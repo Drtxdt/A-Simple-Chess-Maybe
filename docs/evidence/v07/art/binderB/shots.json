@@ -1,0 +1,27 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "table": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Live game viewpoint. No HUD.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "e8ff166c0f08e2bd16c2394383f42f7d782e3f200ab89c339412b8f3040c1ee2"
+    },
+    "hand": {
+      "camera": "[X: (0.87573, 0.0, 0.482801), Y: (0.355601, 0.676396, -0.645008), Z: (-0.326565, 0.736538, 0.59234), O: (0.023696, 1.261516, -0.16376)]",
+      "description": "Finger, wrist and sleeve detail.",
+      "fov": 30.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "0916e45068d47197f272336c55b1555296e9f09b500b211a87292b3964690229"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "14B01"
+}

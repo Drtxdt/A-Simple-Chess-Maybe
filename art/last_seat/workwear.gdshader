@@ -5,6 +5,9 @@ render_mode cull_disabled, diffuse_burley, specular_schlick_ggx;
 // Cut and Contact are independent authored UV2 and RGBA data.
 // The bobbin, cut lines and knots stay glued to the local object.
 instance uniform vec4 finish_tint = vec4(1.,1.,1.,0.);
+instance uniform float pull = 0.;
+instance uniform float seam = 0.;
+instance uniform float gloved = 0.;
 varying vec4 use_mask;
 
 float knot(vec2 p){
@@ -19,6 +22,17 @@ float wash(vec2 p){
 }
 void vertex(){
     use_mask = CUSTOM0;
+    if (abs(pull)>.00001){
+        // Common seam on x = +/- .137. Keep stamps and held corners rigid.
+        float corner = 1. - smoothstep(.002,.063,.137 + sign(pull)*VERTEX.x);
+        float along = .5 + VERTEX.z/.424;
+        float separation = smoothstep(0.,.37,seam-along);
+        float curl = corner * separation;
+        VERTEX.x += .067 * curl * pull;
+        VERTEX.y += (.026 + .008 * sign(pull)) * abs(pull) * curl;
+        NORMAL.x += .47 * curl * sign(pull);
+    }
+    if(gloved>.0001) VERTEX+=NORMAL*gloved*.0014;
 }
 void fragment(){
     vec3 n=normalize(NORMAL);
@@ -107,6 +121,13 @@ void fragment(){
     vec3 slope=dFdx(height)*i+dFdy(height)*j;
     NORMAL=normalize(n-sign(determinant)*slope/max(abs(determinant),.0000001));
     ROUGHNESS=clamp(mix(mix(rough,.917,flour),.414,ink)+finish_tint.w,.13,.96);
+    if(gloved>.0001){
+        float seam_line = step(.936,abs(sin(p.y*121.)));
+        vec3 kid = mix(vec3(.009,.013,.024),vec3(.043,.052,.079),grain+seam_line*.39);
+        if(kind==2) kid = vec3(.166,.132,.072);
+        dye=mix(dye,kid,gloved);
+        ROUGHNESS=mix(ROUGHNESS,.669+.061*salt,gloved);
+    }
     METALLIC=UV.x;
     SPECULAR=shine;
     ALBEDO=dye*finish_tint.rgb;

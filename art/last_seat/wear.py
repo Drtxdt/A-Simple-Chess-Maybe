@@ -35,7 +35,7 @@ def paint(name,mesh):
                     wear=ramp(z,.011,.059)*ramp(y,.026,.012)
                     if name.startswith('Cook'): meal=wear*.57
                     if material=='printerDye' or name.endswith('InkTip'):
-                        ink=max(ramp(z,.019,.064)*ramp(y,.024,.007),ramp(z,.062,.079)*.83)
+                        ink=max(ramp(z+.006*sin(x*171),.007,.046),ramp(z,.021,.031)*ramp(y,.016,.008))
                 elif name.endswith('Phalanx'):
                     wear=ramp(abs(z-.031),.013,.028)
                     if name.startswith('Cook'): meal=.17+.57*wear
@@ -43,6 +43,8 @@ def paint(name,mesh):
                     wear=.68*ramp(z,.08,.136)
                     if name.startswith('Cook'):
                         meal=wear*.86
+                    if name=='BinderPalm':
+                        ink=.82*ramp(z,.081,.129)*ramp(x,-.032,-.067)*ramp(y,-.019,.014)
             elif name.endswith('Fore'):
                 u,v=x+.76*z,y+.081*sin(x*5+z*4)
                 edge=max(ramp(y,.38,.437),ramp(y,.368,.344)*ramp(y,.289,.344))
@@ -72,7 +74,7 @@ def paint(name,mesh):
                     ink=exp(-((x-.125)**2/.002+(y+.119)**2/.0023))*ramp(z,.171,.243)*.54
             elif name in ('Deckle','CarbonBlue','Slice','Writ'):
                 u,v=x,z
-                edge=max(ramp(abs(x),.148,.176),ramp(abs(z),.213,.239))
+                edge=max(ramp(abs(x),.112,.133),ramp(abs(z),.187,.212))
                 wear=edge
             elif kind==2:
                 u,v=x+y*.227,z+y*.591

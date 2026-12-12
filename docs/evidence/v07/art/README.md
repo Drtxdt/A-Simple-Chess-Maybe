@@ -28,3 +28,38 @@
 
 陈嫂、拆出的笼底和大馍共 16 组 74,074 三角面。两次导出分别从生成脚本和 Wardrobe.blend 读取，16 份原始数据与编码网格逐份摘要一致。手腕、指端和表情由 Godot 在相应拍点求姿势，Blender 的场景摆放用于编辑。
 
+
+## M2 桂生
+
+[等比例体块](cuts/Binder_clay.png) · [剪影](cuts/Binder_solid.png) · [A 圆鬓](binderA/table.png) · [B 斜分](binderB/table.png) · [原版](binder/before.png) · [选定版](binder/table.png)
+
+C 的身躯从肩到腰太窄，手像挂在身外。A、B 带独立手指和面部进入游戏机位。A 的鬓发很容易和陈嫂的包头混淆。选 B，把人往一侧削出棱角，单片镜挂在高眉下面。第一版灯光让后墙 64 个小抽屉一起抢眼，[墨手指](binderB/hand.png)上的墨却躲在指腹。把工作灯移向镜框一侧，暗下抽屉，保留高低不齐的纸条。印泥沿食指指甲渗上来，拇指和掌骨也留痕。衣袋里露出折过的收据。
+
+[正面](binder/front.png) · [侧面](binder/side.png) · [定稿剪影](binder/silhouette.png) · [指尖](binder/hand.png) · [打量](binder/face.png) · [收住话头](binder/reaction.png)
+
+|等待|观察落点|理解意图|优势转移|接道具|收手|
+|---|---|---|---|---|---|
+|[压下腕口](binder/table.png)|[视线往签字处](binder/look.png)|[挑眉抬肘](binder/understand.png)|[拢纸](binder/shift.png)|[先递一角](binder/prop.png)|[撤开左手](binder/withdraw.png)|
+
+两张纸共用裁刀线。金黄正联的红蜡上一道凹纹，蓝副联的深蜡上两道。缝边有 45 排顶点，撕裂沿对手一侧走向玩家一侧，左右印章不跟着弯曲。以下仅对照材料、卷边与裂口，剪辑和完整手势由导演另行采样。
+
+[合拢](binder/tear0.png) · [上沿打开](binder/tear33.png) · [过了半张](binder/tear63.png) · [将离](binder/tear88.png)
+
+## M2 末客
+
+[等比例体块](cuts/Caller_clay.png) · [剪影](cuts/Caller_solid.png) · [B 旧环](callerB/table.png) · [C 宽檐](callerC/table.png) · [原版](caller/before.png) · [选定版](caller/table.png)
+
+A 的两根角太抢眼。B、C 分别做成可动的骨面。C 第一次试镜时帽沿挡住两眼，抬高后仍把面罩切成上下两截。选 B，旧环背后只留两盏小灯。袍袖有意与身体断开，B 初版的暗袖和后墙混在一起，重做为能接侧光的蓝灰织物。面罩有两片独立壳体和裂纹，凹进去的眼洞彻底留空。
+
+[正面](caller/front.png) · [侧面](caller/side.png) · [定稿剪影](caller/silhouette.png) · [眼洞](caller/face.png) · [骨面抬起](caller/reaction.png)
+
+|等待|观察落点|理解意图|优势转移|接道具|收手|
+|---|---|---|---|---|---|
+|[不动](caller/table.png)|[只低头](caller/look.png)|[抬手停住](caller/understand.png)|[抬面罩](caller/shift.png)|[前倾伸指](caller/prop.png)|[略微向左](caller/withdraw.png)|
+
+[黑油布手套](caller/gloved.png) · [腕口先松](caller/peel.png) · [露出关节](caller/hand.png) · [空手套](caller/empty.png)
+
+手上的布层随关节分段换材质。摘下后是有内衬、扣子和五根手指的单独模型。没有模拟逐帧的皮革褶皱或布料碰撞。
+
+M2 的 Wardrobe.blend 共 44 组 154,928 个三角面，含 M1。脚本生成与重新读取该文件的原始流和 Godot 网格再度逐份比对一致。
+

@@ -91,6 +91,7 @@ def printing(t):
                 for j in range(12):
                     t.mesh(tray,f'Lead{j}','Type',((-1)**j*.046,.148,-.463+j*.084))
                 t.light(room,f'Lamp{s}',(s*1.926,1.129,-2.25),'0.291, 0.581, 1',1.406,3.847)
+            t.light(room,'Desk',(-.857,1.561,-.71),'1, 0.896, 0.72',.739,2.196)
             contract(t,room)
 
 
@@ -187,7 +188,7 @@ def banquet(t):
             t.steam(bowl,(0,.154,0),(.211,.436,1.))
             for s in (-1,1):
                 t.mesh(room,'Glove'+str(s),'Glove',(s*1.324,.111,.473))
-                t.light(room,f'Coast{s}',(s*1.612,1.26,-2.348),'0.561, 0.827, 1',1.171,3.292)
+                t.light(room,f'Coast{s}',(s*1.612,1.26,-2.348),'0.411, 0.639, 1',.713,2.806)
             t.mesh(room,'Page','PrimerLeaf')
             t.mesh(room,'Mark','KingIndent',extras='visible = false',shadow=False)
             t.mesh(room,'Stub','Ticket',extras='visible = false')

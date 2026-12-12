@@ -118,25 +118,32 @@
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ManualPage.res" id="ManualPage"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Graphite.res" id="Graphite"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Impression.res" id="Impression"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterCoat.res" id="PrinterCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterHead.res" id="PrinterHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterJoint.res" id="PrinterJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterUpper.res" id="PrinterUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterFore.res" id="PrinterFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterPalm.res" id="PrinterPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterPhalanx.res" id="PrinterPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrinterTip.res" id="PrinterTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderCoat.res" id="BinderCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderHead.res" id="BinderHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderSmile.res" id="BinderSmile"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderHush.res" id="BinderHush"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderGlance.res" id="BinderGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderHalf.res" id="BinderHalf"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderBrowL.res" id="BinderBrowL"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderBrowR.res" id="BinderBrowR"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderJoint.res" id="BinderJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderUpper.res" id="BinderUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderFore.res" id="BinderFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderPalm.res" id="BinderPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderPhalanx.res" id="BinderPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderInkTip.res" id="BinderInkTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderTip.res" id="BinderTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Chase.res" id="Chase"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Type.res" id="Type"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Tray.res" id="Tray"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Original.res" id="Original"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Deckle.res" id="Deckle"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignBun.res" id="SignBun"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignArchive.res" id="SignArchive"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignClaim.res" id="SignClaim"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignSwap.res" id="SignSwap"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignRemove.res" id="SignRemove"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignHome.res" id="SignHome"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Carbon.res" id="Carbon"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CarbonBlue.res" id="CarbonBlue"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Keeper.res" id="Keeper"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KeeperSleeve.res" id="KeeperSleeve"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Fibre.res" id="Fibre"]
@@ -206,16 +213,17 @@
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer6.res" id="Signer6"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff7.res" id="Cuff7"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer7.res" id="Signer7"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PaleHall.res" id="PaleHall"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestCoat.res" id="GuestCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestHead.res" id="GuestHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestJoint.res" id="GuestJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestUpper.res" id="GuestUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestFore.res" id="GuestFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestPalm.res" id="GuestPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestPhalanx.res" id="GuestPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuestTip.res" id="GuestTip"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Glove.res" id="Glove"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Mooring.res" id="Mooring"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerCoat.res" id="CallerCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerHead.res" id="CallerHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerMask.res" id="CallerMask"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerJoint.res" id="CallerJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerUpper.res" id="CallerUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerFore.res" id="CallerFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerPalm.res" id="CallerPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerPhalanx.res" id="CallerPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerTip.res" id="CallerTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TossedGlove.res" id="TossedGlove"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingIndent.res" id="KingIndent"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Ticket.res" id="Ticket"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessCoat.res" id="WitnessCoat"]
@@ -234,6 +242,7 @@
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff8.res" id="Cuff8"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer8.res" id="Signer8"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PalmInk.res" id="PalmInk"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PaleHall.res" id="PaleHall"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FirstPawn.res" id="FirstPawn"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Threshold.res" id="Threshold"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildShoe.res" id="ChildShoe"]
@@ -2748,180 +2757,225 @@ mesh = ExtResource("Impression")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.289,0.243,0.231,0.046)
+instance_shader_parameters/flame = 0.354
+
 [node name="Visitor" type="Node3D" parent="Room14"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
-metadata/portrait = &"Printer"
+metadata/portrait = &"Binder"
 
 [node name="Body" type="MeshInstance3D" parent="Room14/Visitor"]
-mesh = ExtResource("PrinterCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room14/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("PrinterHead")
-material_override = ExtResource("surface")
+position = Vector3(0.031000, 1.629000, 0.109000)
+mesh = ExtResource("BinderHead")
+material_override = ExtResource("workwear")
+
+[node name="Smile" type="MeshInstance3D" parent="Room14/Visitor/Head"]
+mesh = ExtResource("BinderSmile")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+
+[node name="Hush" type="MeshInstance3D" parent="Room14/Visitor/Head"]
+mesh = ExtResource("BinderHush")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+visible = false
+
+[node name="Glance" type="MeshInstance3D" parent="Room14/Visitor/Head"]
+mesh = ExtResource("BinderGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+
+[node name="Half" type="MeshInstance3D" parent="Room14/Visitor/Head"]
+mesh = ExtResource("BinderHalf")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+visible = false
+
+[node name="BrowL" type="MeshInstance3D" parent="Room14/Visitor/Head"]
+mesh = ExtResource("BinderBrowL")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+
+[node name="BrowR" type="MeshInstance3D" parent="Room14/Visitor/Head"]
+mesh = ExtResource("BinderBrowR")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room14/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room14/Visitor/West"]
-mesh = ExtResource("PrinterJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room14/Visitor/West"]
-mesh = ExtResource("PrinterUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room14/Visitor/West"]
-mesh = ExtResource("PrinterFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room14/Visitor/West"]
-mesh = ExtResource("PrinterPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room14/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room14/Visitor/West/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/West/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room14/Visitor/West/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/West/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room14/Visitor/West/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/West/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room14/Visitor/West/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/West/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room14/Visitor/West/Palm"]
-position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.059640, -0.011000, 0.066000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/West/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room14/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room14/Visitor/East"]
-mesh = ExtResource("PrinterJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room14/Visitor/East"]
-mesh = ExtResource("PrinterUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room14/Visitor/East"]
-mesh = ExtResource("PrinterFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room14/Visitor/East"]
-mesh = ExtResource("PrinterPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room14/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room14/Visitor/East/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/East/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room14/Visitor/East/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/East/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room14/Visitor/East/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/East/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room14/Visitor/East/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/East/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room14/Visitor/East/Palm"]
-position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.059640, -0.011000, 0.066000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room14/Visitor/East/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Cage-1" type="MeshInstance3D" parent="Room14"]
@@ -3066,6 +3120,12 @@ light_color = Color(0.291, 0.581, 1, 1)
 light_energy = 1.406
 omni_range = 3.847
 
+[node name="Desk" type="OmniLight3D" parent="Room14"]
+position = Vector3(-0.857000, 1.561000, -0.710000)
+light_color = Color(1, 0.896, 0.72, 1)
+light_energy = 0.739
+omni_range = 2.196
+
 [node name="Contract" type="Node3D" parent="Room14"]
 
 [node name="Tray-1" type="MeshInstance3D" parent="Room14/Contract"]
@@ -3075,8 +3135,8 @@ material_override = ExtResource("surface")
 
 [node name="Original" type="MeshInstance3D" parent="Room14/Contract"]
 position = Vector3(-1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Original")
-material_override = ExtResource("surface")
+mesh = ExtResource("Deckle")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Bun" type="MeshInstance3D" parent="Room14/Contract/Original"]
@@ -3128,8 +3188,8 @@ material_override = ExtResource("surface")
 
 [node name="Carbon" type="MeshInstance3D" parent="Room14/Contract"]
 position = Vector3(1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Carbon")
-material_override = ExtResource("surface")
+mesh = ExtResource("CarbonBlue")
+material_override = ExtResource("workwear")
 visible = false
 instance_shader_parameters/finish_tint = Vector4(0.269, 0.826, 1.566, 0.067)
 
@@ -3507,8 +3567,8 @@ material_override = ExtResource("surface")
 
 [node name="Original" type="MeshInstance3D" parent="Room15/Contract"]
 position = Vector3(-1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Original")
-material_override = ExtResource("surface")
+mesh = ExtResource("Deckle")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Bun" type="MeshInstance3D" parent="Room15/Contract/Original"]
@@ -3560,8 +3620,8 @@ material_override = ExtResource("surface")
 
 [node name="Carbon" type="MeshInstance3D" parent="Room15/Contract"]
 position = Vector3(1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Carbon")
-material_override = ExtResource("surface")
+mesh = ExtResource("CarbonBlue")
+material_override = ExtResource("workwear")
 visible = false
 instance_shader_parameters/finish_tint = Vector4(0.269, 0.826, 1.566, 0.067)
 
@@ -3935,8 +3995,8 @@ material_override = ExtResource("surface")
 
 [node name="Original" type="MeshInstance3D" parent="Room16/Contract"]
 position = Vector3(-1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Original")
-material_override = ExtResource("surface")
+mesh = ExtResource("Deckle")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Bun" type="MeshInstance3D" parent="Room16/Contract/Original"]
@@ -3988,8 +4048,8 @@ material_override = ExtResource("surface")
 
 [node name="Carbon" type="MeshInstance3D" parent="Room16/Contract"]
 position = Vector3(1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Carbon")
-material_override = ExtResource("surface")
+mesh = ExtResource("CarbonBlue")
+material_override = ExtResource("workwear")
 visible = false
 instance_shader_parameters/finish_tint = Vector4(0.269, 0.826, 1.566, 0.067)
 
@@ -4243,8 +4303,8 @@ material_override = ExtResource("surface")
 
 [node name="Original" type="MeshInstance3D" parent="Room17/Contract"]
 position = Vector3(-1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Original")
-material_override = ExtResource("surface")
+mesh = ExtResource("Deckle")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Bun" type="MeshInstance3D" parent="Room17/Contract/Original"]
@@ -4296,8 +4356,8 @@ material_override = ExtResource("surface")
 
 [node name="Carbon" type="MeshInstance3D" parent="Room17/Contract"]
 position = Vector3(1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Carbon")
-material_override = ExtResource("surface")
+mesh = ExtResource("CarbonBlue")
+material_override = ExtResource("workwear")
 visible = false
 instance_shader_parameters/finish_tint = Vector4(0.269, 0.826, 1.566, 0.067)
 
@@ -4608,8 +4668,8 @@ material_override = ExtResource("surface")
 
 [node name="Original" type="MeshInstance3D" parent="Room18/Contract"]
 position = Vector3(-1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Original")
-material_override = ExtResource("surface")
+mesh = ExtResource("Deckle")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Bun" type="MeshInstance3D" parent="Room18/Contract/Original"]
@@ -4661,8 +4721,8 @@ material_override = ExtResource("surface")
 
 [node name="Carbon" type="MeshInstance3D" parent="Room18/Contract"]
 position = Vector3(1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Carbon")
-material_override = ExtResource("surface")
+mesh = ExtResource("CarbonBlue")
+material_override = ExtResource("workwear")
 visible = false
 instance_shader_parameters/finish_tint = Vector4(0.269, 0.826, 1.566, 0.067)
 
@@ -5027,8 +5087,8 @@ material_override = ExtResource("surface")
 
 [node name="Original" type="MeshInstance3D" parent="Room19/Contract"]
 position = Vector3(-1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Original")
-material_override = ExtResource("surface")
+mesh = ExtResource("Deckle")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Bun" type="MeshInstance3D" parent="Room19/Contract/Original"]
@@ -5080,8 +5140,8 @@ material_override = ExtResource("surface")
 
 [node name="Carbon" type="MeshInstance3D" parent="Room19/Contract"]
 position = Vector3(1.310000, 0.156000, 0.635000)
-mesh = ExtResource("Carbon")
-material_override = ExtResource("surface")
+mesh = ExtResource("CarbonBlue")
+material_override = ExtResource("workwear")
 visible = false
 instance_shader_parameters/finish_tint = Vector4(0.269, 0.826, 1.566, 0.067)
 
@@ -5344,184 +5404,201 @@ omni_range = 3.527
 visible = false
 
 [node name="World" type="MeshInstance3D" parent="Room20"]
-mesh = ExtResource("PaleHall")
+mesh = ExtResource("Mooring")
 material_override = ExtResource("surface")
 cast_shadow = 0
+
+instance_shader_parameters/finish_tint = Vector4(0.338,0.471,0.573,0.075)
+instance_shader_parameters/flame = 0.411
 
 [node name="Visitor" type="Node3D" parent="Room20"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
-metadata/portrait = &"Guest"
+metadata/portrait = &"Caller"
 
 [node name="Body" type="MeshInstance3D" parent="Room20/Visitor"]
-mesh = ExtResource("GuestCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room20/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("GuestHead")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 1.590000, 0.047000)
+mesh = ExtResource("CallerHead")
+material_override = ExtResource("workwear")
+
+[node name="Mask" type="MeshInstance3D" parent="Room20/Visitor/Head"]
+mesh = ExtResource("CallerMask")
+material_override = ExtResource("workwear")
 
 [node name="West" type="Node3D" parent="Room20/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room20/Visitor/West"]
-mesh = ExtResource("GuestJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room20/Visitor/West"]
-mesh = ExtResource("GuestUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room20/Visitor/West"]
-mesh = ExtResource("GuestFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room20/Visitor/West"]
-mesh = ExtResource("GuestPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room20/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room20/Visitor/West/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/West/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room20/Visitor/West/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/West/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room20/Visitor/West/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/West/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room20/Visitor/West/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/West/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room20/Visitor/West/Palm"]
-position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.061060, -0.011000, 0.066000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/West/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room20/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room20/Visitor/East"]
-mesh = ExtResource("GuestJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room20/Visitor/East"]
-mesh = ExtResource("GuestUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room20/Visitor/East"]
-mesh = ExtResource("GuestFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room20/Visitor/East"]
-mesh = ExtResource("GuestPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room20/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room20/Visitor/East/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/East/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room20/Visitor/East/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/East/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room20/Visitor/East/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/East/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room20/Visitor/East/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/East/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room20/Visitor/East/Palm"]
-position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.061060, -0.011000, 0.066000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Room20/Visitor/East/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Cup" type="MeshInstance3D" parent="Room20"]
@@ -5567,25 +5644,25 @@ instance_shader_parameters/phase = 8.16
 
 [node name="Glove-1" type="MeshInstance3D" parent="Room20"]
 position = Vector3(-1.324000, 0.111000, 0.473000)
-mesh = ExtResource("Glove")
-material_override = ExtResource("surface")
+mesh = ExtResource("TossedGlove")
+material_override = ExtResource("workwear")
 
 [node name="Coast-1" type="OmniLight3D" parent="Room20"]
 position = Vector3(-1.612000, 1.260000, -2.348000)
-light_color = Color(0.561, 0.827, 1, 1)
-light_energy = 1.171
-omni_range = 3.292
+light_color = Color(0.411, 0.639, 1, 1)
+light_energy = 0.713
+omni_range = 2.806
 
 [node name="Glove1" type="MeshInstance3D" parent="Room20"]
 position = Vector3(1.324000, 0.111000, 0.473000)
-mesh = ExtResource("Glove")
-material_override = ExtResource("surface")
+mesh = ExtResource("TossedGlove")
+material_override = ExtResource("workwear")
 
 [node name="Coast1" type="OmniLight3D" parent="Room20"]
 position = Vector3(1.612000, 1.260000, -2.348000)
-light_color = Color(0.561, 0.827, 1, 1)
-light_energy = 1.171
-omni_range = 3.292
+light_color = Color(0.411, 0.639, 1, 1)
+light_energy = 0.713
+omni_range = 2.806
 
 [node name="Page" type="MeshInstance3D" parent="Room20"]
 mesh = ExtResource("PrimerLeaf")
@@ -5845,183 +5922,197 @@ visible = false
 [node name="Visitor" type="Node3D" parent="Dinner/Welcome"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
-metadata/portrait = &"Guest"
+metadata/portrait = &"Caller"
 
 [node name="Body" type="MeshInstance3D" parent="Dinner/Welcome/Visitor"]
-mesh = ExtResource("GuestCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Dinner/Welcome/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("GuestHead")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 1.590000, 0.047000)
+mesh = ExtResource("CallerHead")
+material_override = ExtResource("workwear")
+
+[node name="Mask" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/Head"]
+mesh = ExtResource("CallerMask")
+material_override = ExtResource("workwear")
 
 [node name="West" type="Node3D" parent="Dinner/Welcome/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West"]
-mesh = ExtResource("GuestJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West"]
-mesh = ExtResource("GuestUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West"]
-mesh = ExtResource("GuestFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West"]
-mesh = ExtResource("GuestPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Dinner/Welcome/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm"]
-position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.061060, -0.011000, 0.066000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/West/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Dinner/Welcome/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East"]
-mesh = ExtResource("GuestJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East"]
-mesh = ExtResource("GuestUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East"]
-mesh = ExtResource("GuestFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East"]
-mesh = ExtResource("GuestPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("CallerPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Dinner/Welcome/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.064500, 0.002000, 0.140000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm"]
-position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("GuestPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.061060, -0.011000, 0.066000)
+mesh = ExtResource("CallerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Welcome/Visitor/East/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("GuestTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.087000)
+mesh = ExtResource("CallerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Glove" type="MeshInstance3D" parent="Dinner/Welcome"]
 position = Vector3(-0.935000, 0.135000, -0.933000)
-mesh = ExtResource("Glove")
-material_override = ExtResource("surface")
+mesh = ExtResource("TossedGlove")
+material_override = ExtResource("workwear")
 
 [node name="Drop0" type="MeshInstance3D" parent="Dinner/Welcome"]
 mesh = ExtResource("Drip")
@@ -6259,177 +6350,219 @@ rotation = Vector3(0,1.570796,0)
 [node name="Visitor" type="Node3D" parent="Dinner/Successor"]
 position = Vector3(0.000000, 0.000000, 1.931000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
-metadata/portrait = &"Printer"
+metadata/portrait = &"Binder"
 
 [node name="Body" type="MeshInstance3D" parent="Dinner/Successor/Visitor"]
-mesh = ExtResource("PrinterCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Dinner/Successor/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("PrinterHead")
-material_override = ExtResource("surface")
+position = Vector3(0.031000, 1.629000, 0.109000)
+mesh = ExtResource("BinderHead")
+material_override = ExtResource("workwear")
+
+[node name="Smile" type="MeshInstance3D" parent="Dinner/Successor/Visitor/Head"]
+mesh = ExtResource("BinderSmile")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+
+[node name="Hush" type="MeshInstance3D" parent="Dinner/Successor/Visitor/Head"]
+mesh = ExtResource("BinderHush")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+visible = false
+
+[node name="Glance" type="MeshInstance3D" parent="Dinner/Successor/Visitor/Head"]
+mesh = ExtResource("BinderGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+
+[node name="Half" type="MeshInstance3D" parent="Dinner/Successor/Visitor/Head"]
+mesh = ExtResource("BinderHalf")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+visible = false
+
+[node name="BrowL" type="MeshInstance3D" parent="Dinner/Successor/Visitor/Head"]
+mesh = ExtResource("BinderBrowL")
+material_override = ExtResource("workwear")
+cast_shadow = 0
+
+[node name="BrowR" type="MeshInstance3D" parent="Dinner/Successor/Visitor/Head"]
+mesh = ExtResource("BinderBrowR")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Dinner/Successor/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West"]
-mesh = ExtResource("PrinterJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West"]
-mesh = ExtResource("PrinterUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West"]
-mesh = ExtResource("PrinterFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West"]
-mesh = ExtResource("PrinterPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Dinner/Successor/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm"]
-position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.059640, -0.011000, 0.066000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/West/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Dinner/Successor/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East"]
-mesh = ExtResource("PrinterJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East"]
-mesh = ExtResource("PrinterUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East"]
-mesh = ExtResource("PrinterFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East"]
-mesh = ExtResource("PrinterPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("BinderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Dinner/Successor/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm"]
-position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.991000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm/Finger0"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm"]
-position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 1.061000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm/Finger1"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm"]
-position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.021000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.988000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm/Finger2"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm"]
-position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(0.063000, 0.002000, 0.134000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.837000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm/Finger3"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm"]
-position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("PrinterPhalanx")
-material_override = ExtResource("surface")
+position = Vector3(-0.059640, -0.011000, 0.066000)
+mesh = ExtResource("BinderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
+scale = Vector3(1.000000, 1.000000, 0.854000)
 
 [node name="Tip" type="MeshInstance3D" parent="Dinner/Successor/Visitor/East/Palm/Finger4"]
-position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PrinterTip")
-material_override = ExtResource("surface")
+position = Vector3(0.000000, 0.001000, 0.090000)
+mesh = ExtResource("BinderInkTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Chair" type="MeshInstance3D" parent="Dinner/Successor"]
