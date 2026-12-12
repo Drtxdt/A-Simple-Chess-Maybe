@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对面坐着谁　·　一本可以翻的实机记录</title>
+<style>
+:root{--ink:#211915;--pale:#eee0bd;--wax:#923522;--brass:#dba767;--linen:#c3ad8b;--night:#151315;--stroke:#473a30;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--night);color:#f8ecd5;font:16px/1.75 "Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}
+main,header,footer{max-width:1310px;margin:auto;padding:0 5vw}header,section,footer{border-bottom:1px solid var(--stroke)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:17px}header strong,.name,h1,h2,h3,.big{font-family:"Songti SC","STSong","SimSun",serif}header strong{font-size:18px;font-weight:500}nav{display:flex;gap:24px;font-size:14px;color:var(--linen)}nav a:hover{color:white}section{padding-block:60px}#stage{padding-top:39px}.kicker,figcaption,small,.caption,.roll{font-size:13px;letter-spacing:.045em;color:var(--linen)}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(42px,5.9vw,88px);line-height:1.27;font-weight:500;letter-spacing:.05em}h2{font-size:clamp(29px,3.5vw,47px);font-weight:500;line-height:1.4;letter-spacing:.045em}h3{font-size:25px;font-weight:500;line-height:1.5}p{margin:.78em 0;color:#d4c9b7;max-width:69ch}
+.kicker{color:var(--brass);letter-spacing:.15em;margin-bottom:10px}button,select{color:inherit;font:inherit;font-size:15px;cursor:pointer;background:#211d1a;border:1px solid #544437;border-radius:3px;padding:8px 15px;min-height:41px;transition:background .12s}button:hover,button[aria-pressed=true]{color:white;border-color:#bf7955;background:#803322}button:disabled{opacity:.45;cursor:default}button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #6ecbda;outline-offset:3px}button b,.numeral{font:17px/1.6 Georgia,serif;color:#deb276;margin-right:8px}
+input{accent-color:#bd7042;cursor:pointer}button img{display:block;width:100%}select{max-width:100%;width:100%}
+.picker,.actions,.tabs{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:18px 0}.picker{margin:25px 0 20px}.picker button{flex:1;padding:12px 13px;text-align:left;display:flex;align-items:baseline;justify-content:space-between;gap:10px}.picker button small{color:#e3c89f}.picker .name{font-size:20px;white-space:nowrap}.seal{font:bold 15px/1.05 SimSun,serif;color:#f4dcb0;display:grid;grid-template-columns:1fr 1fr;place-content:center;background:var(--wax);padding:5px 6px;letter-spacing:1px;outline:1px solid #d68556;outline-offset:-4px;transform:rotate(-5deg)}
+.titleline{display:flex;align-items:center;gap:17px}.spread{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(248px,1fr);gap:3.2%;align-items:start}.boardspread{display:grid;grid-template-columns:minmax(300px,1fr) minmax(280px,1fr);gap:5%;align-items:center}.aside{padding:3px 0}.aside .big{font-size:24px;line-height:1.5}.aside p{font-size:15px}
+img,video{max-width:100%}video,.photo,.compare{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:black;border:1px solid #594931;border-radius:3px}video{border:0;max-height:74vh}
+.cap{margin-top:8px;overflow-wrap:anywhere;line-height:1.6;display:flex;justify-content:space-between;gap:10px}.cap a{color:#e5b977;white-space:nowrap}.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:18px}.strip button{padding:3px;background:#1b1716;color:#dccbb2;border-color:transparent;font-size:14px}.strip button[aria-pressed=true]{border-color:var(--brass);color:#ffdda8}.strip span{display:block;padding:4px 0 2px}.photo{cursor:zoom-in;object-fit:contain}.compare{position:relative;overflow:hidden}.compare img{width:100%;height:100%;display:block;position:absolute;inset:0}.compare .after{clip-path:inset(0 0 0 var(--split))}.compare .hair{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#ffdeaa;box-shadow:0 0 6px #331608}.compare .hair:after{content:"‹ ›";display:grid;place-content:center;position:absolute;top:47%;left:-18px;border:1px solid #ffc684;border-radius:50%;width:36px;height:36px;background:#170f0bde;color:#f4cf91;font-size:20px}.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}.compare:focus-within{outline:3px solid #79d8e5}.tag{position:absolute;background:#171310da;padding:3px 9px;color:#efce93;bottom:6px;font-size:13px}.tag.old{left:6px}.tag.new{right:6px}
+.aside ul{padding-left:20px;color:#c7b696;font-size:15px}.line{border-top:1px solid var(--stroke);margin-top:30px;padding-top:21px}.cue{padding-inline-start:13px;border-left:2px solid var(--brass)}
+#board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));box-shadow:0 0 0 5px #392416,0 0 0 6px #bf8951,0 0 0 13px #291c17;margin:17px 13px;aspect-ratio:1;container-type:inline-size;background:#dcbd8a}.cell{display:grid;place-items:center;position:relative;line-height:1}.cell.w{background:#e5c994}.cell.b{background:#986638}.cell.src{background:#ad9253}.cell.dst{box-shadow:inset 0 0 0 4px #f8b644;background:#bd7134}
+.man{font-family:"Segoe UI Symbol","DejaVu Sans",serif;color:#201713;font-size:9.1cqw;text-shadow:0 1px 0 #fedb99}.man.white{color:#fff6dc;-webkit-text-stroke:1.4px #413022;text-shadow:0 2px 1px #462c1e}.odd,.rock{display:grid;place-content:center;font:bold 5.75cqw SimSun,serif;background:#6e2218;border:2px double #dc9255;color:#ffe3b8;border-radius:50%;width:8cqw;height:8cqw}.rock{background:#554438;color:white;border-radius:1px;border:2px solid #32221b;font-size:4.7cqw}.rock.bun{background:#f4cb85;color:#71451c;border:2px solid #7e511c;border-radius:50%}.file,.rank{position:absolute;color:#4c2b17;font:600 2.6cqw Georgia}.file{right:4px;bottom:2px}.rank{left:3px;top:2px}.b .file,.b .rank{color:#f7d9a4}
+#moves{display:flex;flex-wrap:wrap;gap:4px;max-height:184px;overflow:auto;margin:13px 0}#moves button{font:14px Consolas,monospace;min-height:32px;padding:5px 9px}#moves button.mine{border-bottom:2px solid #b98047}#moves button[aria-pressed=true]{background:#913522}#moves button.rep{color:#99d7ed}#ply{font-size:22px;margin:12px 0 7px}#rights{min-height:51px;font-size:15px;color:#b7d7e1}.step{display:flex;gap:10px;align-items:center;margin-top:19px}.step input{flex:1;min-width:60px}.step button{white-space:nowrap}
+details>summary{cursor:pointer;color:#dfb372;margin:15px 0;font-size:16px}details>summary:hover{color:white}code{font:13px/1.8 Consolas,monospace;word-break:break-all;color:#cfb897}table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:8px 13px;border-bottom:1px solid var(--stroke);text-align:left;white-space:nowrap;font-variant-numeric:tabular-nums}th{color:var(--brass);font-weight:400}.scroll{overflow:auto}footer{padding-block:36px;color:#dfb372}
+dialog{color:#f1dfbf;background:#151315;border:1px solid #95653f;max-width:min(1520px,96vw);width:96vw;padding:15px}dialog::backdrop{background:#0b0908eb}dialog img{display:block;width:100%;max-height:77vh;object-fit:contain}dialog button{float:right}#zoomcap{font-size:14px;margin:9px 60px 0 0;overflow-wrap:anywhere}.muted{color:var(--linen)}[hidden]{display:none!important}
+@media(max-width:840px){.spread,.boardspread{display:block}.aside{margin-top:17px}.strip{grid-template-columns:repeat(3,1fr)}.picker button{padding:9px 10px}section{padding-block:35px}nav{gap:15px}.step button{padding-inline:10px}#board{max-width:515px}.cap{flex-wrap:wrap}.man.white{-webkit-text-stroke:.8px #413022}header{gap:14px}h1{font-size:clamp(32px,9vw,66px)}}
+</style></head><body id="home">
+<header><div class="titleline"><div class="seal"><span>王</span><span>庭</span><span>留</span><span>存</span></div><strong>一个简单的国际象棋……也许</strong></div>
+<nav><a href="#stage">三桌</a><a href="#bodies">试镜</a><a href="#games">实谱</a><a href="#book">留痕</a><a href="#curtain">晚餐</a><a href="#source">验收</a></nav></header>
+<main>
+<section id="stage">
+<div class="kicker" id="version"></div><h1>对面坐着谁</h1>
+<p>您拿馍挡住车，陈嫂也掰了一小块。等她松手，看看黑后还够不够得着 e3。</p>
+<div class="picker" id="stages"></div>
+<div class="spread"><div><video id="action" preload="metadata" controls playsinline muted></video><figcaption id="acap" class="cap"></figcaption></div>
+<div class="aside"><div id="an" class="kicker"></div><h3 id="title"></h3><p id="note"></p><p id="impact" class="cue"></p><small id="aply"></small></div></div>
+<div class="strip" id="frames"></div><small>点关键帧可放大。三桌以独立重摆开局，使用实际规则、对手应手和演出时钟。第 20 桌含后期场景。</small>
+</section>
+<section id="bodies">
+<div class="kicker">第二折　/　同一副旧棋</div><h2>不看帽子，还认得出谁？</h2>
+<div class="tabs" id="people"></div>
+<div class="spread"><div>
+<div class="compare" id="pair"><img id="old" alt="原版"><img id="new" alt="新版" class="after"><span class="hair"></span><span class="tag old">0.6 · RC5</span><span class="tag new">0.7 · RC1</span><input type="range" min="0" max="100" value="50" id="split" aria-label="左右分隔"></div>
+<figcaption class="cap" id="pcap"></figcaption></div>
+<div class="aside"><h3 id="person"></h3><p id="shape"></p><p id="gesture" class="cue"></p><small>左右拖动竖线，或选中后按方向键。两边使用同一份 0.6 开局，镜头位置、视角和执子方向逐项核对。界面暂时收起。</small></div></div>
+<div class="line"><h3>掌心、剪影和六个动作</h3><p>下方是创作副本中的 Godot 试镜。点开看原画幅和镜头出处。</p><div class="strip" id="cast"></div></div>
+</section>
+<section id="games">
+<div class="kicker">第三折　/　六场主战　·　含着法与分岔剧透</div><h2>再给您一盘</h2><p id="gamesnote"></p>
+<div class="tabs" id="seats"></div>
+<div class="boardspread">
+<div><div id="board" aria-label="逐手演示棋盘"></div><div class="step"><button id="prev">上一手</button><input type="range" id="step" min="0" aria-label="棋谱进度"><button id="next">下一手</button></div></div>
+<div class="aside"><h3 id="rtitle"></h3><p id="rtip"></p><select aria-label="选择一份实谱" id="lines"></select><div class="big" id="ply"></div><div id="rights"></div><div id="moves"></div><small id="why"></small>
+<details><summary>开局、执子与记谱</summary><code id="fen"></code><p>棋盘从执子方看。金边是刚到的格子，着法下划线表示玩家行动。B 掰馍，M 熔城，+ 是正联，− 是副联。蓝字标出用牌。每一路都可停在任何一手。</p></details></div>
+</div><div class="line"><h3>同一页的两种摆法</h3><div class="strip" id="copies"></div><small>在签名原件的隔离副本上点「重摆此局」与「另摆私稿」。这里始终展示该册的起点。上方选中的另一份历史可能不同。</small></div>
+</section>
+<section id="book">
+<div class="kicker">第四折　/　按过手印的那张纸</div><h2>上一桌留下了什么</h2><div class="tabs" id="threads"></div><div class="spread">
+<figure><img id="prop" class="photo" alt=""><figcaption class="cap" id="objcap"></figcaption></figure><div class="aside"><h3 id="objtitle"></h3><p id="objtext"></p><div class="actions" id="pins"></div></div></div>
+</section>
+<section id="curtain">
+<div class="kicker">尾声　/　有剧透</div><h2>把话说完，再起身</h2>
+<details id="spoilers"><summary>展开邀请与五个结局的录像</summary>
+<div class="tabs" id="endings"></div>
+<div class="spread"><div><video id="endfilm" controls preload="metadata" playsinline muted></video><figcaption class="cap" id="ecap"></figcaption></div>
+<div class="aside"><h3 id="ename"></h3><p id="etext"></p><div class="tabs" id="speed"></div><small id="enote"></small></div></div>
+<div class="strip" id="beats"></div><small>上方逐段停留图取自正常阅读流程，点开可看整张。录像中快读和慢读各从头走一次。</small>
+</details></section>
+<section id="source">
+<div class="kicker">留底　/　Windows x64　·　无声</div><h2>这台电脑上发生的事</h2>
+<p>Intel Core i9-13900HX，RTX 4070 Laptop，Windows 11。Godot 4.7.2，Forward+，Vulkan，1920 × 1080，系统报告 144 DPI。普通镜头，默认质量。进程启动到标题首帧，冷启动 12.31 秒，热启动 3.46 秒。</p>
+<div class="scroll"><table><thead><tr><th>缓存</th><th>场景</th><th>视口 CPU</th><th>视口 GPU</th><th>提交间隔</th><th>间隔超过 50 ms</th></tr></thead><tbody id="perf"></tbody></table></div>
+<p>前三项时间列为第 95 百分位，单位毫秒。冷启动只清空游戏自己的测试缓存。启动至标题间冷、热各有 6 次和 2 次超过 50 毫秒的提交间隔。未测显示器扫描与点击延迟，未测集显。录像以 24 帧每秒推进并逐帧读取，与性能采集分开。</p>
+<p>实机画面来自导出的 Windows 程序，或用相同版本引擎加载该程序的内嵌资源。图注逐张区分。试镜只用于看造型，棋谱图是规则重放的示意。输入由脚本注入，未做真人难度调查。此页在本机即可查看，无需联网。</p>
+<p>候选包 SHA-256<br><code id="digest"></code></p><p>对照包 SHA-256<br><code id="oldhash"></code></p>
+</section>
+</main><footer><a href="#home">↑　回到第一桌</a></footer>
+<dialog id="zoom"><button id="close">合上</button><img id="full" alt=""><div id="zoomcap"></div></dialog>
+<script id="record" type="application/json">@@BOOK@@</script>
+@@MEDIA@@
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const info=JSON.parse($('record').textContent)
+const set=(id,msg)=>$(id).textContent=msg
+const url=id=>'data:'+$(id).type+';base64,'+$(id).textContent
+const image=k=>url(info.pics[k][0])
+const tags=(node,val)=>node.setAttribute('aria-pressed',String(val))
+const make=(type,text,cls='')=>{const n=document.createElement(type);n.textContent=text;n.className=cls;return n}
+function buttons(row,words,pick,start=0){
+ const place=$(row)
+ place.replaceChildren()
+ const items=words.map((word,i)=>{
+  const b=make('button','')
+  if(Array.isArray(word)){
+   const left=make('span',word[1],'name')
+   left.prepend(make('b',word[0]))
+   b.append(left,make('small',word[2]))
+  }else b.textContent=word
+  b.onclick=()=>select(i)
+  place.append(b)
+  return b
+ })
+ function select(i){items.forEach((b,j)=>tags(b,i===j));pick(i)}
+ select(start)
+}
+function full(k,caption){
+ $('full').src=image(k)
+ $('full').alt=caption
+ set('zoomcap',caption+'　/　'+info.pics[k][1]+'　/　原帧 SHA-256　'+info.pics[k][2])
+ $('zoom').showModal()
+}
+$('close').onclick=()=>$('zoom').close()
+$('zoom').onclick=e=>{if(e.target===$('zoom'))$('zoom').close()}
+function strip(node,items){
+ const place=$(node)
+ place.replaceChildren()
+ place.style.gridTemplateColumns=items.length==3?'repeat(3,1fr)':''
+ for(const [k,name] of items){
+  const b=make('button',''),pic=make('img','')
+  b.title=info.pics[k][1]
+  b.setAttribute('aria-label',name+'　'+b.title)
+  pic.src=image(k);pic.alt='';pic.loading='lazy'
+  b.append(pic,make('span',name))
+  b.onclick=()=>full(k,name)
+  place.append(b)
+ }
+}
+const links={}
+function film(node,cap,k,poster){
+ const v=$(node),m=info.clips[k]
+ v.pause()
+ if(!links[k]){
+  const raw=atob($(m.stream).textContent)
+  const bytes=new Uint8Array(raw.length)
+  for(let i=0;i<bytes.length;i++)bytes[i]=raw.charCodeAt(i)
+  links[k]=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}))
+ }
+ v.poster=image(poster)
+ v.src=links[k];v.load()
+ const link=make('a','保存这段录像 ↓')
+ link.href=links[k];link.download=k+'.mp4'
+ const name=info.title+' · EXE · '+k+' · '+m.seconds.toFixed(2)+' 秒 · 24 fps'
+ $(cap).replaceChildren(make('span',name),link)
+ v.onplay=()=>{document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})}
+}
+set('version',info.title+'　/　实机与棋谱　·　2026.12.13')
+set('digest',info.digest);set('oldhash',info.old)
+const actors=[
+ ['06','陈嫂','再热一回','“这下，您过不来了。”','黑王正被 h5 的车将军。您把馍放到 g5，挡住这一将。陈嫂掀开笼盖，自己也掰了一块。','看 d4。原本从 b6 指向 e3 的斜线到这里就断了。','bread','bread_1 bread_3 bread_4 bread_5 bread_7 bread_return','窗光 掰开 送到格上 截线 停手 交还','cook','肩背向前压，面粉落在袖子外面。她揉面时手掌朝下，关节比掌心亮。','她先找黑王的出路。收手时手指先松开，笑意也跟着淡了一点。'],
+ ['14','桂生','一式两份','蓝纸给谁','e5 的馍挡将，也借了炮的力。桂生按住正联，把另一半慢慢撕下来。那张蓝纸上写的是对面的权利。','桂生随即在 d5 用掉副联。正联和副联只在这两手之间共用一次编号。','paper','press_before press_3 press_5 copy_3 copy_5 copy_return','落子以前 撕开 两个去处 副联生效 收纸 交还','binder','窄肩，一边眉骨比另一边高。眼镜压住纸边的高光，指甲缝里还留着蓝墨。','她总是先看签名。保护正联的手压得很低，递副联时另一只手在半路停了一下。'],
+ ['20','末客','最后的礼节','杯底离开桌面','先看杯子。再看匣里六枚备用棋，一个一个失去原来的颜色。轮到盘上时，棋子仍在刚才那五格。','等他把碗挪开。您执黑，哪一手都还没走。','visitor','guest_0 guest_2 guest_4 guest_7 guest_9 guest_return','杯底 袖口 棋匣 五子在位 停留 交还','caller','面罩与肩膀之间刻意留空。袖口很重，手腕却像没有东西撑着。','他很少动。接杯时手指先合拢，汤烫到手的那一刻，整副面罩才抬起来。']
+]
+buttons('stages',actors.map(a=>a.slice(0,3)),i=>{
+ const [n,who,title,h,p,q,id,keys,stages]=actors[i]
+ set('an','第 '+n+' 桌　·　'+who);set('title',h);set('note',p);set('impact',q)
+ const frames=keys.split(' ').map((v,j)=>['view720/'+v,stages.split(' ')[j]])
+ film('action','acap',id,frames[2][0])
+ set('aply',info.clips[id].moves.join('　→　')||'0 手　·　落座前后棋局相同')
+ strip('frames',frames)
+})
+function compare(){ $('pair').style.setProperty('--split',$('split').value+'%') }
+$('split').oninput=compare; compare()
+buttons('people',actors.map(a=>a[1]),i=>{
+ const a=actors[i],file='/pair_'+a[0]
+ $('old').src=image('base'+file);$('new').src=image('pair'+file)
+ set('pcap','同镜位　·　第 '+a[0]+' 桌　·　RC5 与 RC1 导出资源　·　1280 × 720')
+ set('person',a[1]);set('shape',a[10]);set('gesture',a[11])
+ strip('cast','silhouette front side hand table look understand shift prop withdraw'.split(' ').map((k,j)=>['art_'+a[9]+'/'+k,'剪影 正面 侧面 手部 等待 观察 会意 形势变化 道具 收手'.split(' ')[j]]))
+})
+const strategy=[
+ [6,'再热一回','拿馍挡将，还是先把王让开？陈嫂在 d4 和 e5 下出的两手，分别挡住后和车。',['bun-6','C:uncover','C:missed-line','draft-back-rank']],
+ [9,'熔城','看 c4 和 e4。车要不要穿墙，得看对面愿不愿意先交出整座城。',['bun-9','exchange-before-melt','rook-too-early','draft-stalemate']],
+ [13,'如何击败这位陛下','翻到 b7。先动后会中叶裁的埋伏，先动别的棋，又可能让白车跑掉。换一本旧谱，他押的是另一手。',['bun-13','take-knight','queen-13','cannon-13','draft-queen']],
+ [14,'一式两份','牌一出，下一手就轮到对方用。看 d5 的馍落下之后，谁还握有正联。',['bun-14','archive-14','quiet-pieces','copy-wrong-square','draft-trade']],
+ [17,'今日来客已尽','同样是后到 e3。前册常添饭，这里拿馍挡。前册惯用归档，对面回收 f4 的马。',['bun-17','archive-17','rook-lost','draft-rook-block']],
+ [18,'请陛下执白','这次您坐在白方。车从 f1 到 e1，旧王会垫一块馍，还是自己走开？试着让后先动。',['bun-18','archive-18','capture-before-check','lose-b-rook','draft-threaten-queen']]
+]
+const labels={'C:uncover':'挪王，露车','C:missed-line':'王误入 e6 后求助','draft-back-rank':'私稿 · 后绕到底线','exchange-before-melt':'先兑子','queen-invasion':'后从 e4 突入','rook-too-early':'车去早了，只剩双王','wrong-turn-through-b4':'后走错了怎样挽回','draft-stalemate':'私稿 · 弃车逼和','take-knight':'先取马','trade-rooks':'兑车','no-sample':'旧谱不足','underpromotion':'换一种升变','cannon-stays':'暂且不动炮','draft-rook':'私稿 · 车','draft-queen':'私稿 · 升后','draft-cannon':'私稿 · 炮','draft-no-sample':'私稿 · 无旧习','quiet-pieces':'先动马','copy-wrong-square':'副联落错一格','let-copy-expire':'让副联过期','pawn-copy':'另一种手牌','draft-trade':'私稿 · 舍副联取车','take-promoted-knight':'抢先吃马','rook-lost':'开局丢车','without-names':'旧册没有留名','home-and-promote':'返乡再升变','draft-rook-block':'私稿 · 改用车挡','capture-before-check':'先吃车再将军','lose-b-rook':'丢掉 b 线车','draft-threaten-queen':'私稿 · 先用后将军','bun-6':'在 g5 挡住车','bun-9':'等乌岑熔城再出车','bun-13':'叶裁押您会吃车'}
+const cards={bun:'添饭',archive:'归档',claim:'认领',remove:'撤界',swap:'换班',home:'返乡'}
+const results={black_win:'黑胜',white_win:'白胜',stalemate:'逼和',dead_position:'死局和棋'}
+let game=null, lines=[]
+const coord=s=>'abcdefgh'[s%8]+(1+Math.floor(s/8))
+const moveName=title=>labels[title]||({bun:'添饭册',archive:'归档册',queen:'升后册',cannon:'用炮册'}[title.split('-')[0]]||title)
+const num=n=>String(n).padStart(2,'0')
+set('gamesnote','这 '+info.scores.verified+' 条记录有 '+info.scores.plies+' 手。您可以拉动棋谱，停在对面还棋以前。每一步的棋子、障碍和手牌都从候选包重算。这里展示的是实谱图解。')
+function readLine(){
+ game=lines[Number($('lines').value)]
+ $('step').max=game.moves.length;set('fen',game.fen)
+ $('moves').replaceChildren()
+ ;['开局',...game.moves].forEach((m,i)=>{
+  const b=make('button',m,(i%2?'mine ':'')+(/^[+-]/.test(m)?'rep':''))
+  b.onclick=()=>draw(i)
+  $('moves').append(b)
+ })
+ draw(0)
+}
+$('lines').onchange=readLine
+function draw(ply){
+ const s=game.frames[ply],mine=game.frames[0].side===1,box=$('board')
+ $('step').value=ply; $('prev').disabled=ply===0; $('next').disabled=ply===game.moves.length
+ const hand=side=>(side||[]).map(c=>cards[c]).join('、')||'—'
+ box.replaceChildren()
+ for(let j=0;j<64;j++){
+  const n=mine?(7-Math.floor(j/8))*8+j%8:Math.floor(j/8)*8+7-j%8
+  const mark=make('div','','cell '+((j%8+Math.floor(j/8))%2?'b':'w')+(n===s.src?' src':n===s.dst?' dst':''))
+  const p=s.cells[n],v=Math.abs(p),q=s.obs[String(n)],name=(p>0?'白':'黑')+' 兵马象车后王炮馬'[v]
+  mark.title=coord(n)+' '+(p?name:q==='bun'?'馍':q?'墙':'')
+  if(v)mark.append(make('span',v<7?' ♟♞♝♜♛♚'[v]:v===7?'炮':'馬',v<7?'man'+(p>0?' white':''):'odd'))
+  if(q)mark.append(make('span',q==='bun'?'馍':'墙','rock '+q))
+  if(j>=56)mark.append(make('span',coord(n)[0],'file'))
+  if(j%8===0)mark.append(make('span',coord(n)[1],'rank'))
+  box.append(mark)
+ }
+ const turn=s.side===1?'白':'黑'
+ set('ply',ply+' / '+game.moves.length+'　'+(ply===game.moves.length?results[game.outcome]:turn+'走'+(s.check?'　·　被将军':'')))
+ set('rights',game.node>=14?'白　'+hand(s.white)+'　　黑　'+hand(s.black)+'　　副联　'+(s.carbon?turn+'方可用「'+cards[s.carbon]+'」':'无'):'横线上的障碍　'+(Object.entries(s.obs).map(([k,v])=>coord(+k)+(v==='bun'?' 馍':' 墙')).join('　')||'无'))
+ ;[...$('moves').children].forEach((b,i)=>tags(b,i===ply))
+ set('why',(mine?'执白':'执黑')+'　·　'+(game.title.startsWith('draft')?'私稿开局，不进正册':'固定种子的示范谱')+'　·　'+game.title)
+}
+$('step').oninput=e=>draw(+e.target.value);$('prev').onclick=()=>draw(+$('step').value-1);$('next').onclick=()=>draw(+$('step').value+1)
+buttons('seats',strategy.map(r=>num(r[0])+'　'+r[1]),i=>{
+ const [n,name,tip,priority]=strategy[i],rank=a=>priority.includes(a.title)?priority.indexOf(a.title):100
+ set('rtitle',name);set('rtip',tip)
+ lines=info.scores.games.filter(g=>g.node===n).sort((a,b)=>rank(a)-rank(b))
+ $('lines').replaceChildren(...lines.map((g,j)=>new Option(moveName(g.title)+'　/　'+g.moves.length+' 手',j)))
+ readLine()
+ strip('copies',['page','play','draft'].map((k,j)=>['album/'+k+'_'+num(n),['时间线','照原谱','另摆私稿'][j]]))
+})
+const threads=[
+ ['一张饭条','城楼和门外，各给一碗','陈嫂把两次油印拼成一个圆。闻荻拿它对照两张图，桂生在印坊又翻出这张纸。三张来自同一套选择的独立排练。','objects/meal_split_in objects/at_gate objects/at_press','按印 关口 印坊'],
+ ['一圈蓝纸','垫在王玺里面','桂生试戴后，把这圈纸收在字匣的空格里。等她真要接位时，再从里面取出来。','objects/typecase objects/crown','入匣 接玺'],
+ ['一双旧靴','靴底写着长子','签收时，您可以叫他照着描，也可以让他自己写。看完他的签名，再看那两种笔迹里的「晚」。','objects/boot_eldest objects/boot_name objects/lesson objects/door','照靴底 署名 旧课本 守门人'],
+ ['棋盘上的短签','停在危险的那一格','对面哪枚棋守着这里？蓝纸归谁？前两张取自排练，后三张是同一局厨房棋里按 H 逐层展开的答复。','objects/note_6 objects/note_18 view720/help1 view720/help2 view720/help3','危险 执白 先解将 两条路 试一手'],
+ ['第一册','从空册做到签收','每一步经游戏输入分发。下面这些画面来自纯键盘通关途中的停留。看旧谱和另开重摆期间，先前签下的页始终保留。','keys/01_title keys/03_map keys/04_cannon keys/05_mate keys/07_book keys/08_study keys/12_hint keys/14_reply keys/15_dinner','标题 查攻域 炮 将死 查谱 重摆 问步 应手 签收']
+]
+buttons('threads',threads.map(v=>v[0]),idx=>{
+ const [name,title,txt,str,num]=threads[idx],list=str.split(' '),words=num.split(' ')
+ set('objtitle',title);set('objtext',txt)
+ buttons('pins',words,i=>{
+  const k=list[i]
+  $('prop').src=image(k);$('prop').alt=words[i]
+  set('objcap',info.pics[k][1])
+  $('prop').onclick=()=>full(k,words[i])
+ })
+})
+const ends=[
+ ['welcome','邀请','杯子先被接住。摘了手套，他才问起那五十六年。到「我试试」这句话，手才伸向汤。'],
+ ['ordinary','今日事毕','掀开笼盖，日期透过纸。翻到背面，另一张请帖还空着。'],
+ ['forever','千秋','每户人家都拿到了同一份免役帖。半夜有人叩窗，问谁去接下一班。'],
+ ['successor','白方先行','先往椅子下面看。桂生挪过铅字匣，小满放下靴子。软尺又卷起来了。'],
+ ['joint','各守半夜','迟七把自己的班往后挪。钟摆摇了几下，分针没有再走。第九格里留着一张床。'],
+ ['courtesy','最后的礼节','戍令上的「止」、起身、过门槛、再坐下一桌。慢读保留同行的父亲，快读走处决后的另一条路。']
+]
+let lastVisit=false
+$('spoilers').ontoggle=()=>{
+ if(!$('spoilers').open){$('endfilm').pause();return}
+ if(lastVisit)return
+ lastVisit=true
+ buttons('endings',ends.map(r=>r[1]),i=>{
+  const [name,caption,txt]=ends[i]
+  set('ename',caption);set('etext',txt)
+  buttons('speed',['慢读','快按'],j=>{
+   const id=name+(j?'_fast':'_slow')
+   set('enote',j?'每段 0.25 秒后按一次，只让动作完成。停留 19 帧，再另按一次。':'动作自然结束后再停 3 秒。实际游戏一直等到您确认。')
+   film('endfilm','ecap',id,'ends/'+name+'_1')
+  })
+  const beats=Array.from({length:i===0?3:4},(_,j)=>['ends/'+name+'_'+(j+1),'第 '+(j+1)+' 段'])
+  if(i===5)beats.push(['alone/courtesy_3','独自过门槛'])
+  strip('beats',beats)
+ })
+}
+for(const row of info.rows){const tr=make('tr','');for(const v of row)tr.append(make('td',v));$('perf').append(tr)}
+</script></body></html>

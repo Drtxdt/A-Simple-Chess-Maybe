@@ -1,0 +1,1438 @@
+{
+  "sha256": "8218e67fbfe31cd1a0ffbbd724aef3cd06cc665b2edd518919481ddf926575f4",
+  "exe": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+  "reference": "864b255cd57f67cc568219de7b205ab6794b9b2b04c3d2c8ac2deef1719a2601",
+  "stills": {
+    "base/pair_06": {
+      "file": "tests/output/v07_rc1_base/pair_06.png",
+      "source": "0.6.0 · LastSeat RC5 · 导出资源 / 旧局面同机位 · 隐藏界面 · pair_06",
+      "sha256": "1bf3dc0f95d50a5206d390c64b554d776349ddb8c58ed4a3db29a19306b43a7c"
+    },
+    "base/pair_14": {
+      "file": "tests/output/v07_rc1_base/pair_14.png",
+      "source": "0.6.0 · LastSeat RC5 · 导出资源 / 旧局面同机位 · 隐藏界面 · pair_14",
+      "sha256": "90aa29fcab867885f0aef746af6a07e87d74363a21aff48c7064395f29f6156b"
+    },
+    "base/pair_20": {
+      "file": "tests/output/v07_rc1_base/pair_20.png",
+      "source": "0.6.0 · LastSeat RC5 · 导出资源 / 旧局面同机位 · 隐藏界面 · pair_20",
+      "sha256": "3666fbcbae1bfd65bf6bc61411f23f27937c16796ab1697f600b79f4084e11a6"
+    },
+    "pair/pair_06": {
+      "file": "tests/output/v07_rc1_pair/pair_06.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 旧局面同机位 · 隐藏界面 · pair_06",
+      "sha256": "83b4abd008b5dc0c295b3ddb5829c81ebc573db9ad74ad7f36a71508f97c5d3e"
+    },
+    "pair/pair_14": {
+      "file": "tests/output/v07_rc1_pair/pair_14.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 旧局面同机位 · 隐藏界面 · pair_14",
+      "sha256": "02a6572a6c55564104dfe8918f7961e6458b8e07c25b85f3dcc0b1a250e4bb24"
+    },
+    "pair/pair_20": {
+      "file": "tests/output/v07_rc1_pair/pair_20.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 旧局面同机位 · 隐藏界面 · pair_20",
+      "sha256": "d4fbc4ce662cf900ea31bbf05fb21c741d2d2c670b5588e07d7fb2d8784b2031"
+    },
+    "art_cook/silhouette": {
+      "file": "docs/evidence/v07/art/cook/silhouette.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · silhouette",
+      "sha256": "5db96a0406dd2d1d622db8d60ec43260dcb59ab2bc985438032643d7934b8997"
+    },
+    "art_cook/front": {
+      "file": "docs/evidence/v07/art/cook/front.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · front",
+      "sha256": "b02f3f4a29779556184dca86608958d2141aae014f9da056b0be5ec51fc7bce4"
+    },
+    "art_cook/side": {
+      "file": "docs/evidence/v07/art/cook/side.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · side",
+      "sha256": "02bc845877c77468cd4f30a71ea8a0e3ed38c10893a299b8cc38c9b1ca1017ff"
+    },
+    "art_cook/hand": {
+      "file": "docs/evidence/v07/art/cook/hand.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · hand",
+      "sha256": "09533a3f4ce7210c25ad67a6c5367d3d8a90f2c3a05411cb7ee3f5950ec21dd7"
+    },
+    "art_cook/table": {
+      "file": "docs/evidence/v07/art/cook/table.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · table",
+      "sha256": "39b4df3f9208563f14c0169b8e82be5b9273e35fea6227c8d54ef7df547d5b44"
+    },
+    "art_cook/look": {
+      "file": "docs/evidence/v07/art/cook/look.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · look",
+      "sha256": "9aec6e0dd92c2c3baaf8f7455721be701e2c5e07337140b2aa8957bced2c53d7"
+    },
+    "art_cook/understand": {
+      "file": "docs/evidence/v07/art/cook/understand.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · understand",
+      "sha256": "ca9c8fcfcea57a31fb76ccac2bbaf5d2aa0b41c157facca8dc6f169f6f422674"
+    },
+    "art_cook/shift": {
+      "file": "docs/evidence/v07/art/cook/shift.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · shift",
+      "sha256": "224e29d9a4ef5032f23d06fbc29f5b5c2d406e85867982952c1cc4a39433f63b"
+    },
+    "art_cook/prop": {
+      "file": "docs/evidence/v07/art/cook/prop.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · prop",
+      "sha256": "0f3e83d8bb7ab4feaf25091a680a5bebe4c11df0a6768c4aad70bea8b0bd6738"
+    },
+    "art_cook/withdraw": {
+      "file": "docs/evidence/v07/art/cook/withdraw.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · withdraw",
+      "sha256": "b117de35b7b1429fc0665d716f26e1f39ab07ffc913544ee5dfab26846a4d9d9"
+    },
+    "art_binder/silhouette": {
+      "file": "docs/evidence/v07/art/binder/silhouette.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · silhouette",
+      "sha256": "4ebef71f01e4a6e0bc0fe9eb4b09a3a002a475111c7d255d5fc485916504a470"
+    },
+    "art_binder/front": {
+      "file": "docs/evidence/v07/art/binder/front.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · front",
+      "sha256": "a6e1ca5fbc236860455093d7f3d0116b431e58e393e65bdba28ad90ea6b9733a"
+    },
+    "art_binder/side": {
+      "file": "docs/evidence/v07/art/binder/side.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · side",
+      "sha256": "48cda6101d5e02b3bb2868bd768ebc27008f1f1817d8309b052e49916e7310d3"
+    },
+    "art_binder/hand": {
+      "file": "docs/evidence/v07/art/binder/hand.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · hand",
+      "sha256": "9d73607a4cb9c4418aa7aa8b77ab6b2aff70b73e3505e4e72dd218dd875d4384"
+    },
+    "art_binder/table": {
+      "file": "docs/evidence/v07/art/binder/table.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · table",
+      "sha256": "7deac83406df6edf894f3156c37217750d02ee3b62ebee6c106e24da76c92739"
+    },
+    "art_binder/look": {
+      "file": "docs/evidence/v07/art/binder/look.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · look",
+      "sha256": "fa8295c4c1afd2ca2ce0c05a12b74e93eb20c5e84fc351c7071570cf139480ad"
+    },
+    "art_binder/understand": {
+      "file": "docs/evidence/v07/art/binder/understand.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · understand",
+      "sha256": "3eb8767a51f1e9e50a8b53fa83f25e1f6a09f32106055fb1dd8b0df7f91f38f4"
+    },
+    "art_binder/shift": {
+      "file": "docs/evidence/v07/art/binder/shift.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · shift",
+      "sha256": "fd93f357dde075da791cbf301f5e20801de9288cbc979ad2f74ade1027333987"
+    },
+    "art_binder/prop": {
+      "file": "docs/evidence/v07/art/binder/prop.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · prop",
+      "sha256": "8dfbb8ab2f8c86b769838e4c448c3ad138b6ea39ef96f5e516827e45b782f297"
+    },
+    "art_binder/withdraw": {
+      "file": "docs/evidence/v07/art/binder/withdraw.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · withdraw",
+      "sha256": "874cbe2a369b3e12d7ff42ec50ec049e202a76125136aeaef37aed431d6c4d85"
+    },
+    "art_caller/silhouette": {
+      "file": "docs/evidence/v07/art/caller/silhouette.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · silhouette",
+      "sha256": "c5be9e68ad5f5785e51b11a3b2ee6f811cb68cfcd22a37964c0c191170172bd7"
+    },
+    "art_caller/front": {
+      "file": "docs/evidence/v07/art/caller/front.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · front",
+      "sha256": "ba4907d43e483ffc9b091c8e0177593d12e61166493ae9539f93291a0d0162f8"
+    },
+    "art_caller/side": {
+      "file": "docs/evidence/v07/art/caller/side.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · side",
+      "sha256": "ec6359a0b8862639c79e4612afc2b84d71c4cdb7c9e5f3a435e537f71eae3274"
+    },
+    "art_caller/hand": {
+      "file": "docs/evidence/v07/art/caller/hand.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · hand",
+      "sha256": "9e480bb12e891ecedc63231630074320a80198eb45a48f36a0add6c855902f07"
+    },
+    "art_caller/table": {
+      "file": "docs/evidence/v07/art/caller/table.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · table",
+      "sha256": "5b02362b046da37a2cf5b0a1770e303ad73202a2a632661fb1cbba817b72cd8f"
+    },
+    "art_caller/look": {
+      "file": "docs/evidence/v07/art/caller/look.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · look",
+      "sha256": "a4ffb28161ce85d84ef1160fbe50a02b33c87ada6fad7162d0b34ea53935ad2c"
+    },
+    "art_caller/understand": {
+      "file": "docs/evidence/v07/art/caller/understand.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · understand",
+      "sha256": "c7c414ce30eab5e96e745c27d2ac3d39929dc2ad375cad73d2fa52ae403de595"
+    },
+    "art_caller/shift": {
+      "file": "docs/evidence/v07/art/caller/shift.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · shift",
+      "sha256": "f2abe47fe1d6015cbd6f9980956795af81700e4b64f21fa88b413b9a1e091f2e"
+    },
+    "art_caller/prop": {
+      "file": "docs/evidence/v07/art/caller/prop.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · prop",
+      "sha256": "ab0776930de3aa02bc15509f5f6aa35073403db3ab8cf3621462040e71232813"
+    },
+    "art_caller/withdraw": {
+      "file": "docs/evidence/v07/art/caller/withdraw.png",
+      "source": "造型试验 · 9fb320c 开发副本 · Godot 4.7.2 · 姿势采样 · withdraw",
+      "sha256": "cfa38832a68b8ad88af2e78a199bf5068d6d9311645eafc474ab83fe0dc70bde"
+    },
+    "view720/bread_1": {
+      "file": "tests/output/v07_rc1_view720/bread_1.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · bread_1",
+      "sha256": "573732cf03e2c68edf9119048ec17b1fc8b9d907d04ed309f62f7e17e3171fdf"
+    },
+    "view720/bread_3": {
+      "file": "tests/output/v07_rc1_view720/bread_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · bread_3",
+      "sha256": "1635280833a83ec40e16419d1a74cb794f5f3e5356fa80663e461d22c2d89417"
+    },
+    "view720/bread_4": {
+      "file": "tests/output/v07_rc1_view720/bread_4.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · bread_4",
+      "sha256": "37443683ff4cc604a9fbf36ea088a7279d97f622ba2e812c6ce97d95b936295d"
+    },
+    "view720/bread_5": {
+      "file": "tests/output/v07_rc1_view720/bread_5.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · bread_5",
+      "sha256": "297c489959fa683b0abdd88c3f23f6d06fb6feaf38a9f1a1aea94dfd673133b1"
+    },
+    "view720/bread_7": {
+      "file": "tests/output/v07_rc1_view720/bread_7.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · bread_7",
+      "sha256": "5d0e341581091cb8584153d968daab9c444d8ea477c7bcf4dd4b9e5f60af4377"
+    },
+    "view720/bread_return": {
+      "file": "tests/output/v07_rc1_view720/bread_return.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · bread_return",
+      "sha256": "d2708118db758002903518127847fa800aee189bed98607a59618ba6a97e3b89"
+    },
+    "view720/press_before": {
+      "file": "tests/output/v07_rc1_view720/press_before.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · press_before",
+      "sha256": "930fe17c36eb7e7b39b06479964d5e6610d9ea7373801d56e082985d073e130b"
+    },
+    "view720/press_3": {
+      "file": "tests/output/v07_rc1_view720/press_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · press_3",
+      "sha256": "956a29c754be9b6d4c8f616aa9879aba9dbb438902acb8b368105cc8bd712c1f"
+    },
+    "view720/press_5": {
+      "file": "tests/output/v07_rc1_view720/press_5.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · press_5",
+      "sha256": "73e15e6c7df33812c55ddc5aa102ff8bf8abe9c90f71f67174b61747413f2041"
+    },
+    "view720/copy_3": {
+      "file": "tests/output/v07_rc1_view720/copy_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · copy_3",
+      "sha256": "f45118c1c2bd02129ee431d1c556c89e2fe44f87a7e0d18ac41f83586f161c42"
+    },
+    "view720/copy_5": {
+      "file": "tests/output/v07_rc1_view720/copy_5.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · copy_5",
+      "sha256": "06f20647863f039281fd21ec4a9de8f47a0663eb983e38c49e7438c344eccece"
+    },
+    "view720/copy_return": {
+      "file": "tests/output/v07_rc1_view720/copy_return.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · copy_return",
+      "sha256": "c87f73fd42f33fbc6e2532a57849ff65a89d88e017f8bfe58216d6ba2734164f"
+    },
+    "view720/guest_0": {
+      "file": "tests/output/v07_rc1_view720/guest_0.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · guest_0",
+      "sha256": "1dff9ee0e41e81c18730c27ff3078dfdf3823bf4f10e606b942beaad53776cbe"
+    },
+    "view720/guest_2": {
+      "file": "tests/output/v07_rc1_view720/guest_2.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · guest_2",
+      "sha256": "c00ef141f2647dd9977ecb68b6ebbc998b98e00d1697a6e5398e7f7c7ed6d1e9"
+    },
+    "view720/guest_4": {
+      "file": "tests/output/v07_rc1_view720/guest_4.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · guest_4",
+      "sha256": "4220e348ffa4a6078ce2d1a57b398712b900e64eea9b441c2fce611ee12f237f"
+    },
+    "view720/guest_7": {
+      "file": "tests/output/v07_rc1_view720/guest_7.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · guest_7",
+      "sha256": "1f23d9fada7d31ebc68fce90c8c1723ec780070e67e9cdf6bb9ea0b44ec0a4cc"
+    },
+    "view720/guest_9": {
+      "file": "tests/output/v07_rc1_view720/guest_9.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · guest_9",
+      "sha256": "29a10fcf34ad0bc23ddf109dd018775c6fd0cb5a63e82f1567b370a0b3e3807f"
+    },
+    "view720/guest_return": {
+      "file": "tests/output/v07_rc1_view720/guest_return.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · guest_return",
+      "sha256": "1625a1b7a9f14418400b1332490f6cd7018b2e83b23693d05144dff49704e5d2"
+    },
+    "view720/help1": {
+      "file": "tests/output/v07_rc1_view720/help1.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · help1",
+      "sha256": "4857b9643f1400bfbbe14bc49c5dcf2639fad49462a778aff333abc533cf34d0"
+    },
+    "view720/help2": {
+      "file": "tests/output/v07_rc1_view720/help2.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · help2",
+      "sha256": "cc620ce9305c2485b577021614d1c3007a2a4a1a22c859a92a1e9009324f922e"
+    },
+    "view720/help3": {
+      "file": "tests/output/v07_rc1_view720/help3.png",
+      "source": "0.7.0 · Stagecraft RC1 · EXE / 实局采样 · help3",
+      "sha256": "8a36f2fbaf4b18e11ddcff987ae27214ff5c4a398e95397b89126a9932669b4f"
+    },
+    "album/page_06": {
+      "file": "tests/output/v07_rc1_album/page_06.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · page_06",
+      "sha256": "74d08b294ee29d116a8304a045165e8fed54692f8f8c8e42345a3197f5966dd6"
+    },
+    "album/play_06": {
+      "file": "tests/output/v07_rc1_album/play_06.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · play_06",
+      "sha256": "9a45f9def46bc08a05b54ac0c8af7cfba6decd212433a3ba81b92799f2eeacd7"
+    },
+    "album/draft_06": {
+      "file": "tests/output/v07_rc1_album/draft_06.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · draft_06",
+      "sha256": "b22f6b0b95365a82b7b6948cbbd9d44f4550c6d8852f35fd7efc2c4e24c26c2a"
+    },
+    "album/page_09": {
+      "file": "tests/output/v07_rc1_album/page_09.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · page_09",
+      "sha256": "a5d8316df24c2822b8c690988ddc8053effa89b480c3f6fc2a5d2ec3726e4f3b"
+    },
+    "album/play_09": {
+      "file": "tests/output/v07_rc1_album/play_09.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · play_09",
+      "sha256": "003152a2e19a205e5082b8df3c47ccbcf2bfa5365529544f34c71a7024b5c75b"
+    },
+    "album/draft_09": {
+      "file": "tests/output/v07_rc1_album/draft_09.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · draft_09",
+      "sha256": "7f19bdb5d7ecad470d611e0ea411c6cb6376628f584ad94f67304fdfeca81040"
+    },
+    "album/page_13": {
+      "file": "tests/output/v07_rc1_album/page_13.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · page_13",
+      "sha256": "95d37dd26da0e119f21153be0a12cd9a51ef5966e3ca51d50e0c6a8dfd4f1f16"
+    },
+    "album/play_13": {
+      "file": "tests/output/v07_rc1_album/play_13.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · play_13",
+      "sha256": "65b52ceebc27051a7d07c02c7b8b16de28cad62ec104092924f13b1d5db41f25"
+    },
+    "album/draft_13": {
+      "file": "tests/output/v07_rc1_album/draft_13.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · draft_13",
+      "sha256": "24868e9d1c97b6176f82df2c544fcc2f7d3fb3a4eea5868430e3dc4498566543"
+    },
+    "album/page_14": {
+      "file": "tests/output/v07_rc1_album/page_14.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · page_14",
+      "sha256": "8768ef14963e3c183890246e51724c08eac7a610976b18ac2b0b78a08efa6e15"
+    },
+    "album/play_14": {
+      "file": "tests/output/v07_rc1_album/play_14.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · play_14",
+      "sha256": "d79ee3fc77c5a0490520a3a888c53d9d208ccc369e646693bcb3b34ae8074c43"
+    },
+    "album/draft_14": {
+      "file": "tests/output/v07_rc1_album/draft_14.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · draft_14",
+      "sha256": "51e9e6414710822f95bbefcb8113d34ddd663eb6428ad59f4f4f96340663e7d2"
+    },
+    "album/page_17": {
+      "file": "tests/output/v07_rc1_album/page_17.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · page_17",
+      "sha256": "f2504c4d10541bc383b8e9392e6c4fc39c944022986a8741c1c05cc532eba94b"
+    },
+    "album/play_17": {
+      "file": "tests/output/v07_rc1_album/play_17.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · play_17",
+      "sha256": "9f5be6012bfeb1a11590e78fec71f9abdbc62770895e4c843b456ccde248de4a"
+    },
+    "album/draft_17": {
+      "file": "tests/output/v07_rc1_album/draft_17.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · draft_17",
+      "sha256": "3526bec0067d62be18a610aa56bdfff8f83c661ca684fc6dff301f11026cf8f1"
+    },
+    "album/page_18": {
+      "file": "tests/output/v07_rc1_album/page_18.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · page_18",
+      "sha256": "ac1081ee051ecdb6d5eeac666bad51970dde2ef64fccc694bc816be6cb2e96aa"
+    },
+    "album/play_18": {
+      "file": "tests/output/v07_rc1_album/play_18.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · play_18",
+      "sha256": "2f6a5b508b1addfe86a8d151dd17094cec4b1684cfaf39ead9203e01dd429b06"
+    },
+    "album/draft_18": {
+      "file": "tests/output/v07_rc1_album/draft_18.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 封册副本 · draft_18",
+      "sha256": "9bf9ffecd58d50e624659ead4b5fd4016b35564b729649560cdd8cef2b5d67b9"
+    },
+    "keys/01_title": {
+      "file": "tests/output/v07_rc1_keys/01_title.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 01_title",
+      "sha256": "6082bb8b077097dceffcf141515c177daea1b7233f1a0cb6c50376bee24936ae"
+    },
+    "keys/03_map": {
+      "file": "tests/output/v07_rc1_keys/03_map.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 03_map",
+      "sha256": "2570ea7c85b549964f74cf4168c2a41e6cc0eddb8cd7f99cf75bbcd89c656866"
+    },
+    "keys/04_cannon": {
+      "file": "tests/output/v07_rc1_keys/04_cannon.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 04_cannon",
+      "sha256": "d1706d5e56040ba18c1c8b8883e1692f2c302ef7182a0ea0c2ecb26a07c1f3d0"
+    },
+    "keys/05_mate": {
+      "file": "tests/output/v07_rc1_keys/05_mate.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 05_mate",
+      "sha256": "c7bed028f844dab351a5961d1790f48f0227650c75296ff299a0855f8e38c50a"
+    },
+    "keys/07_book": {
+      "file": "tests/output/v07_rc1_keys/07_book.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 07_book",
+      "sha256": "afa50d689b0faa506d0e5eb003e223a6ae500ce4d87603a4d26f5b7cd9dcc6bd"
+    },
+    "keys/08_study": {
+      "file": "tests/output/v07_rc1_keys/08_study.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 08_study",
+      "sha256": "cd090b9fe5e80cbed0c6d1a6d134995d62a612c65ed4c7f5107a6dc2ae54aa1d"
+    },
+    "keys/12_hint": {
+      "file": "tests/output/v07_rc1_keys/12_hint.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 12_hint",
+      "sha256": "a5afc623de0df927e24d0932115290a13fc6dee6c8e595accc7c870257a412f3"
+    },
+    "keys/14_reply": {
+      "file": "tests/output/v07_rc1_keys/14_reply.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 14_reply",
+      "sha256": "5361b4a6c99b3953a663bfaf09a7fda4b9073eba5e018693eb5200134c9bc1bc"
+    },
+    "keys/15_dinner": {
+      "file": "tests/output/v07_rc1_keys/15_dinner.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 键盘首册 · 15_dinner",
+      "sha256": "ae60a3c38d8481ec5e1d5daeba76ae72afbc2525f4f4a944c3f3d0bbf9990164"
+    },
+    "objects/meal_split_in": {
+      "file": "tests/output/v07_rc1_objects/meal_split_in.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · meal_split_in",
+      "sha256": "3eb42ae9c95c90a155fd3a745967a48d4143c316087b19b22832df3e9f281732"
+    },
+    "objects/at_gate": {
+      "file": "tests/output/v07_rc1_objects/at_gate.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · at_gate",
+      "sha256": "3e83eb71e67cc23959827a29450e3b5ac3e4568c2897dcb64511964d0b7a7da0"
+    },
+    "objects/at_press": {
+      "file": "tests/output/v07_rc1_objects/at_press.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · at_press",
+      "sha256": "621053a773e234f6dd8d17d76bb43adab1d8550f1fb500588ab1ff7f969bb1ab"
+    },
+    "objects/typecase": {
+      "file": "tests/output/v07_rc1_objects/typecase.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · typecase",
+      "sha256": "bd716b25a5f3dadb81c2a944a0276f7e2dfabdc84d80ad5f91f4a58c5249be81"
+    },
+    "objects/boot_name": {
+      "file": "tests/output/v07_rc1_objects/boot_name.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · boot_name",
+      "sha256": "b8d4e5266f62a6624ebd915af2a270cb683371d1f4d632617a6793d983af5e37"
+    },
+    "objects/boot_eldest": {
+      "file": "tests/output/v07_rc1_objects/boot_eldest.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · boot_eldest",
+      "sha256": "11e77612277fc4df6508fed072fbdb794ec2aa7df050ab85ea47d8fc14e22b11"
+    },
+    "objects/lesson": {
+      "file": "tests/output/v07_rc1_objects/lesson.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · lesson",
+      "sha256": "2a7c3ae98a57e4c96453d11d74625c8c3020cf6efcced4980e7807f4bf76e6d7"
+    },
+    "objects/door": {
+      "file": "tests/output/v07_rc1_objects/door.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · door",
+      "sha256": "a0e42c61b9c1fe94ea2824f2797175bef3d275e5f8cc235dc7f501e3a3d7e076"
+    },
+    "objects/crown": {
+      "file": "tests/output/v07_rc1_objects/crown.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · crown",
+      "sha256": "f5dccbfa4da9b3fa2601d3f6996811efd53b0a48015109425d3a09e0d7180373"
+    },
+    "objects/note_6": {
+      "file": "tests/output/v07_rc1_objects/note_6.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · note_6",
+      "sha256": "bb227e46b4fd28a67b9cfa151d07a89ee13e43e67793881663330fe94aca023b"
+    },
+    "objects/note_18": {
+      "file": "tests/output/v07_rc1_objects/note_18.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 独立场景排练 · note_18",
+      "sha256": "7eaaf4026deb806fa0a5b308995c8adcf98bb0b055d04066eb4a953130eba5cb"
+    },
+    "alone/courtesy_3": {
+      "file": "tests/output/v07_rc1_alone/courtesy_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 处决分支 · 减弱动态 · courtesy_3",
+      "sha256": "3311e936c23c5d7c3e0b860fbfb3af0638e7840d06a6ffcbe37aa43aa57fdc68"
+    },
+    "ends/welcome_1": {
+      "file": "tests/output/v07_rc1_ends/welcome_1.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · welcome_1",
+      "sha256": "aa25397c7415d03b6309c3e8563a96228e230e1c05add0cd36cc79eb720f713b"
+    },
+    "ends/welcome_2": {
+      "file": "tests/output/v07_rc1_ends/welcome_2.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · welcome_2",
+      "sha256": "d5018bc35538fc71b02bbe94b796e59434e5aac0d4f1d3798a0e9949a83069b3"
+    },
+    "ends/welcome_3": {
+      "file": "tests/output/v07_rc1_ends/welcome_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · welcome_3",
+      "sha256": "264341f7060509737e23e1205ce217c64c59ed9b3c994d79226187cb2ca68d48"
+    },
+    "ends/ordinary_1": {
+      "file": "tests/output/v07_rc1_ends/ordinary_1.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · ordinary_1",
+      "sha256": "0c26d679701092debd2ec4a931c2e7f7599053a8d29caf8b8d4e590d4cbba211"
+    },
+    "ends/ordinary_2": {
+      "file": "tests/output/v07_rc1_ends/ordinary_2.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · ordinary_2",
+      "sha256": "17be7196d51efa69c1dce7d01ea86fad85b752469e9c5e5633a19dea8c798c4a"
+    },
+    "ends/ordinary_3": {
+      "file": "tests/output/v07_rc1_ends/ordinary_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · ordinary_3",
+      "sha256": "8c6c58770d412fa6aae561567eb4ffa5fed4a1d1ed6ddc0c41c2cb8a92d25faa"
+    },
+    "ends/ordinary_4": {
+      "file": "tests/output/v07_rc1_ends/ordinary_4.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · ordinary_4",
+      "sha256": "276f268479b89fa5d6655a8e6942333d22c86ed426478deaaf293904c857017d"
+    },
+    "ends/forever_1": {
+      "file": "tests/output/v07_rc1_ends/forever_1.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · forever_1",
+      "sha256": "a98dcfb5e3aedfdb78688b9ba1757eaa0c337d3d8785be793dfc713528e636f2"
+    },
+    "ends/forever_2": {
+      "file": "tests/output/v07_rc1_ends/forever_2.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · forever_2",
+      "sha256": "2eb6bdbdcdae07412f4155733fed567a2abc6e6871934ff1418d73d4b494f03d"
+    },
+    "ends/forever_3": {
+      "file": "tests/output/v07_rc1_ends/forever_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · forever_3",
+      "sha256": "42c7054328fdb07a62a8f3f4a669d25caac60832ff9679a99ebe6a72301eeec5"
+    },
+    "ends/forever_4": {
+      "file": "tests/output/v07_rc1_ends/forever_4.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · forever_4",
+      "sha256": "ddb118211323457c4c1630e10babac91178eaf0370923daf2eb5eadd29b919a2"
+    },
+    "ends/joint_1": {
+      "file": "tests/output/v07_rc1_ends/joint_1.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · joint_1",
+      "sha256": "d32529cf843782cebbcf7246f6d0549b75e5d60076ac53fdde2aa0bb9a36f461"
+    },
+    "ends/joint_2": {
+      "file": "tests/output/v07_rc1_ends/joint_2.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · joint_2",
+      "sha256": "01fb6bbf1d166a24efc1eed7588eeaaad526372db99c572e24ed32766e23cbf2"
+    },
+    "ends/joint_3": {
+      "file": "tests/output/v07_rc1_ends/joint_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · joint_3",
+      "sha256": "d7c1152633dbc73834c6a39762c9686c0c6a06466fd257b95d53412c826c3fa8"
+    },
+    "ends/joint_4": {
+      "file": "tests/output/v07_rc1_ends/joint_4.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · joint_4",
+      "sha256": "ea008e97b6d8004e72683fba97d600ee141b4251347d8ac4a0d9d790081914a6"
+    },
+    "ends/successor_1": {
+      "file": "tests/output/v07_rc1_ends/successor_1.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · successor_1",
+      "sha256": "af995df378986c7166fb461daf111333e68f1a0823c8ca52be2ce62d40c46403"
+    },
+    "ends/successor_2": {
+      "file": "tests/output/v07_rc1_ends/successor_2.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · successor_2",
+      "sha256": "8092b14663df51c94a682a400dfbd8f48e743f19510f0a35762e763cecade7ae"
+    },
+    "ends/successor_3": {
+      "file": "tests/output/v07_rc1_ends/successor_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · successor_3",
+      "sha256": "edb052f424d0af32d5fee8e11566fb529a02073d6e40718e3f5f185d391a2cd4"
+    },
+    "ends/successor_4": {
+      "file": "tests/output/v07_rc1_ends/successor_4.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · successor_4",
+      "sha256": "cdc83472c40557f67b8248843dce28f23206f55d8f99a4a12c79496719f9c7f0"
+    },
+    "ends/courtesy_1": {
+      "file": "tests/output/v07_rc1_ends/courtesy_1.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · courtesy_1",
+      "sha256": "48c528eadcf77ead8f579fadd570bc5ff6c36df2f86ff66429284c3a0bf43cf0"
+    },
+    "ends/courtesy_2": {
+      "file": "tests/output/v07_rc1_ends/courtesy_2.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · courtesy_2",
+      "sha256": "c1b4736a11e46532eb25a611bdfc5914db793ffa4133970461c61d43035ed430"
+    },
+    "ends/courtesy_3": {
+      "file": "tests/output/v07_rc1_ends/courtesy_3.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · courtesy_3",
+      "sha256": "d03962962d2da3d3b90710f2ef7e41233e1f624658f96e023c624dccb3d7b34f"
+    },
+    "ends/courtesy_4": {
+      "file": "tests/output/v07_rc1_ends/courtesy_4.png",
+      "source": "0.7.0 · Stagecraft RC1 · 导出资源 / 结局分段 · courtesy_4",
+      "sha256": "e1fe36ed00866a6076dfab299014a0bf7ae997f8a0bdd9b585de681f288e5dfa"
+    }
+  },
+  "films": {
+    "bread": {
+      "beats": [
+        {
+          "cue": "before",
+          "frame": 0,
+          "text": "一人一块馍，空着的格子随您放。放下去就别动了。"
+        },
+        {
+          "cue": "bread/B@g5/bun/0",
+          "frame": 45,
+          "text": "这块放在这里。"
+        },
+        {
+          "cue": "bread/B@g5/bun/1",
+          "frame": 51,
+          "text": "这块放在这里。"
+        },
+        {
+          "cue": "bread/B@g5/bun/2",
+          "frame": 60,
+          "text": "这块放在这里。"
+        },
+        {
+          "cue": "bread/B@g5/bun/3",
+          "frame": 68,
+          "text": "这块放在这里。\n从 h5 来的那条线，被 g5 的馍拦住了。它已经够不到 e5。"
+        },
+        {
+          "cue": "bread/B@g5/bun/4",
+          "frame": 71,
+          "text": "这块放在这里。\n从 h5 来的那条线，被 g5 的馍拦住了。它已经够不到 e5。"
+        },
+        {
+          "cue": "bread/B@d4/bun/0",
+          "frame": 74,
+          "text": "先让一让。"
+        },
+        {
+          "cue": "bread/B@d4/bun/1",
+          "frame": 102,
+          "text": "“拿住了。烫。”"
+        },
+        {
+          "cue": "bread/B@d4/bun/2",
+          "frame": 151,
+          "text": "陈嫂掰了一小块。"
+        },
+        {
+          "cue": "bread/B@d4/bun/3",
+          "frame": 191,
+          "text": "“这下，您过不来了。”\n从 b6 来的那条线，被 d4 的馍拦住了。它已经够不到 e3。"
+        },
+        {
+          "cue": "bread/B@d4/bun/4",
+          "frame": 205,
+          "text": "“趁热。”\n从 b6 来的那条线，被 d4 的馍拦住了。它已经够不到 e3。"
+        },
+        {
+          "cue": "hold",
+          "frame": 214,
+          "text": "“趁热。”\n从 b6 来的那条线，被 d4 的馍拦住了。它已经够不到 e3。"
+        },
+        {
+          "cue": "return",
+          "frame": 277,
+          "text": "一人一块馍，空着的格子随您放。放下去就别动了。"
+        }
+      ],
+      "frames": 326,
+      "moves": [
+        "B@g5",
+        "B@d4"
+      ],
+      "fps": 24,
+      "bytes": 2634039,
+      "sha256": "c3b64817884f13904e3740c4d3eb2ab28a197bdd1ee9b4e7022d6162d7e2b76a",
+      "seconds": 13.583333,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "paper": {
+      "beats": [
+        {
+          "cue": "before",
+          "frame": 0,
+          "text": "打出「添饭」，正联留下。对面接走蓝纸，下一手能照用一次。"
+        },
+        {
+          "cue": "print/+bun@e5/issue/0",
+          "frame": 45,
+          "text": "您把「添饭」压在纸上。留一联给对方。"
+        },
+        {
+          "cue": "print/+bun@e5/issue/1",
+          "frame": 69,
+          "text": "您的「添饭」一式两份。蓝的归对方。"
+        },
+        {
+          "cue": "print/+bun@e5/issue/2",
+          "frame": 110,
+          "text": "您收好「添饭」正联。对方那张还湿着。"
+        },
+        {
+          "cue": "print/+bun@e5/issue/3",
+          "frame": 130,
+          "text": "您的「添饭」已经落下。对方可以照用一回。"
+        },
+        {
+          "cue": "print/+bun@e5/issue/4",
+          "frame": 156,
+          "text": "您已用「添饭」。对方的副联只管下一手。"
+        },
+        {
+          "cue": "print/-bun@d5/use/0",
+          "frame": 167,
+          "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+        },
+        {
+          "cue": "print/-bun@d5/use/1",
+          "frame": 180,
+          "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+        },
+        {
+          "cue": "print/-bun@d5/use/2",
+          "frame": 203,
+          "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+        },
+        {
+          "cue": "print/-bun@d5/use/3",
+          "frame": 217,
+          "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+        },
+        {
+          "cue": "print/-bun@d5/use/4",
+          "frame": 228,
+          "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+        },
+        {
+          "cue": "hold",
+          "frame": 232,
+          "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+        },
+        {
+          "cue": "return",
+          "frame": 295,
+          "text": "正联占一手。对面拿到副联，只限紧接着的一手，用过就作废。落别的子也作废。"
+        }
+      ],
+      "frames": 344,
+      "moves": [
+        "+bun@e5",
+        "-bun@d5"
+      ],
+      "fps": 24,
+      "bytes": 1173713,
+      "sha256": "f51b854eb61ec9db2ac613a90bcd5a403cd79d57793515a119709dea3db0f9ca",
+      "seconds": 14.333333,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "visitor": {
+      "beats": [
+        {
+          "cue": "before",
+          "frame": 0,
+          "text": "五子。照常下。桌上只留两个人的棋和开局前的谱。"
+        },
+        {
+          "cue": "guest//death/0",
+          "frame": 45,
+          "text": "杯底离开了桌面。水没动。"
+        },
+        {
+          "cue": "guest//death/1",
+          "frame": 76,
+          "text": "桌沿先白了一寸。"
+        },
+        {
+          "cue": "guest//death/2",
+          "frame": 131,
+          "text": "盒里那六枚，也一枚一枚凉了。"
+        },
+        {
+          "cue": "guest//death/3",
+          "frame": 153,
+          "text": "只剩盘上这五枚。谁也没挪地方。"
+        },
+        {
+          "cue": "guest//death/4",
+          "frame": 191,
+          "text": "他替您把碗挪远了些。"
+        },
+        {
+          "cue": "hold",
+          "frame": 200,
+          "text": "他替您把碗挪远了些。"
+        },
+        {
+          "cue": "return",
+          "frame": 263,
+          "text": "五子。照常下。桌上只留两个人的棋和开局前的谱。"
+        }
+      ],
+      "frames": 312,
+      "moves": [],
+      "fps": 24,
+      "bytes": 1386047,
+      "sha256": "e5a82da269eec2590153c818d9742bd4020e0b07c597147012ddab78e9af32e3",
+      "seconds": 13.0,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "courtesy_slow": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 76,
+          "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 148,
+          "text": "“走吧。”\n\n“这回，换我送你。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 219,
+          "text": "“走吧。”\n\n“这回，换我送你。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 291,
+          "text": "门槛有点高。小满跨了过去，没停。"
+        },
+        {
+          "cue": "hold",
+          "frame": 390,
+          "text": "门槛有点高。小满跨了过去，没停。"
+        },
+        {
+          "cue": "enter",
+          "frame": 462,
+          "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 544,
+          "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+        }
+      ],
+      "frames": 616,
+      "fps": 24,
+      "bytes": 4509012,
+      "sha256": "714a1d369297491a38d960fb6066c10be388a1836fbb7bd8702dc2694f920b0f",
+      "seconds": 25.666667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "forever_slow": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+        },
+        {
+          "cue": "hold",
+          "frame": 93,
+          "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+        },
+        {
+          "cue": "enter",
+          "frame": 165,
+          "text": "夜半有人叩窗。问候补是谁。"
+        },
+        {
+          "cue": "hold",
+          "frame": 207,
+          "text": "夜半有人叩窗。问候补是谁。"
+        },
+        {
+          "cue": "enter",
+          "frame": 279,
+          "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+        },
+        {
+          "cue": "hold",
+          "frame": 340,
+          "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+        },
+        {
+          "cue": "enter",
+          "frame": 412,
+          "text": "天亮了。第一个来接班的人，还是您。"
+        },
+        {
+          "cue": "hold",
+          "frame": 477,
+          "text": "天亮了。第一个来接班的人，还是您。"
+        }
+      ],
+      "frames": 549,
+      "fps": 24,
+      "bytes": 2377558,
+      "sha256": "fe4d5ec8ba2ea72ffc7d79d56023615d51fde4098ac911ac9a6957291d9d66a4",
+      "seconds": 22.875,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "joint_slow": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "“陛下，您挑哪天歇？”"
+        },
+        {
+          "cue": "hold",
+          "frame": 62,
+          "text": "“陛下，您挑哪天歇？”"
+        },
+        {
+          "cue": "enter",
+          "frame": 134,
+          "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+        },
+        {
+          "cue": "hold",
+          "frame": 205,
+          "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+        },
+        {
+          "cue": "enter",
+          "frame": 277,
+          "text": "城里响了一声钟。宫里那根分针，还是没动。"
+        },
+        {
+          "cue": "hold",
+          "frame": 333,
+          "text": "城里响了一声钟。宫里那根分针，还是没动。"
+        },
+        {
+          "cue": "enter",
+          "frame": 405,
+          "text": "这一夜，有人可以不来。"
+        },
+        {
+          "cue": "hold",
+          "frame": 476,
+          "text": "这一夜，有人可以不来。"
+        }
+      ],
+      "frames": 548,
+      "fps": 24,
+      "bytes": 1888581,
+      "sha256": "11f66732e8f3d8e4a76a5faea8d9a71ece122d2875f5048dd43e47c929fdc47b",
+      "seconds": 22.833333,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ordinary_slow": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+        },
+        {
+          "cue": "hold",
+          "frame": 48,
+          "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+        },
+        {
+          "cue": "enter",
+          "frame": 120,
+          "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+        },
+        {
+          "cue": "hold",
+          "frame": 204,
+          "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+        },
+        {
+          "cue": "enter",
+          "frame": 276,
+          "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+        },
+        {
+          "cue": "hold",
+          "frame": 330,
+          "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+        },
+        {
+          "cue": "enter",
+          "frame": 402,
+          "text": "王还在。明天照旧。"
+        },
+        {
+          "cue": "hold",
+          "frame": 442,
+          "text": "王还在。明天照旧。"
+        }
+      ],
+      "frames": 514,
+      "fps": 24,
+      "bytes": 2727089,
+      "sha256": "280f4cd91e5ab1e988936f9408d57dea9ba0a7c9964bae6fec97687b9223393f",
+      "seconds": 21.416667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "successor_slow": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+        },
+        {
+          "cue": "hold",
+          "frame": 92,
+          "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+        },
+        {
+          "cue": "enter",
+          "frame": 164,
+          "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+        },
+        {
+          "cue": "hold",
+          "frame": 228,
+          "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+        },
+        {
+          "cue": "enter",
+          "frame": 300,
+          "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 351,
+          "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 423,
+          "text": "这一回，白方先走。"
+        },
+        {
+          "cue": "hold",
+          "frame": 466,
+          "text": "这一回，白方先走。"
+        }
+      ],
+      "frames": 538,
+      "fps": 24,
+      "bytes": 3508433,
+      "sha256": "98c6e6e0aecc0e5aae67618c808905216614c62822f54b9e48b2172a538d6eef",
+      "seconds": 22.416667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "welcome_slow": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+        },
+        {
+          "cue": "hold",
+          "frame": 58,
+          "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+        },
+        {
+          "cue": "enter",
+          "frame": 130,
+          "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 218,
+          "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 290,
+          "text": "“汤还热吗？”\n\n“我试试。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 365,
+          "text": "“汤还热吗？”\n\n“我试试。”"
+        }
+      ],
+      "frames": 437,
+      "fps": 24,
+      "bytes": 2285588,
+      "sha256": "0671dcbd730814f4345852cf3c005343d1ea9bfa7e3807d6f42fac60973bc4fa",
+      "seconds": 18.208333,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "courtesy_fast": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 6,
+          "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 25,
+          "text": "“走吧。”\n\n“这回，换我送你。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 31,
+          "text": "“走吧。”\n\n“这回，换我送你。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 50,
+          "text": "门槛有点高。小满跨了过去，没停。"
+        },
+        {
+          "cue": "hold",
+          "frame": 56,
+          "text": "门槛有点高。小满跨了过去，没停。"
+        },
+        {
+          "cue": "enter",
+          "frame": 75,
+          "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 81,
+          "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+        }
+      ],
+      "frames": 100,
+      "fps": 24,
+      "bytes": 936049,
+      "sha256": "30e78a9e077152ebf9dcbcc8f637397dbe781033919a2c769a464a03e58774bf",
+      "seconds": 4.166667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "forever_fast": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+        },
+        {
+          "cue": "hold",
+          "frame": 6,
+          "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+        },
+        {
+          "cue": "enter",
+          "frame": 25,
+          "text": "夜半有人叩窗。问候补是谁。"
+        },
+        {
+          "cue": "hold",
+          "frame": 31,
+          "text": "夜半有人叩窗。问候补是谁。"
+        },
+        {
+          "cue": "enter",
+          "frame": 50,
+          "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+        },
+        {
+          "cue": "hold",
+          "frame": 56,
+          "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+        },
+        {
+          "cue": "enter",
+          "frame": 75,
+          "text": "天亮了。第一个来接班的人，还是您。"
+        },
+        {
+          "cue": "hold",
+          "frame": 81,
+          "text": "天亮了。第一个来接班的人，还是您。"
+        }
+      ],
+      "frames": 100,
+      "fps": 24,
+      "bytes": 782412,
+      "sha256": "01a5920da6f24b712252dec5921313b56e42235382819515e9f85da9e24f9009",
+      "seconds": 4.166667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "joint_fast": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "“陛下，您挑哪天歇？”"
+        },
+        {
+          "cue": "hold",
+          "frame": 6,
+          "text": "“陛下，您挑哪天歇？”"
+        },
+        {
+          "cue": "enter",
+          "frame": 25,
+          "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+        },
+        {
+          "cue": "hold",
+          "frame": 31,
+          "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+        },
+        {
+          "cue": "enter",
+          "frame": 50,
+          "text": "城里响了一声钟。宫里那根分针，还是没动。"
+        },
+        {
+          "cue": "hold",
+          "frame": 56,
+          "text": "城里响了一声钟。宫里那根分针，还是没动。"
+        },
+        {
+          "cue": "enter",
+          "frame": 75,
+          "text": "这一夜，有人可以不来。"
+        },
+        {
+          "cue": "hold",
+          "frame": 81,
+          "text": "这一夜，有人可以不来。"
+        }
+      ],
+      "frames": 100,
+      "fps": 24,
+      "bytes": 906063,
+      "sha256": "61498d7fd39fa1b922c370f4c9ef0e320835015450c35ceb5698b63bfbe49a5a",
+      "seconds": 4.166667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "ordinary_fast": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+        },
+        {
+          "cue": "hold",
+          "frame": 6,
+          "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+        },
+        {
+          "cue": "enter",
+          "frame": 25,
+          "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+        },
+        {
+          "cue": "hold",
+          "frame": 31,
+          "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+        },
+        {
+          "cue": "enter",
+          "frame": 50,
+          "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+        },
+        {
+          "cue": "hold",
+          "frame": 56,
+          "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+        },
+        {
+          "cue": "enter",
+          "frame": 75,
+          "text": "王还在。明天照旧。"
+        },
+        {
+          "cue": "hold",
+          "frame": 81,
+          "text": "王还在。明天照旧。"
+        }
+      ],
+      "frames": 100,
+      "fps": 24,
+      "bytes": 856943,
+      "sha256": "c1b12868df44fc1ad5be748673e30d1ccd52fff65f17b05c67f3d5258419795c",
+      "seconds": 4.166667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "successor_fast": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+        },
+        {
+          "cue": "hold",
+          "frame": 6,
+          "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+        },
+        {
+          "cue": "enter",
+          "frame": 25,
+          "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+        },
+        {
+          "cue": "hold",
+          "frame": 31,
+          "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+        },
+        {
+          "cue": "enter",
+          "frame": 50,
+          "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 56,
+          "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 75,
+          "text": "这一回，白方先走。"
+        },
+        {
+          "cue": "hold",
+          "frame": 81,
+          "text": "这一回，白方先走。"
+        }
+      ],
+      "frames": 100,
+      "fps": 24,
+      "bytes": 628397,
+      "sha256": "6d5b1f8b7f3720827b880b364e2e4585063e306d9893cb47f5c7a431a566faaf",
+      "seconds": 4.166667,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "welcome_fast": {
+      "beats": [
+        {
+          "cue": "enter",
+          "frame": 0,
+          "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+        },
+        {
+          "cue": "hold",
+          "frame": 6,
+          "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+        },
+        {
+          "cue": "enter",
+          "frame": 25,
+          "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 31,
+          "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+        },
+        {
+          "cue": "enter",
+          "frame": 50,
+          "text": "“汤还热吗？”\n\n“我试试。”"
+        },
+        {
+          "cue": "hold",
+          "frame": 56,
+          "text": "“汤还热吗？”\n\n“我试试。”"
+        }
+      ],
+      "frames": 75,
+      "fps": 24,
+      "bytes": 506177,
+      "sha256": "ce49a9e8add0570511b8f434a632a8fbf45e4348b391f57706f734ceec838320",
+      "seconds": 3.125,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  }
+}
