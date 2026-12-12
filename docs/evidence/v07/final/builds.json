@@ -1,0 +1,50 @@
+{
+  "StagecraftM0": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM0-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+    "bytes": 176736808,
+    "engine": "4.7.2-stable"
+  },
+  "StagecraftM1": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM1-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "1cde63dceb437ad8056a04a8999b7e23a7c9220f95ef3f3f5e1563990a6a7c4d",
+    "bytes": 178038032,
+    "engine": "4.7.2-stable"
+  },
+  "StagecraftM2": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM2-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "0cbbd83f03904f684beea215342d537719f1ff8b5eeab28d824ee24b0a1f1244",
+    "bytes": 179308200,
+    "engine": "4.7.2-stable"
+  },
+  "StagecraftM2b": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM2b-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "6f33ed9efd3831f7b67afcd0178e9212df84d1d865767a09df10dfc394422c70",
+    "bytes": 179308344,
+    "engine": "4.7.2-stable"
+  },
+  "StagecraftM3": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM3-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "afb9682da5a9a0566ae5352cb83d764862c241c1f2baa6e8d922c773fd54faf7",
+    "bytes": 179315224,
+    "engine": "4.7.2-stable"
+  },
+  "StagecraftM3b": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM3b-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "f7221dfb808581ce9a68e4670c261b7c8d37ed9037433915ce1d3350a9cc0911",
+    "bytes": 179320536,
+    "engine": "4.7.2-stable"
+  },
+  "StagecraftM4": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM4-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "874de2d10cc90d8adbb1c6c8287edc7f3eb0a4452509a18599e6ef8c71fa8da6",
+    "bytes": 189052016,
+    "engine": "4.7.2-stable"
+  },
+  "StagecraftRC1": {
+    "path": "builds/A-Simple-Chess-Maybe-0.7.0-StagecraftRC1-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+    "bytes": 189064072,
+    "engine": "4.7.2-stable"
+  }
+}

@@ -1,0 +1,1295 @@
+{
+  "view720": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1280x720",
+      "engine": false,
+      "headless": false,
+      "flags": []
+    },
+    "checks": 66,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "largest_step": 0.0130221992731094,
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1,
+        "socket_error": 0.0
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": false,
+    "qa_mode": false,
+    "reduced": false,
+    "renderer": "forward_plus",
+    "viewport": [
+      1280,
+      720
+    ],
+    "png_sha256": {
+      "help1": "4857b9643f1400bfbbe14bc49c5dcf2639fad49462a778aff333abc533cf34d0",
+      "help2": "cc620ce9305c2485b577021614d1c3007a2a4a1a22c859a92a1e9009324f922e",
+      "help3": "8a36f2fbaf4b18e11ddcff987ae27214ff5c4a398e95397b89126a9932669b4f",
+      "bread_1": "573732cf03e2c68edf9119048ec17b1fc8b9d907d04ed309f62f7e17e3171fdf",
+      "bread_2": "2dc7a85caf254cf013e9f99859cb3982f2c08b1b8adef4c7a146e2d70e24e333",
+      "bread_3": "1635280833a83ec40e16419d1a74cb794f5f3e5356fa80663e461d22c2d89417",
+      "bread_4": "37443683ff4cc604a9fbf36ea088a7279d97f622ba2e812c6ce97d95b936295d",
+      "bread_5": "297c489959fa683b0abdd88c3f23f6d06fb6feaf38a9f1a1aea94dfd673133b1",
+      "bread_6": "cf6178352ab9a28a5219916c11d340a59c616626a9aae7a528bbdbace3a387a4",
+      "bread_7": "5d0e341581091cb8584153d968daab9c444d8ea477c7bcf4dd4b9e5f60af4377",
+      "bread_return": "d2708118db758002903518127847fa800aee189bed98607a59618ba6a97e3b89",
+      "press_before": "930fe17c36eb7e7b39b06479964d5e6610d9ea7373801d56e082985d073e130b",
+      "press_1": "158698ee958970fbaa5d95d5cc5ddf2c60156b5fdf535babb838bedd4df84f1b",
+      "press_2": "c1bd2e9e6011768c34fb357cba43d005a0c277154c046169fa2a53f0e2c6af1a",
+      "press_3": "956a29c754be9b6d4c8f616aa9879aba9dbb438902acb8b368105cc8bd712c1f",
+      "press_4": "911213d88bc07679a26a7dda345b44c7b3436167537bb480fa4afd83020d01e8",
+      "press_5": "73e15e6c7df33812c55ddc5aa102ff8bf8abe9c90f71f67174b61747413f2041",
+      "press_6": "0266f5b77702d8ee09f1e9dcf96c22170a49280bb071352c834dacdae58ef8fd",
+      "press_7": "ef46cde4c96f993faf7469d89618b536ba8e0aa45e24a582854641bd0145291d",
+      "copy_1": "25c5d6516e05c75ac894eed8197547ae96d7603d81d76af9fd1a62e8fb3c1c6b",
+      "copy_2": "54eb930b11b9ac77ab0a59e403b63fe8789436002fd55c81d750384a99cafd57",
+      "copy_3": "f45118c1c2bd02129ee431d1c556c89e2fe44f87a7e0d18ac41f83586f161c42",
+      "copy_4": "0fc366b6933b86330b1452ea183d90c193472453cf5c8ede926a276bed707a8f",
+      "copy_5": "06f20647863f039281fd21ec4a9de8f47a0663eb983e38c49e7438c344eccece",
+      "copy_return": "c87f73fd42f33fbc6e2532a57849ff65a89d88e017f8bfe58216d6ba2734164f",
+      "guest_0": "1dff9ee0e41e81c18730c27ff3078dfdf3823bf4f10e606b942beaad53776cbe",
+      "guest_2": "c00ef141f2647dd9977ecb68b6ebbc998b98e00d1697a6e5398e7f7c7ed6d1e9",
+      "guest_4": "4220e348ffa4a6078ce2d1a57b398712b900e64eea9b441c2fce611ee12f237f",
+      "guest_6": "147ada8b6b042eee4d61572f38396725b1e59382e3c1845000ffbe36f68af9e2",
+      "guest_7": "1f23d9fada7d31ebc68fce90c8c1723ec780070e67e9cdf6bb9ea0b44ec0a4cc",
+      "guest_8": "d443dca2b068005553ccbc3f0317ea7cb9403ee60fd40dd91db9d2719f01767a",
+      "guest_9": "29a10fcf34ad0bc23ddf109dd018775c6fd0cb5a63e82f1567b370a0b3e3807f",
+      "guest_return": "1625a1b7a9f14418400b1332490f6cd7018b2e83b23693d05144dff49704e5d2"
+    }
+  },
+  "view1080": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1920x1080",
+      "engine": false,
+      "headless": false,
+      "flags": []
+    },
+    "checks": 66,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "largest_step": 0.0130221992731094,
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1,
+        "socket_error": 0.0
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": false,
+    "qa_mode": false,
+    "reduced": false,
+    "renderer": "forward_plus",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "png_sha256": {
+      "help1": "ad10a10aa6c0a127781dc01be801424b885a3e77a0a9ec829434699f71d2bdd4",
+      "help2": "8af2bc5cba13b80a912089b7f945e39ead1b6676a05118013f493b7afe9ebff8",
+      "help3": "83801019ffe23e05e3b36fd0cc3ee5683a1a95ff82d32014b7dbf13b96b09596",
+      "bread_1": "8e0570be36cccbe076cecf6894e6455a38311ed2848d38763d06d451fc7e183e",
+      "bread_2": "0009031a6284c7d6c7c4aa76d65e935cb09b4ea87ce2aaa4689be3d7e780f6e1",
+      "bread_3": "a73cbc6593f4aaf0cb4b401dc85d54a0949aa3e4611d2d5bc8c71f9004bceece",
+      "bread_4": "8c26588f9ff4721532c835eed5e4536a8672a1cd2d691a2f0990fcc6086a7809",
+      "bread_5": "e3568de70e6da958fe5f5a08ead40077e1cf65d5798754bc30cea49922ec59b0",
+      "bread_6": "10d0642ad1712687e4b879bcd7c978ec43c7196b0c08b69eef117eacd6a4845f",
+      "bread_7": "b181b3b2c2c5ac975da516cfd81ddb9765e91a069cf04665ad2c79e34dd90155",
+      "bread_return": "7b34e9583395369deff14cea121a17200f40be6f47bd6da9caeb6668d7795ca0",
+      "press_before": "e5ef6dd2c1902581dc75c44a9dcdab2596d776bd613fedd3b4ff9d892524f5ca",
+      "press_1": "4df32b415988c41ae55f38b84abf37367977373fee866e6cacdbf9b8e61405a7",
+      "press_2": "13ce36c700869c5216c1a1899de6498316904b8f266420c6c2572e87df1b7d61",
+      "press_3": "aa129db741efe7900d16d21bae6321a8f3e60dc2ede1d609843f0819cc5565b5",
+      "press_4": "d4e3ab9bb88617e224c9df8cebe095187f484da5fefc42503883df307f389774",
+      "press_5": "4c0e3f4f9120814a9ba9bfa10e9d36c84df6ca48ee168280b5ac042bd763c1f6",
+      "press_6": "f079e316180f870f78d6a3cc0af96d9d80e11827c2790285ce20d2cb621624ec",
+      "press_7": "877961b6b328fc0b49e38efb3f19da32bb22f736cfbcc1492a6e5ee1f1d2f128",
+      "copy_1": "1ff02a58833d6ae53ba5095d8a41e09002c2dd2fe9cda310742d0974169d59fe",
+      "copy_2": "76e538831e363583cab3fa156abe8d8da6e97acec57dfa0726455ec29b3f89f4",
+      "copy_3": "d53b5eaf3f830f841cde7a94d8a910c208773fc2ec88ba4222169a5013d032ff",
+      "copy_4": "de4ef9fe38c056e99f20b4fe1e419768bafb0c6f657fd76615fbe13f6605f342",
+      "copy_5": "095d0b2fbf8af3cb95b557aeeeac86178cd53c740b81c62dc4094f44587cff30",
+      "copy_return": "ec19eef40d1ce6851a0a9e763ec2b3999d3ff49fc80c993f59207b3960ec3c15",
+      "guest_0": "bb4a77c13ee3eb4a5c044b95fde1c3398da0598ac5ceaebe60b4c62340185d58",
+      "guest_2": "6e463e77085d75f858957e5d413050be71b4a848fec426a0cdb620306d386c55",
+      "guest_4": "6b0e77fa6e8102d92bd4f264dccb8c42d86d21a3d77050a91b6a9009741ac9b1",
+      "guest_6": "609e8b061aa9123d50624f46a1d7b24b7431f6c7c6845d6241878fd0f818e50d",
+      "guest_7": "e654718b0f495f45a01d769cf22658fab7d3201d4358763274d0b8ef69b858ee",
+      "guest_8": "87d0f656fe0d480ae60c7030f11ebd66fdfcda9f076974d9cd173b671d76267d",
+      "guest_9": "340479c06d760d8d52e5bc7b6b4e7bf5930c7ad4e314c0f7c18094062a6a2c81",
+      "guest_return": "435176ffbf8fb582f890e76b7f360ea8299bf410e8118bbc23168c089d599ebd"
+    }
+  },
+  "view1440": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "2560x1440",
+      "engine": false,
+      "headless": false,
+      "flags": []
+    },
+    "checks": 66,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "largest_step": 0.0130221992731094,
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1,
+        "socket_error": 0.0
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": false,
+    "qa_mode": false,
+    "reduced": false,
+    "renderer": "forward_plus",
+    "viewport": [
+      2560,
+      1440
+    ],
+    "png_sha256": {
+      "help1": "18c53232b22c9b3273e04269e1f97f1d08a0b1f41be8ad9b95971e87bbff992b",
+      "help2": "203c394ca3a68de90bce1e413d5f89c93cf757902466cc433248d9113df74373",
+      "help3": "1e7b2a7f4c480277a90999f453bd5c21988f49d776c648613c3418b4ab21a1e8",
+      "bread_1": "605d3132dfaff42ac5985b5dd498ff2a48d40d4536ba58f05913af62eea64ff7",
+      "bread_2": "08d6a82c940cad0523d9fb5e299ab2ff5b62a891a3a6febf61cf6c58b976dc49",
+      "bread_3": "b7efec20b43e8944ad92a0d311636b07227e69198226c8fa77b2d14c9d4bbfb0",
+      "bread_4": "3b5a2f092cac647ec0caacf87cf9674a9e87cb15b549ceed06ea1bf59cdf1ce1",
+      "bread_5": "e2fe0cef4d3e1d9247a8ef9f6259ea2c2962de3c4e87b56804779a2cc04024e1",
+      "bread_6": "7bf44226098862697ecd338a8bc81864f245cabb701df48deba173e3b165c70d",
+      "bread_7": "4b899901ab22e3d84b6d15ac3dfc12ef1ad17be291f72b9bbdce6589a340a12f",
+      "bread_return": "ee68f3406a7fd7091b41dbac4712159ace7ecd2f815f029b7607d0326aabf7ec",
+      "press_before": "826d00e9ae1e47b87264dec50abf31a20ab1be56f1263bb13e6e10f33675f1cc",
+      "press_1": "6d2db4a4f2b92c2fa57eaea4d2b26740aec93911f2710bbc918b8389432d8d3b",
+      "press_2": "3da927c264228882d85e00adabf5ab8e71906b0b612ebd1f14751bb4b2794630",
+      "press_3": "55a8aa99a760f389e09360ab73343a7f7b587bb929e62dcf699a5680a696530e",
+      "press_4": "cc906ffc61afeab516bf955829db829229c8922527743b9cc55dc20292684e61",
+      "press_5": "227a46e3214bb9cebd7d16bb7a7da2cce9f4284ade9cf56c09d4676e5210a885",
+      "press_6": "3b0be85b6fee8968b3fa03f1253b4c13b93579c3cb5adc9dbc84408a7eb30415",
+      "press_7": "1a4557834ab18abefd28e335a7f3a5e5bc0d8c0cbf0d4a595f804e92d105640f",
+      "copy_1": "ce9053e0df1cee8a3b40891c0a7bb578b4f7475a77b24e8112aefb5a7666f3b0",
+      "copy_2": "13137c61717a5d29edac09b75d6cf032e7fd878d50cc5cbe75bf91deb26aae47",
+      "copy_3": "b626292b78dd6e9c7cb8052cb95512fafce23899364bc7b91a3abac2b7042127",
+      "copy_4": "4054d27f787c7eab102e302034c45ef1ddff328c2e2fe07dbe50f19e7ebcb2f0",
+      "copy_5": "af2e44b6a9d6c0ace7dd0ab21654a582a94a7373d777aaf9a526a92ac42782f8",
+      "copy_return": "8e6760c9800fc45d730a56726cfeadf3947672d0c3d44417f4c39a8d5b7023e2",
+      "guest_0": "521b0ce20e0d91e4b0adfcd396a2079e70f70188ce5dcb9609ebe8d2b399bbef",
+      "guest_2": "e8105c4470dc001b89a4d3543d172f63f3f415ca4428dcbdd1dc2304f646f4b0",
+      "guest_4": "c7fd0fe8e9c49f0f55461bc8d6fef988a85c2d7b69e43a23b95e9d98d4bb612a",
+      "guest_6": "dbedf2b4bc2852c4f45ef0da2b63bb250b16e6929be2b3e51c75b8f8a88db075",
+      "guest_7": "79cf36a5be0e2ea75b0820ee47e48b51196f2dbece6ede2f1e66762fa9af997c",
+      "guest_8": "4cd27ac9e5c8269a72c64e2508d702e99aa514ed9cc261177f6bcf00384196c8",
+      "guest_9": "737b3da2a1a551a9bb1e4dc48c3bad816a708e32f832d9ebbdeb7e9354a7d270",
+      "guest_return": "ded0c79a80652b3889d4078507747d79da1c26335089a7f5e1ce6567e5ef18f1"
+    }
+  },
+  "top720": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1280x720",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "overhead"
+      ]
+    },
+    "checks": 66,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "largest_step": 0.0130221992731094,
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1,
+        "socket_error": 0.0
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": true,
+    "qa_mode": false,
+    "reduced": false,
+    "renderer": "forward_plus",
+    "viewport": [
+      1280,
+      720
+    ],
+    "png_sha256": {
+      "help1": "96a7dcbc2979ef106bdfe4f58f14864f25576197d79b319a9fe4867cfe468e8f",
+      "help2": "dce24bce7e1223b6d4b5be6b43750772335a8d806b6813e4e5d1b4486a710f37",
+      "help3": "3787243f8ea3902b6d6c3298be007d148aaa77c970132532e554bf9f4f74ce0c",
+      "bread_1": "bf666e0ed021b02bf8c1943dccf5cf16727553ccb3f2218e3ab8b562f0e10558",
+      "bread_2": "af51335f04584207dca6c95c75cf467ebf30046502500f3e0a5ebe05ad965cd6",
+      "bread_3": "14b65b27d76b299c25c38a8b9123cd6903a28996a0566d5688a9cfec73127498",
+      "bread_4": "e5206a734d7e9bd7fb074ba60e22915e110d8dd9f6667c71ffb5f69a2edc373e",
+      "bread_5": "1174bd878a29ade730b67cfa1122c6a2dd6362f20b192558828263e845732a5a",
+      "bread_6": "5222e7135ac4c362a5dd48234938a7e0e5524de7aaceea6359359d40d19abef6",
+      "bread_7": "9dd1d1322c078d2f4e2547adefea1fa522e1c583687c68ae2e61fcba2f18068e",
+      "bread_return": "95228959fac5bb851d3136d8685bbecfbbd81e05216b50da450c48a936d91a5a",
+      "press_before": "eb2d711487c71f12200a7206125839de098851efef1527edd71dbef0812da9dd",
+      "press_1": "8a74d2b44c553b49669afb4130aebbd7a37e106761375a3f92b7b32a3aaf470c",
+      "press_2": "83a9b31c8b315aca82b3e568d232d2ad5ab8666772966dc2d4844372eb2a488c",
+      "press_3": "647aac843f07c8dc47e493d0784f2e560a48d0fbb97b33c542d4d0db65f31eb2",
+      "press_4": "ff52a7ee064cb8917436503ea4dfa105b07020130b93812e77443412f0062ce6",
+      "press_5": "d86ee5eb127c7381bbebe45df74e3e0dcc4397380984ecf345bf2f28a22eace8",
+      "press_6": "6a75d4905cc716d68a83100993741372a0967a97bcba3b299a8644d02179b76e",
+      "press_7": "c7d7f740e8ab677352441d018a65b76b25a82880f11fda3a67c8c5ff2765bf04",
+      "copy_1": "96ebaf6a6c15a12aa2627a07dd083b933fbd22087d4de95392a76c0468e5a789",
+      "copy_2": "944822558f2d568a6a82607d980707b6f46c6ef80c070678a3d75992565dfd2d",
+      "copy_3": "f865e6e9adac6956c96147a2ee313c63b63910611ab89378f9b8f704c1ba03e7",
+      "copy_4": "c55a38a67f2eb05f6aeb9b5cc6db4782b1ec037760258afd8e15dadba6fce61c",
+      "copy_5": "632ee9e98a0e846066a97879c7b97513bc45cd95bc2d313082df07f7a7160b4c",
+      "copy_return": "8bd029765864eb4d85c7026d9ee9cd783dd9e72a758ca96a579a829325a6847e",
+      "guest_0": "31c6354b9af9ec141d829841cb12807938d088cb2a781afc065ea98cdc9aaf9a",
+      "guest_2": "ba6c1f9ef8b60ee29d5cda80229b2e75280f7161816af225097d1307d88d01c6",
+      "guest_4": "83b841cc5a3279875668f0dade7b97c30bf7353f43bf9437deba9754938124ba",
+      "guest_6": "e33890abd3dc958d5d541dc43ac1400ddfc62aca402cf426ce347c20a7a39bd3",
+      "guest_7": "bcd95c3878a7ac8bd7b77f441626cee4cd5f0ee3333884a5386e53bea1fd410f",
+      "guest_8": "1d2d5b5e032a6f90e8823400b390782ada95ed04354083a6943e2014d7530fb1",
+      "guest_9": "99245fc00bc58b9a320e7fa3205838651063f9333cc0de343a42bba59e045d9c",
+      "guest_return": "fcaab764bb213698c9bfdd6cd7781f074b655a1336bfedebdc40768431d6213f"
+    }
+  },
+  "top1080": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1920x1080",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "overhead"
+      ]
+    },
+    "checks": 66,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "largest_step": 0.0130221992731094,
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1,
+        "socket_error": 0.0
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": true,
+    "qa_mode": false,
+    "reduced": false,
+    "renderer": "forward_plus",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "png_sha256": {
+      "help1": "182613282bb71b5f608d9793898b678f2b4e55a1d5181fb653d6095e4479db40",
+      "help2": "c24548440b586c1ae9147f981453c9f2528c78c57072e00371fd1e8660a8e19b",
+      "help3": "c5938c8946fb54ab57081456e370d50b5549ab9b73c79faf9c6ec468821dda2a",
+      "bread_1": "eaaac5dc2df8920b71bd3d61279f07ea0c687af7759d5298801265c74816d0aa",
+      "bread_2": "ba5f5a06a9ebf0a50602eb242c9274309700f8eee4bec739471356bc42ee64c7",
+      "bread_3": "68d0a3cc17f39278acdefa23f71858dbe13154cc856be79662ebbbd5f8bb008d",
+      "bread_4": "f929cc8d6185cc963d92b546f12dd18b47b7a4a1f10d0045faa5fe28a6fe18b2",
+      "bread_5": "cb73ea3739ffe9cb46e547d3fa9940b821040a6efe7e449362bba63ca1152f0f",
+      "bread_6": "c46375b931b02ecefba968403340d53d4130fa155dfab5ede3dc1bd5275b7f95",
+      "bread_7": "0a93d20664c283477a6d974039a668149fa77ce675a7a6c74d0384a0d838a063",
+      "bread_return": "0af5e49433e7a1607394c4853a9e8c992240e1bcfde9768a63c69cdbadb13409",
+      "press_before": "1fa3da87680001ad32f6ab52df49b8321c095e87152cf2f3945526c9b0efecca",
+      "press_1": "4e335d6196ca5760a5cb374f6923aaef86f688faa7aab771797630ab1b45567e",
+      "press_2": "c8f15e37c319c41ed69b85b04726f6e76884084df99802e3bc3b493742bd0ced",
+      "press_3": "c459d4094999929d9bb54560c779df7aec76b40bf89524c6b5df969090b19c45",
+      "press_4": "a88a7648c29dffd105e04a86182d0f12310dbb1511aa1058fd4f7fad0fab0c39",
+      "press_5": "194edb97a2350eda6450304b064e0e124016447ff319a715c4a163d477e55afd",
+      "press_6": "e9ba2a1be9e03b47f4f50cdc4b98cfe005681509b67c02e1488c034b8b3778cd",
+      "press_7": "3a5fb220a2c904574ce46d553f2abc24f11f347b2ddc1d65d81a34b40757513a",
+      "copy_1": "dd7cbf97766dcfd1eb1f84712df36d471f01cfceaea31eefdea7b7a643ea77a5",
+      "copy_2": "8f6f6f1f8234cd81285b9058e3141280a98a7019856df4ad926c66f208a46e8e",
+      "copy_3": "35bf4a71c8686300ed8a25e0ff5596843ab7cb12d1584b683a2a94729f2e49c1",
+      "copy_4": "bb7d7ef1d783c8d131110bcc2019b7cedd256c6bcce37626c4d731f25c491848",
+      "copy_5": "9806c26ad36c93da23a63747230f355bc7da604b6e4cbf7f426280a93ea39048",
+      "copy_return": "9ea3c9dd461c79b3efda6492c422b0d62b8e92c794b03f50e173b76532bed56e",
+      "guest_0": "c176549f06a65c840625d99fd3374007c84d4921809ea92db37a9beebd46c03f",
+      "guest_2": "5a7948c6afb7f5552dc757cb34eaac9417d32378cb99020a3b95d4ae8658ec2e",
+      "guest_4": "4df1f7c6e65c8fd703b73e942f2c23a396a973131079a878b1b04da28eeaa8c7",
+      "guest_6": "61f26fc8ae5c2d2d5acd82a7a1d1569126ac2a450f6a032e8fb7930eba3b7e0f",
+      "guest_7": "85a6a8278fc8b8496f3ec3122284b480877c6cabec529042e7d77ffc26395bb5",
+      "guest_8": "18928924342ba6eef6762e56ee66001f3251fd7af9d4b2920438194ce22cd51c",
+      "guest_9": "8d9ba65d5a2a62a576a02ad155d2b67194668fc6e4c6ee40ccfd8de2c2c3b503",
+      "guest_return": "2988a04e53af47beb857df2799d11bb9ecb48c1aae07b737515e8d5d2b27fb09"
+    }
+  },
+  "top1440": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "2560x1440",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "overhead"
+      ]
+    },
+    "checks": 66,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "largest_step": 0.0130221992731094,
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1,
+        "socket_error": 0.0
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": true,
+    "qa_mode": false,
+    "reduced": false,
+    "renderer": "forward_plus",
+    "viewport": [
+      2560,
+      1440
+    ],
+    "png_sha256": {
+      "help1": "e56feb77c59989c50f25d00421932c922da7d796a80823a6081b9613a29fa056",
+      "help2": "e2c01fd9824ecbcf9e6ccc9d97f491bdf43c0468dfbe8628007eb0acaf035e47",
+      "help3": "a5fe51078a45c76746c81f6847aa453e813da5df3bcd10847b9a27929398b2a5",
+      "bread_1": "54045c570426e0e77ef4de09e186e7db00755557fa4709749b34eb68f6e41011",
+      "bread_2": "4901b6172bdcbf8704dba9b4e57f4052ff5288511ae1b04bad6ed72f9e58a63a",
+      "bread_3": "3ffe5baf90c3cb7970ed79b805503424dd3b447a894679b8988acba654014ccc",
+      "bread_4": "a26501fb171885a88545c8a144c2fe65eefe68b3fdec2e8f83fccf2b8cef71c3",
+      "bread_5": "b7e546e0c630db40acbc8f8bf91c3d964f6bee1d944067f7215d8f069df95b99",
+      "bread_6": "66122e244eae0644a5a53334d2b334987731e4960a0f517ae29479166233f0cc",
+      "bread_7": "6924dee88b392d90ea285062d43c86ec0e6246af4c91952c78cb49386aedaf60",
+      "bread_return": "b8fabdd1c809ce7b928d861ef3b88e188d93b0dbf1735d26aa32e4087ea56146",
+      "press_before": "42f36acf38edd25cad442ed0e30532cc8c397ce0c4a228d75836f10c408e27a2",
+      "press_1": "82dafdba1d1f469e4958d5aef70cb50d4c0a0fc70ba77517222cb2a959530feb",
+      "press_2": "cc2945ecc4066a9c1a1f91399fede64b03e4d049e84d6b0b3a2e3bfd3b7d315e",
+      "press_3": "43fb046ebaaae36516bc744bd15e2214b4dc67f38ba2f9f51d2c624a8a5235d7",
+      "press_4": "e861859e8eed41da91c90cc62a51ea595a6e716046d831d723665121e0fff8d2",
+      "press_5": "2ce6e3e9af378c442952a8e4656da881d6d2186d61875138a7ec8e561e6aff77",
+      "press_6": "84aa038fe3f80d1ebc4a876ebb54de3ac2759259c4ef435658b1f7ac30c6c022",
+      "press_7": "43f970e3878a17e7831b69931a6b5c68844a4333650ae08760cebddc636a07a8",
+      "copy_1": "cf14fdbaf7cb52e6f5de327738ecb07b25de8bffc72ff17301cf7dbfbbaa1e8c",
+      "copy_2": "0b6afb0450b4c01f1803dc71950f95c4704362172afe667e114def5492da2f60",
+      "copy_3": "d851818d7f381fffd121b8c2ec4986fdaff364a5aefc2910a52ab5ae6ee919a5",
+      "copy_4": "f413ce6a160d201e0a65e54fa17cdb07cd1fc32898d1db6349886d3a4ffe9b3c",
+      "copy_5": "3f0d4baf196620469a6cfbda50510f68e7a615ab673ad904b4e1e3faedec5195",
+      "copy_return": "d8f58b30244537cf6fab9395d18bb107705a85d165b8dbbaf030394c052f5c51",
+      "guest_0": "b5e0e54a08f990f643a03cb3db9afcf6da53301e62441f84bbc8970da0ef10e5",
+      "guest_2": "405ad6182940f4cc50530b75fb1c1e47516b7e86fbcde0b62a9f10be3d040b4e",
+      "guest_4": "e1c8a3e8cb957acece71b75fa7d8d5e58b5eb7705249dc370c984e5593b9a749",
+      "guest_6": "c687e8a5fdb7d9e881c2548919b0821bcc1e3a704403291d2cc7503bbe4df112",
+      "guest_7": "4344325b8cf34f3135ef41631163eef4666678ed2ccae27d91fbfca103b73066",
+      "guest_8": "6bf30400b8aa6b98d7b97b0e2572c0ff5535aaaafe203815b83c88a34104b940",
+      "guest_9": "968fc9bff0b8c7476c68578afed087db33010f8986aeb05e6c14d6cd30f23122",
+      "guest_return": "e813521deb356d4a15c86b32c9dd801cadf7c78fc5dd30f87b75dc01d7ca14db"
+    }
+  },
+  "still720": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1280x720",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "reduced"
+      ]
+    },
+    "checks": 63,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": false,
+    "qa_mode": false,
+    "reduced": true,
+    "renderer": "forward_plus",
+    "viewport": [
+      1280,
+      720
+    ],
+    "png_sha256": {
+      "help1": "717503b00a65f1993ed0531fcadf12cd2c7193843e0ef6adad65eb27781bd425",
+      "help2": "a8f675a7f20ed9651fe44cc1360cf343adb4740d4a6822f63f0d48a8924b89e2",
+      "help3": "581553e923710382d334d77fe49078a5a9889c9ee0b7ededea7c1fc4fa3688a3",
+      "bread_1": "c1105cb0b141e45c1daba2732a04393c1a4f251150b9c5d0cf3823f08134abeb",
+      "bread_2": "f1baf1d61338521348225cd9c9dec05126f75bddbdad4faea55637b9c52313df",
+      "bread_3": "f1baf1d61338521348225cd9c9dec05126f75bddbdad4faea55637b9c52313df",
+      "bread_4": "3fbafed99458280868f2332aeccfa88ac8a5f144a3a6334b52790e5f225be383",
+      "bread_5": "3fbafed99458280868f2332aeccfa88ac8a5f144a3a6334b52790e5f225be383",
+      "bread_6": "f1783bad99119eaa2dedabd2f97fc0bea50f10458eeb5e5a1189be4a08314c06",
+      "bread_7": "6f8b7290af88a349af402196b9da478f0a90796bd26fdbe5ba59d0609aa272a4",
+      "bread_return": "3e24ef3f9a918fb4698f97b524124df86b171ed75059e595dd3a470157bc0f69",
+      "press_before": "a4a7d09f120363cdf60b85b1a59a743988dc7771d59d8a3ee108e32c3502a289",
+      "press_1": "185acfc75ae41c9aa21338a8bbeeed7aefeb7ec1a9a03888f2fadefc2c7aa74b",
+      "press_2": "ce51a7619b8047684526c6b5f2061fa2f23386eb61dd24e01c33ea0ee0e15c94",
+      "press_3": "ce51a7619b8047684526c6b5f2061fa2f23386eb61dd24e01c33ea0ee0e15c94",
+      "press_4": "39b40f6655820e096413dba1e2e5f7db7e220030858da7e1840950aaabbfa243",
+      "press_5": "9dee05900bb125b10fc0d5407f94f7f1aa94a66f9dcf8b70c18a58eca4453c5b",
+      "press_6": "c522514767402ba610e31bc97dab0eb4bb8a830cf0e43199ca72f99a008d03c7",
+      "press_7": "1dde2b33710ea9bfd3b6ec0a1f86f41924837d274c21f79ae64df57ebbf2ac4a",
+      "copy_1": "efff5a2a8e6f0e505ed5fa3c203efa51a8bda4855d2866e9cf3a841761b63681",
+      "copy_2": "efff5a2a8e6f0e505ed5fa3c203efa51a8bda4855d2866e9cf3a841761b63681",
+      "copy_3": "efff5a2a8e6f0e505ed5fa3c203efa51a8bda4855d2866e9cf3a841761b63681",
+      "copy_4": "b90984c721b09ca3fe1b4f6d2cc87a889756e635699f096107808e72493d3d69",
+      "copy_5": "eddf3a7a25a0bbb775b5133b816906441bc90b987141a768bf36dee7da255b17",
+      "copy_return": "62ac739eb4a0edac8c00843f983c233bcb0c34633d6f84545f041deacf571c47",
+      "guest_0": "3f90856723e54b9793b70376e9db5f68dd8b1264894eeaa3471a4a73af780201",
+      "guest_2": "68276e7c8516f13b0ad06c0655b5d983c856d4a420c18eece0bd2a464f0481fc",
+      "guest_4": "68276e7c8516f13b0ad06c0655b5d983c856d4a420c18eece0bd2a464f0481fc",
+      "guest_6": "88fb44ade0ca6f386dc50fde9437a976f03fa651938fc69fc843f6336280b4c2",
+      "guest_7": "3aebef75e21dd86e9fcbd7830a77bd2b4a00827993b3660d5988d7b3953a7e6f",
+      "guest_8": "3aebef75e21dd86e9fcbd7830a77bd2b4a00827993b3660d5988d7b3953a7e6f",
+      "guest_9": "42df82159dbf67e742f57b8f841c69dab201b2059902442b8cce3e4cab9beeae",
+      "guest_return": "d29cdfa7069efef1c73ea23d9d649a08eaee5d751f4b125521a149399fdbe96d"
+    }
+  },
+  "still1080": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1920x1080",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "reduced"
+      ]
+    },
+    "checks": 63,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": false,
+    "qa_mode": false,
+    "reduced": true,
+    "renderer": "forward_plus",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "png_sha256": {
+      "help1": "f250a1831d681cb0cbce13a2a2cee02e7038fd3e271d59a3e8729546b35d2215",
+      "help2": "8083398f9c1925347a0bd348b6fb58e0333b42c4339a681d1970450bcaaba20c",
+      "help3": "6f138e67163e8866f68225cebbf8c24bed481d4d61d9ed200776ffe824c54c68",
+      "bread_1": "cccd090ae93291adf2db95c0d9eb3f99fa525fe1d42db4de5a2c377991f74968",
+      "bread_2": "bdc39bbd4ad0dd3693bc50499a0376e2b9452879343ac5f30c934a481201b1f7",
+      "bread_3": "bdc39bbd4ad0dd3693bc50499a0376e2b9452879343ac5f30c934a481201b1f7",
+      "bread_4": "05ed66a9dc83b2b35f5f77945169e42f9f445d10aade62f3e18a478550a028d8",
+      "bread_5": "05ed66a9dc83b2b35f5f77945169e42f9f445d10aade62f3e18a478550a028d8",
+      "bread_6": "0c2d8a3177c414e02f91cbef51aaf668aeac8f751df28b3392986204273657a8",
+      "bread_7": "6cd91a69c1019a7a70ed478628252555b73b062b690a330dcf2a1e31a5cb1964",
+      "bread_return": "3ee7ecb47190d63603fd5d89b42cff901b3736a2f81e690d4c4d60df3ccaf7fe",
+      "press_before": "c561ba979315bc4d29cff3daf7fedff0c57d318368024d574b1fe46fe1a293bf",
+      "press_1": "f744acf0527d9ef29b231c1944756873565bcba65850edc9bb917ed231ad04e7",
+      "press_2": "2dbe4462c99602383d2785e4b6e4d234f0b91671e1632a4aad2fe1c0578824d0",
+      "press_3": "2dbe4462c99602383d2785e4b6e4d234f0b91671e1632a4aad2fe1c0578824d0",
+      "press_4": "2c9f9517f5aaa3601d042a7f3087adbfbb7b0e4639d24be40e0fcaf58de905a9",
+      "press_5": "b620916ae453acaf1f6d543c9f4e384e160780df02a20fc3881c42ffb4f8f191",
+      "press_6": "229ed747229dcb5d9e059df8b848337fa0921691557ce5336fd878a305b25c84",
+      "press_7": "a818cba0992b1a5d69b2d1af515b3414b9ddfb008d9d29ae8f145b00725838bc",
+      "copy_1": "e543704e9ae34caa28453feb2d5f1c74f92f75ca7b2fcb4af234f926a09746e0",
+      "copy_2": "e543704e9ae34caa28453feb2d5f1c74f92f75ca7b2fcb4af234f926a09746e0",
+      "copy_3": "e543704e9ae34caa28453feb2d5f1c74f92f75ca7b2fcb4af234f926a09746e0",
+      "copy_4": "50bf748664356a6e44589cafd96369c2054c0413d936ede9f6fc8256b07b5347",
+      "copy_5": "063ee720038162190c6c34da2106f77a504da897a57ee1d6a1b2426acb9f289d",
+      "copy_return": "597d20e5c11bfd25369f27b3d3bcf97bd200027f580ae93026c08ee125739abf",
+      "guest_0": "2a88a8180e6c79357534982f187530d231fcaf39911a8042bcdfb088b99a0a74",
+      "guest_2": "8e88a5e5158e352d316d2821db451411141d1e0572263156e6abf54581075f39",
+      "guest_4": "8e88a5e5158e352d316d2821db451411141d1e0572263156e6abf54581075f39",
+      "guest_6": "fa337ddbe7d47d3a6b11c98502e484587f6d5de2b8b037a1b3d1d62f11219211",
+      "guest_7": "36dc9decc1efe7a065f0c04b2446c0b5b37dee62b986e02cf2594f097c21b1eb",
+      "guest_8": "36dc9decc1efe7a065f0c04b2446c0b5b37dee62b986e02cf2594f097c21b1eb",
+      "guest_9": "05fb24ea68b31786c5724e020595c15356ca984af6ac220c970f750a7bd31761",
+      "guest_return": "e94e5f7f527e616b2b959cf4fbe8f5e3237a203bf051d7c650d9f2560048ab0d"
+    }
+  },
+  "still1440": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "2560x1440",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "reduced"
+      ]
+    },
+    "checks": 63,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": false,
+    "qa_mode": false,
+    "reduced": true,
+    "renderer": "forward_plus",
+    "viewport": [
+      2560,
+      1440
+    ],
+    "png_sha256": {
+      "help1": "9b6938ccd1b0de5af6985863ca11d98cd755a84c92afd33c826a3c7f9c764adc",
+      "help2": "da805f0542593d8ab3ae8ce528c3fb90b393539e7cca72bca5dcf09233f17a76",
+      "help3": "c19a735623e84176031ff17b09266a3e73d5d48554165e00dc3bda02d544980b",
+      "bread_1": "db640dc39b8643ceb87c60242baca466ad96898ede6fc22fc32f8bcb525cc744",
+      "bread_2": "ea0be75e23d2ebea2c8f5af9e0e52f00f9c0470babfb36f0baf38961bfafe82e",
+      "bread_3": "ea0be75e23d2ebea2c8f5af9e0e52f00f9c0470babfb36f0baf38961bfafe82e",
+      "bread_4": "c412ecc192aa007bc84700c1819572ce2d15c7d8c07c0777f07c4458cf960311",
+      "bread_5": "c412ecc192aa007bc84700c1819572ce2d15c7d8c07c0777f07c4458cf960311",
+      "bread_6": "8d7319c6b38174341770e5b73769eddd5ba384d76cfd3ea5189d7439b2373210",
+      "bread_7": "336717cb70295da5ad2ec26131b6d665062e1b52772a9c511f3337c3d120e220",
+      "bread_return": "ad1f38d947da12c8ead222ae951df7e80f3b9ef3ef0dbc2be11aa5e8d1486bc3",
+      "press_before": "c4cad2f7ff0e6b2d0f602fd8460498377409ce24a42ad9f418bb78dda25ed140",
+      "press_1": "f1ed723c395c72d80a07c23bec66ba1034a55be433899ba63098c503d4fd1ed2",
+      "press_2": "f12799638283948c6079b741553d3bcbc1120f7510b3dd8c2bc59138e0176753",
+      "press_3": "f12799638283948c6079b741553d3bcbc1120f7510b3dd8c2bc59138e0176753",
+      "press_4": "b316d32c2f4375337e3d6813d4f38e6c2c6f90ecd677ece6357956a05d077fd1",
+      "press_5": "8bc1ea4b153a23465a3597cb0f2ac8b5a978d32833e79414a1a5edf121accfae",
+      "press_6": "c9ed931442491259864787ec319a9ecdda0a9a419ab7c6921a0dc399d2394a6c",
+      "press_7": "175926687101a0c7652813cb43fab09573dfbe47506aeea9f859761eb8e0f364",
+      "copy_1": "2b5ef3ed638b0c0f2daefe690b8cb16f0a3f32063075dc19405682d985cab797",
+      "copy_2": "2b5ef3ed638b0c0f2daefe690b8cb16f0a3f32063075dc19405682d985cab797",
+      "copy_3": "2b5ef3ed638b0c0f2daefe690b8cb16f0a3f32063075dc19405682d985cab797",
+      "copy_4": "8a6ddb6cd2086ac40978c090e523eb7b43e4e5650022b8832cc015322bfd2521",
+      "copy_5": "5b607224aa52f8b5184ad96b033dcc81628c564996132e73d74b276486203c8e",
+      "copy_return": "2bc8bf89a4b6d22bbc0d56c1d61e18ab3a7abb775be1218ccd691331efbf68aa",
+      "guest_0": "10d9f5da517ae734e191f3fad9834516c82f9b99f27d5bf4ad715e7f07db4f16",
+      "guest_2": "0f8a07fda8430c814a713a5ebdb07073916d07450f4a58e03ca2d590f53f0c83",
+      "guest_4": "0f8a07fda8430c814a713a5ebdb07073916d07450f4a58e03ca2d590f53f0c83",
+      "guest_6": "dcd8a06932acf48d3038a78b8c40ef955c43d6aa3db7b9cb4582d5de4ae8938d",
+      "guest_7": "872ad1a3fd422039ee2f75a06dcdeabf91a32686363938a313dc1dda4f732c92",
+      "guest_8": "872ad1a3fd422039ee2f75a06dcdeabf91a32686363938a313dc1dda4f732c92",
+      "guest_9": "1245821d31bcae3ff0053c895b032755b2db29c3bf8fd8ba9062de6eed7834b6",
+      "guest_return": "bc3d2aa09ebf62320427b7fb983b5b38c4b6e213d1a3e4a8236dab8a1033abc3"
+    }
+  },
+  "both720": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1280x720",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "reduced",
+        "overhead"
+      ]
+    },
+    "checks": 63,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": true,
+    "qa_mode": false,
+    "reduced": true,
+    "renderer": "forward_plus",
+    "viewport": [
+      1280,
+      720
+    ],
+    "png_sha256": {
+      "help1": "a29f3c7692a6a3de3a6ba25a24d6d3519be1c8c1eba19a1c9bf15aebbd5fb7d6",
+      "help2": "91be41f4b7baad18c45554f32c9b285d442b784460150d3980441ac0d349376d",
+      "help3": "9f8a5c5cce17dbb0a09cd1d3b7085b5b4c689c7b058a02531b48d247b759c1aa",
+      "bread_1": "f406253bb0f77dfc7df2e57220658531beb79e3aad22ef8a6bbeee3b61a8afbf",
+      "bread_2": "c74d5a0ebc081864c643fe5681112722257ba535a703d64e34c7af998a429d83",
+      "bread_3": "c74d5a0ebc081864c643fe5681112722257ba535a703d64e34c7af998a429d83",
+      "bread_4": "9bb64f752b70ec73e6217de5b088b9264152f624de2762c02c51fbf12c569c91",
+      "bread_5": "9bb64f752b70ec73e6217de5b088b9264152f624de2762c02c51fbf12c569c91",
+      "bread_6": "94e33e05e9a27707924128a06aa84ff050dbb3694e9262e2cc1b29e6c75037a7",
+      "bread_7": "29667819d172ac8d3232fa884f6084425813a9fcd8998f8c8a87990b25b321c5",
+      "bread_return": "ac4b9253e8689f954988111db5723bc7fe37807b1b489551b892927a5bb2caf1",
+      "press_before": "eb2d711487c71f12200a7206125839de098851efef1527edd71dbef0812da9dd",
+      "press_1": "4308c87b16cef9dd4c0f025ea0e8fac25492e3053bd3cf552facef73c68811de",
+      "press_2": "785bcdaea50105ee024d88eff64a9efc2cde601fd784a561778718376ea4e869",
+      "press_3": "785bcdaea50105ee024d88eff64a9efc2cde601fd784a561778718376ea4e869",
+      "press_4": "14e8c6617d0d06b6ffee8ef931965fb81e201c2ee2f61f5f558564bb6f89e375",
+      "press_5": "7d768863c72a4c7eaf8d40f018c23654ba36f71e23af13e4a306ad5a4684b121",
+      "press_6": "5dbd339b9cd7a5f4501d2121686716b828fa380685d8f22dc6b024106eec8ae3",
+      "press_7": "36e265eb20f2229497040b6affa7108d13a805a8168dd50c7ebe2bfabbbe8d47",
+      "copy_1": "8e30ce223b2899a0ab0d73650ab02b653de17cc3ae6f5102063c4e8ca9172f33",
+      "copy_2": "8e30ce223b2899a0ab0d73650ab02b653de17cc3ae6f5102063c4e8ca9172f33",
+      "copy_3": "8e30ce223b2899a0ab0d73650ab02b653de17cc3ae6f5102063c4e8ca9172f33",
+      "copy_4": "c7b4f85014dca0eaaa156a9b8357ac8b629d6b5901ee0474e386b14e0d4e0ea9",
+      "copy_5": "3e3a44e1f0150569d9fb85635f507b879600a291bece7edf5a2c04d0b055adcf",
+      "copy_return": "8bd029765864eb4d85c7026d9ee9cd783dd9e72a758ca96a579a829325a6847e",
+      "guest_0": "bdb392154fec5a607aeff9fd550b3a3d1f0f6013e4a1e3d8e7af88c9d14d7584",
+      "guest_2": "412e2d7b01d22f61144ddce5dfbfd11b392de5daed61c02403b72e283f5b0fb9",
+      "guest_4": "412e2d7b01d22f61144ddce5dfbfd11b392de5daed61c02403b72e283f5b0fb9",
+      "guest_6": "a19d33e675770a5feeff50e365ad61d7389279868a748c8f445352c5660be731",
+      "guest_7": "cab14a9c1272810e3e4389728f1652a50008bcb04d4bdadcb140d1a8fb2327fb",
+      "guest_8": "cab14a9c1272810e3e4389728f1652a50008bcb04d4bdadcb140d1a8fb2327fb",
+      "guest_9": "5d73c4ff4736c2581250d95f59861d46eb59a35cf39aed92e2fecd7aebeaa877",
+      "guest_return": "5eba8df99db4ad0d9ba523e1a5ed5a7f076ad46306fed6610868a76f7bf8dc22"
+    }
+  },
+  "both1080": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1920x1080",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "reduced",
+        "overhead"
+      ]
+    },
+    "checks": 63,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": true,
+    "qa_mode": false,
+    "reduced": true,
+    "renderer": "forward_plus",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "png_sha256": {
+      "help1": "d550067d33ec3fa344dbc927e58fc0fbd293aa098c919794899156f6e8edb9b2",
+      "help2": "2f3470e1011f578b8639355645120efaa646901ad74387b891dc7689e9d4a2f3",
+      "help3": "17e84023693c50cba323bc16a2e829e4e6dc1d5119b3227bd3cf4636f3fe6582",
+      "bread_1": "5dd31e538fd6e1198d087e81ecc1b911684fc77349c4e5b72971cc4c61433bc6",
+      "bread_2": "fea6c4fdc29cf9d9189f35c9734f81fe32c8ae1be383e5243ccb6460e4ee5f6e",
+      "bread_3": "fea6c4fdc29cf9d9189f35c9734f81fe32c8ae1be383e5243ccb6460e4ee5f6e",
+      "bread_4": "db42e56c57d172b1ff7d0e6975eb44287b77c57dbcc8402986bd69d7d99ae2b3",
+      "bread_5": "db42e56c57d172b1ff7d0e6975eb44287b77c57dbcc8402986bd69d7d99ae2b3",
+      "bread_6": "caca409d8a257c5495df0c7b989c9770a19a3db3104d9cbc1c44ebcca290218d",
+      "bread_7": "8c601b3dd54161025821ccd9ffcb610661f99cbf65f023bea54e2cf7d8327c66",
+      "bread_return": "afd56f0b18ea38c333ffbaa975849352fd016bb234c8c182f56fcb7368aae9be",
+      "press_before": "3a71bcb3aad8dd5bba2659df8efcbb0def97c0d7c00d7c70768dbb83d6230885",
+      "press_1": "9c1e8960d19bb00f03bd21533a46890387cd5bd33e4d440615e509a3f8294089",
+      "press_2": "097087272ab7d3e607843f7bfe0265336e8ab97872a67d1e5d0e546a860f3c72",
+      "press_3": "097087272ab7d3e607843f7bfe0265336e8ab97872a67d1e5d0e546a860f3c72",
+      "press_4": "800dc9e0d4d9b90c272b8763213ba1f1bb59abe2bdcfa4388121ed9f8e76e1e8",
+      "press_5": "232f57b34282df03abf3c033148286f5475d11dad8928a1bcf4807f56e05409f",
+      "press_6": "fb06ee919b5f876f0d56274b66d81ef65ab0f89558f89b0d88c5317e9aac86f9",
+      "press_7": "d36c072c4c5513f99c5167e2f93d191fa5fcf6198a38e369208c8f210c958839",
+      "copy_1": "9f7d4af0c400212bd6d69b0d5b9a9c4eac6374daf6b34b14e661e7e546cd230a",
+      "copy_2": "9f7d4af0c400212bd6d69b0d5b9a9c4eac6374daf6b34b14e661e7e546cd230a",
+      "copy_3": "9f7d4af0c400212bd6d69b0d5b9a9c4eac6374daf6b34b14e661e7e546cd230a",
+      "copy_4": "e6f30461a97b51e3398b696ef940fcbaff2d20449bed0eb6a59eae5135836797",
+      "copy_5": "c04b964a8ee74d3d3795f05f15915c504bd025471c3e77e592274fd0b38fde66",
+      "copy_return": "6757c9c7bcd9cf222a0f5d14b3a38c4d75108a443d0e74d3201388dab0b53295",
+      "guest_0": "939c7aa5cb426cedeb82aba7137b7de8b5e981dcbe65995b92c541c3180dd8ec",
+      "guest_2": "6d8da7a1531ff3e42661ed15749588dfc015a11cc7efba224786e03c23e0c220",
+      "guest_4": "6d8da7a1531ff3e42661ed15749588dfc015a11cc7efba224786e03c23e0c220",
+      "guest_6": "ec4f5cdf8f726500ee0fe2812031740c222715820b6e60f170a041e30ea85c2a",
+      "guest_7": "dc8b2eb084cb1ea458a3bb986d61aeb8674e9c57138466de0d12fe02d853d549",
+      "guest_8": "dc8b2eb084cb1ea458a3bb986d61aeb8674e9c57138466de0d12fe02d853d549",
+      "guest_9": "ae205477a58ceb91c06dd97f2fdde542b70c2b57416b4bc8bffc9743f6af4c10",
+      "guest_return": "9cc0c60fc6afadb624b7cce61fe465e7e179de224b740235eed0b18d7d77dc0c"
+    }
+  },
+  "both1440": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "2560x1440",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "reduced",
+        "overhead"
+      ]
+    },
+    "checks": 63,
+    "dpi": 144,
+    "events": [
+      {
+        "event": "bread",
+        "item": "study/2",
+        "move": "B@d4",
+        "route": [
+          41,
+          34,
+          27,
+          20
+        ],
+        "side": 1
+      },
+      {
+        "effect": "issue",
+        "event": "print",
+        "item": "study/1",
+        "move": "+bun@e5",
+        "side": -1
+      },
+      {
+        "effect": "use",
+        "event": "print",
+        "item": "study/1",
+        "move": "-bun@d5",
+        "side": 1
+      },
+      {
+        "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+        "event": "guest",
+        "rack_counts": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "failures": [],
+    "film": {},
+    "fps": 24,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "overhead": true,
+    "qa_mode": false,
+    "reduced": true,
+    "renderer": "forward_plus",
+    "viewport": [
+      2560,
+      1440
+    ],
+    "png_sha256": {
+      "help1": "85d38a4b590b8bbe56eeb56c1543aacffaa74e4453a7a70ffcbda46f6a7bbcf6",
+      "help2": "6c64467c47a1100b46e4915c924b2b366b6ec8989a6b858e717836cbea6f002b",
+      "help3": "e0ceeaff644c3886ff1f250609b103a9e7c12fcf6c57a2ced962f093a7db1b5a",
+      "bread_1": "af74a9bf1c43a32ff62f34412a5aa5b8a4409d0cebddfd0b7b142ec164bc169b",
+      "bread_2": "6ebc079952d377daebc9981d0e41b5125449909e74eb0d6156e98b27ff25e560",
+      "bread_3": "6ebc079952d377daebc9981d0e41b5125449909e74eb0d6156e98b27ff25e560",
+      "bread_4": "37ddf22762dd05f32865cfaf7fe27c7d02f96938270723ef65571f4b56f5b5e0",
+      "bread_5": "37ddf22762dd05f32865cfaf7fe27c7d02f96938270723ef65571f4b56f5b5e0",
+      "bread_6": "310427135807a7d019be68a6524bb79b6b2d27bf4705fe549eaa9bf21b04c03c",
+      "bread_7": "2cc0d8bb5d1f75e450957be0cb99b5bae3dd1704aeebe279e523a2605123c7e7",
+      "bread_return": "7add46136af9a501beffe470738dd360cb0610543e38526ec805bc4cc95b2227",
+      "press_before": "737e7359c57b799bf46c54b4ddd397b8c9c3763f12e143cdd6a632b61f28ac6a",
+      "press_1": "3808a2619dfe9c77b12e398fade8866a51bf0b5dc03629b49c6aa293cffd4308",
+      "press_2": "8d584827cc4c4e281829bdc5876e4f1bc3ac0e1d129578fccb000201cd0dbd8b",
+      "press_3": "8d584827cc4c4e281829bdc5876e4f1bc3ac0e1d129578fccb000201cd0dbd8b",
+      "press_4": "8ffb9f1d261f3582950ae51a74d2de019395eb5410c655a0c96f0504fff83f10",
+      "press_5": "01096d4ed6e7d69f81250ff1e9c81adda9e70dd96cda94c8d66056dcfbb4ce78",
+      "press_6": "79c24f8097d17519985e4418b453189e6e747cb2b03435aa2d77ad4b0e996d21",
+      "press_7": "2a6ea8ba24a321c0f816ca01e2cbcc058054dd8244500a23ece3b478dcaed4bd",
+      "copy_1": "194951b3a7944ae564a654a2e63c58e55e0e4593238c661de26fd3d65459a779",
+      "copy_2": "194951b3a7944ae564a654a2e63c58e55e0e4593238c661de26fd3d65459a779",
+      "copy_3": "194951b3a7944ae564a654a2e63c58e55e0e4593238c661de26fd3d65459a779",
+      "copy_4": "40c32cc3dccfae68277fee51ef1a553e8cf838ff66488b9da9ebecb94e5a42fd",
+      "copy_5": "20e6e9e2407c2b4b0a65a0c0a8ba3801bc58118df112e01c8e2e131e4de2382e",
+      "copy_return": "39156d7c2722442484b9ea46c03ff736d9b3ec835dbad7e4728973fa2f03f526",
+      "guest_0": "9ad8a7a19bdcfe1ef865a0e0b9051b13b2db821263b1cd19a9b0c61cf635399a",
+      "guest_2": "f0c0eca000a6a0076af332d7b79bbd130f07d09e79668d17091d0a394e814553",
+      "guest_4": "f0c0eca000a6a0076af332d7b79bbd130f07d09e79668d17091d0a394e814553",
+      "guest_6": "e24fca495b5924f8f22b9e2e1592ff9a5f9581fb8ac9d5ced9c1b15c699ef014",
+      "guest_7": "b4bf51485713e2cc6919547a3f1285cb5a78fb0b99f0ddcc210e85f35a66f5ad",
+      "guest_8": "b4bf51485713e2cc6919547a3f1285cb5a78fb0b99f0ddcc210e85f35a66f5ad",
+      "guest_9": "0c9698b904da8809cc710e6a8087e93d54ef3205cfbae8e66c906aaad2f2dfbc",
+      "guest_return": "3568b765100c43032db4dab51720505717b9fbcb36781db1cf54aa8136649066"
+    }
+  }
+}

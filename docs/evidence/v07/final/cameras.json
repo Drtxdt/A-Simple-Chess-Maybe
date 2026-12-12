@@ -1,0 +1,1759 @@
+{
+  "base": {
+    "source": {
+      "exe_sha256": "864b255cd57f67cc568219de7b205ab6794b9b2b04c3d2c8ac2deef1719a2601",
+      "milestone": "LastSeatRC5",
+      "probe": "tests/probes/stage_album.gd",
+      "probe_sha256": "453abadfc55603b739f516eff187e675fd2acb029e7c65e413e95386947cda6b",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": false,
+      "flags": [
+        "pairs"
+      ]
+    },
+    "report": {
+      "checks": 6,
+      "drafts": [],
+      "failures": [],
+      "shots": [
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "K3k3/8/2nn4/2q5/2n5/8/8/4R3 b - - 0 1",
+          "file": "pair_06",
+          "fov": 44.0,
+          "node": 6,
+          "position": "7a0ad7f0de2cdd75500e671da71814a270e6e32319fa1df1d0c577dbd7b21534",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4k3/1pn5/r7/2c3K1/r7/1b5q/1P6/1N2R3 b - - 0 1",
+          "file": "pair_14",
+          "fov": 44.0,
+          "node": 14,
+          "position": "363bb90e31b001029a612e42f7cf49c36a9a98f8ed907c2fce88d834296f7840",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "r3k3/1b6/3K4/8/8/4q3/8/8 b q - 6 49",
+          "file": "pair_20",
+          "fov": 44.0,
+          "node": 20,
+          "position": "a2da9462ec0b5cb23cfc0b0f6becd1ae554f1b7becdcd8d81493657ac8540de5",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        }
+      ]
+    }
+  },
+  "pair": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "tests/probes/stage_album.gd",
+      "probe_sha256": "453abadfc55603b739f516eff187e675fd2acb029e7c65e413e95386947cda6b",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": false,
+      "flags": [
+        "pairs"
+      ]
+    },
+    "report": {
+      "checks": 6,
+      "drafts": [],
+      "failures": [],
+      "shots": [
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "K3k3/8/2nn4/2q5/2n5/8/8/4R3 b - - 0 1",
+          "file": "pair_06",
+          "fov": 44.0,
+          "node": 6,
+          "position": "7a0ad7f0de2cdd75500e671da71814a270e6e32319fa1df1d0c577dbd7b21534",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4k3/1pn5/r7/2c3K1/r7/1b5q/1P6/1N2R3 b - - 0 1",
+          "file": "pair_14",
+          "fov": 44.0,
+          "node": 14,
+          "position": "363bb90e31b001029a612e42f7cf49c36a9a98f8ed907c2fce88d834296f7840",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "r3k3/1b6/3K4/8/8/4q3/8/8 b q - 6 49",
+          "file": "pair_20",
+          "fov": 44.0,
+          "node": 20,
+          "position": "a2da9462ec0b5cb23cfc0b0f6becd1ae554f1b7becdcd8d81493657ac8540de5",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        }
+      ]
+    }
+  },
+  "objects": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "tests/probes/stage_objects.gd",
+      "probe_sha256": "11310caaec8476c44407dfa2e0680ad60c05a7ff7561f8e6c340fd8d1f6775c4",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": false,
+      "flags": []
+    },
+    "report": {
+      "checks": 69,
+      "failures": [],
+      "origin": "isolated scene fixtures",
+      "shots": [
+        "meal_stew_in",
+        "meal_stew",
+        "meal_queue_in",
+        "meal_queue",
+        "meal_split_in",
+        "meal_split",
+        "at_gate_in",
+        "at_gate",
+        "at_press_in",
+        "at_press",
+        "typecase_in",
+        "typecase",
+        "boot_eldest_in",
+        "boot_eldest",
+        "boot_name_in",
+        "boot_name",
+        "lesson_in",
+        "lesson",
+        "door_in",
+        "door",
+        "crown_in",
+        "crown",
+        "note_6",
+        "note_14",
+        "note_18",
+        "note_20"
+      ]
+    }
+  },
+  "album": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "tests/probes/stage_album.gd",
+      "probe_sha256": "453abadfc55603b739f516eff187e675fd2acb029e7c65e413e95386947cda6b",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": false,
+      "flags": []
+    },
+    "report": {
+      "checks": 65,
+      "drafts": [
+        6,
+        13,
+        14,
+        17,
+        18,
+        9
+      ],
+      "failures": [],
+      "shots": [
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 3.9, 0.0)]",
+          "fen": "8/1R3n2/3bB3/7K/4q3/8/r6k/8 b - - 0 1",
+          "file": "page_06",
+          "fov": 44.0,
+          "node": 0,
+          "position": "68f5ff30f0359f99257d63d453378bf7d2581c4c73f34cfeddcf355d88e0f75e",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4r3/8/1q6/4k2R/8/8/8/4K3 b - - 0 1",
+          "file": "play_06",
+          "fov": 44.0,
+          "node": 6,
+          "position": "2bf7ffba721b20420c1e173f905d1441a2bb6581f0bd7e61ffcda38ce733e214",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4r3/8/1q6/4k2R/8/8/3P1P2/4K3 b - - 0 1",
+          "file": "draft_06",
+          "fov": 44.0,
+          "node": 6,
+          "position": "d085f06a746073579e2a65bd23f8dfc7a89ac5f2ad229a10f8819bd9a267ef98",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 3.9, 0.0)]",
+          "fen": "4r3/8/1q6/4k2R/8/8/3P1P2/4K3 b - - 0 1",
+          "file": "page_13",
+          "fov": 44.0,
+          "node": 6,
+          "position": "d085f06a746073579e2a65bd23f8dfc7a89ac5f2ad229a10f8819bd9a267ef98",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "3N4/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+          "file": "play_13",
+          "fov": 44.0,
+          "node": 13,
+          "position": "70020e8e2f63c93279f1860f3dc58a4a4e63e3bf7e289e6aaafa2d382c5d8a15",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "3N4/1R1r1n2/3bB3/7K/4q3/6P1/r6k/8 b - - 0 1",
+          "file": "draft_13",
+          "fov": 44.0,
+          "node": 13,
+          "position": "696475a5b0ba89369ea9e23fc152625eaed026efdf347b7b5bdd059c4f9e45b4",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 3.9, 0.0)]",
+          "fen": "3N4/1R1r1n2/3bB3/7K/4q3/6P1/r6k/8 b - - 0 1",
+          "file": "page_14",
+          "fov": 44.0,
+          "node": 13,
+          "position": "696475a5b0ba89369ea9e23fc152625eaed026efdf347b7b5bdd059c4f9e45b4",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+          "file": "play_14",
+          "fov": 44.0,
+          "node": 14,
+          "position": "adceb0d4022cc496ba284edc077f4eab27c1fa452c10e86248a3949d6f9d386e",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4k3/1pn5/r7/2c3K1/8/1b5q/1P6/1N2R3 b - - 0 1",
+          "file": "draft_14",
+          "fov": 44.0,
+          "node": 14,
+          "position": "b4d421b03bef96d2d8dec395cdcd51c6a10c81a9985015d438b00cb653f221b7",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 3.9, 0.0)]",
+          "fen": "4k3/1pn5/r7/2c3K1/8/1b5q/1P6/1N2R3 b - - 0 1",
+          "file": "page_17",
+          "fov": 44.0,
+          "node": 14,
+          "position": "b4d421b03bef96d2d8dec395cdcd51c6a10c81a9985015d438b00cb653f221b7",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+          "file": "play_17",
+          "fov": 44.0,
+          "node": 17,
+          "position": "1f7aa3efc0ab18437b36951818eee04eebd778a0cbefbe8490844619432ffa46",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+          "file": "draft_17",
+          "fov": 44.0,
+          "node": 17,
+          "position": "bc2ed0b936c1310e3aeb2445a85d00923e96e6e29111b93393470ac87b619d21",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 3.9, 0.0)]",
+          "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+          "file": "page_18",
+          "fov": 44.0,
+          "node": 17,
+          "position": "bc2ed0b936c1310e3aeb2445a85d00923e96e6e29111b93393470ac87b619d21",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/1R3RK1 w - - 0 1",
+          "file": "play_18",
+          "fov": 44.0,
+          "node": 18,
+          "position": "bc0dd28b5f71ca300cde0734efe4fc4f83208e2606b0858a54cf95c3df4296a5",
+          "side": 1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "4k3/2pn1p2/8/2q4Q/8/2N5/5PPP/1R3RK1 w - - 0 1",
+          "file": "draft_18",
+          "fov": 44.0,
+          "node": 18,
+          "position": "9a2af9561fd470c663a4d935ab12b31f48281f162a15beec0f5d0ea6a6723e51",
+          "side": 1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 3.9, 0.0)]",
+          "fen": "4k3/2pn1p2/8/2q4Q/8/2N5/5PPP/1R3RK1 w - - 0 1",
+          "file": "page_09",
+          "fov": 44.0,
+          "node": 18,
+          "position": "9a2af9561fd470c663a4d935ab12b31f48281f162a15beec0f5d0ea6a6723e51",
+          "side": 1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+          "file": "play_09",
+          "fov": 44.0,
+          "node": 9,
+          "position": "dff021b88da793889160188bf1c125342f84dcdc47c23a79443600747f49b06f",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        },
+        {
+          "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+          "fen": "1qr1r2k/8/8/8/8/7B/PP4PP/N2K4 b - - 0 1",
+          "file": "draft_09",
+          "fov": 44.0,
+          "node": 9,
+          "position": "2b9f2ab7b75309eda49f1a02bb2ba97a9cc4d3cf80b53143358f17d568d52361",
+          "side": -1,
+          "size": [
+            1280,
+            720
+          ]
+        }
+      ]
+    }
+  },
+  "film": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1280x720",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "film"
+      ]
+    },
+    "report": {
+      "checks": 9,
+      "dpi": 144,
+      "events": [],
+      "failures": [],
+      "film": {
+        "bread": {
+          "beats": [
+            {
+              "cue": "before",
+              "frame": 0,
+              "text": "一人一块馍，空着的格子随您放。放下去就别动了。"
+            },
+            {
+              "cue": "bread/B@g5/bun/0",
+              "frame": 45,
+              "text": "这块放在这里。"
+            },
+            {
+              "cue": "bread/B@g5/bun/1",
+              "frame": 51,
+              "text": "这块放在这里。"
+            },
+            {
+              "cue": "bread/B@g5/bun/2",
+              "frame": 60,
+              "text": "这块放在这里。"
+            },
+            {
+              "cue": "bread/B@g5/bun/3",
+              "frame": 68,
+              "text": "这块放在这里。\n从 h5 来的那条线，被 g5 的馍拦住了。它已经够不到 e5。"
+            },
+            {
+              "cue": "bread/B@g5/bun/4",
+              "frame": 71,
+              "text": "这块放在这里。\n从 h5 来的那条线，被 g5 的馍拦住了。它已经够不到 e5。"
+            },
+            {
+              "cue": "bread/B@d4/bun/0",
+              "frame": 74,
+              "text": "先让一让。"
+            },
+            {
+              "cue": "bread/B@d4/bun/1",
+              "frame": 102,
+              "text": "“拿住了。烫。”"
+            },
+            {
+              "cue": "bread/B@d4/bun/2",
+              "frame": 151,
+              "text": "陈嫂掰了一小块。"
+            },
+            {
+              "cue": "bread/B@d4/bun/3",
+              "frame": 191,
+              "text": "“这下，您过不来了。”\n从 b6 来的那条线，被 d4 的馍拦住了。它已经够不到 e3。"
+            },
+            {
+              "cue": "bread/B@d4/bun/4",
+              "frame": 205,
+              "text": "“趁热。”\n从 b6 来的那条线，被 d4 的馍拦住了。它已经够不到 e3。"
+            },
+            {
+              "cue": "hold",
+              "frame": 214,
+              "text": "“趁热。”\n从 b6 来的那条线，被 d4 的馍拦住了。它已经够不到 e3。"
+            },
+            {
+              "cue": "return",
+              "frame": 277,
+              "text": "一人一块馍，空着的格子随您放。放下去就别动了。"
+            }
+          ],
+          "frames": 326,
+          "moves": [
+            "B@g5",
+            "B@d4"
+          ]
+        },
+        "paper": {
+          "beats": [
+            {
+              "cue": "before",
+              "frame": 0,
+              "text": "打出「添饭」，正联留下。对面接走蓝纸，下一手能照用一次。"
+            },
+            {
+              "cue": "print/+bun@e5/issue/0",
+              "frame": 45,
+              "text": "您把「添饭」压在纸上。留一联给对方。"
+            },
+            {
+              "cue": "print/+bun@e5/issue/1",
+              "frame": 69,
+              "text": "您的「添饭」一式两份。蓝的归对方。"
+            },
+            {
+              "cue": "print/+bun@e5/issue/2",
+              "frame": 110,
+              "text": "您收好「添饭」正联。对方那张还湿着。"
+            },
+            {
+              "cue": "print/+bun@e5/issue/3",
+              "frame": 130,
+              "text": "您的「添饭」已经落下。对方可以照用一回。"
+            },
+            {
+              "cue": "print/+bun@e5/issue/4",
+              "frame": 156,
+              "text": "您已用「添饭」。对方的副联只管下一手。"
+            },
+            {
+              "cue": "print/-bun@d5/use/0",
+              "frame": 167,
+              "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+            },
+            {
+              "cue": "print/-bun@d5/use/1",
+              "frame": 180,
+              "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+            },
+            {
+              "cue": "print/-bun@d5/use/2",
+              "frame": 203,
+              "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+            },
+            {
+              "cue": "print/-bun@d5/use/3",
+              "frame": 217,
+              "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+            },
+            {
+              "cue": "print/-bun@d5/use/4",
+              "frame": 228,
+              "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+            },
+            {
+              "cue": "hold",
+              "frame": 232,
+              "text": "对方接过「添饭」副联，落在 d5。\n这张纸到此为止。"
+            },
+            {
+              "cue": "return",
+              "frame": 295,
+              "text": "正联占一手。对面拿到副联，只限紧接着的一手，用过就作废。落别的子也作废。"
+            }
+          ],
+          "frames": 344,
+          "moves": [
+            "+bun@e5",
+            "-bun@d5"
+          ]
+        },
+        "visitor": {
+          "beats": [
+            {
+              "cue": "before",
+              "frame": 0,
+              "text": "五子。照常下。桌上只留两个人的棋和开局前的谱。"
+            },
+            {
+              "cue": "guest//death/0",
+              "frame": 45,
+              "text": "杯底离开了桌面。水没动。"
+            },
+            {
+              "cue": "guest//death/1",
+              "frame": 76,
+              "text": "桌沿先白了一寸。"
+            },
+            {
+              "cue": "guest//death/2",
+              "frame": 131,
+              "text": "盒里那六枚，也一枚一枚凉了。"
+            },
+            {
+              "cue": "guest//death/3",
+              "frame": 153,
+              "text": "只剩盘上这五枚。谁也没挪地方。"
+            },
+            {
+              "cue": "guest//death/4",
+              "frame": 191,
+              "text": "他替您把碗挪远了些。"
+            },
+            {
+              "cue": "hold",
+              "frame": 200,
+              "text": "他替您把碗挪远了些。"
+            },
+            {
+              "cue": "return",
+              "frame": 263,
+              "text": "五子。照常下。桌上只留两个人的棋和开局前的谱。"
+            }
+          ],
+          "frames": 312,
+          "moves": []
+        }
+      },
+      "fps": 24,
+      "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "overhead": false,
+      "qa_mode": false,
+      "reduced": false,
+      "renderer": "forward_plus",
+      "shots": [],
+      "viewport": [
+        1280,
+        720
+      ]
+    }
+  },
+  "read": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1280x720",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "film",
+        "endings"
+      ]
+    },
+    "report": {
+      "checks": 58,
+      "dpi": 144,
+      "events": [],
+      "failures": [],
+      "film": {
+        "courtesy_slow": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 76,
+              "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 148,
+              "text": "“走吧。”\n\n“这回，换我送你。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 219,
+              "text": "“走吧。”\n\n“这回，换我送你。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 291,
+              "text": "门槛有点高。小满跨了过去，没停。"
+            },
+            {
+              "cue": "hold",
+              "frame": 390,
+              "text": "门槛有点高。小满跨了过去，没停。"
+            },
+            {
+              "cue": "enter",
+              "frame": 462,
+              "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 544,
+              "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+            }
+          ],
+          "frames": 616
+        },
+        "forever_slow": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+            },
+            {
+              "cue": "hold",
+              "frame": 93,
+              "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+            },
+            {
+              "cue": "enter",
+              "frame": 165,
+              "text": "夜半有人叩窗。问候补是谁。"
+            },
+            {
+              "cue": "hold",
+              "frame": 207,
+              "text": "夜半有人叩窗。问候补是谁。"
+            },
+            {
+              "cue": "enter",
+              "frame": 279,
+              "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+            },
+            {
+              "cue": "hold",
+              "frame": 340,
+              "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+            },
+            {
+              "cue": "enter",
+              "frame": 412,
+              "text": "天亮了。第一个来接班的人，还是您。"
+            },
+            {
+              "cue": "hold",
+              "frame": 477,
+              "text": "天亮了。第一个来接班的人，还是您。"
+            }
+          ],
+          "frames": 549
+        },
+        "joint_slow": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "“陛下，您挑哪天歇？”"
+            },
+            {
+              "cue": "hold",
+              "frame": 62,
+              "text": "“陛下，您挑哪天歇？”"
+            },
+            {
+              "cue": "enter",
+              "frame": 134,
+              "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+            },
+            {
+              "cue": "hold",
+              "frame": 205,
+              "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+            },
+            {
+              "cue": "enter",
+              "frame": 277,
+              "text": "城里响了一声钟。宫里那根分针，还是没动。"
+            },
+            {
+              "cue": "hold",
+              "frame": 333,
+              "text": "城里响了一声钟。宫里那根分针，还是没动。"
+            },
+            {
+              "cue": "enter",
+              "frame": 405,
+              "text": "这一夜，有人可以不来。"
+            },
+            {
+              "cue": "hold",
+              "frame": 476,
+              "text": "这一夜，有人可以不来。"
+            }
+          ],
+          "frames": 548
+        },
+        "ordinary_slow": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+            },
+            {
+              "cue": "hold",
+              "frame": 48,
+              "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+            },
+            {
+              "cue": "enter",
+              "frame": 120,
+              "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+            },
+            {
+              "cue": "hold",
+              "frame": 204,
+              "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+            },
+            {
+              "cue": "enter",
+              "frame": 276,
+              "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+            },
+            {
+              "cue": "hold",
+              "frame": 330,
+              "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+            },
+            {
+              "cue": "enter",
+              "frame": 402,
+              "text": "王还在。明天照旧。"
+            },
+            {
+              "cue": "hold",
+              "frame": 442,
+              "text": "王还在。明天照旧。"
+            }
+          ],
+          "frames": 514
+        },
+        "successor_slow": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+            },
+            {
+              "cue": "hold",
+              "frame": 92,
+              "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+            },
+            {
+              "cue": "enter",
+              "frame": 164,
+              "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+            },
+            {
+              "cue": "hold",
+              "frame": 228,
+              "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+            },
+            {
+              "cue": "enter",
+              "frame": 300,
+              "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 351,
+              "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 423,
+              "text": "这一回，白方先走。"
+            },
+            {
+              "cue": "hold",
+              "frame": 466,
+              "text": "这一回，白方先走。"
+            }
+          ],
+          "frames": 538
+        },
+        "welcome_slow": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+            },
+            {
+              "cue": "hold",
+              "frame": 58,
+              "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+            },
+            {
+              "cue": "enter",
+              "frame": 130,
+              "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 218,
+              "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 290,
+              "text": "“汤还热吗？”\n\n“我试试。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 365,
+              "text": "“汤还热吗？”\n\n“我试试。”"
+            }
+          ],
+          "frames": 437
+        }
+      },
+      "fps": 24,
+      "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "overhead": false,
+      "qa_mode": false,
+      "reduced": false,
+      "renderer": "forward_plus",
+      "shots": [],
+      "viewport": [
+        1280,
+        720
+      ]
+    }
+  },
+  "quick": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "scripts/qa/stage_player.gd",
+      "probe_sha256": "644f6fee9e44275f602cbec65fbf117b6066e047eb6e4110352533c561c9e060",
+      "resolution": "1280x720",
+      "engine": false,
+      "headless": false,
+      "flags": [
+        "film",
+        "endings",
+        "fast",
+        "alone"
+      ]
+    },
+    "report": {
+      "checks": 58,
+      "dpi": 144,
+      "events": [],
+      "failures": [],
+      "film": {
+        "courtesy_fast": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 6,
+              "text": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 25,
+              "text": "“走吧。”\n\n“这回，换我送你。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 31,
+              "text": "“走吧。”\n\n“这回，换我送你。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 50,
+              "text": "门槛有点高。小满跨了过去，没停。"
+            },
+            {
+              "cue": "hold",
+              "frame": 56,
+              "text": "门槛有点高。小满跨了过去，没停。"
+            },
+            {
+              "cue": "enter",
+              "frame": 75,
+              "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 81,
+              "text": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”"
+            }
+          ],
+          "frames": 100
+        },
+        "forever_fast": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+            },
+            {
+              "cue": "hold",
+              "frame": 6,
+              "text": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。"
+            },
+            {
+              "cue": "enter",
+              "frame": 25,
+              "text": "夜半有人叩窗。问候补是谁。"
+            },
+            {
+              "cue": "hold",
+              "frame": 31,
+              "text": "夜半有人叩窗。问候补是谁。"
+            },
+            {
+              "cue": "enter",
+              "frame": 50,
+              "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+            },
+            {
+              "cue": "hold",
+              "frame": 56,
+              "text": "哨所空着。一只戴戒指的手，从门里伸出来。"
+            },
+            {
+              "cue": "enter",
+              "frame": 75,
+              "text": "天亮了。第一个来接班的人，还是您。"
+            },
+            {
+              "cue": "hold",
+              "frame": 81,
+              "text": "天亮了。第一个来接班的人，还是您。"
+            }
+          ],
+          "frames": 100
+        },
+        "joint_fast": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "“陛下，您挑哪天歇？”"
+            },
+            {
+              "cue": "hold",
+              "frame": 6,
+              "text": "“陛下，您挑哪天歇？”"
+            },
+            {
+              "cue": "enter",
+              "frame": 25,
+              "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+            },
+            {
+              "cue": "hold",
+              "frame": 31,
+              "text": "迟七伸出手指，把自己那一班往后挪了两格。"
+            },
+            {
+              "cue": "enter",
+              "frame": 50,
+              "text": "城里响了一声钟。宫里那根分针，还是没动。"
+            },
+            {
+              "cue": "hold",
+              "frame": 56,
+              "text": "城里响了一声钟。宫里那根分针，还是没动。"
+            },
+            {
+              "cue": "enter",
+              "frame": 75,
+              "text": "这一夜，有人可以不来。"
+            },
+            {
+              "cue": "hold",
+              "frame": 81,
+              "text": "这一夜，有人可以不来。"
+            }
+          ],
+          "frames": 100
+        },
+        "ordinary_fast": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+            },
+            {
+              "cue": "hold",
+              "frame": 6,
+              "text": "陈嫂把盖子揭开。这一回，饭还是热的。"
+            },
+            {
+              "cue": "enter",
+              "frame": 25,
+              "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+            },
+            {
+              "cue": "hold",
+              "frame": 31,
+              "text": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。"
+            },
+            {
+              "cue": "enter",
+              "frame": 50,
+              "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+            },
+            {
+              "cue": "hold",
+              "frame": 56,
+              "text": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。"
+            },
+            {
+              "cue": "enter",
+              "frame": 75,
+              "text": "王还在。明天照旧。"
+            },
+            {
+              "cue": "hold",
+              "frame": 81,
+              "text": "王还在。明天照旧。"
+            }
+          ],
+          "frames": 100
+        },
+        "successor_fast": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+            },
+            {
+              "cue": "hold",
+              "frame": 6,
+              "text": "椅子太高。桂生把脚下的铅字匣往前踢了踢。"
+            },
+            {
+              "cue": "enter",
+              "frame": 25,
+              "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+            },
+            {
+              "cue": "hold",
+              "frame": 31,
+              "text": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。"
+            },
+            {
+              "cue": "enter",
+              "frame": 50,
+              "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 56,
+              "text": "门外有人卷起软尺。\n\n“再量一双。给新王。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 75,
+              "text": "这一回，白方先走。"
+            },
+            {
+              "cue": "hold",
+              "frame": 81,
+              "text": "这一回，白方先走。"
+            }
+          ],
+          "frames": 100
+        },
+        "welcome_fast": {
+          "beats": [
+            {
+              "cue": "enter",
+              "frame": 0,
+              "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+            },
+            {
+              "cue": "hold",
+              "frame": 6,
+              "text": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。"
+            },
+            {
+              "cue": "enter",
+              "frame": 25,
+              "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 31,
+              "text": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”"
+            },
+            {
+              "cue": "enter",
+              "frame": 50,
+              "text": "“汤还热吗？”\n\n“我试试。”"
+            },
+            {
+              "cue": "hold",
+              "frame": 56,
+              "text": "“汤还热吗？”\n\n“我试试。”"
+            }
+          ],
+          "frames": 75
+        }
+      },
+      "fps": 24,
+      "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "overhead": false,
+      "qa_mode": false,
+      "reduced": false,
+      "renderer": "forward_plus",
+      "shots": [],
+      "viewport": [
+        1280,
+        720
+      ]
+    }
+  },
+  "ends": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "tests/probes/stage_reels.gd",
+      "probe_sha256": "51f4e90696000aef1c89a39216cabb158e5fbfb7646eb4dd027b2a642ca6272b",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": false,
+      "flags": [
+        "all"
+      ]
+    },
+    "shots": [
+      {
+        "beat": 0,
+        "caption": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。",
+        "held": false,
+        "image": "welcome_1_in",
+        "scene": "welcome",
+        "t": 1.3395
+      },
+      {
+        "beat": 0,
+        "caption": "杯子滑到桌沿。有人接住了。\n\n袖口还在滴水。",
+        "held": true,
+        "image": "welcome_1",
+        "scene": "welcome",
+        "t": 2.35
+      },
+      {
+        "beat": 1,
+        "caption": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”",
+        "held": false,
+        "image": "welcome_2_in",
+        "scene": "welcome",
+        "t": 2.052
+      },
+      {
+        "beat": 1,
+        "caption": "“为什么五十六年都没进来？”\n\n“你每回见我，都只问还能不能回去。”",
+        "held": true,
+        "image": "welcome_2",
+        "scene": "welcome",
+        "t": 3.6
+      },
+      {
+        "beat": 2,
+        "caption": "“汤还热吗？”\n\n“我试试。”",
+        "held": false,
+        "image": "welcome_3_in",
+        "scene": "welcome",
+        "t": 1.7385
+      },
+      {
+        "beat": 2,
+        "caption": "“汤还热吗？”\n\n“我试试。”",
+        "held": true,
+        "image": "welcome_3",
+        "scene": "welcome",
+        "t": 3.05
+      },
+      {
+        "beat": 0,
+        "caption": "陈嫂把盖子揭开。这一回，饭还是热的。",
+        "held": false,
+        "image": "ordinary_1_in",
+        "scene": "ordinary",
+        "t": 1.1115
+      },
+      {
+        "beat": 0,
+        "caption": "陈嫂把盖子揭开。这一回，饭还是热的。",
+        "held": true,
+        "image": "ordinary_1",
+        "scene": "ordinary",
+        "t": 1.95
+      },
+      {
+        "beat": 1,
+        "caption": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。",
+        "held": false,
+        "image": "ordinary_2_in",
+        "scene": "ordinary",
+        "t": 1.9494
+      },
+      {
+        "beat": 1,
+        "caption": "您在右下角写好日期。翻过来，墨已经透到下一册。\n\n小满还没成家。北关送来的名单上，已经给他的长子留了位置。",
+        "held": true,
+        "image": "ordinary_2",
+        "scene": "ordinary",
+        "t": 3.42
+      },
+      {
+        "beat": 2,
+        "caption": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。",
+        "held": false,
+        "image": "ordinary_3_in",
+        "scene": "ordinary",
+        "t": 1.254
+      },
+      {
+        "beat": 2,
+        "caption": "来客已尽。\n\n纸背却有一行白字。\n主人尚欠一请。",
+        "held": true,
+        "image": "ordinary_3",
+        "scene": "ordinary",
+        "t": 2.2
+      },
+      {
+        "beat": 3,
+        "caption": "王还在。明天照旧。",
+        "held": false,
+        "image": "ordinary_4_in",
+        "scene": "ordinary",
+        "t": 0.912
+      },
+      {
+        "beat": 3,
+        "caption": "王还在。明天照旧。",
+        "held": true,
+        "image": "ordinary_4",
+        "scene": "ordinary",
+        "t": 1.6
+      },
+      {
+        "beat": 0,
+        "caption": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。",
+        "held": false,
+        "image": "forever_1_in",
+        "scene": "forever",
+        "t": 2.166
+      },
+      {
+        "beat": 0,
+        "caption": "北关的免役帖送到了。\n\n再往南，一家一家，都收到了同一张。",
+        "held": true,
+        "image": "forever_1",
+        "scene": "forever",
+        "t": 3.8
+      },
+      {
+        "beat": 1,
+        "caption": "夜半有人叩窗。问候补是谁。",
+        "held": false,
+        "image": "forever_2_in",
+        "scene": "forever",
+        "t": 0.969
+      },
+      {
+        "beat": 1,
+        "caption": "夜半有人叩窗。问候补是谁。",
+        "held": true,
+        "image": "forever_2",
+        "scene": "forever",
+        "t": 1.7
+      },
+      {
+        "beat": 2,
+        "caption": "哨所空着。一只戴戒指的手，从门里伸出来。",
+        "held": false,
+        "image": "forever_3_in",
+        "scene": "forever",
+        "t": 1.4022
+      },
+      {
+        "beat": 2,
+        "caption": "哨所空着。一只戴戒指的手，从门里伸出来。",
+        "held": true,
+        "image": "forever_3",
+        "scene": "forever",
+        "t": 2.46
+      },
+      {
+        "beat": 3,
+        "caption": "天亮了。第一个来接班的人，还是您。",
+        "held": false,
+        "image": "forever_4_in",
+        "scene": "forever",
+        "t": 1.5105
+      },
+      {
+        "beat": 3,
+        "caption": "天亮了。第一个来接班的人，还是您。",
+        "held": true,
+        "image": "forever_4",
+        "scene": "forever",
+        "t": 2.65
+      },
+      {
+        "beat": 0,
+        "caption": "椅子太高。桂生把脚下的铅字匣往前踢了踢。",
+        "held": false,
+        "image": "successor_1_in",
+        "scene": "successor",
+        "t": 2.1546
+      },
+      {
+        "beat": 0,
+        "caption": "椅子太高。桂生把脚下的铅字匣往前踢了踢。",
+        "held": true,
+        "image": "successor_1",
+        "scene": "successor",
+        "t": 3.78
+      },
+      {
+        "beat": 1,
+        "caption": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。",
+        "held": false,
+        "image": "successor_2_in",
+        "scene": "successor",
+        "t": 1.4934
+      },
+      {
+        "beat": 1,
+        "caption": "“给他一双合脚的鞋。”\n\n小满把那双靴子留在了桌下。",
+        "held": true,
+        "image": "successor_2",
+        "scene": "successor",
+        "t": 2.62
+      },
+      {
+        "beat": 2,
+        "caption": "门外有人卷起软尺。\n\n“再量一双。给新王。”",
+        "held": false,
+        "image": "successor_3_in",
+        "scene": "successor",
+        "t": 1.1856
+      },
+      {
+        "beat": 2,
+        "caption": "门外有人卷起软尺。\n\n“再量一双。给新王。”",
+        "held": true,
+        "image": "successor_3",
+        "scene": "successor",
+        "t": 2.08
+      },
+      {
+        "beat": 3,
+        "caption": "这一回，白方先走。",
+        "held": false,
+        "image": "successor_4_in",
+        "scene": "successor",
+        "t": 0.9918
+      },
+      {
+        "beat": 3,
+        "caption": "这一回，白方先走。",
+        "held": true,
+        "image": "successor_4",
+        "scene": "successor",
+        "t": 1.74
+      },
+      {
+        "beat": 0,
+        "caption": "“陛下，您挑哪天歇？”",
+        "held": false,
+        "image": "joint_1_in",
+        "scene": "joint",
+        "t": 1.4364
+      },
+      {
+        "beat": 0,
+        "caption": "“陛下，您挑哪天歇？”",
+        "held": true,
+        "image": "joint_1",
+        "scene": "joint",
+        "t": 2.52
+      },
+      {
+        "beat": 1,
+        "caption": "迟七伸出手指，把自己那一班往后挪了两格。",
+        "held": false,
+        "image": "joint_2_in",
+        "scene": "joint",
+        "t": 1.6587
+      },
+      {
+        "beat": 1,
+        "caption": "迟七伸出手指，把自己那一班往后挪了两格。",
+        "held": true,
+        "image": "joint_2",
+        "scene": "joint",
+        "t": 2.91
+      },
+      {
+        "beat": 2,
+        "caption": "城里响了一声钟。宫里那根分针，还是没动。",
+        "held": false,
+        "image": "joint_3_in",
+        "scene": "joint",
+        "t": 1.2882
+      },
+      {
+        "beat": 2,
+        "caption": "城里响了一声钟。宫里那根分针，还是没动。",
+        "held": true,
+        "image": "joint_3",
+        "scene": "joint",
+        "t": 2.26
+      },
+      {
+        "beat": 3,
+        "caption": "这一夜，有人可以不来。",
+        "held": false,
+        "image": "joint_4_in",
+        "scene": "joint",
+        "t": 1.653
+      },
+      {
+        "beat": 3,
+        "caption": "这一夜，有人可以不来。",
+        "held": true,
+        "image": "joint_4",
+        "scene": "joint",
+        "t": 2.9
+      },
+      {
+        "beat": 0,
+        "caption": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”",
+        "held": false,
+        "image": "courtesy_1_in",
+        "scene": "courtesy",
+        "t": 1.767
+      },
+      {
+        "beat": 0,
+        "caption": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”",
+        "held": true,
+        "image": "courtesy_1",
+        "scene": "courtesy",
+        "t": 3.1
+      },
+      {
+        "beat": 1,
+        "caption": "“走吧。”\n\n“这回，换我送你。”",
+        "held": false,
+        "image": "courtesy_2_in",
+        "scene": "courtesy",
+        "t": 1.6587
+      },
+      {
+        "beat": 1,
+        "caption": "“走吧。”\n\n“这回，换我送你。”",
+        "held": true,
+        "image": "courtesy_2",
+        "scene": "courtesy",
+        "t": 2.91
+      },
+      {
+        "beat": 2,
+        "caption": "门槛有点高。小满跨了过去，没停。",
+        "held": false,
+        "image": "courtesy_3_in",
+        "scene": "courtesy",
+        "t": 2.3085
+      },
+      {
+        "beat": 2,
+        "caption": "门槛有点高。小满跨了过去，没停。",
+        "held": true,
+        "image": "courtesy_3",
+        "scene": "courtesy",
+        "t": 4.05
+      },
+      {
+        "beat": 3,
+        "caption": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”",
+        "held": false,
+        "image": "courtesy_4_in",
+        "scene": "courtesy",
+        "t": 1.9209
+      },
+      {
+        "beat": 3,
+        "caption": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”",
+        "held": true,
+        "image": "courtesy_4",
+        "scene": "courtesy",
+        "t": 3.37
+      }
+    ]
+  },
+  "alone": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "tests/probes/stage_reels.gd",
+      "probe_sha256": "51f4e90696000aef1c89a39216cabb158e5fbfb7646eb4dd027b2a642ca6272b",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": false,
+      "flags": [
+        "courtesy",
+        "alone",
+        "reduced"
+      ]
+    },
+    "shots": [
+      {
+        "beat": 0,
+        "caption": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”",
+        "held": false,
+        "image": "courtesy_1_in",
+        "scene": "courtesy",
+        "t": 0.4902
+      },
+      {
+        "beat": 0,
+        "caption": "北关戍令。父死子继，至王崩止。\n\n司律者把空纸翻过来。\n\n“……止。”",
+        "held": true,
+        "image": "courtesy_1",
+        "scene": "courtesy",
+        "t": 0.86
+      },
+      {
+        "beat": 1,
+        "caption": "“走吧。”\n\n“这回，换我送你。”",
+        "held": false,
+        "image": "courtesy_2_in",
+        "scene": "courtesy",
+        "t": 0.4902
+      },
+      {
+        "beat": 1,
+        "caption": "“走吧。”\n\n“这回，换我送你。”",
+        "held": true,
+        "image": "courtesy_2",
+        "scene": "courtesy",
+        "t": 0.86
+      },
+      {
+        "beat": 2,
+        "caption": "门槛有点高。小满跨了过去，没停。",
+        "held": false,
+        "image": "courtesy_3_in",
+        "scene": "courtesy",
+        "t": 0.4902
+      },
+      {
+        "beat": 2,
+        "caption": "门槛有点高。小满跨了过去，没停。",
+        "held": true,
+        "image": "courtesy_3",
+        "scene": "courtesy",
+        "t": 0.86
+      },
+      {
+        "beat": 3,
+        "caption": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”",
+        "held": false,
+        "image": "courtesy_4_in",
+        "scene": "courtesy",
+        "t": 0.4902
+      },
+      {
+        "beat": 3,
+        "caption": "“赌什么？”\n\n对面摇了摇头。\n\n“好。”",
+        "held": true,
+        "image": "courtesy_4",
+        "scene": "courtesy",
+        "t": 0.86
+      }
+    ]
+  },
+  "coda": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "tests/stagecraft_coda.gd",
+      "probe_sha256": "75627bc2dcf091aa31821991c853b51dfddcd555c8c2e5c86b99e826d53cd5bd",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": true,
+      "flags": []
+    },
+    "result": {
+      "cases": [
+        "welcome false release",
+        "ordinary false release",
+        "forever false release",
+        "successor false release",
+        "joint false release",
+        "courtesy false release",
+        "courtesy false execute",
+        "welcome true release",
+        "ordinary true release",
+        "forever true release",
+        "successor true release",
+        "joint true release",
+        "courtesy true release",
+        "courtesy true execute"
+      ],
+      "checks": 804,
+      "failures": [],
+      "qa_mode": false
+    }
+  },
+  "spectator": {
+    "source": {
+      "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+      "milestone": "RC1",
+      "probe": "tests/probes/stage_scores.gd",
+      "probe_sha256": "4534706bb96234bdecfd39275e45ea3ab6dcaeeb4b544c57e13f09779ed78966",
+      "resolution": "1280x720",
+      "engine": true,
+      "headless": true,
+      "flags": []
+    },
+    "verified": 48,
+    "plies": 533,
+    "failures": [],
+    "sha256": "2b8af92c92e5de980337437d32b8dae1028ab51e82d69486a98a9637aecdf9b9"
+  }
+}

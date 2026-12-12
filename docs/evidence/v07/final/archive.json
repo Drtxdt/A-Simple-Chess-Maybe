@@ -1,0 +1,83 @@
+{
+  "legacy": {
+    "books": 11,
+    "dealt": [
+      "audience6",
+      "audience7",
+      "audience8",
+      "audience10",
+      "audience11",
+      "audience12",
+      "audience14",
+      "audience15",
+      "audience16",
+      "audience17",
+      "final20",
+      "audience9",
+      "audience13",
+      "final19",
+      "final18",
+      "witness5"
+    ],
+    "drafts": [
+      "audience6",
+      "audience14",
+      "audience17",
+      "audience9",
+      "audience13",
+      "final18"
+    ],
+    "failures": [],
+    "plies": 474,
+    "records": 173,
+    "seals": [
+      "ordinary",
+      "courtesy",
+      "forever",
+      "joint",
+      "successor"
+    ]
+  },
+  "new": {
+    "books": 11,
+    "dealt": [
+      "audience6",
+      "audience7",
+      "audience8",
+      "audience10",
+      "audience11",
+      "audience12",
+      "audience14",
+      "audience15",
+      "audience16",
+      "audience17",
+      "final20",
+      "audience9",
+      "audience13",
+      "final19",
+      "final18",
+      "witness5"
+    ],
+    "drafts": [
+      "audience6",
+      "audience14",
+      "audience17",
+      "audience9",
+      "audience13",
+      "final18"
+    ],
+    "failures": [],
+    "plies": 840,
+    "records": 173,
+    "seals": [
+      "ordinary",
+      "courtesy",
+      "forever",
+      "joint",
+      "successor"
+    ]
+  },
+  "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+  "old_files_verified": 24,
+  "old_manifest": "../m0/legacy_inputs.json"
+}

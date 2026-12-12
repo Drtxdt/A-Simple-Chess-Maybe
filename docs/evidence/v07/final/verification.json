@@ -1,0 +1,759 @@
+{
+  "full": {
+    "source_manifest": "6ab1ac4ad2d66487a958a84fc97e2275586b0295d9701534c9b9ffbf50c848a2",
+    "unchanged": true,
+    "cases": [
+      {
+        "test": "first_import",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 50.25
+      },
+      {
+        "test": "v04_returns_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 249613,
+        "seconds": 66.7
+      },
+      {
+        "test": "ordinary_input_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 822,
+        "seconds": 84.72
+      },
+      {
+        "test": "rules_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 7280,
+        "seconds": 11.56
+      },
+      {
+        "test": "content_test",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 1.49
+      },
+      {
+        "test": "endgame_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 320,
+        "seconds": 2.76
+      },
+      {
+        "test": "flow_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 182,
+        "seconds": 102.01
+      },
+      {
+        "test": "campaign_test",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 22.68
+      },
+      {
+        "test": "ai_loop_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 16,
+        "seconds": 2.66
+      },
+      {
+        "test": "ink_reversal_proof",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 1.22
+      },
+      {
+        "test": "demo_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 132,
+        "seconds": 62.83
+      },
+      {
+        "test": "v03_coach_smoke",
+        "passed": true,
+        "exit": 0,
+        "checks": 25,
+        "seconds": 2.88
+      },
+      {
+        "test": "v03_coach_contracts",
+        "passed": true,
+        "exit": 0,
+        "checks": 16,
+        "seconds": 1.83
+      },
+      {
+        "test": "v03_coach_history",
+        "passed": true,
+        "exit": 0,
+        "checks": 49,
+        "seconds": 2.83
+      },
+      {
+        "test": "v03_coach_rematch",
+        "passed": true,
+        "exit": 0,
+        "checks": 60,
+        "seconds": 2.75
+      },
+      {
+        "test": "v03_coach_actual_memory",
+        "passed": true,
+        "exit": 0,
+        "checks": 120,
+        "seconds": 4.95
+      },
+      {
+        "test": "v03_coach_variety",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 5.14
+      },
+      {
+        "test": "v03_coach_roots",
+        "passed": true,
+        "exit": 0,
+        "checks": 13,
+        "seconds": 4.35
+      },
+      {
+        "test": "v03_memory_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 272,
+        "seconds": 6.22
+      },
+      {
+        "test": "routes_input_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 106,
+        "seconds": 70.37
+      },
+      {
+        "test": "v04_geometry_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 6343,
+        "seconds": 131.98
+      },
+      {
+        "test": "v03_memory_native_variant",
+        "passed": true,
+        "exit": 0,
+        "checks": 216,
+        "seconds": 4.44
+      },
+      {
+        "test": "v03_persistence_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 149,
+        "seconds": 4.29
+      },
+      {
+        "test": "v03_save_transaction_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 43,
+        "seconds": 7.99
+      },
+      {
+        "test": "v03_narrative_preparation_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 33,
+        "seconds": 13.52
+      },
+      {
+        "test": "v03_save_lifecycle_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 40,
+        "seconds": 225.82
+      },
+      {
+        "test": "v03_preview_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 20,
+        "seconds": 5.21
+      },
+      {
+        "test": "v03_save_queue_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 47,
+        "seconds": 33.82
+      },
+      {
+        "test": "v03_lessons_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 183,
+        "seconds": 4.72
+      },
+      {
+        "test": "v03_controller_contracts",
+        "passed": true,
+        "exit": 0,
+        "checks": 56,
+        "seconds": 22.53
+      },
+      {
+        "test": "v03_narrative_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 195,
+        "seconds": 7.53
+      },
+      {
+        "test": "v03_coach_session",
+        "passed": true,
+        "exit": 0,
+        "checks": 410,
+        "seconds": 41.72
+      },
+      {
+        "test": "ink_set_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 218,
+        "seconds": 3.92
+      },
+      {
+        "test": "camera_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 529,
+        "seconds": 10.8
+      },
+      {
+        "test": "v03_lesson_flow",
+        "passed": true,
+        "exit": 0,
+        "checks": 61,
+        "seconds": 24.8
+      },
+      {
+        "test": "rook_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 7844,
+        "seconds": 4.53
+      },
+      {
+        "test": "rook_branches",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 2.14
+      },
+      {
+        "test": "v03_slice_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 27,
+        "seconds": 23.7
+      },
+      {
+        "test": "v04_returns_fourth_probe",
+        "passed": true,
+        "exit": 0,
+        "checks": 276,
+        "seconds": 2.84
+      },
+      {
+        "test": "rook_coach_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 892,
+        "seconds": 12.81
+      },
+      {
+        "test": "opening_freedom_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 5622,
+        "seconds": 12.67
+      },
+      {
+        "test": "rook_input",
+        "passed": true,
+        "exit": 0,
+        "checks": 156,
+        "seconds": 18.81
+      },
+      {
+        "test": "v04_coach_returns",
+        "passed": true,
+        "exit": 0,
+        "checks": 61,
+        "seconds": 2.79
+      },
+      {
+        "test": "v04_save_migration",
+        "passed": true,
+        "exit": 0,
+        "checks": 91,
+        "seconds": 13.66
+      },
+      {
+        "test": "v04_save_campaign",
+        "passed": true,
+        "exit": 0,
+        "checks": 328,
+        "seconds": 30.34
+      },
+      {
+        "test": "v04_flow_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 103,
+        "seconds": 47.61
+      },
+      {
+        "test": "v04_flow_recovery",
+        "passed": true,
+        "exit": 0,
+        "checks": 43,
+        "seconds": 32.96
+      },
+      {
+        "test": "v04_flow_recovery_async",
+        "passed": true,
+        "exit": 0,
+        "checks": 16,
+        "seconds": 25.83
+      },
+      {
+        "test": "v05_rule_boxes",
+        "passed": true,
+        "exit": 0,
+        "checks": 362,
+        "seconds": 2.33
+      },
+      {
+        "test": "v05_register",
+        "passed": true,
+        "exit": 0,
+        "checks": 64,
+        "seconds": 13.68
+      },
+      {
+        "test": "last_seat_history",
+        "passed": true,
+        "exit": 0,
+        "checks": 129,
+        "seconds": 1.32
+      },
+      {
+        "test": "seat_control",
+        "passed": true,
+        "exit": 0,
+        "checks": 11867,
+        "seconds": 3.03
+      },
+      {
+        "test": "seat_safety",
+        "passed": true,
+        "exit": 0,
+        "checks": 23,
+        "seconds": 9.33
+      },
+      {
+        "test": "seat_rules",
+        "passed": true,
+        "exit": 0,
+        "checks": 146,
+        "seconds": 0.77
+      },
+      {
+        "test": "v05_pressure_replay",
+        "passed": true,
+        "exit": 0,
+        "checks": 537,
+        "seconds": 21.12
+      },
+      {
+        "test": "seat_rules_cards",
+        "passed": true,
+        "exit": 0,
+        "checks": 683,
+        "seconds": 4.74
+      },
+      {
+        "test": "seat_ledger_migration",
+        "passed": true,
+        "exit": 0,
+        "checks": 34,
+        "seconds": 3.38
+      },
+      {
+        "test": "v05_north",
+        "passed": true,
+        "exit": 0,
+        "checks": 135,
+        "seconds": 26.05
+      },
+      {
+        "test": "seat_defence",
+        "passed": true,
+        "exit": 0,
+        "checks": 9,
+        "seconds": 2.12
+      },
+      {
+        "test": "seat_opponent",
+        "passed": true,
+        "exit": 0,
+        "checks": 252,
+        "seconds": 3.08
+      },
+      {
+        "test": "seat_counterplay",
+        "passed": true,
+        "exit": 0,
+        "checks": 59,
+        "seconds": 3.63
+      },
+      {
+        "test": "seat_positions",
+        "passed": true,
+        "exit": 0,
+        "checks": 621,
+        "seconds": 12.01
+      },
+      {
+        "test": "seat_history",
+        "passed": true,
+        "exit": 0,
+        "checks": 236,
+        "seconds": 21.83
+      },
+      {
+        "test": "seat_ledger_routes",
+        "passed": true,
+        "exit": 0,
+        "checks": 371,
+        "seconds": 32.06
+      },
+      {
+        "test": "v03_narrative_flow",
+        "passed": true,
+        "exit": 0,
+        "checks": 879,
+        "seconds": 376.27
+      },
+      {
+        "test": "seat_ledger_ui",
+        "passed": true,
+        "exit": 0,
+        "checks": 235,
+        "seconds": 29.34
+      },
+      {
+        "test": "v05_rule_mixed",
+        "passed": true,
+        "exit": 0,
+        "checks": 1543200,
+        "seconds": 63.72
+      },
+      {
+        "test": "stagecraft_coda",
+        "passed": true,
+        "exit": 0,
+        "checks": 804,
+        "seconds": 10.43
+      },
+      {
+        "test": "scorebook_timeline",
+        "passed": true,
+        "exit": 0,
+        "checks": 301,
+        "seconds": 25.62
+      },
+      {
+        "test": "stagecraft_advice",
+        "passed": true,
+        "exit": 0,
+        "checks": 158,
+        "seconds": 6.65
+      },
+      {
+        "test": "v03_narrative_interruption",
+        "passed": true,
+        "exit": 0,
+        "checks": 17,
+        "seconds": 22.55
+      },
+      {
+        "test": "stagecraft_kitchen",
+        "passed": true,
+        "exit": 0,
+        "checks": 141,
+        "seconds": 9.66
+      },
+      {
+        "test": "encounter_revision",
+        "passed": true,
+        "exit": 0,
+        "checks": 277,
+        "seconds": 24.25
+      },
+      {
+        "test": "stagecraft_counsel",
+        "passed": true,
+        "exit": 0,
+        "checks": 30,
+        "seconds": 14.69
+      },
+      {
+        "test": "stagecraft_events",
+        "passed": true,
+        "exit": 0,
+        "checks": 33,
+        "seconds": 10.31
+      },
+      {
+        "test": "seat_witness",
+        "passed": true,
+        "exit": 0,
+        "checks": 358,
+        "seconds": 49.32
+      },
+      {
+        "test": "stagecraft_drafts",
+        "passed": true,
+        "exit": 0,
+        "checks": 218,
+        "seconds": 24.75
+      },
+      {
+        "test": "stagecraft_routes",
+        "passed": true,
+        "exit": 0,
+        "checks": 424,
+        "seconds": 53.21
+      },
+      {
+        "test": "seat_matrix",
+        "passed": true,
+        "exit": 0,
+        "checks": 3008,
+        "seconds": 114.56
+      },
+      {
+        "test": "presentation_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 34,
+        "seconds": 6.17
+      },
+      {
+        "test": "v03_reveal_test",
+        "passed": true,
+        "exit": 0,
+        "checks": 265,
+        "seconds": 7.33
+      },
+      {
+        "test": "v04_flow_stages",
+        "passed": true,
+        "exit": 0,
+        "checks": 64,
+        "seconds": 33.57
+      },
+      {
+        "test": "v04_flow_stage_additions",
+        "passed": true,
+        "exit": 0,
+        "checks": 78,
+        "seconds": 24.18
+      },
+      {
+        "test": "v05_coach_async",
+        "passed": true,
+        "exit": 0,
+        "checks": 695,
+        "seconds": 15.3
+      },
+      {
+        "test": "runtime_script_check",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 1.61
+      },
+      {
+        "test": "runtime_headless",
+        "passed": true,
+        "exit": 0,
+        "checks": 209,
+        "seconds": 38.14
+      },
+      {
+        "test": "runtime_headless_seat",
+        "passed": true,
+        "exit": 0,
+        "checks": 278,
+        "seconds": 21.94
+      },
+      {
+        "test": "runtime_headless_watch",
+        "passed": true,
+        "exit": 0,
+        "checks": 420,
+        "seconds": 127.2
+      },
+      {
+        "test": "runtime_headless_payment",
+        "passed": true,
+        "exit": 0,
+        "checks": 50,
+        "seconds": 13.8
+      }
+    ]
+  },
+  "package": {
+    "source_manifest": "6ab1ac4ad2d66487a958a84fc97e2275586b0295d9701534c9b9ffbf50c848a2",
+    "unchanged": true,
+    "cases": [
+      {
+        "test": "stagecraft_coda",
+        "passed": true,
+        "exit": 0,
+        "checks": 804,
+        "seconds": 8.92
+      },
+      {
+        "test": "stagecraft_events",
+        "passed": true,
+        "exit": 0,
+        "checks": 33,
+        "seconds": 10.68
+      },
+      {
+        "test": "stagecraft_drafts",
+        "passed": true,
+        "exit": 0,
+        "checks": 218,
+        "seconds": 21.11
+      },
+      {
+        "test": "stagecraft_counsel",
+        "passed": true,
+        "exit": 0,
+        "checks": 30,
+        "seconds": 6.2
+      },
+      {
+        "test": "encounter_revision",
+        "passed": true,
+        "exit": 0,
+        "checks": 277,
+        "seconds": 9.78
+      },
+      {
+        "test": "stagecraft_routes",
+        "passed": true,
+        "exit": 0,
+        "checks": 424,
+        "seconds": 33.4
+      },
+      {
+        "test": "packaged_headless",
+        "passed": true,
+        "exit": 0,
+        "checks": 209,
+        "seconds": 31.86
+      },
+      {
+        "test": "packaged_headless_seat",
+        "passed": true,
+        "exit": 0,
+        "checks": 278,
+        "seconds": 10.64
+      },
+      {
+        "test": "packaged_headless_watch",
+        "passed": true,
+        "exit": 0,
+        "checks": 420,
+        "seconds": 42.05
+      },
+      {
+        "test": "packaged_headless_payment",
+        "passed": true,
+        "exit": 0,
+        "checks": 50,
+        "seconds": 3.28
+      },
+      {
+        "test": "package_audit",
+        "passed": true,
+        "exit": 0,
+        "checks": null,
+        "seconds": 0.66
+      }
+    ]
+  },
+  "gameplay": "ed8f0884d9a03fa80e574905240ca8f39f426a9fc75282f08b5c0a8b3110ba49",
+  "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+  "packaged_runs": {
+    "packaged_headless": {
+      "completed": true,
+      "checks": 209,
+      "failures": [],
+      "saved_fate": "execute",
+      "engine": "4.7.2-stable (official)",
+      "mode": "headless"
+    },
+    "packaged_headless_payment": {
+      "completed": true,
+      "checks": 50,
+      "failures": [],
+      "saved_fate": "",
+      "engine": "4.7.2-stable (official)",
+      "mode": "headless"
+    },
+    "packaged_headless_seat": {
+      "completed": true,
+      "checks": 278,
+      "failures": [],
+      "saved_fate": "",
+      "engine": "4.7.2-stable (official)",
+      "mode": "headless"
+    },
+    "packaged_headless_watch": {
+      "completed": true,
+      "checks": 420,
+      "failures": [],
+      "saved_fate": "release",
+      "engine": "4.7.2-stable (official)",
+      "mode": "headless"
+    }
+  },
+  "pack_audit": {
+    "completed": true,
+    "engine": "4.7.2-stable (official)",
+    "failures": [],
+    "file_count": 1972,
+    "resource_bytes": 79712042,
+    "scope": "Actual exported resource pack; network behavior and native inputs are tested separately.",
+    "version": "0.7.0"
+  }
+}
