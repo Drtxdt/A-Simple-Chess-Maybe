@@ -1,3 +1,11 @@
+# 0.7.0 · 对面坐着谁 · Windows x64 RC1
+
+2026-12-13 · [运行游戏](../builds/A-Simple-Chess-Maybe-0.7.0-StagecraftRC1-Windows/A-Simple-Chess-Maybe.exe) · [无剧透试玩](../README.md) · [评审](REVIEW_v07.md) · [离线影像和实谱，含剧透](Chess_v07_Visual_Review.html) · [阶段与失败记录](STAGECRAFT.md) · [复建](REBUILD.md)
+
+06、09、13、14、17、18 有新正案和可另摆的私稿。陈嫂、桂生、末客的演出跟随局面和权利。三层求助按需展开，邀请与五结局逐段停留。原册按开桌时的版本复核，沿用原存档根。基线 9fb320c 的 11 本隔离封册在 RC1 复演 474 手，24 份原件及备份摘要相同。
+
+干净工程 89 项和候选复核 11 项通过。六条导出路线、[处决后赴约复核](evidence/v07/final/execution.json)、两次完整普通卷输入、三档尺寸与四种镜头和动态组合另验。已测 Windows 150% 和一台 RTX 4070 Laptop。标题冷启动约 12.31 秒，热启动 3.46 秒。第 17 席 c5 格心会受遮挡，可切俯视。真人首玩、其他 DPI 和集显表现待测。
+
 # 0.6.0 · 重摆旧局 · Windows x64 RC5
 
 2026-12-12 · [运行 RC5](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC5-Windows/A-Simple-Chess-Maybe.exe) · [试玩](../README.md) · [实机与验收记录](evidence/v06/rc5/README.md) · [复建](REBUILD.md)

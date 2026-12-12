@@ -1,4 +1,89 @@
-# 离线重建 0.6.0 · 末席
+# Windows x64 离线复建 0.7.0
+
+[RC1 评审与摘要](REVIEW_v07.md) · [各阶段](STAGECRAFT.md) · [美术工作台](../art/last_seat/README.md)
+
+在 chess 根目录新开 PowerShell。运行后关闭该会话，避免让正常游戏继续使用测试目录。Godot 4.7.2 和 Windows 导出模板见 [build-lock.json](../tools/build-lock.json)。在本地构建区保留已验收的 StagecraftRC1、旧版 LastSeatRC5 及阶段样本。下列示例选一个未使用的 RC2 编号，输出名跟随它变化。RC1 的实际结果见[验收清单](evidence/v07/final/verification.json)。
+
+## 游戏、干净副本与实谱
+
+~~~powershell
+Remove-Item Env:OPENAI_API_KEY -ErrorAction SilentlyContinue
+$Stage = 'RC2'
+$Tag = 'v07_' + $Stage.ToLowerInvariant()
+$Freeze = 'stagecraft_' + $Stage.ToLowerInvariant()
+$Clean = "builds/_verification/$Freeze/project"
+$Exe = "builds/A-Simple-Chess-Maybe-0.7.0-Stagecraft$Stage-Windows/A-Simple-Chess-Maybe.exe"
+python -X utf8 tests/probes/rebuild_source.py $Freeze
+python -X utf8 "$Clean/tools/verify.py" --import --seat --runtime --watch --jobs 5 --timeout 780 --output "tests/output/${Tag}_full"
+python -X utf8 tools/build.py --milestone "Stagecraft$Stage" --no-zip
+Get-FileHash -Algorithm SHA256 -LiteralPath $Exe
+python -X utf8 "$Clean/tools/verify.py" --only stagecraft_routes stagecraft_coda stagecraft_drafts stagecraft_events encounter_revision stagecraft_counsel --jobs 3 --seat --watch --timeout 720 --packaged $Exe --output "tests/output/${Tag}_package"
+python -X utf8 tools/seat_review.py --mode routes --exe $Exe --out "tests/output/${Tag}_routes" --jobs 3
+python -X utf8 tests/probes/seat_traces.py $Tag
+~~~
+
+本次只生成一份 RC1 候选供交叉复核。新导出另记实际 SHA-256。验收时读取对应一份 build.json，游戏目录里的 EXE 与清单必须匹配。核对干净工程 tests/output/stagecraft_routes.json 和[入库样本](evidence/v07/gameplay/stagecraft_routes.json)时按 JSON 内容比较。
+
+## 两代封册和时间线
+
+旧册取自 9fb320c 基线的隔离回放。保有原册时先核对 [24 个摘要](evidence/v07/m0/legacy_inputs.json)。若需在另一台电脑重建，可从旧版 EXE 另跑一次 routes，另取目录名和本次摘要。测试只读 tests/runtime/review 下的 QA 册。
+
+~~~powershell
+$Godot = (Get-Content tools/build-lock.json -Raw | ConvertFrom-Json).engine
+foreach ($Group in @('stagecraft_base_routes', "${Tag}_routes")) {
+    $env:APPDATA = "$PWD/tests/runtime/${Tag}_check_$Group/appdata"
+    $env:LOCALAPPDATA = "$PWD/tests/runtime/${Tag}_check_$Group/local"
+    $Books = Get-ChildItem "tests/runtime/review/$Group" -Recurse -File -Filter profile.json | Where-Object { $_.Directory.Name -match '^book-[0-9]{6}$' } | ForEach-Object { "--book=" + $_.DirectoryName }
+    & $Godot --headless --main-pack $Exe --script "$PWD/tests/probes/scorebook_archive.gd" -- --qa @Books
+}
+python -X utf8 tools/stage_record.py $Stage "${Tag}_album" --probe tests/probes/stage_album.gd --books "${Tag}_routes"
+python -X utf8 tools/stage_record.py $Stage "${Tag}_spectator" --probe tests/probes/stage_scores.gd --headless --scores
+python -X utf8 tools/stage_record.py $Stage "${Tag}_coda" --probe tests/stagecraft_coda.gd --headless
+python -X utf8 tools/stage_record.py $Stage "${Tag}_execution" --probe tests/probes/stage_alone.gd --headless --flags courtesy
+~~~
+
+## 实际窗口与帧时
+
+先单独测帧时，结束后再做输入和取景。见[采集办法](PERF_v07.md)和[输入步骤](INPUTS_v07.md)。各工具会为子进程指定隔离的用户目录。--play 直接启动 EXE，其他取景命令用相同 Godot 版本读取 EXE 的导出资源与脚本。
+
+~~~powershell
+python -B tests/test_stage_perf.py
+python -X utf8 tools/stage_perf.py measure $Stage "${Tag}_1080" --resolution 1920x1080
+python -X utf8 tools/stage_perf.py analyse "${Tag}_1080"
+python -X utf8 tools/stage_record.py $Stage "${Tag}_keys" --resolution 1920x1080 --probe tests/probes/stage_inputs.gd --flags shots keys
+python -X utf8 tools/stage_record.py $Stage "${Tag}_mouse" --probe tests/probes/stage_inputs.gd --flags shots
+foreach ($Size in @('1280x720','1920x1080','2560x1440')) {
+    $Height = $Size.Split('x')[1]
+    python -X utf8 tools/stage_record.py $Stage "${Tag}_view$Height" --play --resolution $Size
+    python -X utf8 tools/stage_record.py $Stage "${Tag}_top$Height" --play --resolution $Size --flags overhead
+    python -X utf8 tools/stage_record.py $Stage "${Tag}_still$Height" --play --resolution $Size --flags reduced
+    python -X utf8 tools/stage_record.py $Stage "${Tag}_both$Height" --play --resolution $Size --flags reduced overhead
+}
+~~~
+
+## 对照、录像和单文件评审页
+
+需要旧包、已经入库的造型试验、上面的实谱与图片、FFmpeg 和 FFprobe。浏览器复核用本机 Edge 与 Python Playwright。只将游戏时钟固定在每秒 24 步，衡量帧时用上一节的独立结果。
+
+~~~powershell
+python -X utf8 tools/stage_record.py LastSeatRC5 "${Tag}_base" --probe tests/probes/stage_album.gd --flags pairs
+python -X utf8 tools/stage_record.py $Stage "${Tag}_pair" --probe tests/probes/stage_album.gd --flags pairs
+python -X utf8 tools/stage_record.py $Stage "${Tag}_objects" --probe tests/probes/stage_objects.gd
+python -X utf8 tools/stage_record.py $Stage "${Tag}_ends" --flags all
+python -X utf8 tools/stage_record.py $Stage "${Tag}_alone" --flags courtesy alone reduced
+python -X utf8 tools/stage_record.py $Stage "${Tag}_film" --play --flags film
+python -X utf8 tools/stage_record.py $Stage "${Tag}_read" --play --flags film endings
+python -X utf8 tools/stage_record.py $Stage "${Tag}_quick" --play --flags film endings fast alone
+python -X utf8 tools/stage_film.py "${Tag}_film" "${Tag}_read" "${Tag}_quick"
+python -X utf8 tools/stage_journal.py $Stage
+python -X utf8 tests/probes/test_stage_journal.py "tests/output/${Tag}_journal/Chess_v07_Visual_Review.html" "${Tag}_offline"
+~~~
+
+stage_journal.py 默认只写 tests/output。定稿时加 --write 会同时更新 docs 的 HTML 和 final/media.json。更新后复核交付文件本身，按真实设备和本次结果更新报告。模型单独重建用 python -X utf8 art/last_seat/audition.py --verify，取景用 --shots。
+
+---
+
+# 0.6.0 · 末席 · 历史构建记录
 
 在 chess 根目录新开的 PowerShell 会话里执行。完成后关闭该会话，避免给正常游戏沿用测试目录。已交付版本为 LastSeatRC5。以下示例采用下一个空编号 RC6，正式包、干净副本和测试输出都须一起换名。不要覆盖历史目录。锁定 Windows x64、Godot 4.7.2 及模板摘要见 [build-lock.json](../tools/build-lock.json)。Python 脚本使用本机解释器。只在编码无声短片时需要 PyAV。
 

@@ -1,5 +1,7 @@
 # 从空册下到片尾
 
+本次结果见[RC1 评审](REVIEW_v07.md)和[原始记录](evidence/v07/final/inputs.json)。
+
 [输入探针](../tests/probes/stage_inputs.gd)从空白的测试目录进入标题，在「今日事毕」封卷后看两遍片尾，再回到五项主菜单。第一次跳过课堂，按有炮的路线接待守军。它只检查这一条完整路线。其他四种结局另有演出与实谱验收。
 
 ## 复跑
@@ -8,8 +10,8 @@
 
 ```powershell
 Remove-Item Env:OPENAI_API_KEY -ErrorAction SilentlyContinue
-python tools/stage_record.py M5 mouse-full --probe tests/probes/stage_inputs.gd --flags shots
-python tools/stage_record.py M5 keys-full --probe tests/probes/stage_inputs.gd --flags shots keys
+python tools/stage_record.py RC1 mouse-full --probe tests/probes/stage_inputs.gd --flags shots
+python tools/stage_record.py RC1 keys-full --resolution 1920x1080 --probe tests/probes/stage_inputs.gd --flags shots keys
 ```
 
 - 可在 `--flags` 前加 `--resolution 1920x1080` 指定分辨率。只跑输入逻辑时可改加 `--headless`，此时不会截图，实际窗口大小和逻辑画布见结果文件。

@@ -1,11 +1,15 @@
-# 0.6.0 · 末席
+# 0.7.0 · 对面坐着谁
 
-[开发进度](ROAD_TO_LAST_SEAT.md) · [构建复核](REBUILD.md) · [时间线复验](evidence/v06/rc5/README.md) · [RC3 验收](evidence/v06/README.md) · [分支与谱面，含剧透](LAST_SEAT_SPOILERS.md)
+[开发进度](STAGECRAFT.md) · [RC1 评审](REVIEW_v07.md) · [构建复核](REBUILD.md) · [六席局面](evidence/v07/gameplay/ROUTES.md) · [分支与谱面，含剧透](LAST_SEAT_SPOILERS.md)
 
 ## 从哪儿看实现
 
 | 事项 | 入口 | 约定 |
 |---|---|---|
+| 开局版本 | scripts/core/encounter_revision.gd、seat_positions_v06.gd、stagecraft_positions.gd | 只有新起的正案取 current。原谱缺版本即 v06。已有局号、中断、复演、重摆与签收保持开局版本。校验时拒绝空值、未知版本或错桌。 |
+| 六份私稿 | scripts/flow/scorebook.gd、scripts/core/stagecraft_positions.gd | 右页 G 另摆变体，普通重摆保留原谱起点。入口按真实记录选择，私稿无签名权限。 |
+| 求助及重试 | scripts/core/seat_advice.gd、scripts/flow/seat_counsel.gd、scripts/view/seat_margin.gd | 只在副本比较合法选择，正册重试另开新局。20 只读规则，不给解法。 |
+| 表演与结局 | scripts/view/table_event.gd、seat_performer.gd、afterword.gd、mementos.gd、scripts/flow/seat_performance.gd、seat_coda.gd | 局面已生效后再演。段落的完成、停留和换段分开处理。回看不再执行落子。 |
 | 全军攻域 | scripts/core/control_map.gd、scripts/view/tactics.gd、scenes/effects/coverage.tscn | 每次只铺一个阵营，格上显示来源。不能拿攻域并集代替合法应手，炮架、蹩腿、钉住、将军与王离开原格都要单算。 |
 | 自主试摆 | scripts/core/defence_report.gd、scripts/flow/seat_director.gd | 玩家选定一手后才枚举逃、挡、吃和特例。保留真局、牌、谱、债、局号、易位权。隐藏变招先给一句话，已知变招列明。 |
 | 局面 | scripts/core/seat_positions.gd、seat_history.gd、seat_rules*.gd、seat_opponent.gd | 新地形、牌、承诺、放置物和历史进入局面校验。卡牌和普通棋能同时参与应手搜索。见 tests/seat_rules_cards.gd、seat_counterplay.gd、seat_matrix.gd。 |
@@ -20,7 +24,7 @@
 
 ## 接待时间线
 
-`scripts/core/scorebook_timeline.gd` 按本册实谱投影接待顺序、变招、落款与分岔。柜台按到访顺序排，席号保持不变。未走的岔路只显示当时的选项。课业、无岸和亲笔谱分别成页。`tools/author_scorebook.py` 写入固定场景，`scripts/view/scorebook_ink.gd` 绘制纸上时间线和棋图，`scripts/flow/scorebook.gd` 管选册、逐手翻动及重摆。查阅他册不切换登记簿的活动册。06 席以后的旧局从已核验的开局重摆，只提供再摆和收棋，不进入签收。普通重摆在隔离副本上走生产棋规和流程，离开时还原正册。临终一手从前八个半回合实际重放，落子后由白方选棋。还一盘棋先确认，完成后只向原册提交幂等的欠账结算。校验从未开正册、借据撤销、中途离席和还棋后重开四种情况。
+`scripts/core/scorebook_timeline.gd` 按本册实谱投影接待顺序、变招、落款与分岔。柜台按到访顺序排，席号保持不变。未走的岔路只显示当时的选项。课业、无岸和亲笔谱分别成页。`tools/author_scorebook.py` 写入固定场景，`scripts/view/scorebook_ink.gd` 绘制纸上时间线和棋图，`scripts/flow/scorebook.gd` 管选册、逐手翻动及重摆。查阅他册不切换登记簿的活动册。06 席以后的旧局从已核验的开局重摆，在六席另有不同摆法，均不进入签收。普通重摆在隔离副本上走生产棋规和流程，离开时还原正册。临终一手从前八个半回合实际重放，落子后由白方选棋。还一盘棋先确认，完成后只向原册提交幂等的欠账结算。校验从未开正册、借据撤销、中途离席和还棋后重开四种情况。
 
 ## 0.5.0 · 至王崩止 · 历史记录
 

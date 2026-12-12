@@ -7,14 +7,21 @@
 - 用户偏好短说明、直接可运行的 EXE。默认不制作 ZIP；只有再次明确要求时才归档。保留旧版本，不推送远端。
 - 修改前阅读 `docs/IMPLEMENTATION.md`、`docs/PROGRESS.md`；尊重已有改动。0.4 基于已原样合入的 0.3.2 补丁 `6a64163`（tree `49de13e6f446ec87a33099333436a5fc9e1323a2`）。历史验收不能冒充新包的结果。
 
-## 0.6.0 当前约定
+## 0.7.0 当前约定
 
-- 先从 [末席进度](docs/ROAD_TO_LAST_SEAT.md) 恢复。首章到换防沿用 0.5 的路径，签完值夜接到陈嫂。20 个编号节点分支收束，每册十五项正案。续册从封好的普通卷取得资格。旧册不能事后补资格。
+- [RC1 实测与边界](docs/REVIEW_v07.md)、[阶段记录](docs/STAGECRAFT.md)和[复建](docs/REBUILD.md)是当前入口。0.7 沿用 0.6 的册与档案根。
+- 新开的 06 使用 v07-kitchen，09、13、14、17、18 使用 v07-stage。无 revision 视作 v06。保留旧起局、规则与凭据摘要，禁止给已封册重签。重摆按原版本，G 从棋谱右页另摆私稿，私稿不落印。
+- H 分级求助，只在玩家主动询问时给建议。演出与回看从已发生的动作取值，不能签收。每段停在自己的动作上。重拍和测帧时分开，先核对 EXE 的 SHA-256。
+- 角色表与物证见 docs/CAST_v07.md。三人作品在 art/last_seat/Wardrobe.blend，形体权威源与导出入口按同目录 README.md 管理。
+
+## 0.6.0 沿用约定
+
+- 前版的进度在[末席记录](docs/ROAD_TO_LAST_SEAT.md)。首章到换防沿用 0.5 的路径，签完值夜接到陈嫂。20 个编号节点分支收束，每册十五项正案。续册从封好的普通卷取得资格。旧册不能事后补资格。
 - 独立根 %APPDATA%/TheLastCourtesy/demo_06，schema 6。RoyalRegister 管册与设置，SeatLedger 按谱核验正案、亲邀、派生册和结局。旧 05 只向新根复制。封好的续册可以另抄，源册原件和备份只读。跑测试时使用独立 APPDATA 和 LOCALAPPDATA。
 - V 看一方的攻域，Shift 临时换边。试摆不能扣牌、算债、发邀请或落印。初见藏招由玩家决定是否打开。白榆只在求助时点破换岗。末席无荐招。
 - 「重摆旧局」按册展示接待时间线。改页面后运行 python -X utf8 tools/author_scorebook.py 生成静态场景，核对 tests/scorebook_timeline.gd。浏览他册不可切换正册，普通重摆不能签收。
 - 重新创作主场景时接着运行 tools/author_seat.py。Blender 和动作源在 art/last_seat。当前复建、测试和白名单以 docs/REBUILD.md 顶部为准。保留各版本的 EXE、存档与证据。勿并发测帧时。
-- 玩家说明在 README.md，五结局及实谱单独见 docs/LAST_SEAT_SPOILERS.md，运行记录在 docs/evidence/v06/。工具与游戏不需要网络和密钥。
+- 玩家说明在 README.md，五结局及实谱单独见 docs/LAST_SEAT_SPOILERS.md，本次运行记录在 docs/evidence/v07/final/。工具与游戏不需要网络和密钥。
 
 ## 0.5.0 历史约定
 

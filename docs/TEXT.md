@@ -4,6 +4,9 @@
 
 | 想改哪一句 | 文件 | 从哪儿找 |
 | --- | --- | --- |
+| 三层帮助、权利到期、挡子、风险和重试 | [advice.json](../assets/data/text/zh_CN/advice.json) | check、expiry、blocked 等。保留棋格和行动的占位符 |
+| 掰馍、正副联、落座、返还和回看 | [staging.json](../assets/data/text/zh_CN/staging.json) | 从 bread0 和 blocked 找起。物件和棋格取自真实着法 |
+| 原局、另摆私稿与书册操作 | [scorebook.json](../assets/data/text/zh_CN/scorebook.json) | 右页按钮及说明。人物与物件见[事实表](CAST_v07.md) |
 | 攻域、试摆、解将、初见藏招 | [tactics.json](../assets/data/text/zh_CN/tactics.json) | control、secret、escapes、capture、block 等短句 |
 | 分册、另抄、见证、接待簿 | [volumes.json](../assets/data/text/zh_CN/volumes.json) | copy、where、witness 等按钮和说明 |
 | 06–20 的每位来客、牌、邀请和五个结尾 | [seat.json](../assets/data/text/zh_CN/seat.json) | 按席位查 6_intro 至 20_rule 等键。16_help 只在主动求助时出现 |

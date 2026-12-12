@@ -1,15 +1,17 @@
 # Windows 导出包性能复核
 
+本次结果见[RC1 评审](REVIEW_v07.md)和[原始记录](evidence/v07/final/performance.json)。
+
 请用同一台目标设备串行复测。关闭录屏、截图和其它测试进程。保留默认帧率、垂直同步与窗口缩放。采集工具不更改系统电源、显卡或缓存设置。
 
 ```powershell
 Remove-Item Env:OPENAI_API_KEY -ErrorAction SilentlyContinue
-python -X utf8 tools/stage_perf.py measure M5 review1080 --resolution 1920x1080
+python -X utf8 tools/stage_perf.py measure RC1 review1080 --resolution 1920x1080
 python -X utf8 tools/stage_perf.py analyse review1080
 python -B tests/test_stage_perf.py
 ```
 
-第一条 Python 命令在 `builds/A-Simple-Chess-Maybe-0.7.0-StagecraftM5-Windows` 中启动实际游戏两次，M5 要换成待核验的里程碑名。每次测量另取一个未用过的输出名。可选 1280x720、1920x1080、2560x1440。加 `--single` 只跑冷启动。额外的游戏参数如 `--flags overhead reduced` 由现场驱动识别。
+第一条 Python 命令在 `builds/A-Simple-Chess-Maybe-0.7.0-StagecraftRC1-Windows` 中启动实际游戏两次，RC1 要换成待核验的里程碑名。每次测量另取一个未用过的输出名。可选 1280x720、1920x1080、2560x1440。加 `--single` 只跑冷启动。额外的游戏参数如 `--flags overhead reduced` 由现场驱动识别。
 
 结果在 `tests/output/review1080`，主表为 `summary.json`。两次启动分别保留引擎观测 `metrics.json`、系统记录 `process.json`、运行日志和分项摘要。第二条命令只重算报表。第三条命令以合成时间戳检查错位、时标、空读数、窗口边界与等候帧，不产生实测结果。
 

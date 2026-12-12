@@ -55,3 +55,13 @@ StagecraftM4 的 SHA-256 为 `874de2d10cc90d8adbb1c6c8287edc7f3eb0a4452509a18599
 - 用[人物表](CAST_v07.md)核对两次落印、称呼和去向。陈嫂在[领条](evidence/v07/m4/meal_split_in.png)上按手，油印留到[地图](evidence/v07/m4/at_gate.png)和[送饭单](evidence/v07/m4/at_press.png)。[蓝纸圈](evidence/v07/m4/typecase.png)从字匣回到[新王手中](evidence/v07/m4/crown.png)。[小满](evidence/v07/m4/boot_name.png)认出[那晚我去](evidence/v07/m4/lesson.png)的笔迹，[白榆](evidence/v07/m4/door.png)还在等。物件用隔离选择排演，不计入通关。
 - [旧靴和字匣移到桌下](evidence/v07/m4/supper/successor_1.png)，[叩窗](evidence/v07/m4/supper/forever_2.png)之后才看见戒指。钟摆和[分针](evidence/v07/m4/supper/joint_3.png)各走各的。[最后的桌上](evidence/v07/m4/supper/courtesy_4.png)只有一副普通棋。结局分段在[拍摄清单](evidence/v07/m4/supper/log.json)中。
 - 从[灰阶与形体试验](evidence/v07/art/index.html)回到游戏镜头。[危险来源](evidence/v07/m4/note_6.png)和[执白的副联去向](evidence/v07/m4/note_18.png)只在相应操作时出现。前排高子有时挡住后排底座，仍可点露出的棋身或用 Tab 俯视。签名、组织构图与输入时序将用同一候选包复验。
+
+## M5 · Windows x64 RC1
+
+2026-12-13 · [评审与余项](REVIEW_v07.md) · [单文件影像和实谱](Chess_v07_Visual_Review.html) · [历次 EXE 摘要](evidence/v07/final/builds.json) · [复建](REBUILD.md)
+
+本次候选 SHA-256 为 8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8。新印坊已复拍。三场从前兆到交回输入、邀请和五结局两种速度都在离线页。旧版与候选的对照固定在同一份旧谱。[六路线](evidence/v07/final/routes.json)、[封册](evidence/v07/final/archive.json)、[窗口矩阵](evidence/v07/final/matrix.json)、[鼠标与键盘](evidence/v07/final/inputs.json)和[回归](evidence/v07/final/verification.json)均已完成。
+
+六条批处理路线以外，补跑了[处决后赴约](evidence/v07/final/execution.json)。使用同一包，从首册开到续册亲邀。棋盒留在手里，处决和封卷后各重开了一次。第三段的父亲仍未出现，旧靴在。此项按游戏内状态检查，无窗口、加速。
+
+第一轮启动器漏找 TheLastCourtesy 下的缓存，未把那次运行列为冷热对照。修正目录、补测试后重新串行实测，[原始计时](evidence/v07/final/timings/)和[汇总](evidence/v07/final/performance.json)对应同一对进程。冷启动明显慢于热启动。鼠标通关需要留意坐姿下的前排遮挡，其他 DPI、集显与真人体验尚无结论。

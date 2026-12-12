@@ -1,9 +1,11 @@
-# 末席 · 2026-12-12
+# 末席 · 2026-12-12 · 历史记录
+
+0.7.0 已在此版基础上完成。[本次进展](STAGECRAFT.md) · [候选版及验证](REVIEW_v07.md)
 
 目标与内容见 E:/GOAL_The_Last_Seat.md 和 E:/The_Last_Seat.md。原始版本 d320cf1770821ebe246436d458290ca12cd93fea，开工时 main 干净。旧包与旧证据保留。
-从本页恢复。版本、导入、主场景、公开接口、打包和 QA 由集成者负责。独立棋规维护 BoardState/ChessRules/SeatRules，存档维护 SaveStore/RoyalRegister/SeatLedger，新角色场景由 Blender 工作区生成。不要同时写 Godot 导入缓存或并发做 GPU 帧时验收。
+版本、导入、主场景、公开接口、打包和 QA 由集成者负责。独立棋规维护 BoardState/ChessRules/SeatRules，存档维护 SaveStore/RoyalRegister/SeatLedger，新角色场景由 Blender 工作区生成。不要同时写 Godot 导入缓存或并发做 GPU 帧时验收。
 
-## 当前入口
+## 0.6 入口
 
 **0.6.0 LastSeatRC5**　[启动游戏](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC5-Windows/A-Simple-Chess-Maybe.exe)　[试玩顺序](../README.md)　[时间线实机与复验](evidence/v06/rc5/README.md)　[RC3 无声预告](../builds/LastSeatRC3-30s.mp4)
 
