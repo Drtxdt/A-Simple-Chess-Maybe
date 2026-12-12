@@ -1,0 +1,9 @@
+{
+  "source": "art/NorthPass.blend",
+  "blend_sha256": "1c220ff5a276c1c4d716a3d0ae1bd3406b145fd3fcf1daf6a2d4dec299e530c0",
+  "blender": "5.3.1 6dba84d904e6",
+  "exporter": "tools/blender_export.py",
+  "exported_mesh_count": 291,
+  "triangles": 208954,
+  "file_differences": []
+}

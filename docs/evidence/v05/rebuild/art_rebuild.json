@@ -1,0 +1,91 @@
+{
+  "scope": "Fresh bindery and joint scene authors on an offline copy. NorthPass meshes supplied. Excludes working .blend source file.",
+  "steps": [
+    [
+      "D:/Blender/blender.exe",
+      "--background",
+      "--factory-startup",
+      "--disable-autoexec",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "art/bindery.py"
+    ],
+    [
+      "D:\\python\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "tools/author_scene.py"
+    ],
+    [
+      "D:\\python\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "tools/v05_art.py"
+    ],
+    [
+      "D:\\python\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "tools/author_court.py"
+    ]
+  ],
+  "assets_and_scenes": 681,
+  "changed_or_missing": [
+    "scenes/effects/brush.tscn",
+    "scenes/effects/burst.tscn",
+    "scenes/effects/line.tscn",
+    "scenes/effects/marker.tscn",
+    "scenes/world/board.tscn",
+    "scenes/world/case_drawer.tscn",
+    "scenes/world/keepsake.tscn",
+    "scenes/world/lost_found.tscn"
+  ],
+  "extra": [],
+  "line_endings": {
+    "scenes/effects/brush.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 16,
+      "normalized_sha256": "4d581568b8559443d420682219ed0dc7da6af14887f2698e98ed037ea20e345f"
+    },
+    "scenes/effects/burst.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 24,
+      "normalized_sha256": "196367b443245bd3957c83512a9ced06ef3591ae5de96b7eb273c8fd21098b25"
+    },
+    "scenes/effects/line.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 22,
+      "normalized_sha256": "051cd8084deb988d51b83156581adbc7bffc2e7b42dfe3660e95bf0b3322daec"
+    },
+    "scenes/effects/marker.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 17,
+      "normalized_sha256": "d203c076e8f109b58fbf997bd2ec33e38ecdba53fc79c19b38392b7ad4dcf515"
+    },
+    "scenes/world/board.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 1187,
+      "normalized_sha256": "13abf09e1de4415679fc43a2a64845a02d6b3d39c12549e731e1926312a7fae0"
+    },
+    "scenes/world/case_drawer.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 28,
+      "normalized_sha256": "c96253b82a97df6f646fdf06039a7835538796dec6b7e3b63740565352192b26"
+    },
+    "scenes/world/keepsake.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 47,
+      "normalized_sha256": "6b9ec4f1619fa3ea2ae615d6dc1bb7536dbc0425d83c561bcdceab73b149ed5b"
+    },
+    "scenes/world/lost_found.tscn": {
+      "main_crlf": 0,
+      "recreated_crlf": 1359,
+      "normalized_sha256": "cdff44ab16373c7b507789a359755c268b0905c6437fe328c1d8fb2ccbbc9875"
+    }
+  },
+  "different_after_newline_normalization": []
+}

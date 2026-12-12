@@ -1,0 +1,35 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+cohort 19283503 h2g1/capture accepted 8 attempts 9
+cohort 19283503 h2g1/check accepted 16 attempts 20
+cohort 19283503 h2g1/early_cannon accepted 24 attempts 28
+cohort 19283503 h2g1/king accepted 32 attempts 38
+cohort 19283503 h2g1/same_piece accepted 40 attempts 46
+cohort 19283503 h2g1/rook accepted 48 attempts 54
+cohort 19283503 h2g1/take_cannon accepted 56 attempts 64
+cohort 19283503 h2g1/random accepted 64 attempts 73
+cohort 19283503 h2g2/capture accepted 72 attempts 81
+cohort 19283503 h2g2/check accepted 80 attempts 96
+cohort 19283503 h2g2/early_cannon accepted 88 attempts 104
+cohort 19283503 h2g2/king accepted 96 attempts 112
+cohort 19283503 h2g2/same_piece accepted 104 attempts 121
+cohort 19283503 h2g2/rook accepted 112 attempts 129
+cohort 19283503 h2g2/take_cannon accepted 120 attempts 137
+cohort 19283503 h2g2/random accepted 128 attempts 145
+cohort 19283503 h2g3/capture accepted 136 attempts 153
+cohort 19283503 h2g3/check accepted 144 attempts 192
+cohort 19283503 h2g3/early_cannon accepted 152 attempts 200
+cohort 19283503 h2g3/king accepted 160 attempts 209
+cohort 19283503 h2g3/same_piece accepted 168 attempts 217
+cohort 19283503 h2g3/rook accepted 176 attempts 225
+cohort 19283503 h2g3/take_cannon accepted 184 attempts 234
+cohort 19283503 h2g3/random accepted 192 attempts 242
+cohort 19283503 f7h6/capture accepted 200 attempts 250
+cohort 19283503 f7h6/check accepted 208 attempts 261
+cohort 19283503 f7h6/early_cannon accepted 216 attempts 269
+cohort 19283503 f7h6/king accepted 224 attempts 278
+cohort 19283503 f7h6/same_piece accepted 232 attempts 287
+cohort 19283503 f7h6/rook accepted 240 attempts 296
+cohort 19283503 f7h6/take_cannon accepted 248 attempts 305
+cohort 19283503 f7h6/random accepted 256 attempts 314
+{"attempts":314,"cases":256,"failures":[],"rejected":58,"rescue_evaluated":false,"seed":19283503}

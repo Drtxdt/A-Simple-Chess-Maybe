@@ -1,4 +1,5 @@
 extends RefCounted
+var chapter_report: Dictionary = {}
 ## Explicit --qa --acceptance/--capture only. Ordinary player inputs, production
 ## opponents and transaction paths; isolated saves, no injected terminal board.
 
@@ -22,6 +23,13 @@ var first_record: Dictionary = {}
 var loss_records: Array = []
 var completed := false
 var preview_only := false
+var performance_only := false
+var save_frames := {}
+var search_frames := {}
+var active_writes := {}
+var active_search := {}
+var slow_write: Dictionary = {}
+var slow_search: Dictionary = {}
 
 func demand(ok: bool, message: String) -> bool:
 	checks += 1
@@ -36,12 +44,34 @@ func frame() -> void:
 		if not frame_samples.has(stage): frame_samples[stage] = []
 		var elapsed := (now-previous_frame)/1000.0
 		frame_samples[stage].append(elapsed)
+		if performance_only:
+			track_work(elapsed)
 		if elapsed > 40.0 and frame_outliers.size() < 1000:
 			frame_outliers.append({"at_ms":(now-run_started)/1000.0,"ms":elapsed,"stage":stage,
 				"from_phase":previous_phase,"to_phase":game.phase,"plies":game.move_log.size(),"busy":game.busy,
 				"pending_save":game.has_pending_save() if game.has_method("has_pending_save") else false})
 	previous_frame = now
 	previous_phase = str(game.phase)
+
+func track_work(ms: float) -> void:
+	var ticket: int = game.saves.active.get("ticket",-1)
+	var search: int = game.coach.job.get("queued_at",-1) if game.coach.worker != null else -1
+	if not active_writes.is_empty():
+		active_writes.frames.append(ms)
+		if ticket != active_writes.id:
+			var wait: int = Time.get_ticks_usec()-int(active_writes.started)
+			if wait > int(slow_write.get("duration_us",-1)): slow_write = {"id":active_writes.id,"duration_us":wait,"stage":active_writes.stage,"frame_times":metrics(active_writes.frames)}
+			active_writes = {}
+	if ticket >= 0 and active_writes.is_empty():
+		active_writes = {"id":ticket,"stage":stage,"started":Time.get_ticks_usec(),"frames":[]}
+	if not active_search.is_empty():
+		active_search.frames.append(ms)
+		if search != active_search.id:
+			var wait: int = Time.get_ticks_usec()-int(active_search.started)
+			if wait > int(slow_search.get("duration_us",-1)): slow_search = {"id":active_search.id,"duration_us":wait,"stage":active_search.stage,"frame_times":metrics(active_search.frames)}
+			active_search = {}
+	if search >= 0 and active_search.is_empty():
+		active_search = {"id":search,"stage":stage,"started":Time.get_ticks_usec(),"frames":[]}
 
 func wait_idle(proof: bool = true) -> bool:
 	var deadline := Time.get_ticks_msec()+30000
@@ -53,7 +83,7 @@ func wait_idle(proof: bool = true) -> bool:
 	return true
 
 func shot(name: String, immediate: bool = false) -> void:
-	if not capture: return
+	if not capture or performance_only: return
 	var previous := collecting
 	collecting = false
 	if not immediate:
@@ -110,24 +140,30 @@ func reveal_opening(capture_name: String = "04_reveal") -> bool:
 	stage = "reveal"
 	if not begin_move("e4h7"): return false
 	var deadline := Time.get_ticks_msec()+30000
-	var shown := false
+	var milestones := [0.15,0.35,0.55,0.75]
 	while game.busy or game.worker != null:
 		await game.get_tree().process_frame
-		if capture and game.reveal.active and game.reveal.progress >= .35 and not shown:
-			shown = true
-			await shot(capture_name,true)
+		if capture and game.reveal.active and not milestones.is_empty() and game.reveal.progress >= milestones[0]:
+			var threshold: float = milestones.pop_front()
+			if capture_name == "04_reveal" or is_equal_approx(threshold,.35):
+				await shot(capture_name if is_equal_approx(threshold,.35) else capture_name+"_"+str(roundi(threshold*100.)),true)
 		if Time.get_ticks_msec() > deadline: return demand(false,"Real reveal timed out")
 	if not await wait_idle(): return false
 	return demand(game.phase == "battle" and game.move_log == Prologue.COUNTER and game.reveal.commit_count == 1,"Reveal commits exactly one legal cannon capture")
 
 func real_loss(visit: int) -> bool:
 	await wait_idle()
+	game.profile.guide.mode = "free"
 	game.restart_encounter()
 	if not await reveal_opening("04_reveal_loss_%d" % visit): return false
 	stage = "free_loss_%d" % visit
 	var trace: Array = Array(LOSS_TRACE.split(" "))
 	for i in range(2,trace.size(),2):
-		if i == 4: game.coach.set_mode("free")
+		if i == 4:
+			var fixed := JSON.stringify(game.coach.intent)
+			game.coach.set_mode("guided")
+			game.coach.set_mode("free")
+			demand(JSON.stringify(game.coach.intent) == fixed,"Guide changes leave the active production intent unchanged")
 		if not await move(trace[i],false): return false
 		var actual: Array = game.profile.campaign.last_record.get("moves",[]) if game.phase == "death_intro" else game.move_log
 		if not demand(actual == trace.slice(0,i+2),"Production white follows reproducible trace at ply "+str(i+1)): return false
@@ -151,12 +187,15 @@ func report() -> void:
 	collecting = false
 	var performance := {}
 	for key in frame_samples: performance[key] = metrics(frame_samples[key])
-	var data := {"completed":completed,"scope":"preview_reply_only" if preview_only else "full_runtime","checks":checks,"failures":failures,"screenshots":shots,
-		"first_match":first_record,"actual_losses":loss_records,"performance":performance,"frame_outliers":frame_outliers,"operations":operations,
+	var data := {"completed":completed,"scope":"1080p_render_no_readbacks" if performance_only else ("preview_reply_only" if preview_only else "full_runtime"),
+		"slowest_observed_save":slow_write,"slowest_observed_coach_search":slow_search,
+		"observer_note":"Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.","checks":checks,"failures":failures,"screenshots":shots,
+		"first_match":first_record,"actual_losses":loss_records,"performance":performance,"frame_outliers":frame_outliers,"operations":operations,"chapter2":chapter_report,
 		"saved_fate":game.profile.fate,"debt":game.profile.ledger.debts,"practice_count":game.profile.practice.size(),
 		"mode":"gpu" if capture else "headless","qa_shortened_motion":not capture,"render_target":str(game.get_viewport().get_texture().get_size()) if capture else "none",
 		"window":str(game.get_window().size),"adapter":RenderingServer.get_video_adapter_name() if capture else "headless",
 		"engine":Engine.get_version_info().string,"executable":OS.get_executable_path(),"debug_bridge":game.get_tree().root.has_node("ForgeRuntime"),
+		"save_snapshot_ms":metrics(game.saves.snapshot_ms),"save_write_ms":metrics(game.saves.write_ms),
 		"coach_jobs":game.coach.search_metrics,"history_jobs":game.coach.rebuild_metrics,"startup":game.startup_metrics,
 		"source_or_package":"source" if OS.has_feature("editor") else "export"}
 	DirAccess.make_dir_recursive_absolute(report_path.get_base_dir())
@@ -173,6 +212,9 @@ func run(target: Node) -> void:
 	while game.booting: await game.get_tree().process_frame
 	for arg in OS.get_cmdline_user_args():
 		if arg == "--capture": capture = true
+		if arg == "--perf-only":
+			capture = true
+			performance_only = true
 		if arg == "--preview-only": preview_only = true
 		if arg.begins_with("--evidence="): destination = arg.trim_prefix("--evidence=")
 		if arg.begins_with("--report="): report_path = arg.trim_prefix("--report=")
@@ -183,12 +225,16 @@ func run(target: Node) -> void:
 	game.show_main_menu()
 	if capture:
 		game.get_window().size = Vector2i(1920,1080)
-		game.apply_camera(false)
+		# Keep the title composition until the ordinary new-game transition.
 		await RenderingServer.frame_post_draw
 		for i in range(8): await game.get_tree().process_frame
 	game.get_tree().process_frame.connect(frame)
 	run_started = Time.get_ticks_usec()
 	collecting = capture
+	if performance_only:
+		await run_timing()
+		report()
+		return
 	await shot("01_title")
 	game.begin_new()
 	stage = "hall"
@@ -200,12 +246,29 @@ func run(target: Node) -> void:
 	await shot("03_memory")
 	if not await move(GameContent.TUTORIAL[0].move): report(); return
 	demand(game.lessons.feedback.get("success",false),"First playable lesson gives explicit feedback")
+	choose("下一课")
+	if not await move(GameContent.TUTORIAL[1].move): report(); return
+	choose("下一课")
+	if not await move("g6h6"): report(); return
+	choose("替白方")
+	var white_copy := MovePreview.signature(game.board)
+	game.select_square(ChessRules.square("g8"))
+	demand(game.modal_open and game.lessons.defending and MovePreview.signature(game.board) == white_copy,"White rescues a checked king on an independent trial")
+	await shot("03_white_defence")
+	choose("再执黑棋")
+	if not await move("g6g7"): report(); return
 	choose("回到那一局")
+	demand(game.phase == "memory_end","Short memory ends after three lessons")
+	game.advance()
+	if capture:
+		await game.get_tree().create_timer(1.3).timeout
+		await shot("03_ordinary_forecast")
 	if not await reveal_opening(): report(); return
 	stage = "ink_steady"
 	await shot("05_ink")
 	if capture:
 		await game.get_tree().create_timer(4.).timeout
+		stage = "camera"
 		game.toggle_camera()
 		await game.get_tree().create_timer(.65).timeout
 		await shot("06_overhead")
@@ -310,6 +373,8 @@ func run(target: Node) -> void:
 			if not await move(game.lessons.next_hint): report(); return
 		demand(game.phase == "practice_done","Real exercise completes: "+str(i))
 	await shot("16_practice")
+	chapter_report = await load("res://scripts/qa/lost_found_acceptance.gd").new().run(self)
+	if not demand(chapter_report.get("completed",false),"Complete second chapter runtime acceptance"): report(); return
 	var packaged := not OS.has_feature("editor")
 	if packaged:
 		demand(not game.get_tree().root.has_node("ForgeRuntime"),"No production debug bridge")
@@ -319,3 +384,50 @@ func run(target: Node) -> void:
 	demand(guide.distances.size() == 5242880,"Offline endgame data is present")
 	completed = true
 	report()
+
+func run_timing() -> void:
+	# Separate from screenshot/QA runs. Never skip a move, disable a character
+	# or pause the animation clock. All encounters begin at their real origin.
+	demand(game.get_window().size == Vector2i(1920,1080),"1080p window")
+	demand(not game.qa_mode and not game.profile.settings.reduced_motion,"Full motion timing")
+	stage = "hall"
+	game.begin_new()
+	await game.get_tree().create_timer(3.0).timeout
+	game.start_opening()
+	await game.get_tree().create_timer(6.5).timeout
+	if not await reveal_opening(): return
+	stage = "ink_steady"
+	await game.get_tree().create_timer(5.0).timeout
+	stage = "camera"
+	for i in range(4):
+		game.toggle_camera()
+		await game.get_tree().create_timer(.76).timeout
+	stage = "guided"
+	if not await move("h2g1"): return
+	if not await guided_mate(): return
+	game.advance()
+	stage = "seal"
+	choose("没收炮")
+	if not await wait_idle(): return
+	stage = "archive"
+	choose("捡起来")
+	if not await wait_idle(false): return
+	game.next_button.pressed.emit()
+	if not await wait_idle(): return
+	var counter_driver = load("res://scripts/qa/lost_found_acceptance.gd").new()
+	counter_driver.host = self
+	counter_driver.game = game
+	for row in [["theirs","a6h6","f4g6"],["yours","P@d2","d2d1n"],["both","P@h6","e4e8"]]:
+		stage = row[0]
+		for code: String in row.slice(1):
+			if not await counter_driver.move(code): return
+		stage = "receipt" if row[0]=="both" else "redeal"
+		game.next_button.pressed.emit()
+		if not await wait_idle(false): return
+	stage = "free"
+	choose("再下一盘")
+	if not await wait_idle(): return
+	if not await counter_driver.move("a1a2"): return
+	await game.get_tree().create_timer(3.0).timeout
+	demand(game.phase == "battle" and game.move_log == ["a1a2","g2g3"],"Performance route completed both chapters")
+	completed = true

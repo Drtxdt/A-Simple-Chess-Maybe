@@ -1,0 +1,74 @@
+[
+  {
+    "test": "v04_flow_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 103,
+    "seconds": 13.26,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_flow_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "packaged_headless",
+    "passed": true,
+    "exit": 0,
+    "checks": 514,
+    "seconds": 69.43,
+    "command": [
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--headless",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa",
+      "--acceptance",
+      "--report=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4b\\packaged_headless.json"
+    ]
+  },
+  {
+    "test": "packaged_gpu",
+    "passed": false,
+    "exit": "focus_requested",
+    "checks": null,
+    "seconds": 0.64,
+    "command": [
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--position",
+      "-32000,-32000",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa",
+      "--acceptance",
+      "--report=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4b\\packaged_gpu.json",
+      "--capture",
+      "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4b\\packaged_gpu_screens"
+    ]
+  },
+  {
+    "test": "package_audit",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.31,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--main-pack",
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--script",
+      "res://scripts/qa/package_audit.gd",
+      "--",
+      "--qa",
+      "--report=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4b\\package_audit.json"
+    ]
+  }
+]

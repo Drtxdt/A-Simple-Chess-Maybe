@@ -1,0 +1,26 @@
+{
+  "release": {
+    "path": "builds/A-Simple-Chess-Maybe-0.4.0-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd",
+    "size": 144906992,
+    "amd64": true,
+    "engine": "4.7.2-stable",
+    "version": "0.4.0"
+  },
+  "rebuild": {
+    "path": "builds/_verification/v04_final/project/builds/A-Simple-Chess-Maybe-0.4.0-Windows/A-Simple-Chess-Maybe.exe",
+    "sha256": "2a1459eebbc08460913f13a0b32a14efe041424c225eede70c29781bc072bc23",
+    "size": 144906992,
+    "amd64": true,
+    "engine": "4.7.2-stable",
+    "version": "0.4.0"
+  },
+  "production_files": 335,
+  "identical_source_map": true,
+  "identical_exe": false,
+  "clean_source_files": 545,
+  "clean_copy_verified": true,
+  "coach_inputs_verified": 51,
+  "consumer_sources_verified": 16,
+  "save_inputs_verified": 18
+}

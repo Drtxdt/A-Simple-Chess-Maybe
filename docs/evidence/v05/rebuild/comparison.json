@@ -1,0 +1,14 @@
+{
+  "release_sha256": "c00a63f2d36aa071a5aaf24bc105a3225855b26aa5ac7e5d938c571fd2be7d5f",
+  "rebuild_sha256": "ad88d4b818e460999daad7061b6a305792e294a7efe836e074b58479bf06c033",
+  "old_preserved": true,
+  "verification_sources_changed": [],
+  "snapshot_files": 996,
+  "snapshot_changed": [],
+  "source_inputs": 721,
+  "different_production_inputs": [],
+  "release_file_count": 1409,
+  "rebuilt_file_count": 1409,
+  "different_pack_names": [],
+  "different_sizes": []
+}

@@ -23,6 +23,7 @@ static func _load_table() -> PackedByteArray:
 	return raw
 
 static func _owner(s: BoardState) -> int:
+	if s.white_box != 0 or s.black_box != 0: return 0
 	if s.white_ticket != 0 or s.black_ticket != 0: return 0
 	if _table.is_empty() or s.cells.count(0) != 61: return 0
 	if s.cells.has(-ChessRules.ROOK): return -1
@@ -86,19 +87,24 @@ static func explain(s: BoardState, move: Dictionary) -> String:
 	var after := ChessRules.apply_unchecked(s,move,true)
 	var d := distance(after)
 	if d < 0: return ""
-	if d == 0: return "车将军，王封路。这一步就能将死。"
+	if d == 0: return CourtText.line("guide.explain_21")
 	if not ChessRules.evaluate_outcome(after).is_empty(): return ""
-	if move.has("castle"): return "王车易位。把车送到王的身边。"
+	if move.has("castle"): return CourtText.line("guide.explain_22")
 	var target := ChessRules.coord(move.to)
 	if absi(s.cells[move.from]) == ChessRules.KING:
-		return "让王走到 %s，帮车封住对方的退路。" % target
+		return CourtText.line("guide.explain_23") % target
 	if ChessRules.in_check(after,after.turn):
-		return "车到 %s 将军。留意对方的王还剩哪些退路。" % target
+		return CourtText.line("guide.explain_24") % target
 	var king := after.cells.find(-s.turn*ChessRules.KING)
 	var src := int(move.from)
 	var dst := int(move.to)
+	var own := after.cells.find(s.turn*ChessRules.KING)
+	var block := own + 8*signi(king/8-own/8)
+	if block >= 0 and block < 64 and after.cells[block] == 0 and ChessRules.attacks_from(after,own,block) and ChessRules.attacks_from(after,king,block):
+		if src%8 == dst%8 and absi(dst%8-king%8) == 1 and absi(dst/8-king/8) > absi(src/8-king/8):
+			return CourtText.line("guide.explain_25") % [target,ChessRules.coord(block)]
 	if src%8 == dst%8 and absi(dst%8-king%8) == 1 and ChessRules.attacks_from(after,dst,king/8*8+dst%8):
-		return "车守住这一列，挪到 %s 等他先动。" % target
+		return CourtText.line("guide.explain_26") % target
 	if src/8 == dst/8 and absi(dst/8-king/8) == 1 and ChessRules.attacks_from(after,dst,dst/8*8+king%8):
-		return "车守住这一行，挪到 %s 等他先动。" % target
-	return "先把车放在 %s 封路。不必步步将军。" % target
+		return CourtText.line("guide.explain_27") % target
+	return CourtText.line("guide.explain_28") % target

@@ -1,0 +1,24 @@
+{
+  "full": true,
+  "jobs": 1,
+  "started_epoch": 1797003957.1456482,
+  "completed_epoch": 1797005127.6451154,
+  "source_sha256": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/chess_ai.gd": "102697057179b9a96282f99e7d8c60d0391238fd1ee70d7a28a2f17475ebc53f",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/prologue.gd": "926834eaa4891b0f066ebc668a00a35129b71cfbcce58c56c8ee042987d77ae3",
+    "scripts/core/opponent_policy.gd": "e860dbfdab8d8c9c21d8d496d54acd163a3a18ab38da4bb0eec8060867121abb",
+    "scripts/core/coach_solver.gd": "bf88504f96ce88933baecf07776831311543c88725212ec086a25748d4e44baa",
+    "scripts/core/coach_history.gd": "4cb18d1aa81a8fd3bf8fbe740b118a0fe1f1a235bbc35c3391221320101438e6",
+    "scripts/core/coach_session.gd": "246e5d98a34fbbc0327d5c23a2ca1e755c5f6bcc087c699290b1082fb00ae8b6",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc",
+    "scripts/core/save_store.gd": "206641b63aa9b9e8804ff4b6e2018ecb7be7acc091c666aadd23cdabf3e4c008",
+    "scripts/core/encounter_memory.gd": "91c6b647f0476aa8d2f6208f79e5824a25ce31d030d6c454e88535e57d829c90"
+  },
+  "source_unchanged_during_run": false
+}

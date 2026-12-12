@@ -1,0 +1,102 @@
+{
+	"actual_losses": [],
+	"adapter": "headless",
+	"chapter2": {},
+	"checks": 39,
+	"coach_jobs": [
+		{
+			"latency_ms": 13,
+			"ms": 5,
+			"search_ms": 0,
+			"timeout": false
+		}
+	],
+	"completed": true,
+	"debt": 0.0,
+	"debug_bridge": false,
+	"engine": "4.7.2-stable (official)",
+	"executable": "E:/my_code/Creative/chess/builds/_verification/court05_final/project/builds/A-Simple-Chess-Maybe-0.5.0-Windows/A-Simple-Chess-Maybe.exe",
+	"failures": [],
+	"first_match": {},
+	"frame_outliers": [],
+	"history_jobs": [],
+	"mode": "headless",
+	"observer_note": "Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.",
+	"operations": [
+		{
+			"black": "e4b1",
+			"ms": 206.999,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "a2e2",
+			"ms": 193.179,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "d6c7",
+			"ms": 186.295,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "e2e5",
+			"ms": 186.338,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "c7b8",
+			"ms": 272.253,
+			"phase": "death_intro",
+			"stage": "startup"
+		},
+		{
+			"black": "e4h7",
+			"ms": 213.959,
+			"phase": "death",
+			"stage": "startup"
+		},
+		{
+			"black": "h7h3",
+			"ms": 82.787,
+			"phase": "revival",
+			"stage": "startup"
+		}
+	],
+	"performance": {},
+	"practice_count": 0,
+	"qa_shortened_motion": true,
+	"render_target": "none",
+	"save_snapshot_ms": {
+		"fps": 6513.6476426799,
+		"frames": 21,
+		"max_ms": 0.446,
+		"median_ms": 0.099,
+		"p95_ms": 0.377,
+		"p99_ms": 0.446,
+		"sample_seconds": 0.003224
+	},
+	"save_write_ms": {
+		"fps": 168.150662994043,
+		"frames": 21,
+		"max_ms": 28.625,
+		"median_ms": 2.848,
+		"p95_ms": 22.975,
+		"p99_ms": 28.625,
+		"sample_seconds": 0.124888
+	},
+	"saved_fate": "",
+	"scope": "full_runtime",
+	"screenshots": [],
+	"slowest_observed_coach_search": {},
+	"slowest_observed_save": {},
+	"source_or_package": "export",
+	"startup": {
+		"ms": 0.0,
+		"rendered": false
+	},
+	"window": "(64, 64)"
+}

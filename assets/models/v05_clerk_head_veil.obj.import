@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://t5qcok8pyx83"
+path="res://.godot/imported/v05_clerk_head_veil.obj-bb8a4efd184a22485e4fd254cbb09fef.mesh"
+
+[deps]
+
+files=["res://.godot/imported/v05_clerk_head_veil.obj-bb8a4efd184a22485e4fd254cbb09fef.mesh"]
+
+source_file="res://assets/models/v05_clerk_head_veil.obj"
+dest_files=["res://.godot/imported/v05_clerk_head_veil.obj-bb8a4efd184a22485e4fd254cbb09fef.mesh", "res://.godot/imported/v05_clerk_head_veil.obj-bb8a4efd184a22485e4fd254cbb09fef.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

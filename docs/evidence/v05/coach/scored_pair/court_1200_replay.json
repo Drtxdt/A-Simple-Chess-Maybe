@@ -1,0 +1,7 @@
+{
+  "cases": 256,
+  "checked_unplayed_alternatives": 107,
+  "failures": [],
+  "in_place": 149,
+  "input": "E:/my_code/Creative/chess/docs/evidence/v05/coach/scored_pair/court_1200.json"
+}

@@ -1,0 +1,942 @@
+{
+  "label": "final500",
+  "scope": "Frozen decision trajectories, not human success. Training enumerated all legal pairs at 16 practice roots without any held-out RNG or rescue selection. Natural overlap measured after verification. Independent replay checks legality and production white responses. No automatic recovery or claim.",
+  "budget_ms": 500,
+  "cohorts": {
+    "fixed": {
+      "source_sha256": "c6ec0de2baee1998a084e83b1e2b419a5508fbe68d24c517a95eb3dda0eb6785",
+      "result_sha256": "1e2f7aa0a394a3bcd01e7fefc7f7d1529de0888b350cafdcf688d0bdbdb80ca3",
+      "attempts": null,
+      "rejected": {},
+      "rejected_outcomes": {},
+      "n": 256,
+      "in_place": 100,
+      "preserved_v032_ids": [
+        "h2g2-early_cannon-0097",
+        "h2g2-same_piece-0113",
+        "h2g2-same_piece-0118",
+        "h2g2-take_cannon-0132",
+        "h2g2-random-0143",
+        "h2g3-check-0156"
+      ],
+      "target_met": true,
+      "decisions_to_mate": {
+        "3": 25,
+        "4": 18,
+        "5": 14,
+        "7": 8,
+        "8": 8,
+        "6": 8,
+        "10": 7,
+        "2": 5,
+        "9": 5,
+        "1": 2
+      },
+      "initial_hint_sources": {
+        "reproved_position_candidate": 76,
+        "replayed_search": 22,
+        "mate_in_one": 2
+      },
+      "unwon": {
+        "timeout_unproven": 156
+      },
+      "verified_unplayed_alternatives": 156,
+      "available_claims": 0,
+      "accepted_draws": 0,
+      "confirmed_recoveries": 0,
+      "first_request_ms_percentiles": {
+        "50": 502,
+        "95": 1022,
+        "99": 1744,
+        "100": 1906
+      },
+      "all_requests_ms_percentiles": {
+        "50": 386,
+        "95": 977,
+        "99": 1481,
+        "100": 1906
+      },
+      "requests": 668,
+      "first_request_above_search_budget": {
+        "search": 155,
+        "reproved_position_candidate": 36,
+        "replayed_search": 8
+      },
+      "first_request_above_budget_plus_50ms": {
+        "reproved_position_candidate": 32,
+        "replayed_search": 7
+      },
+      "note": "Search budget limits live discovery. Elapsed also includes production replay of retrieved lines, adjudication, legal fallback and worker scheduling under concurrent headless suites.",
+      "same_path_in_exhaustive_training": 94,
+      "same_path_wins": 25,
+      "different_path_wins": 75,
+      "strata": {
+        "black": {
+          "all": {
+            "BNR": 46,
+            "BN": 44,
+            "BCN": 44,
+            "BC": 40,
+            "B": 40,
+            "BR": 24,
+            "NR": 6,
+            "CN": 6,
+            "R": 2,
+            "N": 2,
+            "C": 2
+          },
+          "unwon": {
+            "B": 40,
+            "BN": 37,
+            "BC": 33,
+            "BCN": 18,
+            "BR": 11,
+            "CN": 5,
+            "NR": 3,
+            "BNR": 3,
+            "R": 2,
+            "N": 2,
+            "C": 2
+          }
+        },
+        "white": {
+          "all": {
+            "BC": 246,
+            "C": 9,
+            "B": 1
+          },
+          "unwon": {
+            "BC": 151,
+            "C": 4,
+            "B": 1
+          }
+        },
+        "must_evade": {
+          "all": {
+            "false": 206,
+            "true": 50
+          },
+          "unwon": {
+            "false": 127,
+            "true": 29
+          }
+        },
+        "black_relic": {
+          "all": {
+            "1": 143,
+            "0": 113
+          },
+          "unwon": {
+            "0": 79,
+            "1": 77
+          }
+        },
+        "white_king_steps": {
+          "all": {
+            "2": 69,
+            "3": 61,
+            "1": 47,
+            "4": 35,
+            "5": 22,
+            "6": 11,
+            "0": 9,
+            "8": 1,
+            "7": 1
+          },
+          "unwon": {
+            "3": 40,
+            "2": 39,
+            "4": 29,
+            "1": 22,
+            "5": 12,
+            "6": 10,
+            "0": 2,
+            "8": 1,
+            "7": 1
+          }
+        },
+        "highest_repetition": {
+          "all": {
+            "1": 255,
+            "2": 1
+          },
+          "unwon": {
+            "1": 156
+          }
+        }
+      },
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "e6d7",
+          "a2a7",
+          "h5g4",
+          "a7d7",
+          "h7d7",
+          "d6b8",
+          "d7d5"
+        ],
+        "shape": {
+          "black": "BN",
+          "black_relic": 1,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "C",
+          "white_king_steps": 5
+        },
+        "source": "search",
+        "searches": [
+          {
+            "elapsed_ms": 501,
+            "nodes": 166,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "legal_actions": [
+          "g1h1",
+          "g1f1",
+          "g1g2",
+          "g1h2",
+          "g1f2",
+          "f7h8",
+          "f7d8",
+          "f7g5",
+          "f7h6",
+          "f7e5",
+          "f7d6",
+          "b8c7",
+          "b8d6",
+          "b8e5",
+          "b8f4",
+          "b8g3",
+          "b8h2",
+          "b8a7"
+        ],
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 7
+        },
+        "draw_claim": {},
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "f7h6",
+            "g4h3",
+            "a7h7c"
+          ],
+          "ply": 6,
+          "would_remove": [
+            "a7d7",
+            "h7d7",
+            "d6b8",
+            "d7d5"
+          ]
+        }
+      },
+      "errors": []
+    },
+    "19283503": {
+      "source_sha256": "17f88b8748f0ed18af3efd625b7a9c5de6addd33d4dae928a767dad4c9ff0910",
+      "result_sha256": "a6dddab6c7c11cc6679ae739e6aac03802aa2f3fa67e227f832f769466a3209e",
+      "attempts": 314,
+      "rejected": {
+        "duplicate_two_error_sequence": 55,
+        "only_one_legal_black_action": 3
+      },
+      "rejected_outcomes": {},
+      "n": 256,
+      "in_place": 121,
+      "preserved_v032_ids": [],
+      "target_met": true,
+      "decisions_to_mate": {
+        "3": 24,
+        "7": 19,
+        "4": 17,
+        "6": 16,
+        "8": 16,
+        "5": 12,
+        "10": 9,
+        "2": 6,
+        "9": 2
+      },
+      "initial_hint_sources": {
+        "replayed_search": 93,
+        "reproved_position_candidate": 28
+      },
+      "unwon": {
+        "timeout_unproven": 135
+      },
+      "verified_unplayed_alternatives": 135,
+      "available_claims": 0,
+      "accepted_draws": 0,
+      "confirmed_recoveries": 0,
+      "first_request_ms_percentiles": {
+        "50": 502,
+        "95": 1032,
+        "99": 1229,
+        "100": 1454
+      },
+      "all_requests_ms_percentiles": {
+        "50": 353,
+        "95": 865,
+        "99": 1137,
+        "100": 1454
+      },
+      "requests": 812,
+      "first_request_above_search_budget": {
+        "search": 135,
+        "replayed_search": 50,
+        "reproved_position_candidate": 17
+      },
+      "first_request_above_budget_plus_50ms": {
+        "replayed_search": 47,
+        "reproved_position_candidate": 16
+      },
+      "note": "Search budget limits live discovery. Elapsed also includes production replay of retrieved lines, adjudication, legal fallback and worker scheduling under concurrent headless suites.",
+      "same_path_in_exhaustive_training": 256,
+      "same_path_wins": 121,
+      "different_path_wins": 0,
+      "strata": {
+        "black": {
+          "all": {
+            "BNR": 50,
+            "BN": 43,
+            "BCN": 42,
+            "BC": 38,
+            "B": 30,
+            "BR": 29,
+            "NR": 11,
+            "C": 5,
+            "N": 4,
+            "CN": 3,
+            "R": 1
+          },
+          "unwon": {
+            "BN": 31,
+            "B": 30,
+            "BC": 18,
+            "BCN": 16,
+            "BR": 10,
+            "NR": 9,
+            "BNR": 8,
+            "C": 5,
+            "N": 4,
+            "CN": 3,
+            "R": 1
+          }
+        },
+        "white": {
+          "all": {
+            "BC": 247,
+            "C": 7,
+            "B": 2
+          },
+          "unwon": {
+            "BC": 131,
+            "C": 3,
+            "B": 1
+          }
+        },
+        "must_evade": {
+          "all": {
+            "false": 244,
+            "true": 12
+          },
+          "unwon": {
+            "false": 126,
+            "true": 9
+          }
+        },
+        "black_relic": {
+          "all": {
+            "1": 145,
+            "0": 111
+          },
+          "unwon": {
+            "1": 71,
+            "0": 64
+          }
+        },
+        "white_king_steps": {
+          "all": {
+            "3": 75,
+            "2": 67,
+            "1": 53,
+            "4": 26,
+            "5": 18,
+            "7": 6,
+            "6": 6,
+            "0": 4,
+            "8": 1
+          },
+          "unwon": {
+            "3": 39,
+            "2": 33,
+            "1": 19,
+            "4": 16,
+            "5": 14,
+            "7": 6,
+            "6": 6,
+            "8": 1,
+            "0": 1
+          }
+        },
+        "highest_repetition": {
+          "all": {
+            "1": 256
+          },
+          "unwon": {
+            "1": 135
+          }
+        }
+      },
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "e6d7",
+          "a2a7",
+          "h5g4",
+          "a7d7",
+          "h7d7",
+          "d6b8",
+          "d7d1"
+        ],
+        "shape": {
+          "black": "BN",
+          "black_relic": 1,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "C",
+          "white_king_steps": 5
+        },
+        "source": "search",
+        "searches": [
+          {
+            "elapsed_ms": 501,
+            "nodes": 166,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "legal_actions": [
+          "g1h1",
+          "g1f1",
+          "g1g2",
+          "g1h2",
+          "g1f2",
+          "f7h8",
+          "f7d8",
+          "f7g5",
+          "f7h6",
+          "f7e5",
+          "f7d6",
+          "b8c7",
+          "b8d6",
+          "b8e5",
+          "b8f4",
+          "b8g3",
+          "b8h2",
+          "b8a7"
+        ],
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 7
+        },
+        "draw_claim": {},
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "f7h6",
+            "g4h3",
+            "a7h7c"
+          ],
+          "ply": 6,
+          "would_remove": [
+            "a7d7",
+            "h7d7",
+            "d6b8",
+            "d7d1"
+          ]
+        }
+      },
+      "errors": []
+    },
+    "19283504": {
+      "source_sha256": "98e195c8b900e79cb692402e193431bec49c80ea1696e4a04c22086b1431d43e",
+      "result_sha256": "3d8cacc0ea3b0f0c593dac13e59219d234aa41714db4a1f71d1a896445062f9b",
+      "attempts": 302,
+      "rejected": {
+        "duplicate_two_error_sequence": 45,
+        "only_one_legal_black_action": 1
+      },
+      "rejected_outcomes": {},
+      "n": 256,
+      "in_place": 107,
+      "preserved_v032_ids": [],
+      "target_met": true,
+      "decisions_to_mate": {
+        "5": 17,
+        "3": 15,
+        "7": 14,
+        "4": 11,
+        "2": 11,
+        "6": 11,
+        "8": 11,
+        "10": 8,
+        "9": 6,
+        "1": 3
+      },
+      "initial_hint_sources": {
+        "replayed_search": 76,
+        "reproved_position_candidate": 26,
+        "mate_in_one": 3,
+        "mapped": 2
+      },
+      "unwon": {
+        "timeout_unproven": 149
+      },
+      "verified_unplayed_alternatives": 149,
+      "available_claims": 0,
+      "accepted_draws": 0,
+      "confirmed_recoveries": 0,
+      "first_request_ms_percentiles": {
+        "50": 503,
+        "95": 1000,
+        "99": 1203,
+        "100": 1629
+      },
+      "all_requests_ms_percentiles": {
+        "50": 367,
+        "95": 833,
+        "99": 1082,
+        "100": 1653
+      },
+      "requests": 734,
+      "first_request_above_search_budget": {
+        "search": 149,
+        "replayed_search": 43,
+        "reproved_position_candidate": 15
+      },
+      "first_request_above_budget_plus_50ms": {
+        "replayed_search": 40,
+        "reproved_position_candidate": 14
+      },
+      "note": "Search budget limits live discovery. Elapsed also includes production replay of retrieved lines, adjudication, legal fallback and worker scheduling under concurrent headless suites.",
+      "same_path_in_exhaustive_training": 256,
+      "same_path_wins": 107,
+      "different_path_wins": 0,
+      "strata": {
+        "black": {
+          "all": {
+            "BNR": 56,
+            "BCN": 42,
+            "BN": 41,
+            "BC": 39,
+            "B": 35,
+            "BR": 24,
+            "CN": 7,
+            "NR": 5,
+            "N": 4,
+            "C": 3
+          },
+          "unwon": {
+            "B": 35,
+            "BN": 33,
+            "BCN": 22,
+            "BC": 17,
+            "BNR": 13,
+            "BR": 12,
+            "CN": 7,
+            "N": 4,
+            "NR": 3,
+            "C": 3
+          }
+        },
+        "white": {
+          "all": {
+            "BC": 247,
+            "C": 8,
+            "B": 1
+          },
+          "unwon": {
+            "BC": 145,
+            "C": 4
+          }
+        },
+        "must_evade": {
+          "all": {
+            "false": 241,
+            "true": 15
+          },
+          "unwon": {
+            "false": 139,
+            "true": 10
+          }
+        },
+        "black_relic": {
+          "all": {
+            "1": 134,
+            "0": 122
+          },
+          "unwon": {
+            "0": 77,
+            "1": 72
+          }
+        },
+        "white_king_steps": {
+          "all": {
+            "3": 71,
+            "2": 67,
+            "1": 40,
+            "4": 36,
+            "5": 20,
+            "0": 12,
+            "6": 8,
+            "7": 2
+          },
+          "unwon": {
+            "3": 42,
+            "2": 40,
+            "4": 22,
+            "1": 18,
+            "5": 16,
+            "6": 8,
+            "7": 2,
+            "0": 1
+          }
+        },
+        "highest_repetition": {
+          "all": {
+            "1": 255,
+            "2": 1
+          },
+          "unwon": {
+            "1": 149
+          }
+        }
+      },
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "e6d7",
+          "a2a7",
+          "h5g4",
+          "a7d7",
+          "h7d7",
+          "f7g5",
+          "g4g5"
+        ],
+        "shape": {
+          "black": "B",
+          "black_relic": 1,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "C",
+          "white_king_steps": 7
+        },
+        "source": "search",
+        "searches": [
+          {
+            "elapsed_ms": 501,
+            "nodes": 186,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "legal_actions": [
+          "g1h1",
+          "g1f1",
+          "g1g2",
+          "g1h2",
+          "g1f2",
+          "d6e7",
+          "d6f8",
+          "d6e5",
+          "d6f4",
+          "d6g3",
+          "d6h2",
+          "d6c7",
+          "d6b8",
+          "d6c5",
+          "d6b4",
+          "d6a3"
+        ],
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 7
+        },
+        "draw_claim": {},
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "f7h6",
+            "g4h3",
+            "a7h7c"
+          ],
+          "ply": 6,
+          "would_remove": [
+            "a7d7",
+            "h7d7",
+            "f7g5",
+            "g4g5"
+          ]
+        }
+      },
+      "errors": []
+    },
+    "19283505": {
+      "source_sha256": "e1a1dc369d3748dc4ebf873ed344b900adb1d5af2bc2b1bc00ae8d1f59bfcdb2",
+      "result_sha256": "7b9b8319e32a0f19a53a9a518320733a6c9e4f99b677f8b517260dc1b634cf86",
+      "attempts": 304,
+      "rejected": {
+        "duplicate_two_error_sequence": 46,
+        "only_one_legal_black_action": 2
+      },
+      "rejected_outcomes": {},
+      "n": 256,
+      "in_place": 118,
+      "preserved_v032_ids": [],
+      "target_met": true,
+      "decisions_to_mate": {
+        "3": 20,
+        "4": 19,
+        "6": 16,
+        "10": 15,
+        "8": 12,
+        "2": 11,
+        "5": 11,
+        "7": 10,
+        "9": 3,
+        "1": 1
+      },
+      "initial_hint_sources": {
+        "replayed_search": 84,
+        "reproved_position_candidate": 33,
+        "mate_in_one": 1
+      },
+      "unwon": {
+        "timeout_unproven": 138
+      },
+      "verified_unplayed_alternatives": 138,
+      "available_claims": 0,
+      "accepted_draws": 0,
+      "confirmed_recoveries": 0,
+      "first_request_ms_percentiles": {
+        "50": 502,
+        "95": 997,
+        "99": 1168,
+        "100": 1349
+      },
+      "all_requests_ms_percentiles": {
+        "50": 342,
+        "95": 839,
+        "99": 1123,
+        "100": 1349
+      },
+      "requests": 791,
+      "first_request_above_search_budget": {
+        "search": 137,
+        "replayed_search": 38,
+        "reproved_position_candidate": 21
+      },
+      "first_request_above_budget_plus_50ms": {
+        "replayed_search": 36,
+        "reproved_position_candidate": 19
+      },
+      "note": "Search budget limits live discovery. Elapsed also includes production replay of retrieved lines, adjudication, legal fallback and worker scheduling under concurrent headless suites.",
+      "same_path_in_exhaustive_training": 256,
+      "same_path_wins": 118,
+      "different_path_wins": 0,
+      "strata": {
+        "black": {
+          "all": {
+            "BNR": 55,
+            "BCN": 55,
+            "B": 42,
+            "BN": 34,
+            "BC": 32,
+            "BR": 21,
+            "NR": 7,
+            "C": 4,
+            "CN": 3,
+            "N": 2,
+            "R": 1
+          },
+          "unwon": {
+            "B": 42,
+            "BN": 28,
+            "BCN": 25,
+            "BC": 13,
+            "BR": 8,
+            "BNR": 7,
+            "NR": 5,
+            "C": 4,
+            "CN": 3,
+            "N": 2,
+            "R": 1
+          }
+        },
+        "white": {
+          "all": {
+            "BC": 245,
+            "C": 8,
+            "B": 3
+          },
+          "unwon": {
+            "BC": 133,
+            "C": 4,
+            "B": 1
+          }
+        },
+        "must_evade": {
+          "all": {
+            "false": 234,
+            "true": 22
+          },
+          "unwon": {
+            "false": 123,
+            "true": 15
+          }
+        },
+        "black_relic": {
+          "all": {
+            "1": 136,
+            "0": 120
+          },
+          "unwon": {
+            "0": 70,
+            "1": 68
+          }
+        },
+        "white_king_steps": {
+          "all": {
+            "3": 80,
+            "2": 68,
+            "1": 46,
+            "4": 37,
+            "5": 11,
+            "7": 5,
+            "0": 5,
+            "6": 4
+          },
+          "unwon": {
+            "3": 45,
+            "2": 37,
+            "4": 23,
+            "1": 16,
+            "5": 10,
+            "7": 4,
+            "6": 3
+          }
+        },
+        "highest_repetition": {
+          "all": {
+            "1": 256
+          },
+          "unwon": {
+            "1": 138
+          }
+        }
+      },
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "e6d7",
+          "a2a7",
+          "h5g4",
+          "a7d7",
+          "h7d7",
+          "d6a3",
+          "d7d1"
+        ],
+        "shape": {
+          "black": "BN",
+          "black_relic": 1,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "C",
+          "white_king_steps": 7
+        },
+        "source": "search",
+        "searches": [
+          {
+            "elapsed_ms": 501,
+            "nodes": 193,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "legal_actions": [
+          "g1h1",
+          "g1f1",
+          "g1g2",
+          "g1h2",
+          "g1f2",
+          "a3b4",
+          "a3c5",
+          "a3d6",
+          "a3e7",
+          "a3f8",
+          "a3b2",
+          "a3c1",
+          "f7h8",
+          "f7d8",
+          "f7g5",
+          "f7h6",
+          "f7e5",
+          "f7d6"
+        ],
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 7
+        },
+        "draw_claim": {},
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "f7h6",
+            "g4h3",
+            "a7h7c"
+          ],
+          "ply": 6,
+          "would_remove": [
+            "a7d7",
+            "h7d7",
+            "d6a3",
+            "d7d1"
+          ]
+        }
+      },
+      "errors": []
+    }
+  }
+}

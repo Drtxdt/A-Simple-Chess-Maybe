@@ -42,15 +42,15 @@ static func _continuation(history: Array, start: int, line: String) -> String:
 
 static func note(history: Array) -> String:
 	if history.is_empty() or history[0] != ROOK_TAKEN: return ""
-	if history.size() == 1: return "白车被吃了。白王还没被将军。"
+	if history.size() == 1: return CourtText.line("guide.note_01")
 	if history[1] != CHASE: return ""
-	if history.size() == 2: return "白王挪了一格。你的后可以沿斜线回来，和车联手。"
+	if history.size() == 2: return CourtText.line("guide.note_02")
 	if history[2] != NET: return ""
-	if history.size() == 3: return "将军。白王还有三条路。"
+	if history.size() == 3: return CourtText.line("guide.note_03")
 	if history.size() == 4:
 		match history[3]:
-			"g4f5": return "白王逃到了另一列。把车送到那一列去。"
-			"g4h4", "g4h5": return "后可以贴到白王旁边。看看谁护着那个落点。"
+			"g4f5": return CourtText.line("guide.note_04")
+			"g4h4", "g4h5": return CourtText.line("guide.note_05")
 	return ""
 
 # Each suffix alternates white reply / black hint. A witnessed short route

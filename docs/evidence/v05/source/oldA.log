@@ -1,0 +1,136 @@
+v03_narrative_flow FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Missing concrete UI choice: 我还记得棋规 in memory_intro
+FAIL: Player selection actually committed e4h7
+FAIL: Real opening and cannon reveal reach the checkpoint
+FAIL: Player selection actually committed h2g3
+FAIL: All four real first-victory branches and memory rematches completed
+FAIL: Missing concrete UI choice: 我还记得棋规 in memory_intro
+FAIL: Player selection actually committed e4h7
+FAIL: Real opening and cannon reveal reach the checkpoint
+FAIL: Player selection actually committed h2g3
+FAIL: Main's actual white policy reaches planned legal terminal: white_win
+FAIL: Actual scene score exactly matches production policy planning
+NARRATIVE_FLOW death and repayment win complete
+FAIL: Missing concrete UI choice: 我还记得棋规 in memory_intro
+FAIL: Player selection actually committed e4h7
+FAIL: Real opening and cannon reveal reach the checkpoint
+FAIL: Main's actual white policy reaches planned legal terminal: white_win
+FAIL: Actual scene score exactly matches production policy planning
+FAIL: Two separate real death visits create two receipts
+FAIL: Player reaches real mate inspection
+FAIL: Three actual deaths and both repayment outcomes
+{"actual_terminal_traces":2,"branches":0,"checks":31,"failures":["Missing concrete UI choice: 我还记得棋规 in memory_intro","Player selection actually committed e4h7","Real opening and cannon reveal reach the checkpoint","Player selection actually committed h2g3","All four real first-victory branches and memory rematches completed","Missing concrete UI choice: 我还记得棋规 in memory_intro","Player selection actually committed e4h7","Real opening and cannon reveal reach the checkpoint","Player selection actually committed h2g3","Main's actual white policy reaches planned legal terminal: white_win","Actual scene score exactly matches production policy planning","Missing concrete UI choice: 我还记得棋规 in memory_intro","Player selection actually committed e4h7","Real opening and cannon reveal reach the checkpoint","Main's actual white policy reaches planned legal terminal: white_win","Actual scene score exactly matches production policy planning","Two separate real death visits create two receipts","Player reaches real mate inspection","Three actual deaths and both repayment outcomes"]}
+
+v03_narrative_interruption FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Missing concrete UI choice: 我还记得棋规 in memory_intro
+FAIL: Player selection actually committed e4h7
+FAIL: Real opening and cannon reveal reach the checkpoint
+FAIL: Player selection actually committed h2g3
+{"checks":7,"failures":["Missing concrete UI choice: 我还记得棋规 in memory_intro","Player selection actually committed e4h7","Real opening and cannon reveal reach the checkpoint","Player selection actually committed h2g3"],"scope":"production_main_real_actor_pause_and_saved_animation_interruption"}
+
+v03_save_lifecycle_test FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: opening closes through the atomic reveal and reopens playable
+SAVE_LIFECYCLE opening complete
+FAIL: paused_opening closes through the atomic reveal and reopens playable
+SAVE_LIFECYCLE paused_opening complete
+FAIL: Death mate is settled once and restores its return choice
+SAVE_LIFECYCLE death_win complete
+FAIL: Tutorial completed input restores its actual Continue choice
+FAIL: Restored tutorial can really advance
+SAVE_LIFECYCLE tutorial complete
+FAIL: promotion_black completes the causal white reply before closing
+LIFECYCLE illegal input: 
+FAIL: promotion_black can finish the real follow-up capture after restart
+
+v04_returns_test PASS
+rules_test PASS
+content_test PASS
+endgame_test PASS
+campaign_test PASS
+ordinary_input_test PASS
+ai_loop_test PASS
+ink_reversal_proof PASS
+flow_test PASS
+v03_coach_smoke PASS
+v03_coach_contracts PASS
+v03_coach_history PASS
+v03_coach_rematch PASS
+v03_coach_actual_memory PASS
+v03_coach_variety PASS
+v03_coach_roots PASS
+v03_memory_test PASS
+v03_memory_native_variant PASS
+v03_persistence_test PASS
+demo_test PASS
+v03_save_transaction_test PASS
+v03_save_queue_test FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Actual close persisted latest immutable snapshot
+FAIL: Actual close persisted latest immutable snapshot
+{"checks":47,"close_children":[{"exit":0,"retry":false},{"exit":0,"retry":true}],"failures":["Actual close persisted latest immutable snapshot","Actual close persisted latest immutable snapshot"]}
+
+v03_narrative_preparation_test PASS
+v04_geometry_test PASS
+v03_preview_test PASS
+v03_lessons_test PASS
+v03_controller_contracts PASS
+v03_coach_session PASS
+v03_narrative_test PASS
+routes_input_test PASS
+ink_set_test PASS
+camera_test PASS
+rook_test PASS
+rook_branches PASS
+v03_lesson_flow PASS
+v03_slice_test PASS
+rook_coach_test PASS
+v04_returns_fourth_probe PASS
+rook_input PASS
+v04_save_migration FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Parse JSON failed. Error at line 0: Unknown error getting token
+   at: parse_string (core/io/json.cpp:629)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tests/v04_save_migration.gd:32)
+SCRIPT ERROR: Trying to assign value of type 'Nil' to a variable of type 'Dictionary'.
+   at: _initialize (res://tests/v04_save_migration.gd:32)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tests/v04_save_migration.gd:32)
+
+HARNESS SCRIPT_ERROR: child terminated; earlier output preserved
+
+v04_coach_returns PASS
+opening_freedom_test PASS
+v04_flow_recovery_async FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Missing actual modal choice: 再下一盘
+{"checks":17,"failures":["Missing actual modal choice: 再下一盘"]}
+
+v04_save_campaign PASS
+v04_flow_recovery PASS
+v04_flow_test FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Explicit draw recorded and acknowledged
+{"checks":103,"failures":["Explicit draw recorded and acknowledged"]}
+
+presentation_test PASS
+v03_reveal_test PASS
+v04_flow_stages PASS
+v04_flow_stage_additions FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: Missing actual modal choice: 再下一盘
+FAIL: Missing actual modal choice: 再下一盘
+{"checks":80,"failures":["Missing actual modal choice: 再下一盘","Missing actual modal choice: 再下一盘"]}
+
+Source changed during this run; rerun this verification before release.

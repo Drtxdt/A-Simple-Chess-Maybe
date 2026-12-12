@@ -1,0 +1,51 @@
+{
+  "session": "home_ink",
+  "exe_sha256": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd",
+  "requested_resolution": "1920x1080",
+  "monitors": [
+    {
+      "device": "\\\\.\\DISPLAY1",
+      "pixels": [
+        0,
+        0,
+        2560,
+        1600
+      ],
+      "work_pixels": [
+        0,
+        0,
+        2560,
+        1528
+      ],
+      "primary": true,
+      "effective_dpi": [
+        144,
+        144
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "dpi": 144,
+      "client_pixels": [
+        1920,
+        1080
+      ],
+      "window_pixels": [
+        69,
+        35,
+        2011,
+        1171
+      ],
+      "elapsed_seconds": 0.674
+    }
+  ],
+  "driver": "Actual production EXE with no QA flag. Input is supplied separately by Computer Use or a person.",
+  "offline_enforcement": "Not provided by this launcher; any separate network isolation must be recorded.",
+  "exit_code": 0,
+  "elapsed_seconds": 110.103,
+  "profile_sha256": {
+    "appdata/TheLastCourtesy/demo_04/profile.backup.json": "db6ee8e0390edd2ac4a441abd75c4fc8d92883039fb07d87ba061083480b98ee",
+    "appdata/TheLastCourtesy/demo_04/profile.json": "db6ee8e0390edd2ac4a441abd75c4fc8d92883039fb07d87ba061083480b98ee"
+  }
+}

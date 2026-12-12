@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="FontVariation" path="res://assets/fonts/Reading.tres" id="north_Reading"]
+[ext_resource type="Material" path="res://assets/materials/v05_braid.tres" id="north_v05_braid"]
+[ext_resource type="Material" path="res://assets/materials/v05_brass.tres" id="north_v05_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_northpass_carmine.obj" id="north_v05_northpass_carmine"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_northpass_paper.obj" id="north_v05_northpass_paper"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_northpass_tablet.obj" id="north_v05_northpass_tablet"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_northpass_thumbtacks.obj" id="north_v05_northpass_thumbtacks"]
+[ext_resource type="Material" path="res://assets/materials/v05_parchment.tres" id="north_v05_parchment"]
+[ext_resource type="Material" path="res://assets/materials/v05_seal.tres" id="north_v05_seal"]
+
+[node name="NorthPass" type="Node3D"]
+
+[node name="Fort" type="Label3D" parent="."]
+text = "~interface.north_pass_fort"
+font = ExtResource("north_Reading")
+font_size = 120
+pixel_size = 0.0005800
+position = Vector3(0.000000, 0.047000, -0.041000)
+rotation = Vector3(-1.570796, 0, 0)
+modulate = Color(0.29804, 0.16471, 0.10196, 1)
+outline_size = 1
+outline_modulate = Color(0.29804, 0.16471, 0.10196, 1)
+double_sided = false
+no_depth_test = false
+cast_shadow = 0
+render_priority = 1
+
+[node name="Service" type="Label3D" parent="."]
+text = "~interface.north_pass_service"
+font = ExtResource("north_Reading")
+font_size = 120
+pixel_size = 0.0004200
+position = Vector3(0.000000, 0.047000, 0.058000)
+rotation = Vector3(-1.570796, 0, 0)
+modulate = Color(0.56078, 0.19608, 0.10980, 1)
+outline_size = 1
+outline_modulate = Color(0.56078, 0.19608, 0.10980, 1)
+double_sided = false
+no_depth_test = false
+cast_shadow = 0
+render_priority = 1
+
+[node name="Tablet" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_northpass_tablet")
+material_override = ExtResource("north_v05_braid")
+
+[node name="Paper" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_northpass_paper")
+material_override = ExtResource("north_v05_parchment")
+
+[node name="ThumbTacks" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_northpass_thumbtacks")
+material_override = ExtResource("north_v05_brass")
+
+[node name="Carmine" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_northpass_carmine")
+material_override = ExtResource("north_v05_seal")

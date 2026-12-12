@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[node name="LostFoundTools" type="VBoxContainer"]
+
+visible = false
+anchors_preset = 0
+offset_left = 28.0
+offset_top = 282.0
+offset_right = 324.0
+offset_bottom = 610.0
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Actions" type="VBoxContainer" parent="."]
+
+
+[node name="Return" type="Button" parent="Actions"]
+text = "~interface.lost_found_tools_return"
+custom_minimum_size = Vector2(0,40)
+
+[node name="Record" type="Button" parent="Actions"]
+text = "~interface.lost_found_tools_record"
+custom_minimum_size = Vector2(0,40)
+
+[node name="Fork" type="Button" parent="Actions"]
+text = "~interface.lost_found_tools_fork"
+custom_minimum_size = Vector2(0,40)
+
+[node name="Demo" type="Button" parent="Actions"]
+text = "~interface.lost_found_tools_demo"
+custom_minimum_size = Vector2(0,40)
+
+[node name="Back" type="Button" parent="Actions"]
+text = "~interface.lost_found_tools_back"
+custom_minimum_size = Vector2(0,40)
+
+[node name="Forward" type="Button" parent="Actions"]
+text = "~interface.lost_found_tools_forward"
+custom_minimum_size = Vector2(0,40)
+
+[node name="Close" type="Button" parent="Actions"]
+text = "~interface.lost_found_tools_close"
+custom_minimum_size = Vector2(0,40)
+
+[node name="Promotion" type="VBoxContainer" parent="."]
+visible = false
+theme_override_constants/separation = 7
+
+[node name="Reason" type="Label" parent="Promotion"]
+text = "~interface.lost_found_tools_reason"
+autowrap_mode = 3
+custom_minimum_size = Vector2(280,60)
+
+[node name="Choices" type="GridContainer" parent="Promotion"]
+columns = 2
+
+[node name="P0" type="Button" parent="Promotion/Choices"]
+text = "~interface.lost_found_tools_p0"
+custom_minimum_size = Vector2(140,46)
+
+[node name="P1" type="Button" parent="Promotion/Choices"]
+text = "~interface.lost_found_tools_p0"
+custom_minimum_size = Vector2(140,46)
+
+[node name="P2" type="Button" parent="Promotion/Choices"]
+text = "~interface.lost_found_tools_p0"
+custom_minimum_size = Vector2(140,46)
+
+[node name="P3" type="Button" parent="Promotion/Choices"]
+text = "~interface.lost_found_tools_p0"
+custom_minimum_size = Vector2(140,46)
+
+[node name="Cancel" type="Button" parent="Promotion"]
+text = "~interface.lost_found_tools_cancel"

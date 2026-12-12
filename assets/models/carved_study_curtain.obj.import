@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://88cm301o8v7q"
+path="res://.godot/imported/carved_study_curtain.obj-9ba0af2d096b26069cb18ecb2c7cd05b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/carved_study_curtain.obj-9ba0af2d096b26069cb18ecb2c7cd05b.mesh"]
+
+source_file="res://assets/models/carved_study_curtain.obj"
+dest_files=["res://.godot/imported/carved_study_curtain.obj-9ba0af2d096b26069cb18ecb2c7cd05b.mesh", "res://.godot/imported/carved_study_curtain.obj-9ba0af2d096b26069cb18ecb2c7cd05b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

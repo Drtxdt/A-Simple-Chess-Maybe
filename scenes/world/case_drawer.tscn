@@ -1,0 +1,28 @@
+[gd_scene format=3]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_drawer_front.obj" id="1"]
+[ext_resource type="Material" path="res://assets/materials/counter_walnut.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_drawer_inset.obj" id="3"]
+[ext_resource type="Material" path="res://assets/materials/counter_smoked.tres" id="4"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_drawer_handle.obj" id="5"]
+[ext_resource type="Material" path="res://assets/materials/counter_brass.tres" id="6"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_drawer_card.obj" id="7"]
+[ext_resource type="Material" path="res://assets/materials/counter_paper.tres" id="8"]
+
+[node name="CaseDrawer" type="Node3D"]
+
+
+[node name="Front" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
+material_override = ExtResource("2")
+
+[node name="Inset" type="MeshInstance3D" parent="."]
+mesh = ExtResource("3")
+material_override = ExtResource("4")
+
+[node name="Handle" type="MeshInstance3D" parent="."]
+mesh = ExtResource("5")
+material_override = ExtResource("6")
+
+[node name="Card" type="MeshInstance3D" parent="."]
+mesh = ExtResource("7")
+material_override = ExtResource("8")

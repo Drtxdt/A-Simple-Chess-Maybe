@@ -17,7 +17,7 @@
 size = Vector3(4.67000, 0.18000, 4.67000)
 
 [sub_resource type="BoxMesh" id="R2"]
-size = Vector3(4.47000, 0.02500, 4.47000)
+size = Vector3(4.37700, 0.02500, 4.37700)
 
 [sub_resource type="BoxMesh" id="R3"]
 size = Vector3(4.78000, 0.05100, 4.70000)
@@ -1001,162 +1001,178 @@ material_override = ExtResource("9")
 [node name="File0" type="Label3D" parent="."]
 text = "a"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(1.89000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(1.89000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="File1" type="Label3D" parent="."]
 text = "b"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(1.35000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(1.35000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="File2" type="Label3D" parent="."]
 text = "c"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(0.81000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(0.81000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="File3" type="Label3D" parent="."]
 text = "d"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(0.27000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(0.27000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="File4" type="Label3D" parent="."]
 text = "e"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(-0.27000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(-0.27000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="File5" type="Label3D" parent="."]
 text = "f"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(-0.81000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(-0.81000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="File6" type="Label3D" parent="."]
 text = "g"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(-1.35000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(-1.35000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="File7" type="Label3D" parent="."]
 text = "h"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(-1.89000, 0.22600, 2.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(-1.89000, 0.23900, 2.25900)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank0" type="Label3D" parent="."]
 text = "1"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, -1.89000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, -1.89000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank1" type="Label3D" parent="."]
 text = "2"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, -1.35000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, -1.35000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank2" type="Label3D" parent="."]
 text = "3"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, -0.81000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, -0.81000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank3" type="Label3D" parent="."]
 text = "4"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, -0.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, -0.27000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank4" type="Label3D" parent="."]
 text = "5"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, 0.27000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, 0.27000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank5" type="Label3D" parent="."]
 text = "6"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, 0.81000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, 0.81000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank6" type="Label3D" parent="."]
 text = "7"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, 1.35000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, 1.35000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Rank7" type="Label3D" parent="."]
 text = "8"
 font = ExtResource("11")
-font_size = 40
-pixel_size = 0.003
-position = Vector3(2.27000, 0.22600, 1.89000)
+font_size = 58
+pixel_size = 0.0029
+position = Vector3(2.25900, 0.23900, 1.89000)
 rotation = Vector3(-1.57080, 0.00000, 0.00000)
-modulate = Color(0.82, 0.68, 0.41, 1)
-outline_size = 0
+modulate = Color(0.85, 0.71, 0.46, 1)
+outline_size = 1
+cast_shadow = 0
 
 [node name="Pieces" type="Node3D" parent="."]
 

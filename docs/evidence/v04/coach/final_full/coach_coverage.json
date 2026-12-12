@@ -1,0 +1,15 @@
+{
+  "checks": 509,
+  "counts": {
+    "fixture": 28,
+    "in_place": 429,
+    "reach": 481,
+    "rewind": 72,
+    "terminal": 8,
+    "unresolved": 0
+  },
+  "failures": [],
+  "new_case_limit": 10,
+  "preserved_old_wins_within_eight": 296,
+  "source": "production OpponentPolicy and CoachSolver; exact ChessRules replay"
+}

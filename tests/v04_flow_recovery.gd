@@ -24,6 +24,13 @@ func check(ok: bool, label: String) -> void:
 func same(first: Variant, second: Variant) -> bool:
 	return JSON.stringify(JSON.parse_string(JSON.stringify(first))) == JSON.stringify(JSON.parse_string(JSON.stringify(second)))
 
+func modal_index(label: String) -> int:
+	for index in range(6):
+		var button: Button = game.ui.get_node("Modal/Stack/Choice" + str(index))
+		if button.visible and button.text == label: return index
+	check(false, "Missing actual modal choice: " + label)
+	return 999
+
 func write_report(path: String, value: Dictionary) -> void:
 	DirAccess.make_dir_recursive_absolute(path.get_base_dir())
 	var temporary := path + ".writing"

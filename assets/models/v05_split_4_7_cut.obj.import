@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cfjjecibslhmq"
+path="res://.godot/imported/v05_split_4_7_cut.obj-adaf0ccae43badee17b2d2cc7946f5bc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/v05_split_4_7_cut.obj-adaf0ccae43badee17b2d2cc7946f5bc.mesh"]
+
+source_file="res://assets/models/v05_split_4_7_cut.obj"
+dest_files=["res://.godot/imported/v05_split_4_7_cut.obj-adaf0ccae43badee17b2d2cc7946f5bc.mesh", "res://.godot/imported/v05_split_4_7_cut.obj-adaf0ccae43badee17b2d2cc7946f5bc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

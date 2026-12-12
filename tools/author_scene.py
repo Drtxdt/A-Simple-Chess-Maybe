@@ -1,4 +1,6 @@
-"""Author real editable .tscn/.tres assets, never a runtime room builder."""
+"""Author real editable .tscn/.tres assets, never a runtime room builder.
+After the composition pass run tools/author_lost_found.py to integrate chapter II.
+"""
 from pathlib import Path
 import json, math, random, sys, re
 
@@ -50,7 +52,8 @@ def material(name,base,ink,grain=1,metal=0):
     death = {'light':(.42,.54,.57),'dark':(.102,.184,.211),'gold':(.54,.81,.84),
              'wood':(.045,.088,.113)}.get(name,base)
     relief = 1 if name.split('_')[-1] in ['white','black','gold'] else 0
-    kind = 2 if name.startswith('death_') or name=='stone' else (1 if name.startswith('ink_') or name=='page' else (3 if name in ('robe','hair','sash','reed','glove') else (4 if name=='gold' else 0)))
+    kind = 2 if name.startswith('death_') or name=='stone' else (1 if name.startswith('ink_') or name=='page' else (3 if name in ('robe','hair','sash','reed','glove','velvet','brocade') else (4 if name=='gold' else 0)))
+    if name in ['amber','blueglass','skylight']: kind = 5
     write(f'assets/materials/{name}.tres',f'''[gd_resource type="ShaderMaterial" load_steps=2 format=3]
 [ext_resource type="Shader" path="res://assets/shaders/surface.gdshader" id="1"]
 [resource]
@@ -66,18 +69,24 @@ shader_parameter/roughness_amount = {0.51 if metal > 0.1 else 0.83}
 ''')
 
 for args in [
- ('wood',(0.17,0.072,0.037),(0.60,0.60,0.54),1,0),
- ('dark',(0.075,0.050,0.036),(.394,.452,.424),1,0),
- ('light',(0.65,0.47,0.26),(.861,.826,.717),1,0),
- ('black',(.174,.143,.111),(.052,.057,.049),.73,.015),
- ('white',(.775,.634,.432),(.87,.85,.72),.47,.005),
+ ('wood',(.239,.134,.091),(.60,.60,.54),1,0),
+ ('dark',(.159,.099,.075),(.394,.452,.424),1,0),
+ ('light',(.65,.516,.36),(.861,.826,.717),1,0),
+ ('black',(.109,.139,.165),(.052,.057,.049),.73,.019),
+ ('white',(.844,.753,.556),(.87,.85,.72),.47,.005),
  ('gold',(.72,.528,.262),(.24,.27,.22),.15,.57),
- ('robe',(0.09,0.12,0.10),(0.28,0.30,0.28),0.3,0),
+ ('robe',(.109,.154,.176),(.28,.30,.28),.3,0),
+ ('velvet',(.248,.086,.132),(.307,.279,.285),.4,0),
+ ('brocade',(.55,.377,.176),(.507,.479,.385),.4,.15),
+ ('amber',(.737,.501,.232),(.612,.568,.492),.08,0),
+ ('blueglass',(.118,.248,.281),(.302,.394,.404),.03,0),
+ ('skylight',(.841,.785,.583),(.601,.619,.549),.05,0),
+ ('parquet',(.464,.394,.248),(.657,.612,.493),.79,0),
  ('skin',(0.44,0.31,0.21),(0.57,0.56,0.48),0.1,0),
  ('stone',(0.095,0.10,0.11),(0.68,0.69,0.64),0.8,0),
  ('page',(0.73,0.65,0.47),(0.85,0.84,0.77),0.2,0),
  ('hair',(0.055,0.038,0.027),(0.10,0.12,0.12),0.5,0),
- ('sash',(.32,.104,.052),(.195,.239,.202),.26,0),
+ ('sash',(.379,.122,.089),(.195,.239,.202),.26,0),
  ('reed',(.47,.308,.137),(.63,.627,.472),.23,0),
  ('glove',(.205,.151,.105),(.34,.32,.25),.16,0),
  ('ink_black',(.064,.116,.105),(.064,.112,.115),.14,0),
@@ -104,6 +113,7 @@ def box(s,name,parent,size,pos,material,rot=None):
     s.mesh(name,parent,'BoxMesh',{'size':v(*size)},pos,material,rotation=rot)
 
 from carving import build_pieces, build_listener
+import stage_workshop as shop
 build_pieces(Scene,mat,v,c,cyl,ball,box,write)
 
 marker=Scene('Marker');m=marker.resource('ShaderMaterial',{'shader':marker.external('assets/shaders/marker.gdshader','Shader'),'shader_parameter/color':c(.76,.61,.28,.85)})
@@ -125,6 +135,13 @@ s=Scene('Listener','Node3D','scripts/view/opponent_actor.gd')
 build_listener(s,mat,v,c,cyl,ball,box,write)
 for node_name,_,_,properties,_ in s.nodes:
     if node_name == 'Head': properties['scale']=v(.65,.65,.65)
+for death in (False,True):
+    prefix='Ferryman' if death else 'Mortal'
+    for name,mesh,finish,parent in shop.masks(death):
+        path=mesh.export(write,(prefix+'_'+name).lower())
+        s.node(prefix+name,'MeshInstance3D',parent,{
+            'mesh':s.external(path,'ArrayMesh'),'material_override':mat(s,finish),
+            'visible':'false' if death else 'true'})
 # Cloth folds have authored volume; posing stretches their length, not a plain cylinder.
 from carving import Cut
 for part,profile in [
@@ -183,7 +200,7 @@ if '--only-listener' in sys.argv:
 # Board's 64 squares and frame are authored in the scene; only pieces are dynamic.
 s=Scene('Board','Node3D','scripts/view/board_view.gd');wood=mat(s,'wood');gold=mat(s,'gold')
 box(s,'Frame','.',(4.67,.18,4.67),(0,.12,0),wood)
-box(s,'Inlay','.',(4.47,.025,4.47),(0,.218,0),gold)
+box(s,'Inlay','.',(4.377,.025,4.377),(0,.218,0),gold)
 # Each world has a distinct table silhouette. The 64 original cell IDs are stable.
 s.node('Scroll','Node3D','.',{'visible':'false'})
 box(s,'Paper','Scroll',(4.78,.051,4.7),(0,.189,0),mat(s,'page'))
@@ -210,9 +227,9 @@ for rank in range(8):
     box(s,f'Square_{file}_{rank}','.',(.533,.035,.533),((3.5-file)*.54,.25,(rank-3.5)*.54),mat(s,'light' if (file+rank)%2 else 'dark'))
 font=s.external('assets/fonts/Reading.tres','FontVariation')
 for file in range(8):
-    s.node('File'+str(file),'Label3D','.',{'text':json.dumps('abcdefgh'[file]),'font':font,'font_size':40,'pixel_size':.003,'position':v((3.5-file)*.54,.226,2.27),'rotation':v(-math.pi/2,0,0),'modulate':c(.82,.68,.41),'outline_size':0})
+    s.node('File'+str(file),'Label3D','.',{'text':json.dumps('abcdefgh'[file]),'font':font,'font_size':58,'pixel_size':.0029,'position':v((3.5-file)*.54,.239,2.259),'rotation':v(-math.pi/2,0,0),'modulate':c(.85,.71,.46),'outline_size':1,'cast_shadow':0})
 for rank in range(8):
-    s.node('Rank'+str(rank),'Label3D','.',{'text':json.dumps(str(rank+1)),'font':font,'font_size':40,'pixel_size':.003,'position':v(2.27,.226,(rank-3.5)*.54),'rotation':v(-math.pi/2,0,0),'modulate':c(.82,.68,.41),'outline_size':0})
+    s.node('Rank'+str(rank),'Label3D','.',{'text':json.dumps(str(rank+1)),'font':font,'font_size':58,'pixel_size':.0029,'position':v(2.259,.239,(rank-3.5)*.54),'rotation':v(-math.pi/2,0,0),'modulate':c(.85,.71,.46),'outline_size':1,'cast_shadow':0})
 for name in ['Pieces','Markers','Paths','Effects','Preview']:s.node(name,'Node3D')
 s.node('RookChoice',None,'.',instance=s.external('scenes/effects/rook_choice.tscn','PackedScene'))
 s.save('scenes/world/board.tscn')
@@ -227,8 +244,13 @@ s.node('Environment','WorldEnvironment','World',{'environment':env})
 s.node('Camera','Camera3D','World',{'position':v(0,3.2,3.85),'rotation':v(-.55,0,0),'current':'true','fov':44.0,'near':.08,'far':80.})
 s.node('Key','OmniLight3D','World',{'position':v(-2.3,3.5,1.3),'light_color':c(1,.69,.37),'light_energy':3.4,'omni_range':10.,'shadow_enabled':'true'})
 s.node('Fill','OmniLight3D','World',{'position':v(2.7,3.0,-.5),'light_color':c(.51,.65,.83),'light_energy':1.5,'omni_range':9.})
-s.node('Rim','SpotLight3D','World',{'position':v(0,5,-4),'rotation':v(-.6,math.pi,0),'light_color':c(.95,.68,.36),'light_energy':4.,'spot_range':12.,'spot_angle':46.})
+s.node('Rim','SpotLight3D','World',{'position':v(-.6,3.45,-3.18),'rotation':v(-.795,3.34,0),'light_color':c(.95,.68,.36),'light_energy':5.6,'spot_range':7.0,'spot_angle':38.})
 s.node('Hall','Node3D','World');stone=mat(s,'stone');wood=mat(s,'wood');gold=mat(s,'gold')
+for name,model,finish in shop.proscenium():
+    path=model.export(write,'theatre_'+name.lower())
+    s.node(name,'MeshInstance3D','World/Hall',{'mesh':s.external(path,'ArrayMesh'),'material_override':mat(s,finish),'cast_shadow':0})
+for side in [-1,1]:
+    s.node('StageLight'+str(side),'OmniLight3D','World/Hall',{'position':v(side*2.35,1.37,-2.52),'light_color':c(1,.628,.347),'light_energy':.94,'omni_range':2.43})
 box(s,'Floor','World/Hall',(24,.2,22),(0,-2,0),stone)
 box(s,'BackWall','World/Hall',(18,10,.4),(0,2,-8),stone)
 for x in [-7,-4,4,7]:
@@ -257,6 +279,10 @@ ball(s,'PortraitHead','World/MemoryRoom',.22,(2.2,2.82,-6.01),mat(s,'robe'),(1,1
 ball(s,'PortraitBody','World/MemoryRoom',.48,(2.2,2.16,-6.01),mat(s,'robe'),(.85,1.0,.04))
 box(s,'Shelf','World/MemoryRoom',(2.5,.10,.55),(4.6,1.0,-5.9),wood)
 for i in range(7): box(s,'OldBook'+str(i),'World/MemoryRoom',(.19,.65+i%3*.12,.30),(3.8+i*.22,1.35,-5.95),mat(s,'robe' if i%2 else 'dark'))
+for name,model,finish in shop.study():
+    path=model.export(write,'study_'+name.lower())
+    s.node('Study'+name,'MeshInstance3D','World/MemoryRoom',{'mesh':s.external(path,'ArrayMesh'),'material_override':mat(s,finish)})
+s.node('Sun','OmniLight3D','World/MemoryRoom',{'position':v(-1.34,.916,-3.013),'light_color':c(1,.815,.526),'light_energy':1.2,'omni_range':4.16})
 box(s,'Table','World',(6.8,.24,6.5),(0,-.04,.2),wood)
 for x in [-2.65,2.65]:
     for z in [-2.25,2.6]:cyl(s,f'TableLeg{x}_{z}','World',.12,1.8,-1.04,gold,x=x,z=z,segments=12)
@@ -265,6 +291,9 @@ for x in [-3.0,3.0]:
 s.node('Board',None,'World',{'scale':v(.48,.48,.48)},instance=s.external('scenes/world/board.tscn'))
 s.node('Opponent',None,'World',{'position':v(0,-.05,-1.65)},instance=s.external('scenes/world/listener.tscn'))
 box(s,'ChairBack','World',(1.45,2.85,.22),(0,1.1,-3.9),wood)
+for name,model,finish in shop.chair():
+    path=model.export(write,'chair_'+name.lower())
+    s.node(name,'MeshInstance3D','World/ChairBack',{'position':v(0,-1.1,0),'mesh':s.external(path,'ArrayMesh'),'material_override':mat(s,finish)})
 box(s,'ChairCrest','World',(1.7,.17,.27),(0,2.6,-3.9),gold)
 for x in [-.63,.63]:
     box(s,'ChairPost'+str(x),'World',(.12,3.6,.12),(x,1.0,-3.9),gold)
@@ -287,11 +316,9 @@ s.node('PlayerHands','Node3D','World')
 for side,x in [('Left',-2.55),('Right',2.55)]:
     s.node(side,'Node3D','World/PlayerHands',{'position':v(x,.21,2.6),'rotation':v(0,.22 if x<0 else -.22,0)})
     parent='World/PlayerHands/'+side
-    box(s,'Cuff',parent,(.48,.16,.45),(0,0,.35),wood)
-    box(s,'Trim',parent,(.49,.045,.08),(0,.08,.14),gold)
-    box(s,'Palm',parent,(.38,.13,.43),(0,0,-.02),mat(s,'black'))
-    for i in range(4): box(s,'Finger'+str(i),parent,(.065,.105,.31),((i-1.5)*.086,0,-.33+abs(i-1.5)*.027),mat(s,'black'),rot=(.07,0,0))
-    box(s,'Thumb',parent,(.12,.12,.27),(.24 if x<0 else -.24,0,-.02),mat(s,'black'),rot=(0,.38 if x<0 else -.38,0))
+    for name,model,finish in shop.raised_hands(-1 if x<0 else 1):
+        path=model.export(write,'gauntlet_'+side.lower()+'_'+name.lower())
+        s.node(name,'MeshInstance3D',parent,{'mesh':s.external(path,'ArrayMesh'),'material_override':mat(s,finish)})
 # World-space ridge meshes: no image plane, camera parenting or UV landscape.
 s.node('InkWorld','Node3D','World',{'visible':'false'})
 wash=s.external('assets/shaders/mountains.gdshader','Shader')
@@ -299,7 +326,8 @@ def mist(depth):
     return s.resource('ShaderMaterial',{'shader':wash,'shader_parameter/layer':float(depth)})
 s.mesh('Lake','World/InkWorld','PlaneMesh',{'size':'Vector2(95,95)'},(0,-1.32,0),mist(4))
 def ridge(name,layer,x,z,yaw,span,height):
-    rng=random.Random(3256+len(s.nodes))
+    # Keep the seven carved mountain profiles independent of added props.
+    rng=random.Random(3256+len(s.nodes)-11)
     verts=[];faces=[]
     n=101
     peaks=[(rng.random(),.045+rng.random()*.13,.4+rng.random()*.54) for _ in range(9)]
@@ -322,6 +350,9 @@ ridge('Foothills',1,0,-6.45,0,28,4.6)
 for i,side in enumerate([-1,1]):
     ridge('Shore'+str(i),.63,side*6.1,-1,side*1.493,13.6,3.38)
     ridge('Bank'+str(i),0,side*4.48,.65,side*1.48,8.2,1.9)
+for name,model,layer in shop.shore():
+    path=model.export(write,'scroll_'+name.lower())
+    s.node(name,'MeshInstance3D','World/InkWorld',{'mesh':s.external(path,'ArrayMesh'),'material_override':mist(layer),'cast_shadow':0})
 water=s.resource('ShaderMaterial',{'shader':s.external('assets/shaders/water.gdshader','Shader')})
 s.mesh('Water','World','PlaneMesh',{'size':'Vector2(70,70)'},(0,-.7,0),water)
 s.nodes[-1][3]['visible']='false'
@@ -338,7 +369,7 @@ clear=s.resource('StyleBoxEmpty',{})
 normal=s.resource('StyleBoxFlat',{'bg_color':c(0,0,0,0),'content_margin_left':18.,'content_margin_right':16.,'content_margin_top':6.,'content_margin_bottom':6.})
 hover=s.resource('StyleBoxFlat',{'bg_color':c(.86,.68,.36,.09),'border_width_left':3,'border_color':c(.83,.66,.35),'content_margin_left':18.,'content_margin_right':16.,'content_margin_top':6.,'content_margin_bottom':6.})
 panel=s.resource('StyleBoxFlat',{'bg_color':c(.037,.060,.073,.975),'border_width_top':2,'border_color':c(.55,.4,.21),'content_margin_left':35.,'content_margin_right':35.,'content_margin_top':28.,'content_margin_bottom':26.})
-theme=s.resource('Theme',{'default_font':font,'default_font_size':21,'Label/colors/font_color':c(.85,.82,.73),'Button/colors/font_color':c(.85,.82,.73),'Button/colors/font_hover_color':c(1,.86,.59),'Button/styles/normal':normal,'Button/styles/hover':hover,'Button/styles/pressed':hover,'Button/styles/focus':hover,'Button/styles/disabled':normal,'Button/colors/font_disabled_color':c(.38,.38,.36),'PanelContainer/styles/panel':panel,'VBoxContainer/constants/separation':12,'HBoxContainer/constants/separation':12})
+theme=s.resource('Theme',{'default_font':font,'default_font_size':21,'Label/colors/font_color':c(.85,.82,.73),'Label/colors/font_outline_color':c(.017,.023,.028,.68),'Button/colors/font_color':c(.85,.82,.73),'Button/colors/font_hover_color':c(1,.86,.59),'Button/styles/normal':normal,'Button/styles/hover':hover,'Button/styles/pressed':hover,'Button/styles/focus':hover,'Button/styles/disabled':normal,'Button/colors/font_disabled_color':c(.38,.38,.36),'PanelContainer/styles/panel':panel,'VBoxContainer/constants/separation':12,'HBoxContainer/constants/separation':12})
 s.node('UI','CanvasLayer','.',{'process_mode':3})
 s.node('Root','Control','UI',{'layout_mode':3,'anchors_preset':15,'anchor_right':1.,'anchor_bottom':1.,'grow_horizontal':2,'grow_vertical':2,'mouse_filter':2,'theme':theme})
 root='UI/Root'
@@ -360,7 +391,8 @@ button('View',root+'/TopActions','俯视 [Tab]');button('Pause',root+'/TopAction
 s.node('Side','PanelContainer',root,{'anchor_left':1.,'anchor_right':1.,'offset_left':-277.,'offset_top':205.,'offset_right':-35.,'offset_bottom':506.,'theme_override_styles/panel':clear})
 s.node('Stack','VBoxContainer',root+'/Side')
 label('Eyebrow',root+'/Side/Stack','黑方执子',18,{'theme_override_colors/font_color':c(.67,.53,.31)})
-label('Piece',root+'/Side/Stack','轮到你了',28)
+s.node('FileRule','ColorRect',root+'/Side/Stack',{'custom_minimum_size':'Vector2(85, 2)','size_flags_horizontal':0,'color':c(.70,.51,.26,.69),'mouse_filter':2})
+label('Piece',root+'/Side/Stack','轮到你了',27)
 label('Rule',root+'/Side/Stack','拿起一枚黑棋。',21,{'autowrap_mode':3,'custom_minimum_size':'Vector2(220, 56)'})
 label('Threat',root+'/Side/Stack','',18,{'autowrap_mode':3,'theme_override_colors/font_color':c(.95,.54,.34)})
 button('Rules',root+'/Side/Stack','查看棋规')
@@ -368,7 +400,7 @@ button('Relic',root+'/Side/Stack','故乡之炮')
 s.node('Dialogue','PanelContainer',root,{'anchor_top':1.,'anchor_bottom':1.,'offset_left':55.,'offset_top':-119.,'offset_right':1166.,'offset_bottom':-25.,'theme_override_styles/panel':clear,'mouse_filter':2})
 s.node('Stack','VBoxContainer',root+'/Dialogue',{'mouse_filter':2})
 label('Speaker',root+'/Dialogue/Stack','司律者',19,{'theme_override_colors/font_color':c(.72,.55,.29)})
-label('Line',root+'/Dialogue/Stack','陛下，请入席。',23,{'autowrap_mode':3})
+label('Line',root+'/Dialogue/Stack','陛下，请入席。',23,{'autowrap_mode':3,'theme_override_constants/outline_size':3})
 s.node('BottomActions','VBoxContainer',root,{'anchor_left':1.,'anchor_right':1.,'anchor_top':1.,'anchor_bottom':1.,'offset_left':-310.,'offset_right':-40.,'offset_top':-155.,'offset_bottom':-32.})
 button('Hint',root+'/BottomActions','提示    H');button('Next',root+'/BottomActions','继续 [Space]')
 label('Toast',root,'',23,{'anchor_left':.5,'anchor_right':.5,'offset_left':-320.,'offset_right':320.,'offset_top':32.,'offset_bottom':94.,'theme_override_constants/outline_size':8,'horizontal_alignment':1,'theme_override_colors/font_color':c(.90,.72,.39)})
@@ -377,8 +409,10 @@ s.node('Scrim','ColorRect',root,{'anchors_preset':15,'anchor_right':1.,'anchor_b
 s.node('TitleMark','PanelContainer',root,{'theme_override_styles/panel':clear,'offset_left':108.,'offset_top':139.,'offset_right':808.,'offset_bottom':408.,'mouse_filter':2})
 s.node('Lines','VBoxContainer',root+'/TitleMark',{'theme_override_constants/separation':2,'mouse_filter':2})
 label('Name',root+'/TitleMark/Lines','一个简单的国际象棋',55,{'theme_override_colors/font_color':c(.956,.893,.764)})
+# A thin double rule in the stock of an old numbered cloakroom slip.
+s.node('TitleRule','ColorRect',root+'/TitleMark/Lines',{'custom_minimum_size':'Vector2(415, 2)','size_flags_horizontal':0,'color':c(.76,.56,.29,.76),'mouse_filter':2})
 label('Doubt',root+'/TitleMark/Lines','……也许',68,{'theme_override_colors/font_color':c(.875,.618,.315)})
-label('Original',root+'/TitleMark/Lines','A Simple Chess ...Maybe',28,{'theme_override_colors/font_color':c(.813,.746,.629)})
+label('Original',root+'/TitleMark/Lines','A Simple Chess …Maybe',25,{'theme_override_colors/font_color':c(.813,.746,.629)})
 s.node('Modal','PanelContainer',root,{'anchor_left':.5,'anchor_right':.5,'anchor_top':.5,'anchor_bottom':.5,'offset_left':-280.,'offset_right':280.,'offset_top':-255.,'offset_bottom':265.})
 s.node('Stack','VBoxContainer',root+'/Modal')
 label('Kicker',root+'/Modal/Stack','序 章',18,{'theme_override_colors/font_color':c(.73,.56,.30)})
@@ -390,4 +424,7 @@ attach(s, root)
 s.save('scenes/main.tscn')
 from author_art_gallery import build_gallery
 build_gallery(Scene, mat, v, c, box)
+if '--only-listener' not in sys.argv:
+    from author_lost_found import build as build_counter
+    build_counter()
 print('Authored composition and listener only.' if '--only-composition' in sys.argv else 'Authored 42 piece scenes, two opponents, scroll, reliquary and hall.')

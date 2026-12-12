@@ -21,15 +21,31 @@ void fragment() {
     float dots=smoothstep(.35,.76,noise2d(uv*vec2(8.1,6.2)+wash));
     float dry=noise2d(uv*vec2(34.,13.));
     // Horizontal banks of cloud interrupt each ridge in world space.
-    float cloud=smoothstep(-1.38,.65,wp.y+.52*wash);
+    float cloud=smoothstep(-1.33,.42,wp.y+.52*wash);
     cloud *= .76+.24*smoothstep(.12,.76,noise2d(vec2(wp.x*.15,wp.y*.55)));
     float distance_fade=clamp(.97-layer*.17,.30,.97);
-    float paint=(.25+.62*wash+.31*dots+.07*dry)*cloud*distance_fade;
+    float grain=noise2d(uv*vec2(2.36,23.53)+dry*.04+wash*.245);
+    float strokes=smoothstep(.39,.71,dry)*smoothstep(.41,.67,wash);
+    float paint=(.21+.61*wash+.26*dots+.13*dry+.242*strokes)*cloud*distance_fade;
+    paint*=.78+.46*grain;
     vec3 paper=vec3(.835,.812,.734);
     vec3 pigment=mix(vec3(.074,.105,.093),vec3(.267,.313,.289),layer/4.);
     if (layer>3.5) {
         // Keep the water and negative space beneath the board quiet.
-        paint=.016+.027*noise2d(wp.xz*.43);
+        vec2 lake=wp.xz;
+        float shore=noise2d(lake*.687);
+        float mist=smoothstep(-1.61,.63,lake.y+.79*shore);
+        float stripe=noise2d(lake*vec2(1.38,33.16)+shore*.313);
+        float ripple=smoothstep(.57,.84,stripe)*(1.-smoothstep(.038,.173,fwidth(lake.y)));
+        paint=.024+.041*shore+.18*ripple*(.34+.66*mist);
+        paint+=.25*smoothstep(.22,.77,shore)*(1.-mist);
+        pigment=vec3(.097,.268,.244);
+    } else if (layer < -.5) {
+        pigment=vec3(.039,.106,.092);
+        paint=.33+.367*wash+.137*dry;
+    } else if (abs(layer-1.27)<.01) {
+        pigment=vec3(.082,.142,.123);
+        paint=.272+.38*wash+.11*dry;
     }
     ALBEDO=mix(paper,pigment,clamp(paint,0.,.81))*(.22+.78*smoothstep(.1,.67,ink_blend));
 }

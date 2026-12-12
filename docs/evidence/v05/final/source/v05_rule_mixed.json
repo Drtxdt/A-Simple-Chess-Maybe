@@ -1,0 +1,26 @@
+{
+  "checks": 1543200,
+  "counts": {
+    "black_swaps": 3850,
+    "both_boxes": 748,
+    "cannon": 1015,
+    "cannon_swaps": 2730,
+    "castles": 2,
+    "checked": 749,
+    "children": 87203,
+    "ep": 1,
+    "horse": 1764,
+    "horse_swaps": 1122,
+    "positions": 2307,
+    "promotions": 428,
+    "returns": 42297,
+    "tickets_and_box": 2204,
+    "two_tickets": 751,
+    "white_swaps": 2
+  },
+  "elapsed_ms": 35548,
+  "failures": [],
+  "seed": 50519283503,
+  "sha256": "b076105c00055dece49bd9ef2e01313c44e7e866dddbafdef4b09aa134a1db6e",
+  "unique_random_positions": 2304
+}

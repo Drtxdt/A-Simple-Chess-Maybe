@@ -9,6 +9,7 @@ import re
 import subprocess
 import time
 import threading
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = Path(__file__).resolve().parents[1]
 OLD_SUITES = [
@@ -22,17 +23,21 @@ STABLE_V03 = [
     "v03_coach_session", "v03_controller_contracts", "v03_preview_test",
     "v03_lessons_test", "v03_lesson_flow", "v03_slice_test", "v03_narrative_test",
     "v03_narrative_flow", "v03_reveal_test", "camera_test", "ink_set_test",
-    "rook_test", "rook_input", "rook_branches", "rook_coach_test", "opening_freedom_test", "ordinary_input_test",
+    "rook_test", "rook_input", "rook_branches", "rook_coach_test", "opening_freedom_test", "ordinary_input_test", "v04_returns_test", "v04_returns_fourth_probe", "v04_flow_test", "v04_save_campaign", "v04_save_migration", "v04_coach_returns", "v04_flow_recovery", "v04_flow_recovery_async", "v04_flow_stages", "v04_flow_stage_additions", "v04_geometry_test",
 ]
+CURRENT = ["v05_register","v05_north","v05_pressure_replay","v05_rule_boxes","v05_rule_mixed","v05_coach_async"]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--packaged", type=Path, help="Run real ordinary flow in the exported executable")
 parser.add_argument("--gpu", action="store_true", help="Also capture an offscreen GPU viewport without activating a desktop window")
 parser.add_argument("--runtime", action="store_true", help="Exercise the same runtime driver from project source")
-parser.add_argument("--only", nargs="+", choices=OLD_SUITES + STABLE_V03, help="Run the named independently requested suites")
+parser.add_argument("--only", nargs="+", choices=OLD_SUITES + STABLE_V03 + CURRENT, help="Run the named independently requested suites")
 parser.add_argument("--output", type=Path, default=ROOT / "tests/output")
 parser.add_argument("--timeout", type=int, default=300)
 parser.add_argument("--import", dest="force_import", action="store_true")
+parser.add_argument("--jobs", type=int, choices=range(1,7), default=int(os.environ.get("CHESS_VERIFY_JOBS","1")), help="Independent headless suites only. Imports, runtime and GPU work are serialized.")
 args = parser.parse_args()
+write_lock = threading.Lock()
+run_slot = str(time.time_ns())
 if args.gpu and not (args.packaged or args.runtime):
     parser.error("--gpu requires --packaged or --runtime")
 lock = json.loads((ROOT / "tools/build-lock.json").read_text())
@@ -51,6 +56,7 @@ def fingerprint():
              for p in (ROOT / folder).rglob("*")
              if p.is_file() and p.suffix not in (".import", ".uid")]
     paths += list((ROOT / "tests").glob("*.gd"))
+    paths += [p for p in (ROOT / "tests/fixtures").rglob("*") if p.is_file()]
     paths += list((ROOT / "tools").glob("*.py"))
     paths += [ROOT / name for name in ("project.godot", "export_presets.cfg", "icon.svg", "tools/build-lock.json")]
     return {str(p.relative_to(ROOT)).replace("\\", "/"): hashlib.sha256(p.read_bytes()).hexdigest()
@@ -60,10 +66,16 @@ source_sha = fingerprint()
 
 def suite_completion(name, log):
     """An engine exit by itself is not evidence that a test reached its end."""
+    if name in ("v05_rule_boxes","v05_rule_mixed","v05_pressure_replay","v05_coach_async"):
+        match = re.search(r"^check(?:s|ed) ([1-9]\d*) .*?(?:errors|failures) 0\s*$", log, re.M)
+        return bool(match), int(match[1]) if match else None
     if name == "content_test":
         return bool(re.search(r"Content positions verified: [1-9]\d*", log)), None
     if name == "ink_reversal_proof":
         return bool(re.search(r"Verified [1-9]\d* exact mate endings.*Failures: 0", log)), None
+    if name == "v04_geometry_test":
+        match = re.search(r"V04 geometry: ([1-9]\d*) checks, 0 failures;", log)
+        return bool(match), int(match[1]) if match else None
     if name == "v03_reveal_test":
         match = re.search(r"Reveal checks: (\d+); failures: 0", log)
         return bool(match), int(match[1]) if match else None
@@ -95,8 +107,11 @@ def run(name, command, *, timeout=None, cwd=ROOT, report=None):
         startup.wShowWindow = subprocess.SW_HIDE
         flags = subprocess.CREATE_NO_WINDOW
     try:
+        isolated = env.copy()
+        slot = ROOT / "tests/runtime/verify" / run_slot / name
+        isolated["APPDATA"], isolated["LOCALAPPDATA"] = str(slot / "appdata"), str(slot / "local")
         child = subprocess.Popen(command, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                                 text=True, encoding="utf-8", errors="replace", env=env, bufsize=1,
+                                 text=True, encoding="utf-8", errors="replace", env=isolated, bufsize=1,
                                  startupinfo=startup, creationflags=flags)
         def consume():
             with (output / (name + ".log")).open("w", encoding="utf-8") as stream:
@@ -149,7 +164,7 @@ def run(name, command, *, timeout=None, cwd=ROOT, report=None):
         checked_log = re.sub(r"\nERROR: 31 resources still in use at exit \(run with --verbose for details\)\.\r?\n   at: clear \(core/io/resource\.cpp:822\)", "", checked_log)
     ok = code == 0 and not any(t in checked_log for t in ("SCRIPT ERROR:", "\nERROR:", "FAIL:", "FAIL "))
     checks = None
-    if name in OLD_SUITES + STABLE_V03 + ["v03_narrative_interruption"]:
+    if name in OLD_SUITES + STABLE_V03 + CURRENT + ["v03_narrative_interruption"]:
         completed, checks = suite_completion(name, log)
         ok = ok and completed
     if report:
@@ -160,8 +175,9 @@ def run(name, command, *, timeout=None, cwd=ROOT, report=None):
         except (OSError, ValueError):
             ok = False
     entry = {"test": name, "passed": ok, "exit": code, "checks": checks, "seconds": round(time.monotonic() - started, 2), "command": command}
-    results.append(entry)
-    (output / "verification.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
+    with write_lock:
+        results.append(entry)
+        (output / "verification.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
     print(name, "PASS" if ok else "FAIL", flush=True)
     if not ok:
         print(log[-6000:], flush=True)
@@ -170,16 +186,31 @@ def run(name, command, *, timeout=None, cwd=ROOT, report=None):
 if args.force_import or not (ROOT / ".godot/global_script_class_cache.cfg").exists():
     if not run("first_import", [str(engine), "--headless", "--path", str(ROOT), "--editor", "--import", "--quit"], timeout=180):
         raise SystemExit(1)
-for script in args.only or OLD_SUITES + STABLE_V03:
+def run_suite(script):
     timing = ["--fixed-fps", "60"] if script in ["presentation_test", "v03_reveal_test"] else []
-    run(script, [str(engine), "--headless", *timing, "--path", str(ROOT), "--script", "tests/" + script + ".gd", "--", "--qa"],
+    run(script, [str(engine), "--headless", *timing, "--path", str(ROOT), "--script", "tests/" + script + ".gd", "--", "--qa", *([] if script in CURRENT else ["--legacy-contract"])],
         timeout=max(args.timeout, 1200) if script == "v03_narrative_flow" else args.timeout)
     if script == "v03_narrative_flow":
-        run("v03_narrative_interruption", [str(engine), "--headless", "--path", str(ROOT), "--script", "tests/v03_narrative_flow.gd", "--", "--qa", "--interruption-only"])
+        run("v03_narrative_interruption", [str(engine), "--headless", "--path", str(ROOT), "--script", "tests/v03_narrative_flow.gd", "--", "--qa", "--legacy-contract", "--interruption-only"])
+suites = args.only or OLD_SUITES + STABLE_V03 + CURRENT
+if args.jobs == 1:
+    for script in suites:
+        run_suite(script)
+else:
+    # Each child has a private user-data root. Run timing-sensitive presentation
+    # fixtures and the runtime/GPU driver alone after the worker pool exits.
+    serial = {"presentation_test", "v03_reveal_test", "v04_flow_stages", "v04_flow_stage_additions", "v05_coach_async"}
+    long_first = ["v03_narrative_flow","v04_returns_test","v03_save_lifecycle_test","flow_test","ordinary_input_test","v04_geometry_test"]
+    parallel = [s for s in long_first if s in suites]+[s for s in suites if s not in long_first and s not in serial]
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        list(pool.map(run_suite,parallel))
+    for script in suites:
+        if script in serial:
+            run_suite(script)
 if args.packaged or args.runtime:
     executable = args.packaged.resolve() if args.packaged else engine
     prefix = [str(executable)] + ([] if args.packaged else ["--path", str(ROOT)])
-    if args.runtime and not run("runtime_script_check", [str(engine), "--headless", "--path", str(ROOT), "--check-only", "--script", "scripts/qa/runtime_acceptance.gd"]):
+    if args.runtime and not run("runtime_script_check", [str(engine), "--headless", "--path", str(ROOT), "--check-only", "--script", "scripts/qa/runtime_acceptance_05.gd"]):
         raise SystemExit(1)
     for gpu in [False, True] if args.gpu else [False]:
         name = ("packaged_" if args.packaged else "runtime_") + ("gpu" if gpu else "headless")
@@ -190,6 +221,10 @@ if args.packaged or args.runtime:
         if gpu:
             command += ["--capture", "--evidence=" + str(evidence)]
         run(name, command, timeout=max(args.timeout, 600), cwd=executable.parent if args.packaged else ROOT, report=report)
+        if not gpu:
+            loan_report = output / (name+"_payment.json")
+            loan_report.unlink(missing_ok=True)
+            run(name+"_payment", command[:-1]+["--payment","--report="+str(loan_report)], timeout=max(args.timeout,120), cwd=executable.parent if args.packaged else ROOT, report=loan_report)
     if args.packaged and any(r["test"] == "packaged_headless" and r["passed"] for r in results):
         audit = output / "package_audit.json"
         audit.unlink(missing_ok=True)

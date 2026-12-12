@@ -1,0 +1,240 @@
+{
+	"failures": [],
+	"paint": true,
+	"samples": [
+		[
+			"cannon_0",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_93",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_144",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_239",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_291",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_324",
+			0.293606733994167,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_360",
+			0.759700596951476,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_425",
+			1.55497615015224,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_475",
+			2.12481138839278,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			1
+		],
+		[
+			"cannon_550",
+			2.90793283304041,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			2
+		],
+		[
+			"cannon_580",
+			3.19605177660001,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			2
+		],
+		[
+			"cannon_658",
+			3.87386218842557,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			2
+		],
+		[
+			"cannon_870",
+			5.1099722289107,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			2
+		],
+		[
+			"horse_0",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_93",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_144",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_239",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_291",
+			0.0,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_324",
+			0.293606733994167,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_360",
+			0.759700596951476,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_425",
+			1.55497615015224,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_475",
+			2.12481138839278,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			5
+		],
+		[
+			"horse_550",
+			2.90793283304041,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			6
+		],
+		[
+			"horse_580",
+			3.19605177660001,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			6
+		],
+		[
+			"horse_658",
+			3.87386218842557,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			6
+		],
+		[
+			"horse_870",
+			5.1099722289107,
+			{
+				"LeftArm": 0.0,
+				"RightArm": 0.0
+			},
+			6
+		]
+	]
+}

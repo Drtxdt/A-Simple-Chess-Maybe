@@ -1,0 +1,68 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/v05_braid.tres" id="north_v05_braid"]
+[ext_resource type="Material" path="res://assets/materials/v05_brass.tres" id="north_v05_brass"]
+[ext_resource type="Material" path="res://assets/materials/v05_cloth.tres" id="north_v05_cloth"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_bottom.obj" id="north_v05_fieldbox_bottom"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_cornerguards.obj" id="north_v05_fieldbox_cornerguards"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_emblem.obj" id="north_v05_fieldbox_emblem"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_hinges.obj" id="north_v05_fieldbox_hinges"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_joint.obj" id="north_v05_fieldbox_joint"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_lining.obj" id="north_v05_fieldbox_lining"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_sockets.obj" id="north_v05_fieldbox_sockets"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_velvet.obj" id="north_v05_fieldbox_velvet"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_fieldbox_veneer.obj" id="north_v05_fieldbox_veneer"]
+[ext_resource type="Material" path="res://assets/materials/v05_oldwood.tres" id="north_v05_oldwood"]
+[ext_resource type="Material" path="res://assets/materials/v05_oxblood.tres" id="north_v05_oxblood"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_7.tscn" id="north_white_7"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_8.tscn" id="north_white_8"]
+
+[node name="FieldBox" type="Node3D"]
+
+[node name="Lid" type="Node3D" parent="."]
+position = Vector3(0, 0.08, -0.119)
+rotation = Vector3(-1.9, 0, 0)
+
+[node name="Cannon" parent="." instance=ExtResource("north_white_7")]
+position = Vector3(-0.105, 0.04, 0)
+scale = Vector3(0.344, 0.21, 0.344)
+
+[node name="Horse" parent="." instance=ExtResource("north_white_8")]
+position = Vector3(0.105, 0.04, 0)
+scale = Vector3(0.344, 0.21, 0.344)
+
+[node name="Bottom" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_fieldbox_bottom")
+material_override = ExtResource("north_v05_braid")
+
+[node name="Lining" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_fieldbox_lining")
+material_override = ExtResource("north_v05_oxblood")
+
+[node name="Joint" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_fieldbox_joint")
+material_override = ExtResource("north_v05_oldwood")
+
+[node name="Sockets" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_fieldbox_sockets")
+material_override = ExtResource("north_v05_cloth")
+
+[node name="CornerGuards" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_fieldbox_cornerguards")
+material_override = ExtResource("north_v05_brass")
+
+[node name="Veneer" type="MeshInstance3D" parent="Lid"]
+mesh = ExtResource("north_v05_fieldbox_veneer")
+material_override = ExtResource("north_v05_oldwood")
+
+[node name="Velvet" type="MeshInstance3D" parent="Lid"]
+mesh = ExtResource("north_v05_fieldbox_velvet")
+material_override = ExtResource("north_v05_cloth")
+
+[node name="Hinges" type="MeshInstance3D" parent="Lid"]
+mesh = ExtResource("north_v05_fieldbox_hinges")
+material_override = ExtResource("north_v05_brass")
+
+[node name="Emblem" type="MeshInstance3D" parent="Lid"]
+mesh = ExtResource("north_v05_fieldbox_emblem")
+material_override = ExtResource("north_v05_brass")

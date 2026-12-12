@@ -26,7 +26,7 @@ func _initialize() -> void:
 	var args := OS.get_cmdline_user_args()
 	var manifest_path := "res://docs/evidence/v04/save_baseline/manifest.json"
 	var report_path := "res://tests/output/v04_save_migration.json"
-	if args.size() == 2:
+	if args.size() == 2 and not args[0].begins_with("--"):
 		manifest_path = args[0]
 		report_path = args[1]
 	var manifest: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(manifest_path))
@@ -43,7 +43,7 @@ func _initialize() -> void:
 			check(not decoded.is_empty(), slot.id + " full decoder validates " + item.name)
 		var store := SaveStore.new(base.path_join(slot.id))
 		var migrated := store.load_or_migrate(source, "")
-		check(store.migrated and migrated.schema_version == 4, slot.id + " upgrades schema once")
+		check(store.migrated and migrated.schema_version == SaveStore.VERSION, slot.id + " upgrades schema once")
 		var raw: Dictionary = JSON.parse_string(JSON.parse_string(FileAccess.get_file_as_string(source.path_join("profile.json"))).body)
 		check(migrated.ledger.debts == raw.ledger.debts and migrated.fate == raw.fate and migrated.relic == raw.relic, slot.id + " retains debt verdict and relic")
 		check(migrated.practice == raw.practice and migrated.settings == raw.settings, slot.id + " retains practice and settings")
@@ -74,7 +74,7 @@ func _initialize() -> void:
 	own.ledger.debts = 7
 	check(protected.save_profile(own), "Existing new slot saved")
 	var bytes := FileAccess.get_file_as_string(protected.root.path_join("profile.json"))
-	check(protected.load_or_migrate(slots.v032, slots.v02).ledger.debts == 7 and not protected.migrated, "Valid 0.4 slot is never replaced by migration")
+	check(protected.load_or_migrate(slots.v032, slots.v02).ledger.debts == 7 and not protected.migrated, "Valid current slot is never replaced by migration")
 	check(FileAccess.get_file_as_string(protected.root.path_join("profile.json")) == bytes, "Migration leaves valid destination bytes untouched")
 	var failed := SaveStore.new(base.path_join("write_failed"))
 	DirAccess.make_dir_recursive_absolute(failed.root.path_join("profile.tmp"))

@@ -1,0 +1,672 @@
+{
+  "budget": {
+    "ai_depth": 1,
+    "ai_nodes": 256,
+    "hint_fallback": "production defaults; request deadline is not a global wrapper timeout",
+    "hint_requested_ms": 3,
+    "white_policy": "production defaults"
+  },
+  "checks": 884,
+  "completed": true,
+  "corpus_digest": "5b6f831950ba497b6131f67b4e40a6642b41bfd40a860a6b4f26c1bf108fe48b",
+  "disk_inputs_after": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/chess_ai.gd": "124c4caca6fc6a75ebcdb6717df724cc26befd6c17718af2cb8b44c184999b07",
+    "scripts/core/coach_history.gd": "e68efa4cb453a318989cc064052f7cbfeddc45da214fc1b9705de43ed17202c3",
+    "scripts/core/coach_session.gd": "3801d6766ae1b093369e5c81ac91657bab158f1ff71d25c0d17dcf37ee2e82bf",
+    "scripts/core/coach_solver.gd": "76bd9d69402b1642de10a6a8eb4d2c7a007888664025c5cac6bb26aa00e26b42",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/lost_found_campaign.gd": "2d896e49223e64b8fb7ebc13f507f0c5e65fc26ee8e1314f05a1a633669ed891",
+    "scripts/core/lost_found_content.gd": "2f20e243e8a45f92060a08c3d932e574a114ccc6765c480989a1645358ea718f",
+    "scripts/core/move_preview.gd": "c2073bd7dcc28fbc32ba86733944d41b7b7322b915b0d030f9d69baebc71234a",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/opponent_policy.gd": "327bf090508fffab4143a6deb7b6690a7eec69d70a1df65fc5748b18978e3781",
+    "scripts/core/rook_guide.gd": "0dbdf948f921538bf446248fbe960443d6ec180a7b5e48613f3ef3a8a7e73a0e",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/save_store.gd": "015881fd077ca36ca540387e496b901ed05b379896a9e1bd62bb3285efca9581",
+    "tests/v04_consumers_matrix.gd": "f24d0d4ddd9a21df346622817e2bef2a261f5d8378b658d91bcabfeef3d4e71d",
+    "tests/v04_returns_reference.gd": "252e51b11171cb422a2851f03b5a7a32234021832b188f8b30eb711fc9aed51c"
+  },
+  "disk_inputs_before": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/chess_ai.gd": "124c4caca6fc6a75ebcdb6717df724cc26befd6c17718af2cb8b44c184999b07",
+    "scripts/core/coach_history.gd": "e68efa4cb453a318989cc064052f7cbfeddc45da214fc1b9705de43ed17202c3",
+    "scripts/core/coach_session.gd": "3801d6766ae1b093369e5c81ac91657bab158f1ff71d25c0d17dcf37ee2e82bf",
+    "scripts/core/coach_solver.gd": "76bd9d69402b1642de10a6a8eb4d2c7a007888664025c5cac6bb26aa00e26b42",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/lost_found_campaign.gd": "2d896e49223e64b8fb7ebc13f507f0c5e65fc26ee8e1314f05a1a633669ed891",
+    "scripts/core/lost_found_content.gd": "2f20e243e8a45f92060a08c3d932e574a114ccc6765c480989a1645358ea718f",
+    "scripts/core/move_preview.gd": "c2073bd7dcc28fbc32ba86733944d41b7b7322b915b0d030f9d69baebc71234a",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/opponent_policy.gd": "327bf090508fffab4143a6deb7b6690a7eec69d70a1df65fc5748b18978e3781",
+    "scripts/core/rook_guide.gd": "0dbdf948f921538bf446248fbe960443d6ec180a7b5e48613f3ef3a8a7e73a0e",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/save_store.gd": "015881fd077ca36ca540387e496b901ed05b379896a9e1bd62bb3285efca9581",
+    "tests/v04_consumers_matrix.gd": "f24d0d4ddd9a21df346622817e2bef2a261f5d8378b658d91bcabfeef3d4e71d",
+    "tests/v04_returns_reference.gd": "252e51b11171cb422a2851f03b5a7a32234021832b188f8b30eb711fc9aed51c"
+  },
+  "elapsed_ms": 8296,
+  "failures": [],
+  "inputs_after": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/chess_ai.gd": "124c4caca6fc6a75ebcdb6717df724cc26befd6c17718af2cb8b44c184999b07",
+    "scripts/core/coach_history.gd": "e68efa4cb453a318989cc064052f7cbfeddc45da214fc1b9705de43ed17202c3",
+    "scripts/core/coach_session.gd": "3801d6766ae1b093369e5c81ac91657bab158f1ff71d25c0d17dcf37ee2e82bf",
+    "scripts/core/coach_solver.gd": "76bd9d69402b1642de10a6a8eb4d2c7a007888664025c5cac6bb26aa00e26b42",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/lost_found_campaign.gd": "2d896e49223e64b8fb7ebc13f507f0c5e65fc26ee8e1314f05a1a633669ed891",
+    "scripts/core/lost_found_content.gd": "2f20e243e8a45f92060a08c3d932e574a114ccc6765c480989a1645358ea718f",
+    "scripts/core/move_preview.gd": "c2073bd7dcc28fbc32ba86733944d41b7b7322b915b0d030f9d69baebc71234a",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/opponent_policy.gd": "327bf090508fffab4143a6deb7b6690a7eec69d70a1df65fc5748b18978e3781",
+    "scripts/core/rook_guide.gd": "0dbdf948f921538bf446248fbe960443d6ec180a7b5e48613f3ef3a8a7e73a0e",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/save_store.gd": "015881fd077ca36ca540387e496b901ed05b379896a9e1bd62bb3285efca9581",
+    "tests/v04_consumers_matrix.gd": "f24d0d4ddd9a21df346622817e2bef2a261f5d8378b658d91bcabfeef3d4e71d",
+    "tests/v04_returns_reference.gd": "252e51b11171cb422a2851f03b5a7a32234021832b188f8b30eb711fc9aed51c"
+  },
+  "inputs_before": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/chess_ai.gd": "124c4caca6fc6a75ebcdb6717df724cc26befd6c17718af2cb8b44c184999b07",
+    "scripts/core/coach_history.gd": "e68efa4cb453a318989cc064052f7cbfeddc45da214fc1b9705de43ed17202c3",
+    "scripts/core/coach_session.gd": "3801d6766ae1b093369e5c81ac91657bab158f1ff71d25c0d17dcf37ee2e82bf",
+    "scripts/core/coach_solver.gd": "76bd9d69402b1642de10a6a8eb4d2c7a007888664025c5cac6bb26aa00e26b42",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/lost_found_campaign.gd": "2d896e49223e64b8fb7ebc13f507f0c5e65fc26ee8e1314f05a1a633669ed891",
+    "scripts/core/lost_found_content.gd": "2f20e243e8a45f92060a08c3d932e574a114ccc6765c480989a1645358ea718f",
+    "scripts/core/move_preview.gd": "c2073bd7dcc28fbc32ba86733944d41b7b7322b915b0d030f9d69baebc71234a",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/opponent_policy.gd": "327bf090508fffab4143a6deb7b6690a7eec69d70a1df65fc5748b18978e3781",
+    "scripts/core/rook_guide.gd": "0dbdf948f921538bf446248fbe960443d6ec180a7b5e48613f3ef3a8a7e73a0e",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/save_store.gd": "015881fd077ca36ca540387e496b901ed05b379896a9e1bd62bb3285efca9581",
+    "tests/v04_consumers_matrix.gd": "f24d0d4ddd9a21df346622817e2bef2a261f5d8378b658d91bcabfeef3d4e71d",
+    "tests/v04_returns_reference.gd": "252e51b11171cb422a2851f03b5a7a32234021832b188f8b30eb711fc9aed51c"
+  },
+  "limit": 16,
+  "loaded_proofs_semantic_sha256": "ceffaee39bc9cea54fbecc8901ead6b0230e52e37c067d0a6282e16dfd93aa81",
+  "processed": 16,
+  "proofs": [
+    {
+      "final": {
+        "black_relic": 0,
+        "castling": 0,
+        "cells": [
+          0,
+          6,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          -5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          -5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "en_passant": -1,
+        "fullmove": 19,
+        "halfmove": 0,
+        "last_move": {
+          "from": 44,
+          "kind": "move",
+          "promotion": 0,
+          "to": 8
+        },
+        "repetition": {
+          "[0, 6, 0, 0, 2, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0": 1,
+          "[0, 6, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0": 1.0
+        },
+        "turn": 1,
+        "white_relic": 0
+      },
+      "id": 592,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 6, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0\",99,[[\"[0, 6, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",18,{},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "line": [
+        "e6a2"
+      ],
+      "source": "mate_in_one",
+      "steps": [
+        {
+          "action": "e6a2",
+          "key": "[0, 6, 0, 0, 2, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "outcome": "black_win",
+          "signature": "[\"mixed-4-return-1\",\"[0, 6, 0, 0, 2, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0\",0,[[\"[0, 6, 0, 0, 2, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0\",1],[\"[0, 6, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",19,{\"from\":44,\"kind\":\"move\",\"promotion\":0,\"to\":8},\"lost_found\",\"free\"]"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "actions": {
+        "free_ai": "e6a2",
+        "guided_ai": "e6a2"
+      },
+      "hint_reported_elapsed_ms": 13,
+      "hint_timed_out": false,
+      "id": 592,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 6, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0\",99,[[\"[0, 6, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -5, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",18,{},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "proven",
+      "stall": "mate_in_one",
+      "timing_us": {
+        "free_ai": 10337,
+        "guided_ai": 13921,
+        "hint": 13165
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "f3f6",
+        "guided_ai": "e2a6",
+        "white_policy": "e2a6"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 593,
+      "input_signature": "[\"mixed-4-return-1\",\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",0,[[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",1,{},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 15827,
+        "guided_ai": 17615,
+        "hint": 3572,
+        "white_policy": 592248
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "d2d1q",
+        "guided_ai": "d2d1q",
+        "hint_fallback": "d2d1q"
+      },
+      "hint_reported_elapsed_ms": 34,
+      "hint_timed_out": true,
+      "id": 594,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, -6, 0, 0, 0, 2, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 5, 0, 0, 0, 6, 0, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, -5, 0]:-1:0:-1:0:0:tickets:1:0\",100,[[\"[0, -6, 0, 0, 0, 2, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 5, 0, 0, 0, 6, 0, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, -5, 0]:-1:0:-1:0:0:tickets:1:0\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",19,{},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "draw_claim",
+      "timing_us": {
+        "free_ai": 24153,
+        "guided_ai": 23063,
+        "hint": 34129
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "a6d3",
+        "guided_ai": "a6d3",
+        "hint_fallback": "a6d3"
+      },
+      "hint_reported_elapsed_ms": 14,
+      "hint_timed_out": true,
+      "id": 595,
+      "input_signature": "[\"mixed-4-return-1\",\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1,[[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",1,{\"from\":21,\"kind\":\"move\",\"promotion\":0,\"to\":19},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "unproven",
+      "timing_us": {
+        "free_ai": 17334,
+        "guided_ai": 18236,
+        "hint": 13671
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "h3a3",
+        "guided_ai": "h3a3",
+        "white_policy": "h3e3"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 596,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 3, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0, -4, 0, 0, -2, 0, 0, 0]:1:0:-1:0:0:tickets:0:1\",149,[[\"[0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 3, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0, -4, 0, 0, -2, 0, 0, 0]:1:0:-1:0:0:tickets:0:1\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",20,{},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 14127,
+        "guided_ai": 17032,
+        "hint": 2736,
+        "white_policy": 253636
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "d3a6",
+        "guided_ai": "d3a6",
+        "white_policy": "d3a6"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 597,
+      "input_signature": "[\"mixed-4-return-1\",\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:1:3:-1:0:0\",2,[[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:1:3:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",2,{\"from\":60,\"kind\":\"move\",\"promotion\":0,\"to\":59},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 23427,
+        "guided_ai": 29750,
+        "hint": 4596,
+        "white_policy": 598713
+      }
+    },
+    {
+      "actions": {},
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 598,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:1:1\",150,[[\"[0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:1:1\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",21,{},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "seventy_five",
+      "proof_status": "terminal",
+      "stall": "terminal",
+      "timing_us": {
+        "free_ai": 11569,
+        "guided_ai": 11816,
+        "hint": 2866
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "a6d3",
+        "guided_ai": "a6d3",
+        "hint_fallback": "a6d3"
+      },
+      "hint_reported_elapsed_ms": 12,
+      "hint_timed_out": true,
+      "id": 599,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:-1:1:-1:0:0\",3,[[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:-1:1:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:1:3:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",2,{\"from\":0,\"kind\":\"move\",\"promotion\":0,\"to\":1},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "unproven",
+      "timing_us": {
+        "free_ai": 16608,
+        "guided_ai": 24553,
+        "hint": 12788
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "f2e3",
+        "guided_ai": "f2e3",
+        "white_policy": "f2e3"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 600,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, -4, 0, 0, 0, 0, 0, -2, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:1:0\",0,[[\"[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, -4, 0, 0, 0, 0, 0, -2, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:1:0\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",22,{},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 10769,
+        "guided_ai": 5380,
+        "hint": 1000,
+        "white_policy": 110806
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "d3a6",
+        "guided_ai": "d3a6",
+        "white_policy": "d3a6"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 601,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",4,[[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:1:3:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",3,{\"from\":52,\"kind\":\"move\",\"promotion\":0,\"to\":61},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 29955,
+        "guided_ai": 22826,
+        "hint": 3128,
+        "white_policy": 585019
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "f1f3",
+        "guided_ai": "f1f3",
+        "white_policy": "P@f7"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 602,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 0, 2, 0, 0, 4, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, -3, 0, 0, -2, 0, 0, 0, 0, -3, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 6, 0]:1:0:-1:0:1:tickets:1:0\",17,[[\"[0, 0, 2, 0, 0, 4, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, -3, 0, 0, -2, 0, 0, 0, 0, -3, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 6, 0]:1:0:-1:0:1:tickets:1:0\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",23,{},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 57833,
+        "guided_ai": 61802,
+        "hint": 7819,
+        "white_policy": 1732807
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "a6d3",
+        "guided_ai": "a6d3",
+        "hint_fallback": "a6d3"
+      },
+      "hint_reported_elapsed_ms": 13,
+      "hint_timed_out": true,
+      "id": 603,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 0, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:-1:1:-1:0:0\",0,[[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 0, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:1:3:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",3,{\"from\":14,\"kind\":\"move\",\"promotion\":0,\"to\":22},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "unproven",
+      "timing_us": {
+        "free_ai": 23153,
+        "guided_ai": 18483,
+        "hint": 13256
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "c4d5",
+        "guided_ai": "c4d5",
+        "hint_fallback": "c4d5"
+      },
+      "hint_reported_elapsed_ms": 25,
+      "hint_timed_out": true,
+      "id": 604,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 2, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1\",99,[[\"[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 2, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",24,{},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "draw_claim",
+      "timing_us": {
+        "free_ai": 35643,
+        "guided_ai": 35791,
+        "hint": 25517
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "c3b5",
+        "guided_ai": "c3b5",
+        "white_policy": "c3b5"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 605,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 0, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, -3, 0, 1, 2, 0, 0, 0, 0, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",1,[[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 0, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, -3, 0, 1, 2, 0, 0, 0, 0, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 0, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:1:3:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",4,{\"from\":40,\"kind\":\"move\",\"promotion\":0,\"to\":33},\"lost_found\",\"free\"]",
+      "intent": {
+        "chapter": "lost_found",
+        "fixture": "free",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 22175,
+        "guided_ai": 24852,
+        "hint": 3344,
+        "white_policy": 521486
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "b5c4",
+        "guided_ai": "b5c4",
+        "white_policy": "b5c4"
+      },
+      "hint_reported_elapsed_ms": 0,
+      "hint_timed_out": false,
+      "id": 606,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 6, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -6, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:tickets:1:1\",100,[[\"[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 6, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -6, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:tickets:1:1\",1]],\"guided\",\"first\",404,[],\"\",\"guided-4-search-2\",25,{},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "guided",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "none",
+      "timing_us": {
+        "free_ai": 7901,
+        "guided_ai": 18705,
+        "hint": 2154,
+        "white_policy": 57106
+      }
+    },
+    {
+      "actions": {
+        "free_ai": "b5d3",
+        "guided_ai": "b5d3",
+        "hint_fallback": "b5d3"
+      },
+      "hint_reported_elapsed_ms": 13,
+      "hint_timed_out": true,
+      "id": 607,
+      "input_signature": "[\"mixed-4-return-1\",\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 2, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, -3, 0, 1, 0, 0, 0, 0, 0, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:-1:1:-1:0:0\",2,[[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 0, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, -3, 0, 1, 2, 0, 0, 0, 0, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 0, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 0, 1, 0, 0, 2, 5, 0, 2, 1, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, -3, 0, 1, 0, 0, 0, 0, 0, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:-1:1:-1:0:0\",1],[\"[0, 4, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, 0, -1, -3, 0, -4, 0, 0, -6, 0, -5, 0, -4]:1:1:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 0, 0, 5, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:1:15:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, -6, 0, 0, 0, -4]:1:3:-1:0:0\",1],[\"[4, 0, 0, 0, 6, 0, 0, 4, 1, 1, 1, 3, 3, 1, 1, 1, 0, 0, 2, 5, 0, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, -3, -2, 0, 0, -1, -2, -1, 0, -1, 0, -1, -1, -5, -1, -3, 0, -4, 0, 0, 0, -6, 0, 0, -4]:-1:15:-1:0:0\",1]],\"free\",\"first\",404,[],\"\",\"guided-4-search-2\",4,{\"from\":36,\"kind\":\"move\",\"promotion\":0,\"to\":21},\"courtesy\",\"\"]",
+      "intent": {
+        "chapter": "courtesy",
+        "fixture": "",
+        "mode": "free",
+        "seed": 404,
+        "variant": "first"
+      },
+      "outcome": "",
+      "proof_status": "unresolved",
+      "stall": "unproven",
+      "timing_us": {
+        "free_ai": 18757,
+        "guided_ai": 21281,
+        "hint": 13000
+      }
+    }
+  ],
+  "start": 592,
+  "summary": {
+    "consumer_returns": 1,
+    "free_ai": 15,
+    "guided_ai": 15,
+    "hint_fallbacks": 6,
+    "hint_proven": 1,
+    "hint_terminal": 1,
+    "hint_timeout": 6,
+    "hint_unresolved": 14,
+    "king_losses": 0,
+    "malformed_return_shapes": 0,
+    "mutations": 0,
+    "preview_calls": 37,
+    "preview_returns": 4,
+    "proof_plies": 1,
+    "stall_actions": 2,
+    "ticket_signatures": 16,
+    "white_policy": 8
+  },
+  "timing": {
+    "free_ai": {
+      "calls": 16,
+      "max_ms": 57.833,
+      "median_ms": 18.757,
+      "p95_ms": 57.833
+    },
+    "guided_ai": {
+      "calls": 16,
+      "max_ms": 61.802,
+      "median_ms": 21.281,
+      "p95_ms": 61.802
+    },
+    "hint": {
+      "calls": 16,
+      "max_ms": 34.129,
+      "median_ms": 7.819,
+      "p95_ms": 34.129
+    },
+    "preview": {
+      "calls": 37,
+      "max_ms": 26.548,
+      "median_ms": 13.435,
+      "p95_ms": 22.494
+    },
+    "white_policy": {
+      "calls": 8,
+      "max_ms": 1732.807,
+      "median_ms": 585.019,
+      "p95_ms": 1732.807
+    }
+  }
+}

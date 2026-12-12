@@ -1,0 +1,11 @@
+{
+  "version": "v04-predeclared-1",
+  "seeds": [19283503, 19283504, 19283505],
+  "evasion_order": ["h2g1", "h2g2", "h2g3", "f7h6"],
+  "style_order": ["capture", "check", "early_cannon", "king", "same_piece", "rook", "take_cannon", "random"],
+  "accepted_per_cell": 8,
+  "attempt_cap_per_cell": 512,
+  "acceptance": "First eight distinct nonterminal legal two-deviation trajectories in each cell. Freeze all cut-point states and rejected attempts before evaluating rescue; never filter by solver result.",
+  "rescue_limit": 10,
+  "policy": "Production OpponentPolicy with one fixed guided first-match intent. All prefixes include actual policy replies; all rescue moves replay through ChessRules. Historical frozen_256 prefixes remain historical."
+}

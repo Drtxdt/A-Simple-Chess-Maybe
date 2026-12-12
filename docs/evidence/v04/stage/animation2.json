@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "case": "transition_natural",
+      "configured_seconds": 5.4,
+      "elapsed_seconds": 6.684,
+      "material_count": 491,
+      "reduced_motion": false,
+      "sample_progress": 0.0748425308641975
+    },
+    {
+      "case": "transition_natural",
+      "configured_seconds": 2.8,
+      "elapsed_seconds": 3.656,
+      "material_count": 491,
+      "reduced_motion": true,
+      "sample_progress": 0.134296547619048
+    },
+    {
+      "case": "ending_natural",
+      "configured_seconds": 7.4,
+      "elapsed_seconds": 7.782,
+      "paper": {
+        "actor_performance": "",
+        "actor_progress": 1.0,
+        "left": [
+          -0.239999994635582,
+          0.135000005364418,
+          1.26999998092651
+        ],
+        "left_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "right": [
+          0.239999994635582,
+          0.135000005364418,
+          1.26999998092651
+        ],
+        "right_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "paused_seconds": 0.355,
+      "reduced_motion": false
+    },
+    {
+      "case": "ending_natural",
+      "configured_seconds": 6.4,
+      "elapsed_seconds": 6.411,
+      "paper": {
+        "actor_performance": "",
+        "actor_progress": 1.0,
+        "left": [
+          -0.239999994635582,
+          0.135000005364418,
+          1.26999998092651
+        ],
+        "left_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "right": [
+          0.239999994635582,
+          0.135000005364418,
+          1.26999998092651
+        ],
+        "right_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "paused_seconds": 0.0,
+      "reduced_motion": true
+    }
+  ],
+  "checks": 64,
+  "failures": [],
+  "scope": "Actual main scene, normal/reduced real wall durations, button signals, pause and real isolated SaveCoordinator. Headless; no GPU, native input or visual quality claim."
+}

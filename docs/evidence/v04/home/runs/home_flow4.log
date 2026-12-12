@@ -1,0 +1,25 @@
+forced/before_commit PASS
+forced/selected_before_commit PASS
+forced/just_committed PASS
+forced/black_animation PASS
+forced/white_animation PASS
+forced/after PASS
+forced/paused_animation PASS
+forced/paused_after PASS
+forced/readonly PASS
+forced/readonly_camera PASS
+forced/settlement_pending PASS
+forced/settled PASS
+graceful/before_commit PASS
+graceful/selected_before_commit PASS
+graceful/just_committed PASS
+graceful/black_animation PASS
+graceful/white_animation PASS
+graceful/after PASS
+graceful/paused_animation PASS
+graceful/paused_after PASS
+graceful/readonly PASS
+graceful/readonly_camera PASS
+graceful/settlement_pending PASS
+graceful/settled PASS
+{"cases": 24, "failures": []}

@@ -1,0 +1,304 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_silk.obj" id="supper_linen_silk"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_foiled.obj" id="supper_linen_foiled"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_cobalt.obj" id="supper_linen_cobalt"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_celadon.obj" id="supper_linen_celadon"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_gold.obj" id="supper_linen_gold"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_steel.obj" id="supper_linen_steel"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_robe.obj" id="supper_linen_robe"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_wax.obj" id="supper_linen_wax"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_flame.obj" id="supper_linen_flame"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_linen_wine.obj" id="supper_linen_wine"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_cup_foiled.obj" id="supper_cup_foiled"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_cup_gold.obj" id="supper_cup_gold"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_cup_wine.obj" id="supper_cup_wine"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_cup_cobalt.obj" id="supper_cup_cobalt"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_plate_oak.obj" id="supper_plate_oak"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_plate_bread.obj" id="supper_plate_bread"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_plate_honey.obj" id="supper_plate_honey"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_plate_rouge.obj" id="supper_plate_rouge"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_plate_stem.obj" id="supper_plate_stem"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_covered_steel.obj" id="supper_covered_steel"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_covered_gold.obj" id="supper_covered_gold"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_covered_foiled.obj" id="supper_covered_foiled"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_card_cream.obj" id="supper_card_cream"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_card_foiled.obj" id="supper_card_foiled"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_card_sepia.obj" id="supper_card_sepia"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_seal_rouge.obj" id="supper_seal_rouge"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_seal_gold.obj" id="supper_seal_gold"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_stub_vellum.obj" id="supper_stub_vellum"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_stub_sepia.obj" id="supper_stub_sepia"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_stub_ink.obj" id="supper_stub_ink"]
+[ext_resource type="ArrayMesh" path="res://assets/models/king/supper_pawn_cream.obj" id="supper_pawn_cream"]
+
+[sub_resource type="StandardMaterial3D" id="silk"]
+albedo_color = Color(0.0037, 0.04145, 0.04145, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="foiled"]
+albedo_color = Color(0.61869, 0.32504, 0.06381, 1)
+metallic = 0.65
+roughness = 0.26
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="cobalt"]
+albedo_color = Color(0.00552, 0.03561, 0.06003, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="celadon"]
+albedo_color = Color(0.5174, 0.66612, 0.5174, 1)
+metallic = 0
+roughness = 0.26
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(0.76674, 0.48195, 0.11658, 1)
+metallic = 0.65
+roughness = 0.26
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="steel"]
+albedo_color = Color(0.44232, 0.43681, 0.35865, 1)
+metallic = 0.65
+roughness = 0.26
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="robe"]
+albedo_color = Color(0.28445, 0.00658, 0.0104, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="wax"]
+albedo_color = Color(0.95737, 0.68002, 0.3636, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="flame"]
+albedo_color = Color(1.0, 0.65922, 0.15106, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+emission_enabled = true
+emission = Color(1, 0.57, 0.22, 1)
+emission_energy_multiplier = 4
+
+[sub_resource type="StandardMaterial3D" id="wine"]
+albedo_color = Color(0.12199, 0.00064, 0.00456, 1)
+metallic = 0
+roughness = 0.26
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="oak"]
+albedo_color = Color(0.16687, 0.03703, 0.00412, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="bread"]
+albedo_color = Color(0.55423, 0.20471, 0.02776, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="honey"]
+albedo_color = Color(0.92399, 0.42051, 0.03288, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="rouge"]
+albedo_color = Color(0.43134, 0.01699, 0.00716, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="stem"]
+albedo_color = Color(0.07806, 0.09869, 0.03026, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="cream"]
+albedo_color = Color(0.92399, 0.81224, 0.52952, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="sepia"]
+albedo_color = Color(0.42591, 0.2349, 0.09388, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="vellum"]
+albedo_color = Color(0.7372, 0.57316, 0.32504, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="ink"]
+albedo_color = Color(0.11926, 0.01431, 0.00552, 1)
+metallic = 0
+roughness = 0.76
+cull_mode = 2
+
+[node name="Supper" type="Node3D"]
+
+[node name="Linen" type="Node3D" parent="."]
+
+[node name="silk" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_silk")
+material_override = SubResource("silk")
+
+[node name="foiled" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_foiled")
+material_override = SubResource("foiled")
+
+[node name="cobalt" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_cobalt")
+material_override = SubResource("cobalt")
+
+[node name="celadon" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_celadon")
+material_override = SubResource("celadon")
+
+[node name="gold" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_gold")
+material_override = SubResource("gold")
+
+[node name="steel" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_steel")
+material_override = SubResource("steel")
+
+[node name="robe" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_robe")
+material_override = SubResource("robe")
+
+[node name="wax" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_wax")
+material_override = SubResource("wax")
+
+[node name="flame" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_flame")
+material_override = SubResource("flame")
+
+[node name="wine" type="MeshInstance3D" parent="Linen"]
+mesh = ExtResource("supper_linen_wine")
+material_override = SubResource("wine")
+
+[node name="Cup" type="Node3D" parent="."]
+
+[node name="foiled" type="MeshInstance3D" parent="Cup"]
+mesh = ExtResource("supper_cup_foiled")
+material_override = SubResource("foiled")
+
+[node name="gold" type="MeshInstance3D" parent="Cup"]
+mesh = ExtResource("supper_cup_gold")
+material_override = SubResource("gold")
+
+[node name="wine" type="MeshInstance3D" parent="Cup"]
+mesh = ExtResource("supper_cup_wine")
+material_override = SubResource("wine")
+
+[node name="cobalt" type="MeshInstance3D" parent="Cup"]
+mesh = ExtResource("supper_cup_cobalt")
+material_override = SubResource("cobalt")
+
+[node name="Plate" type="Node3D" parent="."]
+
+[node name="oak" type="MeshInstance3D" parent="Plate"]
+mesh = ExtResource("supper_plate_oak")
+material_override = SubResource("oak")
+
+[node name="bread" type="MeshInstance3D" parent="Plate"]
+mesh = ExtResource("supper_plate_bread")
+material_override = SubResource("bread")
+
+[node name="honey" type="MeshInstance3D" parent="Plate"]
+mesh = ExtResource("supper_plate_honey")
+material_override = SubResource("honey")
+
+[node name="rouge" type="MeshInstance3D" parent="Plate"]
+mesh = ExtResource("supper_plate_rouge")
+material_override = SubResource("rouge")
+
+[node name="stem" type="MeshInstance3D" parent="Plate"]
+mesh = ExtResource("supper_plate_stem")
+material_override = SubResource("stem")
+
+[node name="Covered" type="Node3D" parent="."]
+
+[node name="steel" type="MeshInstance3D" parent="Covered"]
+mesh = ExtResource("supper_covered_steel")
+material_override = SubResource("steel")
+
+[node name="gold" type="MeshInstance3D" parent="Covered"]
+mesh = ExtResource("supper_covered_gold")
+material_override = SubResource("gold")
+
+[node name="foiled" type="MeshInstance3D" parent="Covered"]
+mesh = ExtResource("supper_covered_foiled")
+material_override = SubResource("foiled")
+
+[node name="Card" type="Node3D" parent="."]
+
+[node name="cream" type="MeshInstance3D" parent="Card"]
+mesh = ExtResource("supper_card_cream")
+material_override = SubResource("cream")
+
+[node name="foiled" type="MeshInstance3D" parent="Card"]
+mesh = ExtResource("supper_card_foiled")
+material_override = SubResource("foiled")
+
+[node name="sepia" type="MeshInstance3D" parent="Card"]
+mesh = ExtResource("supper_card_sepia")
+material_override = SubResource("sepia")
+
+[node name="Seal" type="Node3D" parent="."]
+
+[node name="rouge" type="MeshInstance3D" parent="Seal"]
+mesh = ExtResource("supper_seal_rouge")
+material_override = SubResource("rouge")
+
+[node name="gold" type="MeshInstance3D" parent="Seal"]
+mesh = ExtResource("supper_seal_gold")
+material_override = SubResource("gold")
+
+[node name="Stub" type="Node3D" parent="."]
+
+[node name="vellum" type="MeshInstance3D" parent="Stub"]
+mesh = ExtResource("supper_stub_vellum")
+material_override = SubResource("vellum")
+
+[node name="sepia" type="MeshInstance3D" parent="Stub"]
+mesh = ExtResource("supper_stub_sepia")
+material_override = SubResource("sepia")
+
+[node name="ink" type="MeshInstance3D" parent="Stub"]
+mesh = ExtResource("supper_stub_ink")
+material_override = SubResource("ink")
+
+[node name="Pawn" type="Node3D" parent="."]
+
+[node name="cream" type="MeshInstance3D" parent="Pawn"]
+mesh = ExtResource("supper_pawn_cream")
+material_override = SubResource("cream")
+
+[node name="Light0" type="OmniLight3D" parent="."]
+position = Vector3(-0.91,0.74,-0.44)
+light_color = Color(1,0.48,0.16,1)
+light_energy = 0.53
+omni_range = 1.8
+
+[node name="Light1" type="OmniLight3D" parent="."]
+position = Vector3(0.91,0.74,-0.44)
+light_color = Color(1,0.48,0.16,1)
+light_energy = 0.53
+omni_range = 1.8

@@ -22,6 +22,7 @@ parser.add_argument("--resolution", default="1280x720")
 parser.add_argument("--position", default="80,80")
 parser.add_argument("--timeout", type=int, default=7200)
 parser.add_argument("--display-only", action="store_true")
+parser.add_argument("--evidence", type=Path, default=ROOT / "docs/evidence/v05/native")
 args = parser.parse_args()
 if os.name != "nt":
     parser.error("Native Windows helper")
@@ -72,7 +73,8 @@ if args.exe is None:
 exe = args.exe.resolve()
 if not exe.is_file() or not exe.is_relative_to(ROOT):
     parser.error("Use an existing executable inside this project")
-evidence = ROOT / "docs/evidence/v03/native_final" / args.session
+evidence = args.evidence.resolve() / args.session
+assert evidence.is_relative_to(ROOT), "Evidence must stay inside this project"
 evidence.mkdir(parents=True, exist_ok=True)
 data = ROOT / "tests/runtime/native_final" / args.session
 data.mkdir(parents=True, exist_ok=True)

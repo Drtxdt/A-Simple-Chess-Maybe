@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "scope": "headless actual scene numerical geometry and synthetic Viewport input",
+  "limitations": [
+    "No GPU or screenshot occlusion verification",
+    "No native mouse or keyboard events",
+    "No OS DPI changes or monitor-dependent scaling claim",
+    "Contact proximity uses actual mesh upper bounds, refined to exact triangle distances for failing upper bounds; not penetration tests",
+    "Background coach searches suppressed using an unstarted reserved worker"
+  ],
+  "script_sha256": "3d165666822b410c02be3599bcd3ef4ca17250910aa6c4840340f594e98f0a9d",
+  "runner_sha256": "a5a9dad184c7f612a75aba17faac6e1a1fb9e01357005287b5bb86566013e5d9",
+  "main_pack": "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+  "main_pack_sha256": "0807e7a4d501786dcd42eefa9ad248861405610b89237105525b0acb27bd7248",
+  "requested_sizes": [
+    "1024x576",
+    "1280x720",
+    "1920x1080",
+    "2560x1440"
+  ],
+  "results": [
+    {
+      "size": "1024x576",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\v04_geometry_test.gd",
+        "--",
+        "--qa",
+        "--geometry-size=1024x576",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\home\\geometry1"
+      ],
+      "returncode": 0,
+      "timeout": false,
+      "script_error": false,
+      "elapsed_seconds": 34.212,
+      "checks": 6269,
+      "failures": [],
+      "report": "1024x576.json",
+      "passed": true
+    },
+    {
+      "size": "1280x720",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\v04_geometry_test.gd",
+        "--",
+        "--qa",
+        "--geometry-size=1280x720",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\home\\geometry1"
+      ],
+      "returncode": 0,
+      "timeout": false,
+      "script_error": false,
+      "elapsed_seconds": 37.414,
+      "checks": 6269,
+      "failures": [],
+      "report": "1280x720.json",
+      "passed": true
+    },
+    {
+      "size": "1920x1080",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\v04_geometry_test.gd",
+        "--",
+        "--qa",
+        "--geometry-size=1920x1080",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\home\\geometry1"
+      ],
+      "returncode": 0,
+      "timeout": false,
+      "script_error": false,
+      "elapsed_seconds": 34.98,
+      "checks": 6269,
+      "failures": [],
+      "report": "1920x1080.json",
+      "passed": true
+    },
+    {
+      "size": "2560x1440",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--main-pack",
+        "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\v04_geometry_test.gd",
+        "--",
+        "--qa",
+        "--geometry-size=2560x1440",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\home\\geometry1"
+      ],
+      "returncode": 0,
+      "timeout": false,
+      "script_error": false,
+      "elapsed_seconds": 32.239,
+      "checks": 6269,
+      "failures": [],
+      "report": "2560x1440.json",
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 139.075,
+  "checks": 25076,
+  "passed": true
+}

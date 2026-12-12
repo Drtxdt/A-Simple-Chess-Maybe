@@ -175,7 +175,7 @@ func run() -> void:
 	elif prepare_only: modes = ["settlement_prepare"]
 	for scenario: String in modes:
 		slot = base.path_join(scenario)
-		var args := PackedStringArray(["--headless", "--path", ProjectSettings.globalize_path("res://"), "--script", "res://tests/v03_save_lifecycle_test.gd", "--", "--qa", "--case=" + scenario, "--slot=" + slot])
+		var args := PackedStringArray(["--headless", "--path", ProjectSettings.globalize_path("res://"), "--script", "res://tests/v03_save_lifecycle_test.gd", "--", "--qa", "--legacy-contract", "--case=" + scenario, "--slot=" + slot])
 		if before_only: args.append("--before")
 		var output: Array = []
 		var code := OS.execute(OS.get_executable_path(), args, output, true)
@@ -209,6 +209,17 @@ func run() -> void:
 				check(game.phase == "mate_view" and game.profile.campaign.records.size() == 1 and game.profile.fate == "", "Closing during settlement retains one real win and the undecided verdict")
 			"settlement_prepare":
 				check(game.phase == "death_intro" and game.profile.campaign.records.size() == 1 and game.profile.campaign.last_record.moves.size() == 84, "Closing during long record preparation waits for the actual complete loss and death transition")
+				var packed_file := FileAccess.get_file_as_string(slot.path_join("profile.json"))
+				var encoded: Dictionary = JSON.parse_string(packed_file)
+				var disk: Dictionary = JSON.parse_string(encoded.body)
+				var record: Dictionary = game.profile.campaign.last_record
+				check(disk.campaign.last_record.get("replay_from_moves",false) and not disk.campaign.last_record.has("states") and record.states.size()==85 and record.white_positions.size()==42 and SaveStore.valid_record(record),"Compact archives recreate every position and retain the original hash")
+				observed.archive_bytes = packed_file.to_utf8_buffer().size()
+				observed.restored_body_bytes = JSON.stringify(profile).to_utf8_buffer().size()
+				disk.campaign.last_record.moves[0] = "e4b7"
+				encoded.body = JSON.stringify(disk)
+				encoded.sha256 = encoded.body.sha256_text()
+				check(SaveStore._decode(JSON.stringify(encoded)).is_empty(),"A recomputed envelope cannot legitimize edited compact history")
 				check(game.profile.campaign.last_record.outcome == "white_win" and game.profile.ledger.deaths == 1, "Prepared loss survives fresh restart with one settlement and one death visit")
 			"verdict":
 				check(game.phase == "rematch_offer" and game.profile.fate == "execute" and game.get_node("World/Opponent").ghost_hand, "Closing during verdict retains its permanent result without replaying the actor")

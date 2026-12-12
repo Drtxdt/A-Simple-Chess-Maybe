@@ -94,7 +94,7 @@ func run() -> void:
 	for lesson: Dictionary in GameContent.TUTORIAL:
 		await move(lesson.move)
 		check(game.lessons.feedback.get("success",false) and game.modal_open,"Each lesson requires explicit acknowledgement")
-		game._choose(0)
+		game._choose(1 if game.lesson == 2 else 0)
 	check(game.phase == "memory_end","All eight playable lessons finish")
 	game.advance()
 	check(game.phase == "opening","Tutorial returns to original encounter")

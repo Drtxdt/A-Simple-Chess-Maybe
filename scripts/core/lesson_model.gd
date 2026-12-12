@@ -33,36 +33,40 @@ static func _action_shape(action: Dictionary) -> bool:
 	return action.from != action.to
 
 static func evaluate(before: BoardState, action: Dictionary, after: BoardState, item: Dictionary, context: Dictionary = {}) -> Dictionary:
-	if before == null or after == null or not _action_shape(action): return _answer(false, false, "先选一枚棋，再看它能走到哪里。")
+	if before == null or after == null or not _action_shape(action): return _answer(false, false, CourtText.line("lessons.evaluate_01"))
 	var legal := ChessRules.find_action(before, ChessRules.uci(action))
 	if legal.is_empty(): return explain_attempt(before, action, item)
 	var applied := ChessRules.apply_action(before, legal)
-	if not SaveStore.same_state(applied.state, after): return _answer(false, false, "先把试摆还原，再落这一手。")
+	if not SaveStore.same_state(applied.state, after): return _answer(false, false, CourtText.line("lessons.evaluate_02"))
 	var moving := absi(before.cells[int(legal.from)])
 	var captured := absi(before.cells[int(legal.to)])
 	match str(item.get("objective", "")):
 		"king_safe":
 			var success := moving == ChessRules.KING and captured == 0 and not ChessRules.in_check(after, -1)
-			return _answer(true, success, str(item.success) if success else "先让王走到安全的空格。")
+			return _answer(true, success, str(item.success) if success else CourtText.line("lessons.evaluate_03"))
 		"escape_check":
 			var success := ChessRules.in_check(before, -1) and not ChessRules.in_check(after, -1)
-			return _answer(true, success, str(item.success) if success else "先处理正在威胁王的那条线。")
+			return _answer(true, success, str(item.success) if success else CourtText.line("lessons.evaluate_04"))
 		"mate":
 			var success := ChessRules.evaluate_outcome(after) == "black_win"
-			var text := str(item.success) if success else ("只是将军。白王还有安全的落点。" if ChessRules.in_check(after, 1) else "还没有将军。看看后能走的直线和斜线。")
+			var text := str(item.success) if success else (CourtText.line("lessons.evaluate_05") if ChessRules.in_check(after, 1) else CourtText.line("lessons.evaluate_06"))
+			if ChessRules.evaluate_outcome(after) == "stalemate":
+				text = CourtText.line("lessons.evaluate_07")
+			elif not success and ChessRules.in_check(after,1):
+				text = CourtText.line("lessons.evaluate_08")
 			return _answer(true, success, text, mate_report(after))
 		"capture":
 			var success := moving == int(item.piece_kind) and captured > 0
-			return _answer(true, success, str(item.success) if success else "走法对了。再找找能拿掉白棋的落点。", {"moving_kind": moving, "captured_kind": captured})
+			return _answer(true, success, str(item.success) if success else CourtText.line("lessons.evaluate_09"), {"moving_kind": moving, "captured_kind": captured})
 		"pawn_step":
 			var success := moving == ChessRules.PAWN
-			var text := ("斜着吃到了白棋。直着走时，前面要空着。" if captured > 0 else "直着走了一格。想吃白棋，要找斜前方。") if success else "这次试试兵。直着走，斜着吃。"
+			var text := (CourtText.line("lessons.evaluate_10") if captured > 0 else CourtText.line("lessons.evaluate_11")) if success else CourtText.line("lessons.evaluate_12")
 			return _answer(true, success, text, {"capture": captured > 0})
 		"cannon_capture": return _cannon(before, legal, after, item)
 		"promotion_fork": return _promotion(before, legal, after, item, context)
 		"castle_coordination": return _castle(before, legal, after, item)
 		"en_passant_line": return _en_passant(before, legal, after, item)
-	return _answer(true, false, "这一步合法。回到题目，再看看要改变哪件事。")
+	return _answer(true, false, CourtText.line("lessons.evaluate_13"))
 
 static func screens_between(state: BoardState, source: int, target: int) -> Array:
 	var screens: Array = []
@@ -81,31 +85,31 @@ static func _cannon(before: BoardState, action: Dictionary, after: BoardState, i
 	var capture := absi(before.cells[int(action.to)])
 	var converted: bool = action.get("kind", "move") == "cannon"
 	var success := converted and capture in [ChessRules.ROOK, ChessRules.QUEEN, ChessRules.CANNON] and screens.size() == 1 and absi(after.cells[int(action.to)]) == ChessRules.CANNON
-	var text := str(item.success) if success else ("车走了过去，仍然是车。试着翻到底座的另一面。" if not converted else "现在是炮了。吃子时，中间需要正好一枚棋。")
+	var text := str(item.success) if success else (CourtText.line("lessons.cannon_01") if not converted else CourtText.line("lessons.cannon_02"))
 	return _answer(true, success, text, {"screens": screens, "screen_count": screens.size(), "source": action.from, "target": action.to, "converted": converted, "captured_kind": capture})
 
 static func _promotion(before: BoardState, action: Dictionary, after: BoardState, item: Dictionary, context: Dictionary) -> Dictionary:
 	if context.get("stage", "") == "promotion_followup":
 		var origin := BoardState.from_dict(context.get("origin", {}))
-		if origin == null: return _answer(false, false, "这段试摆已经结束了。重新摆一次。")
+		if origin == null: return _answer(false, false, CourtText.line("lessons.promotion_01"))
 		var promotion := ChessRules.apply_action(origin, context.get("promotion", {}))
-		if not promotion.ok: return _answer(false, false, "这段试摆已经结束了。重新摆一次。")
+		if not promotion.ok: return _answer(false, false, CourtText.line("lessons.promotion_01"))
 		var reply := ChessRules.apply_action(promotion.state, context.get("reply", {}))
-		if not reply.ok or not SaveStore.same_state(reply.state, before): return _answer(false, false, "先看完王的这一步，再收下另一枚棋。")
+		if not reply.ok or not SaveStore.same_state(reply.state, before): return _answer(false, false, CourtText.line("lessons.promotion_02"))
 		var success := int(action.from) == int(context.promoted_square) and int(action.to) == int(context.target) and absi(before.cells[int(action.from)]) == int(context.promoted_kind) and before.cells[int(action.to)] == ChessRules.CANNON
-		return _answer(true, success, str(item.success) if success else "王已经走开了。马还盯着刚才的另一枚棋。", {"fork_target": context.target, "promoted_square": context.promoted_square})
+		return _answer(true, success, str(item.success) if success else CourtText.line("lessons.promotion_03"), {"fork_target": context.target, "promoted_square": context.promoted_square})
 	if absi(before.cells[int(action.from)]) != ChessRules.PAWN or int(action.get("promotion", 0)) == 0:
-		return _answer(true, false, "先把兵送到底线，再选它要变成的棋。")
+		return _answer(true, false, CourtText.line("lessons.promotion_04"))
 	var promoted := int(action.to)
 	var targets: Array = []
 	for square in range(64):
 		if after.cells[square] == ChessRules.CANNON and ChessRules.attacks_from(after, promoted, square): targets.append(square)
 	if not ChessRules.in_check(after, 1) or targets.is_empty():
-		var answer := _answer(true, false, "升后没有同时盯住王和炮。它可以先把炮挪走。")
-		if int(action.promotion) != ChessRules.QUEEN: answer.text = "这种形状还没有同时盯住王和炮。再看看马的落点。"
+		var answer := _answer(true, false, CourtText.line("lessons.promotion_05"))
+		if int(action.promotion) != ChessRules.QUEEN: answer.text = CourtText.line("lessons.promotion_06")
 		answer.explanation = answer.text
 		for reply: Dictionary in ChessRules.legal_actions(after):
-			if after.cells[int(reply.from)] != ChessRules.CANNON: continue
+			if reply.get("kind","") == "return_pawn" or after.cells[int(reply.get("from",-1))] != ChessRules.CANNON: continue
 			var moved: BoardState = ChessRules.apply_action(after, reply).state
 			if not ChessRules.attacks_from(moved, promoted, reply.to):
 				answer.reply = reply.duplicate(true)
@@ -124,14 +128,14 @@ static func _promotion(before: BoardState, action: Dictionary, after: BoardState
 				break
 			proof.append({"reply": reply.duplicate(true), "capture": capture})
 		if not all_replies: continue
-		var answer := _answer(true, false, "马同时看住了王和炮。先等王挪开。", {"fork_target": target, "promoted_square": promoted, "all_reply_proofs": proof})
+		var answer := _answer(true, false, CourtText.line("lessons.promotion_07"), {"fork_target": target, "promoted_square": promoted, "all_reply_proofs": proof})
 		answer.status = "continue"
 		answer.reply = proof[0].reply.duplicate(true)
 		answer.next_hint = ChessRules.uci(proof[0].capture)
 		answer.context = {"stage": "promotion_followup", "origin": before.to_dict(), "promotion": action.duplicate(true),
 			"reply": answer.reply.duplicate(true), "promoted_square": promoted, "promoted_kind": int(action.promotion), "target": target}
 		return answer
-	return _answer(true, false, "这次还不能稳稳拿到另一枚棋。试摆一下它的应手。")
+	return _answer(true, false, CourtText.line("lessons.promotion_08"))
 
 static func _castle(before: BoardState, action: Dictionary, after: BoardState, item: Dictionary) -> Dictionary:
 	if not action.has("castle"):
@@ -139,8 +143,8 @@ static func _castle(before: BoardState, action: Dictionary, after: BoardState, i
 		var threatened := false
 		for square in range(64):
 			if after.cells[square] == -ChessRules.ROOK and ChessRules.is_attacked(after, square, 1): threatened = true
-		var text := "车动了，王还留在中间。这次试试让它们一起换位。"
-		if king_moved: text = "王挪开了，车却还留在被看住的位置。" if threatened else "王挪开了，车还没有一起进入中线。"
+		var text := CourtText.line("lessons.castle_01")
+		if king_moved: text = CourtText.line("lessons.castle_02") if threatened else CourtText.line("lessons.castle_03")
 		return _answer(true, false, text)
 	var rook_from := int(action.castle)
 	var rook_to := (int(action.from) + int(action.to)) / 2
@@ -158,7 +162,7 @@ static func _castle(before: BoardState, action: Dictionary, after: BoardState, i
 		crossing.cells[int(action.from)] = 0
 		crossing.cells[square] = -ChessRules.KING
 		path.append({"square": square, "attacked": ChessRules.is_attacked(crossing, square, 1)})
-	return _answer(true, success, str(item.success) if success else "王换到了安全的一侧。再看看车有没有真正管住新的线。", {"king_path": path, "rook_from": rook_from, "rook_to": rook_to, "new_targets": targets})
+	return _answer(true, success, str(item.success) if success else CourtText.line("lessons.castle_04"), {"king_path": path, "rook_from": rook_from, "rook_to": rook_to, "new_targets": targets})
 
 static func cannon_lines(state: BoardState, king: int) -> Array:
 	var result: Array = []
@@ -169,7 +173,7 @@ static func cannon_lines(state: BoardState, king: int) -> Array:
 	return result
 
 static func _en_passant(before: BoardState, action: Dictionary, after: BoardState, item: Dictionary) -> Dictionary:
-	if not action.get("ep", false): return _answer(true, false, "王也能先避开。但过了这一手，就不能再吃过路兵。", {"en_passant_expired": after.en_passant == -1})
+	if not action.get("ep", false): return _answer(true, false, CourtText.line("lessons.en_passant_01"), {"en_passant_expired": after.en_passant == -1})
 	var captured := int(action.to) + 8
 	var king := before.cells.find(-ChessRules.KING)
 	var old_lines := cannon_lines(before, king)
@@ -179,14 +183,14 @@ static func _en_passant(before: BoardState, action: Dictionary, after: BoardStat
 		for now: Dictionary in new_lines:
 			if old.source == now.source and old.screens.size() == 2 and now.screens.is_empty(): cleared = true
 	var success := before.cells[captured] == ChessRules.PAWN and after.cells[captured] == 0 and after.cells[int(action.from)] == 0 and cleared and not ChessRules.in_check(after, -1)
-	return _answer(true, success, str(item.success) if success else "过路兵吃到了。还要看两处空位有没有一起断开炮线。", {"vacated": [action.from, captured], "arrival": action.to, "before_lines": old_lines, "after_lines": new_lines, "en_passant_expired": after.en_passant == -1})
+	return _answer(true, success, str(item.success) if success else CourtText.line("lessons.en_passant_02"), {"vacated": [action.from, captured], "arrival": action.to, "before_lines": old_lines, "after_lines": new_lines, "en_passant_expired": after.en_passant == -1})
 
 static func explain_attempt(before: BoardState, action: Dictionary, item: Dictionary) -> Dictionary:
-	if not _action_shape(action): return _answer(false, false, "这枚棋不能这样走。")
+	if not _action_shape(action): return _answer(false, false, CourtText.line("lessons.explain_attempt_01"))
 	if item.get("objective", "") == "en_passant_line" and before.en_passant == -1:
-		return _answer(false, false, "机会已经过了。过路兵只能在刚跨两格后的这一手吃。")
+		return _answer(false, false, CourtText.line("lessons.explain_attempt_02"))
 	if item.get("objective", "") == "castle_coordination" and absi(int(action.to) - int(action.from)) == 2:
-		return _answer(false, false, "王不能在将军中易位，也不能穿过被看住的格子。")
+		return _answer(false, false, CourtText.line("lessons.explain_attempt_03"))
 	var candidates := ChessRules.pseudo_actions(before, int(action.from), action.get("kind", "move") == "cannon")
 	for candidate: Dictionary in candidates:
 		if ChessRules.uci(candidate) != ChessRules.uci(action): continue
@@ -194,11 +198,11 @@ static func explain_attempt(before: BoardState, action: Dictionary, item: Dictio
 		var king := preview.cells.find(-ChessRules.KING)
 		var guards := ChessRules.attackers(preview, king, 1)
 		if not guards.is_empty():
-			var text := "这样走，王会被白%s将军。" % GameContent.PIECE_NAMES[absi(preview.cells[guards[0]])]
-			if absi(preview.cells[guards[0]]) == ChessRules.KING: text = "那枚棋有白王保护。两王不能靠在一起。"
-			if item.get("objective", "") == "en_passant_line": text = "只挪开自己的兵，白兵就成了唯一的炮架。"
+			var text := CourtText.line("lessons.explain_attempt_04") % GameContent.PIECE_NAMES[absi(preview.cells[guards[0]])]
+			if absi(preview.cells[guards[0]]) == ChessRules.KING: text = CourtText.line("lessons.explain_attempt_05")
+			if item.get("objective", "") == "en_passant_line": text = CourtText.line("lessons.explain_attempt_06")
 			return _answer(false, false, text, {"guards": Array(guards), "king": king, "before_lines": cannon_lines(before, before.cells.find(-ChessRules.KING)), "after_lines": cannon_lines(preview, king)})
-	return _answer(false, false, "这枚棋不能这样走。看看形状和挡路的棋。")
+	return _answer(false, false, CourtText.line("lessons.explain_attempt_07"))
 
 static func inspect_piece(state: BoardState, square: int) -> Dictionary:
 	if square < 0 or square >= 64 or state.cells[square] == 0: return {}
@@ -216,14 +220,14 @@ static func mate_report(state: BoardState) -> Dictionary:
 		if not ChessRules.inside(file, rank): continue
 		var target := file + rank * 8
 		if state.cells[target] * state.turn > 0:
-			escapes.append({"square": target, "safe": false, "guards": [], "reason": "自己的棋挡住了。"})
+			escapes.append({"square": target, "safe": false, "guards": [], "reason": CourtText.line("lessons.mate_report_01")})
 			continue
 		if absi(state.cells[target]) == ChessRules.KING:
-			escapes.append({"square": target, "safe": false, "guards": [target], "reason": "两王不能靠在一起。"})
+			escapes.append({"square": target, "safe": false, "guards": [target], "reason": CourtText.line("lessons.mate_report_02")})
 			continue
 		var preview := ChessRules.apply_unchecked(state, {"from": king, "to": target, "kind": "move", "promotion": 0})
 		var guards := ChessRules.attackers(preview, target, -state.turn)
-		escapes.append({"square": target, "safe": guards.is_empty(), "guards": Array(guards), "reason": "这里仍有棋看守。" if not guards.is_empty() else "这里还能逃。"})
+		escapes.append({"square": target, "safe": guards.is_empty(), "guards": Array(guards), "reason": CourtText.line("lessons.mate_report_03") if not guards.is_empty() else CourtText.line("lessons.mate_report_04")})
 	return {"outcome": ChessRules.evaluate_outcome(state), "king": king, "attackers": Array(ChessRules.attackers(state, king, -state.turn)), "escapes": escapes, "legal_defences": ChessRules.legal_actions(state)}
 
 static func trial_defence(state: BoardState, action: Dictionary) -> Dictionary:

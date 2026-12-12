@@ -1,0 +1,30 @@
+{
+  "checks": 45,
+  "failures": [],
+  "sources": [
+    {
+      "destination": "89f6377f3c224f2ead89f945805a33836a5316e6cd0b9a80ac8a5703a5350290",
+      "hash": "db6ee8e0390edd2ac4a441abd75c4fc8d92883039fb07d87ba061083480b98ee",
+      "name": "home_ink",
+      "phase": "mate_view"
+    },
+    {
+      "destination": "0a617f81101a3c51e4af4007a704a9b18c5400f9b15f94e49a7c5b2e85f3153d",
+      "hash": "c858389d3387ffd10b91e331d7bd8b96ca04f0a7892e191f3df3d282ee0bde3e",
+      "name": "home_counter",
+      "phase": "tutorial"
+    },
+    {
+      "destination": "027b3fc7163b60ea65d1f2bafc7e8913057bb63bed8f7ddd13f4efc2d6e33697",
+      "hash": "18460749caad1911e23620e85f48f3e2cc297c85c8015c02a928fc45d77b466c",
+      "name": "home_final",
+      "phase": "lost_found"
+    },
+    {
+      "destination": "80f1cb43dd11e4605bb52f53bdc65d493607c3be7777d1eced1a2e7297c82242",
+      "hash": "8f94424a512e3aa6f11b4cfe17b1fb38ca0a12a0e3768372ab9ce94927baa427",
+      "name": "home_death",
+      "phase": "battle"
+    }
+  ]
+}

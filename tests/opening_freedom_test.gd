@@ -17,6 +17,18 @@ func follow(prefix: Array, rematch := false) -> void:
 	var state := OpeningFreedom.plain_opening()
 	var history: Array = []
 	var intent := {"variant":"D" if rematch else "first"}
+	if rematch:
+		var earlier := state.copy()
+		var line := ["e4b7","h5g4","b7g2","g4f5","a2f2"]
+		for code: String in line:
+			if code == "g4f5":
+				expect(ChessRules.uci(policy.choose(earlier,intent)) == code,"Variant alone invented a memory")
+			earlier = ChessRules.apply_action(earlier,ChessRules.find_action(earlier,code)).state
+		var record := EncounterMemory.make_record(state,line,earlier)
+		intent.memory_changes = EncounterMemory.changes_for(record,"D")
+		expect(intent.memory_changes.size() == 1, "Missing real f2 memory")
+		record.hash = "corrupt"
+		expect(EncounterMemory.changes_for(record,"D").is_empty(),"Invented memory from damaged evidence")
 	for ply in range(7):
 		if not ChessRules.evaluate_outcome(state).is_empty(): break
 		var before := state.to_dict()

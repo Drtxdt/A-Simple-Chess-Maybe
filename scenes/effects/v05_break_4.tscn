@@ -1,0 +1,167 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="north_gold"]
+[ext_resource type="Material" path="res://assets/materials/v05_cut.tres" id="north_v05_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_0_brass.obj" id="north_v05_split_4_0_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_0_cut.obj" id="north_v05_split_4_0_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_0_ivory.obj" id="north_v05_split_4_0_ivory"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_1_brass.obj" id="north_v05_split_4_1_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_1_cut.obj" id="north_v05_split_4_1_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_1_ivory.obj" id="north_v05_split_4_1_ivory"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_2_brass.obj" id="north_v05_split_4_2_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_2_cut.obj" id="north_v05_split_4_2_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_2_ivory.obj" id="north_v05_split_4_2_ivory"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_3_brass.obj" id="north_v05_split_4_3_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_3_cut.obj" id="north_v05_split_4_3_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_3_ivory.obj" id="north_v05_split_4_3_ivory"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_4_brass.obj" id="north_v05_split_4_4_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_4_cut.obj" id="north_v05_split_4_4_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_4_ivory.obj" id="north_v05_split_4_4_ivory"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_5_brass.obj" id="north_v05_split_4_5_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_5_cut.obj" id="north_v05_split_4_5_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_5_ivory.obj" id="north_v05_split_4_5_ivory"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_6_brass.obj" id="north_v05_split_4_6_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_6_cut.obj" id="north_v05_split_4_6_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_6_ivory.obj" id="north_v05_split_4_6_ivory"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_7_brass.obj" id="north_v05_split_4_7_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_7_cut.obj" id="north_v05_split_4_7_cut"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_split_4_7_ivory.obj" id="north_v05_split_4_7_ivory"]
+[ext_resource type="Material" path="res://assets/materials/white.tres" id="north_white"]
+
+[node name="Break" type="Node3D"]
+
+[node name="Cleaving0" type="Node3D" parent="."]
+position = Vector3(0.071399, 0.237470, 0.156121)
+metadata/center = Vector3(0.071399, 0.237470, 0.156121)
+metadata/angle = 0.480000
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving0"]
+mesh = ExtResource("north_v05_split_4_0_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving0"]
+mesh = ExtResource("north_v05_split_4_0_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving0"]
+mesh = ExtResource("north_v05_split_4_0_ivory")
+material_override = ExtResource("north_white")
+
+[node name="Cleaving1" type="Node3D" parent="."]
+position = Vector3(0.147866, 0.256681, 0.090380)
+metadata/center = Vector3(0.147866, 0.256681, 0.090380)
+metadata/angle = 1.140000
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving1"]
+mesh = ExtResource("north_v05_split_4_1_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving1"]
+mesh = ExtResource("north_v05_split_4_1_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving1"]
+mesh = ExtResource("north_v05_split_4_1_ivory")
+material_override = ExtResource("north_white")
+
+[node name="Cleaving2" type="Node3D" parent="."]
+position = Vector3(0.162167, 0.241532, -0.036546)
+metadata/center = Vector3(0.162167, 0.241532, -0.036546)
+metadata/angle = 1.875000
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving2"]
+mesh = ExtResource("north_v05_split_4_2_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving2"]
+mesh = ExtResource("north_v05_split_4_2_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving2"]
+mesh = ExtResource("north_v05_split_4_2_ivory")
+material_override = ExtResource("north_white")
+
+[node name="Cleaving3" type="Node3D" parent="."]
+position = Vector3(0.077039, 0.242252, -0.153474)
+metadata/center = Vector3(0.077039, 0.242252, -0.153474)
+metadata/angle = 2.675000
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving3"]
+mesh = ExtResource("north_v05_split_4_3_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving3"]
+mesh = ExtResource("north_v05_split_4_3_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving3"]
+mesh = ExtResource("north_v05_split_4_3_ivory")
+material_override = ExtResource("north_white")
+
+[node name="Cleaving4" type="Node3D" parent="."]
+position = Vector3(-0.036744, 0.246876, -0.166953)
+metadata/center = Vector3(-0.036744, 0.246876, -0.166953)
+metadata/angle = 3.310000
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving4"]
+mesh = ExtResource("north_v05_split_4_4_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving4"]
+mesh = ExtResource("north_v05_split_4_4_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving4"]
+mesh = ExtResource("north_v05_split_4_4_ivory")
+material_override = ExtResource("north_white")
+
+[node name="Cleaving5" type="Node3D" parent="."]
+position = Vector3(-0.143969, 0.250814, -0.083216)
+metadata/center = Vector3(-0.143969, 0.250814, -0.083216)
+metadata/angle = 4.100000
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving5"]
+mesh = ExtResource("north_v05_split_4_5_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving5"]
+mesh = ExtResource("north_v05_split_4_5_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving5"]
+mesh = ExtResource("north_v05_split_4_5_ivory")
+material_override = ExtResource("north_white")
+
+[node name="Cleaving6" type="Node3D" parent="."]
+position = Vector3(-0.162679, 0.255410, 0.051452)
+metadata/center = Vector3(-0.162679, 0.255410, 0.051452)
+metadata/angle = 4.955000
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving6"]
+mesh = ExtResource("north_v05_split_4_6_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving6"]
+mesh = ExtResource("north_v05_split_4_6_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving6"]
+mesh = ExtResource("north_v05_split_4_6_ivory")
+material_override = ExtResource("north_white")
+
+[node name="Cleaving7" type="Node3D" parent="."]
+position = Vector3(-0.062579, 0.232638, 0.156195)
+metadata/center = Vector3(-0.062579, 0.232638, 0.156195)
+metadata/angle = 5.846593
+
+[node name="Brass" type="MeshInstance3D" parent="Cleaving7"]
+mesh = ExtResource("north_v05_split_4_7_brass")
+material_override = ExtResource("north_gold")
+
+[node name="Cut" type="MeshInstance3D" parent="Cleaving7"]
+mesh = ExtResource("north_v05_split_4_7_cut")
+material_override = ExtResource("north_v05_cut")
+
+[node name="Ivory" type="MeshInstance3D" parent="Cleaving7"]
+mesh = ExtResource("north_v05_split_4_7_ivory")
+material_override = ExtResource("north_white")

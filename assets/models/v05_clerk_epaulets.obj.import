@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b6vk1od0cn087"
+path="res://.godot/imported/v05_clerk_epaulets.obj-3e260a7c10b44e085dc8789903729dbb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/v05_clerk_epaulets.obj-3e260a7c10b44e085dc8789903729dbb.mesh"]
+
+source_file="res://assets/models/v05_clerk_epaulets.obj"
+dest_files=["res://.godot/imported/v05_clerk_epaulets.obj-3e260a7c10b44e085dc8789903729dbb.mesh", "res://.godot/imported/v05_clerk_epaulets.obj-3e260a7c10b44e085dc8789903729dbb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

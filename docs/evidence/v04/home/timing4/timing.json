@@ -1,0 +1,301 @@
+{
+	"actual_losses": [],
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"chapter2": {},
+	"checks": 39,
+	"coach_jobs": [
+		{
+			"latency_ms": 23,
+			"ms": 22,
+			"search_ms": 15,
+			"timeout": false
+		},
+		{
+			"latency_ms": 40,
+			"ms": 38,
+			"search_ms": 15,
+			"timeout": false
+		},
+		{
+			"latency_ms": 33,
+			"ms": 29,
+			"search_ms": 10,
+			"timeout": false
+		},
+		{
+			"latency_ms": 21,
+			"ms": 16,
+			"search_ms": 3,
+			"timeout": false
+		},
+		{
+			"latency_ms": 50,
+			"ms": 46,
+			"search_ms": 9,
+			"timeout": false
+		},
+		{
+			"latency_ms": 12,
+			"ms": 7,
+			"search_ms": 2,
+			"timeout": false
+		},
+		{
+			"latency_ms": 11,
+			"ms": 10,
+			"search_ms": 3,
+			"timeout": false
+		},
+		{
+			"latency_ms": 11,
+			"ms": 8,
+			"search_ms": 2,
+			"timeout": false
+		},
+		{
+			"latency_ms": 44,
+			"ms": 41,
+			"search_ms": 9,
+			"timeout": false
+		},
+		{
+			"latency_ms": 1302,
+			"ms": 1298,
+			"search_ms": 1202,
+			"timeout": true
+		}
+	],
+	"completed": true,
+	"debt": 0,
+	"debug_bridge": false,
+	"engine": "4.7.2-stable (official)",
+	"executable": "E:/my_code/Creative/chess/builds/A-Simple-Chess-Maybe-0.4.0-Windows/A-Simple-Chess-Maybe.exe",
+	"failures": [],
+	"first_match": {},
+	"frame_outliers": [],
+	"history_jobs": [],
+	"mode": "gpu",
+	"observer_note": "Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.",
+	"operations": [
+		{
+			"black": "h2g1",
+			"ms": 1558.116,
+			"phase": "battle",
+			"stage": "guided"
+		},
+		{
+			"black": "a2a7",
+			"ms": 1534.628,
+			"phase": "battle",
+			"stage": "guided"
+		},
+		{
+			"black": "f7h6",
+			"ms": 1527.042,
+			"phase": "battle",
+			"stage": "guided"
+		},
+		{
+			"black": "a7h7c",
+			"ms": 2551.118,
+			"phase": "mate_view",
+			"stage": "guided"
+		}
+	],
+	"performance": {
+		"archive": {
+			"fps": 238.572581897619,
+			"frames": 1487,
+			"max_ms": 30.292,
+			"median_ms": 4.168,
+			"p95_ms": 4.404,
+			"p99_ms": 4.499,
+			"sample_seconds": 6.23290400000001
+		},
+		"both": {
+			"fps": 238.982618553087,
+			"frames": 1606,
+			"max_ms": 28.887,
+			"median_ms": 4.167,
+			"p95_ms": 4.403,
+			"p99_ms": 4.548,
+			"sample_seconds": 6.720154
+		},
+		"camera": {
+			"fps": 240.046041617819,
+			"frames": 732,
+			"max_ms": 4.886,
+			"median_ms": 4.169,
+			"p95_ms": 4.406,
+			"p99_ms": 4.534,
+			"sample_seconds": 3.049415
+		},
+		"free": {
+			"fps": 239.185901829042,
+			"frames": 1425,
+			"max_ms": 22.555,
+			"median_ms": 4.168,
+			"p95_ms": 4.405,
+			"p99_ms": 4.533,
+			"sample_seconds": 5.95770900000001
+		},
+		"guided": {
+			"fps": 239.747258551287,
+			"frames": 1724,
+			"max_ms": 10.721,
+			"median_ms": 4.165,
+			"p95_ms": 4.377,
+			"p99_ms": 4.626,
+			"sample_seconds": 7.190906
+		},
+		"hall": {
+			"fps": 239.729917640392,
+			"frames": 2275,
+			"max_ms": 20.579,
+			"median_ms": 4.164,
+			"p95_ms": 4.395,
+			"p99_ms": 4.509,
+			"sample_seconds": 9.48984599999998
+		},
+		"ink_steady": {
+			"fps": 239.815221970443,
+			"frames": 1196,
+			"max_ms": 9.897,
+			"median_ms": 4.168,
+			"p95_ms": 4.423,
+			"p99_ms": 4.544,
+			"sample_seconds": 4.987173
+		},
+		"receipt": {
+			"fps": 239.907131002763,
+			"frames": 1799,
+			"max_ms": 8.198,
+			"median_ms": 4.165,
+			"p95_ms": 4.404,
+			"p99_ms": 4.584,
+			"sample_seconds": 7.498735
+		},
+		"redeal": {
+			"fps": 237.753262948461,
+			"frames": 608,
+			"max_ms": 22.136,
+			"median_ms": 4.166,
+			"p95_ms": 4.409,
+			"p99_ms": 4.546,
+			"sample_seconds": 2.557273
+		},
+		"reveal": {
+			"fps": 238.885132279604,
+			"frames": 2261,
+			"max_ms": 24.292,
+			"median_ms": 4.171,
+			"p95_ms": 4.402,
+			"p99_ms": 4.54,
+			"sample_seconds": 9.46480000000002
+		},
+		"seal": {
+			"fps": 238.90812892124,
+			"frames": 1490,
+			"max_ms": 24.448,
+			"median_ms": 4.166,
+			"p95_ms": 4.413,
+			"p99_ms": 4.58,
+			"sample_seconds": 6.236707
+		},
+		"theirs": {
+			"fps": 239.693702534716,
+			"frames": 1465,
+			"max_ms": 16.628,
+			"median_ms": 4.167,
+			"p95_ms": 4.394,
+			"p99_ms": 4.525,
+			"sample_seconds": 6.11196700000001
+		},
+		"yours": {
+			"fps": 238.361500695828,
+			"frames": 1015,
+			"max_ms": 23.371,
+			"median_ms": 4.165,
+			"p95_ms": 4.431,
+			"p99_ms": 4.566,
+			"sample_seconds": 4.258238
+		}
+	},
+	"practice_count": 0,
+	"qa_shortened_motion": false,
+	"render_target": "(2304.0, 1296.0)",
+	"save_snapshot_ms": {
+		"fps": 4334.58294283037,
+		"frames": 37,
+		"max_ms": 0.457,
+		"median_ms": 0.258,
+		"p95_ms": 0.453,
+		"p99_ms": 0.457,
+		"sample_seconds": 0.008536
+	},
+	"save_write_ms": {
+		"fps": 44.2577379272068,
+		"frames": 37,
+		"max_ms": 79.642,
+		"median_ms": 9.891,
+		"p95_ms": 69.679,
+		"p99_ms": 79.642,
+		"sample_seconds": 0.836012
+	},
+	"saved_fate": "spare",
+	"scope": "1080p_render_no_readbacks",
+	"screenshots": [],
+	"slowest_observed_coach_search": {
+		"duration_us": 1300929,
+		"frame_times": {
+			"fps": 239.82935219171,
+			"frames": 312,
+			"max_ms": 8.764,
+			"median_ms": 4.176,
+			"p95_ms": 4.381,
+			"p99_ms": 4.515,
+			"sample_seconds": 1.300925
+		},
+		"id": 78385,
+		"stage": "free"
+	},
+	"slowest_observed_save": {
+		"duration_us": 84627,
+		"frame_times": {
+			"fps": 248.1624163929,
+			"frames": 21,
+			"max_ms": 4.412,
+			"median_ms": 4.147,
+			"p95_ms": 4.38,
+			"p99_ms": 4.412,
+			"sample_seconds": 0.084622
+		},
+		"id": 37,
+		"stage": "free"
+	},
+	"source_or_package": "export",
+	"startup": {
+		"first_visible_ms": 473.603,
+		"ms": 942.549,
+		"phases": [
+			{
+				"ms": 142.27,
+				"world": "hall"
+			},
+			{
+				"ms": 181.943,
+				"world": "ink"
+			},
+			{
+				"ms": 77.767,
+				"world": "death"
+			},
+			{
+				"ms": 48.79,
+				"world": "counter"
+			}
+		],
+		"rendered": true
+	},
+	"window": "(1920, 1080)"
+}

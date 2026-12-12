@@ -1,0 +1,23 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+25 { "terminal": 0, "in_place": 18, "rewind": 6, "unresolved": 1, "reach": 25, "fixture": 0 }
+50 { "terminal": 0, "in_place": 37, "rewind": 12, "unresolved": 1, "reach": 50, "fixture": 0 }
+75 { "terminal": 0, "in_place": 59, "rewind": 14, "unresolved": 2, "reach": 75, "fixture": 0 }
+100 { "terminal": 0, "in_place": 81, "rewind": 16, "unresolved": 3, "reach": 100, "fixture": 0 }
+125 { "terminal": 2, "in_place": 99, "rewind": 21, "unresolved": 3, "reach": 125, "fixture": 0 }
+150 { "terminal": 2, "in_place": 109, "rewind": 27, "unresolved": 12, "reach": 150, "fixture": 0 }
+175 { "terminal": 2, "in_place": 127, "rewind": 30, "unresolved": 16, "reach": 175, "fixture": 0 }
+200 { "terminal": 2, "in_place": 147, "rewind": 35, "unresolved": 16, "reach": 190, "fixture": 10 }
+225 { "terminal": 4, "in_place": 166, "rewind": 38, "unresolved": 17, "reach": 197, "fixture": 28 }
+250 { "terminal": 4, "in_place": 180, "rewind": 42, "unresolved": 24, "reach": 222, "fixture": 28 }
+275 { "terminal": 4, "in_place": 190, "rewind": 54, "unresolved": 27, "reach": 247, "fixture": 28 }
+300 { "terminal": 4, "in_place": 209, "rewind": 58, "unresolved": 29, "reach": 272, "fixture": 28 }
+325 { "terminal": 4, "in_place": 233, "rewind": 59, "unresolved": 29, "reach": 297, "fixture": 28 }
+350 { "terminal": 5, "in_place": 257, "rewind": 59, "unresolved": 29, "reach": 322, "fixture": 28 }
+375 { "terminal": 5, "in_place": 274, "rewind": 65, "unresolved": 31, "reach": 347, "fixture": 28 }
+400 { "terminal": 5, "in_place": 293, "rewind": 70, "unresolved": 32, "reach": 372, "fixture": 28 }
+425 { "terminal": 5, "in_place": 310, "rewind": 78, "unresolved": 32, "reach": 397, "fixture": 28 }
+450 { "terminal": 5, "in_place": 329, "rewind": 83, "unresolved": 33, "reach": 422, "fixture": 28 }
+475 { "terminal": 6, "in_place": 348, "rewind": 88, "unresolved": 33, "reach": 447, "fixture": 28 }
+500 { "terminal": 8, "in_place": 370, "rewind": 89, "unresolved": 33, "reach": 472, "fixture": 28 }
+{"checks":509,"counts":{"fixture":28,"in_place":379,"reach":481,"rewind":89,"terminal":8,"unresolved":33},"failures":["01-a2a7 did not recover: ","02-f7h6 did not recover: ","02-h2h3 did not recover: ","04-d6a3 did not recover: ","04-d6b4 did not recover: ","04-d6b8 did not recover: ","04-d6c5 did not recover: ","04-d6c7 did not recover: ","04-d6e5 did not recover: ","04-d6f4 did not recover: ","04-d6f8 did not recover: ","04-d6h2 did not recover: ","04-f7h6 did not recover: ","04-g2f1 did not recover: ","04-g2f2 did not recover: ","04-g2g1 did not recover: ","07-a2a1 did not recover: ","07-a2f2 did not recover: ","07-d6a3 did not recover: ","07-d6b4 did not recover: ","07-d6b8 did not recover: ","07-d6c5 did not recover: ","07-d6c7 did not recover: ","07-d6e5 did not recover: ","07-d6g3 did not recover: ","07-h2g1 did not recover: ","07-h2h1 did not recover: ","08-d6c5 did not recover: ","08-d6c7 did not recover: ","10-a2c2c did not recover: ","10-a2d2c did not recover: ","10-a2f2c did not recover: ","11-d6f4 did not recover: "],"source":"production OpponentPolicy and CoachSolver; exact ChessRules replay"}

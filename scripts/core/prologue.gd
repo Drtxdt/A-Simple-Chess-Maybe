@@ -10,22 +10,22 @@ const LINES := [
 	["h2g1","e6d7","a2a7","h5g4","f7h6","g4h3","a7h7c"],
 	["h2g2","h5h4","a2a4c","h7h5","d6f4","e6g4","f4g3"],
 ]
-const NOTES := {
-	"h2g2":"这次，留意第四横线。",
-	"a2a4c":"你的车也可以变成炮。先和白王站到同一横线。",
-	"d6f4":"炮和白王之间空了。把你的象送进去。",
-	"f4g3":"他塞了一头象进来。现在，把你自己的撤走呢？",
-	"f7h6":"再垫一枚，他的炮就打不着你了。",
-	"h2h3":"两枚棋挡住了炮。王可以往前走一步了。",
-	"h6f7":"炮走了。你的马可以回去吃象了。",
-	"a2h2c":"借一次炮。把车送回王刚让出的那一格。",
-	"h2g1":"先让王离开这条线。",
-	"a2a7":"把车调到敌炮那一横线。还差一个炮架。",
-	"a7h7c":"只剩他的象挡在中间。借炮，吃掉他的炮。",
-	"h2g3":"先让王离开这条线。车留着，等会儿有用。",
-	"a2h2":"白王还在原处。让车顺着刚才那条线将军。",
-	"g3h3":"白象挡住了车。你的王吃得到它。",
-	"h2h1c":"把车变成炮，往后退一格。你的王正好能当炮架。",
+static var NOTES := {
+	"h2g2":CourtText.line("archive.notes_01"),
+	"a2a4c":CourtText.line("archive.notes_02"),
+	"d6f4":CourtText.line("archive.notes_03"),
+	"f4g3":CourtText.line("archive.notes_04"),
+	"f7h6":CourtText.line("archive.notes_05"),
+	"h2h3":CourtText.line("archive.notes_06"),
+	"h6f7":CourtText.line("archive.notes_07"),
+	"a2h2c":CourtText.line("archive.notes_08"),
+	"h2g1":CourtText.line("archive.notes_09"),
+	"a2a7":CourtText.line("archive.notes_10"),
+	"a7h7c":CourtText.line("archive.notes_11"),
+	"h2g3":CourtText.line("archive.notes_12"),
+	"a2h2":CourtText.line("archive.notes_13"),
+	"g3h3":CourtText.line("archive.notes_14"),
+	"h2h1c":CourtText.line("archive.notes_15"),
 }
 static func opening() -> BoardState:
 	var state := ChessRules.from_fen(ChessRules.OPENING_FEN)
@@ -61,7 +61,7 @@ static func explanation(state: BoardState, source: int, target: int) -> Dictiona
 	var side := signi(state.cells[source])
 	if state.cells[target]*side > 0: return {}
 	if absi(state.cells[target]) == ChessRules.KING:
-		return {"text":"王不能被吃掉。将军后封住所有退路，才算赢。"}
+		return {"text":CourtText.line("archive.explanation_01")}
 	for move: Dictionary in ChessRules.pseudo_actions(state,source):
 		if move.to != target: continue
 		var after := ChessRules.apply_unchecked(state,move)
@@ -70,10 +70,13 @@ static func explanation(state: BoardState, source: int, target: int) -> Dictiona
 		if guards.is_empty(): return {}
 		var cause := guards[0]
 		var name: String = GameContent.PIECE_NAMES[absi(state.cells[cause])]
-		var line := "这样走，%s 的白%s会将军。" % [ChessRules.coord(cause),name]
+		var line := CourtText.line("archive.explanation_02") % [ChessRules.coord(cause),name]
 		if absi(state.cells[source]) == ChessRules.KING:
-			line = "%s 的白%s守着 %s。" % [ChessRules.coord(cause),name,ChessRules.coord(target)]
-			if name == "王":
-				line = "这枚炮，白王护着。" if absi(state.cells[target]) == ChessRules.CANNON else "白王护着这里。两王不能相邻。"
-		return {"from":cause,"to":king,"text":line}
+			line = CourtText.line("archive.explanation_03") % [ChessRules.coord(cause),name,ChessRules.coord(target)]
+			if name == CourtText.line("archive.explanation_04"):
+				line = CourtText.line("archive.explanation_05") if absi(state.cells[target]) == ChessRules.CANNON else CourtText.line("archive.explanation_06")
+		if side == 1: line = line.replace(CourtText.line("archive.explanation_07"),CourtText.line("archive.explanation_08"))
+		if absi(state.cells[source]) != ChessRules.KING:
+			line = CourtText.line("archive.explanation_09") % [ChessRules.coord(cause),CourtText.line("archive.explanation_07") if side == -1 else CourtText.line("archive.explanation_08"),name]
+		return {"from":cause,"to":king,"text":line,"trial":after,"action":move}
 	return {}

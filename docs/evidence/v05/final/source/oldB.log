@@ -1,0 +1,16 @@
+v03_save_queue_test PASS
+v04_save_migration PASS
+v04_flow_recovery_async PASS
+v04_flow_test PASS
+v03_lesson_flow FAIL
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL: White can capture an unguarded queen
+{"checks":61,"failures":["White can capture an unguarded queen"],"ledger_after":{"deaths":0.0,"debt_unlocked":false,"debts":0.0,"failures":0.0,"repaid":0.0,"retries":0.0,"revivals":0.0},"ledger_before":{"deaths":0,"debt_unlocked":false,"debts":0,"failures":0,"repaid":0,"retries":0,"revivals":0},"practices":["promotion","promotion_transfer","cannon","castle","en_passant","cannon_transfer","castle_transfer","en_passant_transfer"]}
+
+flow_test PASS
+v03_save_lifecycle_test PASS
+v03_narrative_flow PASS
+v03_narrative_interruption PASS
+v04_flow_stage_additions PASS
+Source changed during this run; rerun this verification before release.

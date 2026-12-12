@@ -1,0 +1,102 @@
+{
+	"actual_losses": [],
+	"adapter": "headless",
+	"chapter2": {},
+	"checks": 39,
+	"coach_jobs": [
+		{
+			"latency_ms": 7,
+			"ms": 5,
+			"search_ms": 0,
+			"timeout": false
+		}
+	],
+	"completed": true,
+	"debt": 0.0,
+	"debug_bridge": false,
+	"engine": "4.7.2-stable (official)",
+	"executable": "E:/my_code/Creative/chess/builds/A-Simple-Chess-Maybe-0.5.0-Windows/A-Simple-Chess-Maybe.exe",
+	"failures": [],
+	"first_match": {},
+	"frame_outliers": [],
+	"history_jobs": [],
+	"mode": "headless",
+	"observer_note": "Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.",
+	"operations": [
+		{
+			"black": "e4b1",
+			"ms": 213.905,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "a2e2",
+			"ms": 193.193,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "d6c7",
+			"ms": 186.282,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "e2e5",
+			"ms": 186.311,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "c7b8",
+			"ms": 257.65,
+			"phase": "death_intro",
+			"stage": "startup"
+		},
+		{
+			"black": "e4h7",
+			"ms": 220.821,
+			"phase": "death",
+			"stage": "startup"
+		},
+		{
+			"black": "h7h3",
+			"ms": 82.795,
+			"phase": "revival",
+			"stage": "startup"
+		}
+	],
+	"performance": {},
+	"practice_count": 0,
+	"qa_shortened_motion": true,
+	"render_target": "none",
+	"save_snapshot_ms": {
+		"fps": 5781.93832599119,
+		"frames": 21,
+		"max_ms": 0.517,
+		"median_ms": 0.099,
+		"p95_ms": 0.466,
+		"p99_ms": 0.517,
+		"sample_seconds": 0.003632
+	},
+	"save_write_ms": {
+		"fps": 164.152270773079,
+		"frames": 21,
+		"max_ms": 29.036,
+		"median_ms": 2.865,
+		"p95_ms": 27.473,
+		"p99_ms": 29.036,
+		"sample_seconds": 0.12793
+	},
+	"saved_fate": "",
+	"scope": "full_runtime",
+	"screenshots": [],
+	"slowest_observed_coach_search": {},
+	"slowest_observed_save": {},
+	"source_or_package": "export",
+	"startup": {
+		"ms": 0.0,
+		"rendered": false
+	},
+	"window": "(64, 64)"
+}

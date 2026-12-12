@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+court frozen 16 wins 8 elapsed 1856
+court frozen 32 wins 17 elapsed 1202
+court frozen 48 wins 26 elapsed 82
+court frozen 64 wins 37 elapsed 90
+court frozen 80 wins 44 elapsed 1201
+court frozen 96 wins 53 elapsed 888
+court frozen 112 wins 61 elapsed 1201
+court frozen 128 wins 71 elapsed 176
+court frozen 144 wins 82 elapsed 238
+court frozen 160 wins 89 elapsed 1202
+court frozen 176 wins 103 elapsed 20
+court frozen 192 wins 114 elapsed 445
+court frozen 208 wins 120 elapsed 524
+court frozen 224 wins 130 elapsed 363
+court frozen 240 wins 139 elapsed 1201
+court frozen 256 wins 149 elapsed 1201
+{"budget_ms":1200,"cases":256,"failures":[],"in_place":149}

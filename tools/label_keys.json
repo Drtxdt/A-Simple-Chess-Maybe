@@ -1,0 +1,77 @@
+{
+  "scenes/effects/rook_choice.tscn": {
+    "Rook/Label": "~interface.rook_choice_label",
+    "Cannon/Label": "~interface.rook_choice_label_02"
+  },
+  "scenes/main.tscn": {
+    "UI/Root/Header/Chapter": "~interface.audience",
+    "UI/Root/Header/Status": "~interface.main_status",
+    "UI/Root/TopActions/View": "~interface.main_view",
+    "UI/Root/TopActions/Pause": "~interface.main_pause",
+    "UI/Root/Side/Stack/Eyebrow": "~interface.main_eyebrow",
+    "UI/Root/Side/Stack/Piece": "~interface.main_piece",
+    "UI/Root/Side/Stack/Rule": "~interface.main_rule",
+    "UI/Root/Side/Stack/Rules": "~interface.main_rules",
+    "UI/Root/Side/Stack/Relic": "~interface.main_relic",
+    "UI/Root/Dialogue/Stack/Speaker": "~speakers.herald",
+    "UI/Root/Dialogue/Stack/Line": "~interface.main_line",
+    "UI/Root/BottomActions/Hint": "~interface.main_hint",
+    "UI/Root/BottomActions/Next": "~interface.main_next",
+    "UI/Root/TitleMark/Lines/Name": "~interface.main_name",
+    "UI/Root/TitleMark/Lines/Doubt": "~interface.main_doubt",
+    "UI/Root/Modal/Stack/Kicker": "~interface.main_kicker",
+    "UI/Root/Modal/Stack/Title": "~interface.title",
+    "UI/Root/Modal/Stack/Body": "~interface.main_body",
+    "UI/Root/Modal/Stack/Choice0": "~interface.resume",
+    "UI/Root/Modal/Stack/Choice1": "~interface.resume",
+    "UI/Root/Modal/Stack/Choice2": "~interface.resume",
+    "UI/Root/Modal/Stack/Choice3": "~interface.resume",
+    "UI/Root/Modal/Stack/Choice4": "~interface.resume",
+    "UI/Root/Modal/Stack/Choice5": "~interface.resume"
+  },
+  "scenes/ui/coach_table.tscn": {
+    "Tools/Trial": "~speakers.trial",
+    "Tools/Box": "~interface.coach_table_box",
+    "Recovery/Reason": "~interface.coach_table_reason",
+    "Recovery/Review": "~interface.coach_table_review",
+    "Recovery/Dismiss": "~interface.coach_table_dismiss",
+    "Preview/Title": "~interface.coach_table_title",
+    "Preview/Reason": "~interface.coach_table_reason_02",
+    "Preview/Reply": "~interface.coach_table_reply",
+    "Preview/Commit": "~interface.coach_table_commit",
+    "Preview/Cancel": "~interface.coach_table_cancel",
+    "Hint/Level": "~interface.coach_table_level",
+    "Hint/Reason": "~interface.coach_table_reason_03",
+    "Hint/More": "~interface.coach_table_more",
+    "Hint/Direct": "~interface.coach_table_direct",
+    "Hint/Recover": "~interface.coach_table_recover",
+    "Hint/Free": "~interface.coach_table_free",
+    "Replay/Back": "~interface.coach_table_back",
+    "Replay/Forward": "~interface.coach_table_forward",
+    "Replay/Trial": "~interface.coach_table_trial",
+    "Replay/Close": "~interface.coach_table_close",
+    "Loading/Center/Title": "~interface.coach_table_title_02"
+  },
+  "scenes/ui/lost_found_tools.tscn": {
+    "Actions/Return": "~interface.lost_found_tools_return",
+    "Actions/Record": "~interface.lost_found_tools_record",
+    "Actions/Fork": "~interface.lost_found_tools_fork",
+    "Actions/Demo": "~interface.lost_found_tools_demo",
+    "Actions/Back": "~interface.lost_found_tools_back",
+    "Actions/Forward": "~interface.lost_found_tools_forward",
+    "Actions/Close": "~interface.lost_found_tools_close",
+    "Promotion/Reason": "~interface.lost_found_tools_reason",
+    "Promotion/Choices/P0": "~interface.lost_found_tools_p0",
+    "Promotion/Choices/P1": "~interface.lost_found_tools_p0",
+    "Promotion/Choices/P2": "~interface.lost_found_tools_p0",
+    "Promotion/Choices/P3": "~interface.lost_found_tools_p0",
+    "Promotion/Cancel": "~interface.lost_found_tools_cancel"
+  },
+  "scenes/world/caretaker.tscn": {
+    "./Nameplate": "~speakers.clerk"
+  },
+  "scenes/world/north_pass.tscn": {
+    "./Fort": "~interface.north_pass_fort",
+    "./Service": "~interface.north_pass_service"
+  }
+}

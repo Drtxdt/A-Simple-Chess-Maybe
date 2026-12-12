@@ -2,6 +2,8 @@
 
 The meshes, room geometry, shaders and layout were created for this project. See tools/author_scene.py and tools/carving.py. The ink setting uses original world-space ridges and procedural shading. The legacy generated image in the source tree is excluded from the playable package.
 
+The second chapter's counter, drawer cabinets, caretaker, sleeve buttons, repaired pawns and layered tickets are original offline-authored resources from tools/author_lost_found.py. Real-object references and adopted observations are documented in docs/evidence/v04/ART_REFERENCES.md; reference photographs are not included in the game. No image API was called for this release.
+
 - Noto Sans SC by Google and Noto contributors. Original project font. SIL Open Font License 1.1, see OFL.txt.
 - Noto Serif CJK SC SemiBold 2.003, © 2017–2024 Adobe. DisplaySC.otf is a glyph subset made using fontTools 4.61.1. SIL Open Font License 1.1, see OFL.txt. [Source](https://github.com/notofonts/noto-cjk/blob/main/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-SemiBold.otf). Original SHA-256 d627b53dbcde61e07de1498d2623a8b287f78585ffbc90cc0618d0caaa2ed6b0.
 - Godot Engine. MIT. See GODOT-LICENSE.txt and GODOT-THIRD-PARTY.txt in the release.

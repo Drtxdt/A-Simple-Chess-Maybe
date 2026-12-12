@@ -1,0 +1,25 @@
+extra / reach {'in_place': 29, 'max_steps': 3, 'old_fallback_nonterminal': 30, 'old_fallback_in_place': 29, 'rewind': 1, 'terminal': 2}
+live / fixture {'in_place': 25, 'max_steps': 4, 'old_fallback_nonterminal': 26, 'old_fallback_in_place': 25, 'rewind': 1, 'terminal': 2}
+live / reach {'in_place': 325, 'max_steps': 8, 'old_fallback_nonterminal': 404, 'old_fallback_in_place': 317, 'rewind': 87, 'terminal': 4}
+rows=509 required=509 issues=33
+01-a2a7 unresolved or unknown recovery
+02-f7h6 unresolved or unknown recovery
+02-h2h3 unresolved or unknown recovery
+04-d6a3 unresolved or unknown recovery
+04-d6b4 unresolved or unknown recovery
+04-d6b8 unresolved or unknown recovery
+04-d6c5 unresolved or unknown recovery
+04-d6c7 unresolved or unknown recovery
+04-d6e5 unresolved or unknown recovery
+04-d6f4 unresolved or unknown recovery
+04-d6f8 unresolved or unknown recovery
+04-d6h2 unresolved or unknown recovery
+04-f7h6 unresolved or unknown recovery
+04-g2f1 unresolved or unknown recovery
+04-g2f2 unresolved or unknown recovery
+04-g2g1 unresolved or unknown recovery
+07-a2a1 unresolved or unknown recovery
+07-a2f2 unresolved or unknown recovery
+07-d6a3 unresolved or unknown recovery
+07-d6b4 unresolved or unknown recovery
+The CSV alone cannot prove move legality, reachability, correct adjudication, or UI behavior.

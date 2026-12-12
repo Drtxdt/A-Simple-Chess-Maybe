@@ -1,0 +1,24 @@
+[
+  {
+    "command": [
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--windowed",
+      "--resolution",
+      "1920x1080",
+      "--position",
+      "-32000,-32000",
+      "--",
+      "--qa",
+      "--acceptance",
+      "--perf-only",
+      "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\home\\timing1\\timing.json",
+      "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\home\\timing1"
+    ],
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 83.98,
+    "checks": 39,
+    "failures": [],
+    "exe_sha256": "338f6698192e61fa7aaecf28f87198e4239fc1a25d9d55513e388b4b00b9173f"
+  }
+]

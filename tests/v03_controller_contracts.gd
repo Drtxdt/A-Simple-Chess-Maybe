@@ -57,7 +57,7 @@ class DirectorHost extends Node:
 	func hide_modal() -> void: modal_open = false
 	func _refresh_controls() -> void: coach.refresh()
 	func position_modal_side() -> void: pass
-	func archive_branch() -> void: archives += 1
+	func archive_branch(_discarded_ply: int = -1) -> void: archives += 1
 	func save_game() -> void: saves += 1
 	func queue_game_save() -> bool:
 		saves += 1
@@ -184,7 +184,9 @@ func run() -> void:
 	# A cancelled trial invalidates a pending hint but must arrange another one.
 	game.coach.proof.clear()
 	game.coach.queue_job("solve",game.board.copy())
+	var replaced_hint: CoachSolver.Cancellation = game.coach.worker_cancellation
 	game.coach.preview_action(ChessRules.find_action(game.board,"a2h2"))
+	demand(replaced_hint != null and replaced_hint.requested(),"Changing trial cancels the old hint calculation, not only its publication")
 	game.coach.cancel_preview()
 	await settle()
 	demand(game.coach.proof.get("status","")=="proven","cancelled preview left guidance without a worker")
@@ -193,8 +195,10 @@ func run() -> void:
 	game.coach.restore({},audit.history,intent)
 	game.coach.ready_turn()
 	demand(game.coach.history_worker!=null,"stale-job fixture failed to start rebuild")
+	var obsolete_history: CoachSolver.Cancellation = game.coach.history_cancellation
 	var previous_applied: int = game.coach.rebuild_metrics.filter(func(item:Dictionary)->bool:return item.accepted).size()
 	game.coach.reset()
+	demand(obsolete_history != null and obsolete_history.requested(),"New session actively cancels obsolete history work")
 	game.coach.ready_turn()
 	await settle()
 	demand(game.coach.history.snapshots.size()==1,"old history worker changed a new same-position session")
@@ -212,10 +216,12 @@ func run() -> void:
 	game.profile.campaign.current_match = {"intent":{"mode":"guided","variant":"A","seed":17}}
 	game.coach.intent = {"mode":"guided","variant":"A","seed":17}
 	game.coach.set_mode("free")
-	demand(game.profile.campaign.current_match.intent=={"mode":"free","variant":"A","seed":17},"mode switch changed or failed to persist this match's fixed intent")
+	demand(game.profile.guide.mode=="free" and game.profile.campaign.current_match.intent=={"mode":"guided","variant":"A","seed":17} and game.coach.intent == game.profile.campaign.current_match.intent,"Preference persists while the full fixed opponent intent stays unchanged")
+	var next_match := EncounterMemory.begin_match(game.profile,false,"A")
+	demand(next_match.campaign.current_match.intent.mode == "free","New preference applies on the next deal")
 	await settle()
 	game.coach.open_box()
-	demand(game.choices.size()==6 and game.choices[5][0]=="棋规小棋盘","lesson library entry missing")
+	demand(game.choices.size()==6 and game.choices[5][0]=="老师的棋盘","lesson library entry missing")
 	game.choices[5][1].call()
 	demand(game.lessons.opened==1,"lesson library action did not reach the director")
 	game.coach.reset()

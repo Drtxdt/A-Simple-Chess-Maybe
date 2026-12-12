@@ -1,0 +1,102 @@
+{
+	"actual_losses": [],
+	"adapter": "headless",
+	"chapter2": {},
+	"checks": 39,
+	"coach_jobs": [
+		{
+			"latency_ms": 59,
+			"ms": 13,
+			"search_ms": 0,
+			"timeout": false
+		}
+	],
+	"completed": true,
+	"debt": 0.0,
+	"debug_bridge": true,
+	"engine": "4.7.2-stable (official)",
+	"executable": "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64.exe",
+	"failures": [],
+	"first_match": {},
+	"frame_outliers": [],
+	"history_jobs": [],
+	"mode": "headless",
+	"observer_note": "Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.",
+	"operations": [
+		{
+			"black": "e4b1",
+			"ms": 213.88,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "a2e2",
+			"ms": 193.202,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "d6c7",
+			"ms": 186.306,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "e2e5",
+			"ms": 210.63,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "c7b8",
+			"ms": 497.581,
+			"phase": "death_intro",
+			"stage": "startup"
+		},
+		{
+			"black": "e4h7",
+			"ms": 296.617,
+			"phase": "death",
+			"stage": "startup"
+		},
+		{
+			"black": "h7h3",
+			"ms": 85.584,
+			"phase": "revival",
+			"stage": "startup"
+		}
+	],
+	"performance": {},
+	"practice_count": 0,
+	"qa_shortened_motion": true,
+	"render_target": "none",
+	"save_snapshot_ms": {
+		"fps": 3177.00453857791,
+		"frames": 21,
+		"max_ms": 1.011,
+		"median_ms": 0.151,
+		"p95_ms": 0.776,
+		"p99_ms": 1.011,
+		"sample_seconds": 0.00661
+	},
+	"save_write_ms": {
+		"fps": 76.7462513110818,
+		"frames": 21,
+		"max_ms": 93.868,
+		"median_ms": 3.275,
+		"p95_ms": 43.255,
+		"p99_ms": 93.868,
+		"sample_seconds": 0.273629
+	},
+	"saved_fate": "",
+	"scope": "full_runtime",
+	"screenshots": [],
+	"slowest_observed_coach_search": {},
+	"slowest_observed_save": {},
+	"source_or_package": "source",
+	"startup": {
+		"ms": 0.0,
+		"rendered": false
+	},
+	"window": "(64, 64)"
+}

@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/counter_brass.tres" id="north_counter_brass"]
+[ext_resource type="Material" path="res://assets/materials/counter_ebony.tres" id="north_counter_ebony"]
+[ext_resource type="Material" path="res://assets/materials/v05_brass.tres" id="north_v05_brass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_hall_1_body.obj" id="north_v05_hall_1_body"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_hall_1_inlay.obj" id="north_v05_hall_1_inlay"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_mended.obj" id="north_v05_mended"]
+
+[node name="ReturnedPawn" type="Node3D"]
+
+[node name="Carving" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_hall_1_body")
+material_override = ExtResource("north_counter_ebony")
+
+[node name="Inlay" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_hall_1_inlay")
+material_override = ExtResource("north_counter_brass")
+
+[node name="RepairSeam" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_mended")
+material_override = ExtResource("north_v05_brass")

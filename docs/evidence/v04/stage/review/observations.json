@@ -1,0 +1,305 @@
+{
+  "observations": [
+    {
+      "actor": "",
+      "name": "title",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "arrival",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "souvenir",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "arrival",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "hall",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "arrival",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "lesson",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "tutorial",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "opening",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "opening",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "ink15",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "manifest",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "ink35",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "manifest",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "ink55",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "manifest",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "ink75",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "manifest",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "ink",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "death",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "01_counter_intro",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "introduction",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "02_counter_seated",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "03_counter_overhead",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "04_material_trials",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "05_return_targets",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "06_promotion",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "07_wave_15",
+      "paper_left": "(-0.274614, 0.145184, 1.520217)",
+      "paper_right": "(0.274614, 0.145184, 1.520217)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.150175054869684
+    },
+    {
+      "actor": "",
+      "name": "07_wave_35",
+      "paper_left": "(-0.285972, 0.181977, 1.27)",
+      "paper_right": "(0.285972, 0.181977, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.350167462277091
+    },
+    {
+      "actor": "",
+      "name": "07_wave_55",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.550321783264749
+    },
+    {
+      "actor": "",
+      "name": "07_wave_75",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.750679252400558
+    },
+    {
+      "actor": "move",
+      "name": "08_white_hand_0",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.520833333333333,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "08_white_hand_1",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.480351176470587,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "09_both_returned",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 1.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_24",
+      "paper_left": "(-0.464453, 0.581893, 0.110537)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.518146172839505,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_25",
+      "paper_left": "(-0.699, 0.117, -1.288)",
+      "paper_right": "(0.67602, 0.195009, -1.150979)",
+      "phase": "lost_found",
+      "progress": 0.666666666666665,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_26",
+      "paper_left": "(-0.294731, 0.431, -0.839)",
+      "paper_right": "(0.294731, 0.431, -0.839)",
+      "phase": "lost_found",
+      "progress": 0.5,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_27",
+      "paper_left": "(-0.68525, 0.126406, -1.27455)",
+      "paper_right": "(0.68525, 0.126406, -1.27455)",
+      "phase": "lost_found",
+      "progress": 0.5,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_28",
+      "paper_left": "(-0.24, 0.135, 1.27)",
+      "paper_right": "(0.699, 0.117, -1.288)",
+      "phase": "lost_found",
+      "progress": 0.12037037037037,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "11_receipt_choices",
+      "paper_left": "(-0.24, 0.135, 1.27)",
+      "paper_right": "(0.24, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 1.0,
+      "stage": "ending",
+      "transition_progress": 1.0
+    }
+  ],
+  "scope": "source GPU fixture/controller presentation; not native input or isolated performance"
+}

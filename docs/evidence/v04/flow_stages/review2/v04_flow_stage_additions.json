@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "case": "ordinary_rook",
+      "elapsed_seconds": 10.765,
+      "moves": [
+        "e4b7",
+        "h5g4",
+        "b7g2",
+        "g4f5",
+        "a2f2"
+      ],
+      "prop": {
+        "actor_performance": "",
+        "actor_progress": 1.0,
+        "position": [
+          -0.579999983310699,
+          0.790000021457672,
+          -0.600000023841858
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          3.14159274101257
+        ],
+        "visible": false
+      },
+      "reduced_motion": false
+    },
+    {
+      "case": "ordinary_rook",
+      "elapsed_seconds": 0.319,
+      "moves": [
+        "e4b7",
+        "h5g4",
+        "b7g2",
+        "g4f5",
+        "a2f2"
+      ],
+      "prop": {
+        "actor_performance": "",
+        "actor_progress": 1.0,
+        "position": [
+          -0.579999983310699,
+          0.790000021457672,
+          -0.600000023841858
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          3.14159274101257
+        ],
+        "visible": false
+      },
+      "reduced_motion": true
+    }
+  ],
+  "checks": 44,
+  "failures": [
+    "Prop continuation leaves the real terminal, rights, award and debt unchanged",
+    "Prop continuation leaves the real terminal, rights, award and debt unchanged"
+  ],
+  "scope": "Actual ending alignment choice and actual ordinary Qxb7 first victory/verdict/prop sequence, headless button/controller calls and isolated saves. No native input, GPU or visual fidelity claim."
+}

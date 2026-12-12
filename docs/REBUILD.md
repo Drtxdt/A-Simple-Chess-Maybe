@@ -1,19 +1,56 @@
-# Rebuilding 0.3.2
+# 离线重建 0.5.0
+
+以当前 feat/demo-05-until-the-king-dies 工作目录为准。仅检出旧提交 801e215 会丢掉随项目交付的本地源码和美术。Windows x64，Godot 4.7.2 和匹配的 Windows 导出模板，Python 3.10 以上。引擎与模板的路径和摘要见 tools/build-lock.json。安装在别处时设置 GODOT_EXE、GODOT_TEMPLATES。普通试玩只需 EXE。
+
+在 chess 目录执行以下命令。测试数据在 tests/runtime，产物在 builds。不要对正在运行的同名包重新导出。要同时保留多个包，可先用下一段的独立目录。
+
+~~~powershell
+Remove-Item Env:OPENAI_API_KEY -ErrorAction SilentlyContinue
+python -X utf8 tools/verify.py --import --runtime --jobs 5
+python -X utf8 tools/build.py --milestone Final --no-zip
+python -X utf8 tools/verify.py --only v05_register v05_north --packaged builds/A-Simple-Chess-Maybe-0.5.0-Final-Windows/A-Simple-Chess-Maybe.exe
+~~~
+
+另选一个未使用的目录名。白名单副本去除编辑器插件、导入缓存、用户档、开发环境、历史构建和 EXE。包含离线创作源、验收使用的冻结样本及隔离旧档。副本工程上一级的 source-files.sha256.json 保留原始输入摘要。构建后比较两个 build.json 的 source_files 映射和实际包清单。引擎编译场景可能重排实例 ID，分别记录可执行文件摘要。
+
+~~~powershell
+python -X utf8 tests/probes/rebuild_source.py offline05
+python -X utf8 builds/_verification/offline05/project/tools/build.py --milestone Final --no-zip
+~~~
+
+## 可选的美术再创作
+
+日常运行或打包都不需要这一步。使用独立副本，避免重写手工编辑的美术。Blender 5.3.1 的 art/NorthPass.blend 用 tools/blender_export.py 重导。art/bindery.py 会从头生成 art/KingTable.blend、国王的书与餐桌网格。需要重做旧场景时先运行 tools/author_scene.py，它包含第二章。然后按次序运行 tools/v05_art.py 和 tools/author_court.py，重新挂接角色、皮面簿、蜡烛、结尾与文案键。
+
+~~~powershell
+& D:/Blender/blender.exe --background --factory-startup --disable-autoexec art/NorthPass.blend --python-exit-code 1 --python tools/blender_export.py
+& D:/Blender/blender.exe --background --factory-startup --disable-autoexec --python-exit-code 1 --python art/bindery.py
+python -X utf8 tools/author_scene.py
+python -X utf8 tools/v05_art.py
+python -X utf8 tools/author_court.py
+~~~
+
+[当前证据与限制](evidence/v05/README.md) · [教材复建与抽样](evidence/v05/coach/README.md) · [木偶重导](evidence/v05/art/README.md) · [文案索引](TEXT.md)
+
+以下是旧版本构建记录。0.4 的分支、成绩和旧版程序名不适用于上述命令。
+
+# Rebuilding 0.4.0
 
 Windows x64, Godot 4.7.2, Python 3.10 or newer. Runtime and release builds have no network or audio dependency. The checked-in scenes, meshes and materials are complete; rebuilding needs no API key and makes no image-generation request.
 
-1. Use the patched working tree based on 8530be0 or extract the source archive to a writable directory. Open `project.godot` with Godot 4.7.2 and wait for imports. The source archive removes the optional editor bridge.
+1. Use the `feat/demo-04-lost-and-found` working tree, based on the verified 0.3.2 patch commit `6a64163`. Open `project.godot` with Godot 4.7.2 and wait for imports. No handoff archive is required.
 2. Set `GODOT_EXE` to the 4.7.2 Windows console executable and `GODOT_TEMPLATES` to its export-template directory. `tools/build-lock.json` records the exact engine and template hashes. Use the pinned binaries; a mismatch stops export.
-3. Run `python -X utf8 tools/verify.py`. It uses isolated test saves under `tests/runtime/`, never the normal player's profile.
+3. Run `python -X utf8 tools/verify.py --import --runtime`. It uses isolated test saves under `tests/runtime/`, never the normal player's profile.
 4. Run `python -X utf8 tools/coach_verify.py --full` for the fixed-seed 509 single-deviation and 256 consecutive-double-error acceptance, trace replay and long-game fixtures. This group takes longer than the quick suite. No handoff ZIP is needed.
 5. Run `python -X utf8 tools/build.py --no-zip`. The script creates a fresh allowlisted staging project and exports the Windows executable and metadata under `builds/`, without creating a ZIP.
-6. Run `python -X utf8 tools/verify.py --packaged builds/A-Simple-Chess-Maybe-0.3.2-Windows/A-Simple-Chess-Maybe.exe`, then `python -X utf8 tools/capture.py --out docs/evidence/v032_windows/gpu` on a GPU-capable Windows desktop. Script-driven render evidence and native mouse/keyboard evidence are reported separately.
-7. Only when a source archive is requested, run `python -X utf8 tools/package_source.py` for a source ZIP with a per-file SHA-256 manifest. Imported caches, saves, handoff documents, keys and editor plugins are excluded.
+6. Run `python -X utf8 tools/verify.py --packaged builds/A-Simple-Chess-Maybe-0.4.0-Windows/A-Simple-Chess-Maybe.exe --gpu` on a GPU-capable Windows desktop. Script-driven render evidence and native mouse/keyboard evidence are reported separately. Run GPU performance separately from all other Godot/search jobs.
+7. For a clean offline reconstruction, choose an unused name such as `check_04`. Run `python -X utf8 tests/probes/rebuild_source.py check_04`, then `python -X utf8 builds/_verification/check_04/project/tools/build.py --no-zip`. Compare both `build.json` files by the entire `source_files` mapping and verify each separate EXE digest. The clean copy has a sibling `source-files.sha256.json` manifest. The original workspace is the editable source. Retain the untracked models and controllers when transferring it.
+8. The four cohort lists, replay conditions and exact commands for the extra 500 and 1,200 ms comparisons are in [coach/BREADTH.md](evidence/v04/coach/BREADTH.md). The two additional measurement drivers are `tools/v04_presentation.py matrix` and `tools/v04_presentation.py timing`. Each needs `--packaged` pointing at the EXE and `--out` pointing at a fresh project subdirectory. Timing must run alone. See [release evidence](evidence/v04/home/README.md) for captures and limits.
 
 The exported `build.json` identifies every staged source asset and the executable hash. Our clean rebuilds have identical production inputs but different instance `node_ids` arrays in compiled Godot scenes; the rest of those resources and the engine prefix match. They are not claimed to be byte-identical EXEs. Compare the source hashes and rerun behavior checks; the detailed byte comparison is retained with the rebuild evidence.
 
-Use the source ZIP for byte-level comparisons against its manifest: it preserves the captured source bytes. Git keeps the repository's LF normalization for source text, which can change file hashes when checking out Windows-authored files. Evidence files are exempt from that normalization so their raw logs, images and recorded checksums survive a checkout unchanged.
+Use the materialized clean copy for byte-level comparisons against its manifest. Git keeps the repository's LF normalization for source text, which can change file hashes when checking out Windows-authored files. Evidence files are exempt from that normalization so their raw logs, images and recorded checksums survive a checkout unchanged.
 
-Art authoring is optional: `tools/carving.py` and `tools/author_scene.py` reproduce authored resources using the Python standard library. Optional screenshot analysis uses Pillow. Do not regenerate assets merely to run or export the project.
+Art authoring is optional: `tools/carving.py`, `tools/author_scene.py`, `tools/stage_workshop.py` and `tools/author_lost_found.py` reproduce authored resources using the Python standard library. The full scene author calls the second-chapter author. Optional screenshot analysis uses Pillow. Do not regenerate assets merely to run or export the project.
 
-All reports under `docs/evidence/v03/` label their source/build and scope. Historical M0 probes use an isolated 0.2 rules copy; production acceptance uses the current rules and opponent. Human first-time playtesting remains a separate, explicitly unverified item until a person completes the playtest card.
+Current reports are under `docs/evidence/v04/`; v03 and v032 reports remain historical. The fixed old double-deviation baseline uses an isolated 0.3.2 copy; current continuation acceptance uses current rules and policy from the original cut point. Human first-time playtesting remains explicitly unverified until a person completes the playtest card.

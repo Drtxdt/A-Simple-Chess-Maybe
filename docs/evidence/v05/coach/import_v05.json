@@ -1,0 +1,9 @@
+{
+  "accepted": 1665,
+  "positions": 3097,
+  "pruned": 4644,
+  "rejected": [],
+  "retained": 3563,
+  "sha256": "b2f947142f25ca6fdfa4a57a9d5bf79311c1000acbd0d2cdcb378a7f4c92dbc1",
+  "visited_edges": 29239
+}

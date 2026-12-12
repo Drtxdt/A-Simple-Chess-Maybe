@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL title
+FAIL proof
+FAIL title
+FAIL proof
+{"checks":108,"failures":["title","proof","title","proof"],"views":[{"hints":["车守住这一列，挪到 d7 等他先动。","让王走到 f3，帮车封住对方的退路。","拿起亮着的棋，落到棋影。"],"moves":["d8d7","e2e1","f4f3","e1f1","d7d1"],"overhead":false,"phase":"mate_view","warning":"只剩王和一枚炮，落定就会和棋。留着车还能将死。"},{"hints":["车守住这一列，挪到 d7 等他先动。","让王走到 f3，帮车封住对方的退路。","拿起亮着的棋，落到棋影。"],"moves":["d8d7","e2e1","f4f3","e1f1","d7d1"],"overhead":true,"phase":"mate_view","warning":"只剩王和一枚炮，落定就会和棋。留着车还能将死。"}]}

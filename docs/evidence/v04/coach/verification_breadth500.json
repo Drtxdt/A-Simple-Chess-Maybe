@@ -1,0 +1,99 @@
+{
+  "started_epoch": 1797061973.866944,
+  "completed_epoch": 1797062395.0396118,
+  "budget_ms": 500,
+  "jobs": 4,
+  "source_sha256": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/chess_ai.gd": "124c4caca6fc6a75ebcdb6717df724cc26befd6c17718af2cb8b44c184999b07",
+    "scripts/core/opponent_policy.gd": "d4052236ec3d0bc78d76e50919a6abe3730eb04370d59eef4f96eb5130f483b0",
+    "scripts/core/coach_solver.gd": "8f06d10a5ec3bc2bbb1d195e26f8441ead079dd3851c8dcc1b1b4ee0789ea7b7",
+    "scripts/core/coach_session.gd": "3801d6766ae1b093369e5c81ac91657bab158f1ff71d25c0d17dcf37ee2e82bf",
+    "scripts/core/coach_history.gd": "e68efa4cb453a318989cc064052f7cbfeddc45da214fc1b9705de43ed17202c3",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "assets/data/coach_proofs_v04.json": "234e75a4311602683f01da0470785d4ff90e5eea8c7e552df5e40e022a1f988e",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc"
+  },
+  "source_unchanged": true,
+  "evaluation_sha256": {
+    "tests/v04_coach_frozen.gd": "8a21a58d2854ec156401f117acb41bda6441a4e4e699d1bace0383b438c80622",
+    "tests/v04_coach_replay.gd": "74e09cada721b856eed2a3320c66d619c6435d56105a9d8f2e5a5d241983c4e9",
+    "tools/v04_coach_verify.py": "de8322ac07d2dd683afe795d65d1408fd47b72f8763ed08a8565954070166f91"
+  },
+  "fixtures_sha256": {
+    "fixed": "c6ec0de2baee1998a084e83b1e2b419a5508fbe68d24c517a95eb3dda0eb6785",
+    "19283503": "17f88b8748f0ed18af3efd625b7a9c5de6addd33d4dae928a767dad4c9ff0910",
+    "19283504": "98e195c8b900e79cb692402e193431bec49c80ea1696e4a04c22086b1431d43e",
+    "19283505": "e1a1dc369d3748dc4ebf873ed344b900adb1d5af2bc2b1bc00ae8d1f59bfcdb2"
+  },
+  "generation_source_sha256": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/chess_ai.gd": "102697057179b9a96282f99e7d8c60d0391238fd1ee70d7a28a2f17475ebc53f",
+    "scripts/core/opponent_policy.gd": "e860dbfdab8d8c9c21d8d496d54acd163a3a18ab38da4bb0eec8060867121abb",
+    "scripts/core/coach_solver.gd": "bf88504f96ce88933baecf07776831311543c88725212ec086a25748d4e44baa",
+    "scripts/core/coach_session.gd": "246e5d98a34fbbc0327d5c23a2ca1e755c5f6bcc087c699290b1082fb00ae8b6",
+    "scripts/core/coach_history.gd": "4cb18d1aa81a8fd3bf8fbe740b118a0fe1f1a235bbc35c3391221320101438e6",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "assets/data/coach_proofs_v04.json": "1451d27e0dcb3526b527e6fe9a1df5fc0cc9c504773baf3d3fa1728b66ed9400",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc"
+  },
+  "changed_since_freeze": [
+    "scripts/core/chess_ai.gd",
+    "scripts/core/opponent_policy.gd",
+    "scripts/core/coach_solver.gd",
+    "scripts/core/coach_session.gd",
+    "scripts/core/coach_history.gd",
+    "assets/data/coach_proofs_v04.json"
+  ],
+  "training_resource_unchanged": false,
+  "results": [
+    {
+      "name": "evaluate_breadth500_fixed",
+      "passed": true,
+      "seconds": 289.4,
+      "returncode": 0,
+      "in_place": 100,
+      "cases": 256,
+      "failures": [],
+      "replay_passed": true
+    },
+    {
+      "name": "evaluate_breadth500_19283503",
+      "passed": true,
+      "seconds": 339.311,
+      "returncode": 0,
+      "in_place": 121,
+      "cases": 256,
+      "failures": [],
+      "replay_passed": true
+    },
+    {
+      "name": "evaluate_breadth500_19283504",
+      "passed": true,
+      "seconds": 301.117,
+      "returncode": 0,
+      "in_place": 107,
+      "cases": 256,
+      "failures": [],
+      "replay_passed": true
+    },
+    {
+      "name": "evaluate_breadth500_19283505",
+      "passed": true,
+      "seconds": 319.655,
+      "returncode": 0,
+      "in_place": 118,
+      "cases": 256,
+      "failures": [],
+      "replay_passed": true
+    }
+  ]
+}

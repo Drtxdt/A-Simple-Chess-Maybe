@@ -91,23 +91,33 @@ func to_dict() -> Dictionary:
 	return {"snapshots":snapshots.duplicate(true),"checkpoint":checkpoint.duplicate(true),
 		"nearest_anchor":nearest_anchor.duplicate(true),"branches":branches.duplicate(true),"decision":decision}
 
-static func from_dict(data: Dictionary) -> CoachHistory:
+static func from_dict(data: Dictionary,cancellation: CoachSolver.Cancellation = null) -> CoachHistory:
 	var history := CoachHistory.new()
 	var entries: Variant = data.get("snapshots",[])
 	if entries is Array:
 		for raw: Variant in entries:
-			var normalized := _normalize(raw)
+			if cancellation != null and cancellation.requested(): return CoachHistory.new()
+			var normalized := _normalize(raw,cancellation)
 			if not normalized.is_empty(): history.snapshots.append(normalized)
 	while history.snapshots.size() > CAPACITY: history.snapshots.pop_front()
 	for key: String in ["checkpoint","nearest_anchor"]:
-		history.set(key,_normalize(data.get(key,{})))
+		if cancellation != null and cancellation.requested(): return CoachHistory.new()
+		history.set(key,_normalize(data.get(key,{}),cancellation))
 	if data.get("branches",[]) is Array: history.branches = data.get("branches",[]).duplicate(true).slice(-4)
 	history.decision = maxi(0,int(data.get("decision",0)))
 	return history
 
 ## The first recoverable decision is the actual board after the opening pair.
 ## Only the canonical exchange grants a loan. Reject unverified openings.
-static func decision_origin(log: Array) -> BoardState:
+static func decision_origin(log: Array,meta: Dictionary = {}) -> BoardState:
+	if meta.get("chapter","") == "court": return ChessRules.court_opening()
+	if meta.get("chapter","") == "lost_found":
+		if meta.get("origin_ply",-1) != 0 or not meta.get("origin") is Dictionary: return null
+		# Loaded only for chapter records; avoids a script dependency cycle with
+		# the campaign's SaveStore validation. No untrusted arbitrary FEN is used.
+		var campaign: Script = load("res://scripts/core/lost_found_campaign.gd")
+		if not campaign.valid_origin(str(meta.get("fixture","")),meta.origin): return null
+		return BoardState.from_dict(meta.origin)
 	if log.size() < 2: return null
 	if log.slice(0,2) == Prologue.COUNTER: return Prologue.checkpoint()
 	if not OpeningFreedom.is_plain(log): return null
@@ -119,14 +129,20 @@ static func decision_origin(log: Array) -> BoardState:
 		board = ChessRules.apply_unchecked(board,action,true)
 	return board
 
-static func _normalize(raw: Variant) -> Dictionary:
+static func decision_offset(meta: Dictionary = {}) -> int:
+	return 0 if meta.get("chapter","") in ["court","lost_found"] else 2
+
+static func _normalize(raw: Variant,cancellation: CoachSolver.Cancellation = null) -> Dictionary:
+	if cancellation != null and cancellation.requested(): return {}
 	if not raw is Dictionary or not raw.get("state",{}) is Dictionary: return {}
 	var board := BoardState.from_dict(raw.get("state",{}))
 	if board == null or not raw.get("move_log",[]) is Array or not raw.get("intent",{}) is Dictionary: return {}
 	var log: Array = raw.get("move_log",[])
-	var replayed := decision_origin(log)
+	var meta: Dictionary = raw.get("meta",{}) if raw.get("meta",{}) is Dictionary else {}
+	var replayed := decision_origin(log,meta)
 	if replayed == null: return {}
-	for code: Variant in log.slice(2):
+	for code: Variant in log.slice(decision_offset(meta)):
+		if cancellation != null and cancellation.requested(): return {}
 		if not code is String or ChessRules.evaluate_outcome(replayed) != "": return {}
 		var action := ChessRules.find_action(replayed,code)
 		if action.is_empty(): return {}

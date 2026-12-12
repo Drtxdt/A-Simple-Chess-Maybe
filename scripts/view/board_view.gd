@@ -19,6 +19,9 @@ var wash_origin := -1
 var wave_done: Dictionary = {}
 var selected_square: int = -1
 var presentation_epoch := 0
+var return_sources: Dictionary = {}
+var counter_style := false
+var returned_squares: Dictionary = {}
 
 @onready var piece_root: Node3D = $Pieces
 @onready var marker_root: Node3D = $Markers
@@ -46,14 +49,23 @@ func pick(camera: Camera3D, screen: Vector2) -> int:
 	# Treat the visible upper half as a handle. Plane picking by itself puts
 	# a click on the king's cross a full rank behind its actual base.
 	if camera.rotation.x > -1.25:
+		var closest := -1
+		var closest_depth := INF
 		for key: int in pieces:
 			if key == selected_square: continue
 			var kind := absi(state.cells[key])
-			var h: float = [.0,.335,.48,.55,.416,.61,.71,.155][kind]
+			var h: float = [.0,.367,.48,.572,.436,.62,.727,.155,.155][kind]
 			var low := camera.unproject_position(to_global(point(key)+Vector3.UP*.075))
 			var high := camera.unproject_position(to_global(point(key)+Vector3.UP*h))
 			var r := low.distance_to(camera.unproject_position(to_global(point(key)+Vector3(.092,.075,0))))
-			if Geometry2D.get_closest_point_to_segment(screen,low,high).distance_to(screen) < r: return key
+			if Geometry2D.get_closest_point_to_segment(screen,low,high).distance_to(screen) < r:
+				# Tall handles overlap in the seated view. The visible front piece
+				# owns that pixel, regardless of the dictionary's square order.
+				var depth := -camera.to_local(to_global(point(key)+Vector3.UP*h*.5)).z
+				if depth < closest_depth:
+					closest = key
+					closest_depth = depth
+		if closest >= 0: return closest
 	var origin := to_local(camera.project_ray_origin(screen))
 	var direction := global_transform.basis.inverse()*camera.project_ray_normal(screen)
 	if absf(direction.y) < 0.001:
@@ -73,15 +85,21 @@ func _clear(parent: Node) -> void:
 		parent.remove_child(child)
 		child.queue_free()
 
-func _piece(piece: int) -> Node3D:
+func _piece(piece: int, repaired: bool = false) -> Node3D:
 	var key := ("" if family == "hall" else family+"/") + "%s_%d" % ["white" if piece > 0 else "black",absi(piece)]
+	if repaired and absi(piece) == ChessRules.PAWN: key = ("white" if piece > 0 else "black")+"_return_1"
 	if not cache.has(key):
 		cache[key] = load("res://scenes/pieces/"+key+".tscn")
 	var instance: Node3D = cache[key].instantiate()
+	if counter_style and absi(piece) not in [ChessRules.CANNON,ChessRules.XIANGQI_HORSE]:
+		for mesh: MeshInstance3D in instance.find_children("*","MeshInstance3D",true,false):
+			if mesh.name != "RepairSeam": mesh.material_override = load("res://assets/materials/counter_"+("brass" if mesh.name == "Inlay" else ("ivory" if piece > 0 else "ebony"))+".tres")
 	instance.scale = Vector3.ONE*0.79
 	return instance
 
 func set_family(theme: String) -> void:
+	var restyle := counter_style != (theme == "counter")
+	counter_style = theme == "counter"
 	var chosen := theme if theme in ["ink","death"] else "hall"
 	$Scroll.visible = chosen == "ink"
 	$Ossuary.visible = chosen == "death"
@@ -89,13 +107,20 @@ func set_family(theme: String) -> void:
 	$Inlay.visible = chosen == "hall"
 	for i in range(8):
 		var tone := Color(.27,.15,.095) if chosen == "ink" else (Color(.62,.88,.92) if chosen == "death" else Color(.96,.81,.55))
-		get_node("File"+str(i)).modulate = tone
-		get_node("Rank"+str(i)).modulate = tone
+		for prefix in ["File","Rank"]:
+			var coord: Label3D = get_node(prefix+str(i))
+			coord.modulate = tone
+			coord.outline_modulate = Color(.84,.76,.55) if chosen == "ink" else Color(.07,.045,.03)
+			if not coord.has_meta("original_label"):
+				coord.set_meta("original_label",coord.font_size)
+				coord.font_size = roundi(coord.font_size*1.32)
+				coord.outline_size = maxi(coord.outline_size,6)
 	for i in range(64):
 		var tile := get_node("Square_%d_%d" % [i%8,i/8]) as MeshInstance3D
+		tile.material_override = load("res://assets/materials/counter_"+("smoked" if (i%8+i/8)%2 == 0 else "maple")+".tres") if counter_style else load("res://assets/materials/"+("dark" if (i%8+i/8)%2 == 0 else "light")+".tres")
 		tile.position.y = .25
 		tile.scale = Vector3(.947,.9,.947) if chosen == "death" else Vector3.ONE
-	if family == chosen and wash_origin < 0: return
+	if family == chosen and wash_origin < 0 and not restyle: return
 	var just_washed := wash_origin >= 0 and chosen == "ink"
 	family = chosen
 	wash_origin = -1
@@ -156,7 +181,7 @@ func present(next: BoardState) -> void:
 	for index in range(64):
 		if next.cells[index] == 0:
 			continue
-		var piece := _piece(next.cells[index])
+		var piece := _piece(next.cells[index],returned_squares.has(index))
 		piece.name = "Piece_"+ChessRules.coord(index)
 		piece.position = point(index)
 		piece_root.add_child(piece)
@@ -200,10 +225,25 @@ func highlight(source: int,moves: Array,guide: int = -1) -> void:
 	for move: Dictionary in moves:
 		var capture: bool = state.cells[move.to] != 0 or bool(move.get("ep",false))
 		var dot := Color(.05,.38,.36,.96) if family == "ink" else Color(.94,.75,.36,.97)
-		marker(move.to,Color(.88,.24,.075,.95) if capture else dot,capture,1.13 if capture else .43)
+		if move.get("kind","") == "return_pawn":
+			# A punched ticket has a narrow outer rim. No colour-only cues.
+			marker(move.to,Color(.84,.70,.39,.86),true,.42)
+		else:
+			marker(move.to,Color(.28,.74,.72,.97) if counter_style and capture else (Color(.88,.24,.075,.95) if capture else dot),capture,1.13 if capture else .43)
 	if guide >= 0:
 		marker(guide,Color(.74,.24,.04,.99) if family == "ink" else Color(.65,.94,.84,.98),true,1.12)
 	show_threat()
+
+static func horse_leg(source: int, target: int) -> int:
+	var dx := target%8-source%8
+	var dz := target/8-source/8
+	return source + (signi(dx) if absi(dx)==2 else 8*signi(dz))
+
+func horse_path(source: int, target: int, color: Color) -> void:
+	var leg := horse_leg(source,target)
+	line(source,leg,color)
+	line(leg,target,color)
+	marker(leg,Color(.78,.36,.11,.92),true,.76)
 
 func show_threat() -> void:
 	if state == null:
@@ -214,6 +254,9 @@ func show_threat() -> void:
 			continue
 		for source: int in ChessRules.attackers(state,king,-side):
 			marker(king,Color(.85,.21,.12,.65),true)
+			if absi(state.cells[source]) == ChessRules.XIANGQI_HORSE:
+				horse_path(source,king,Color(.79,.19,.083))
+				continue
 			line(source,king)
 			if absi(state.cells[source]) == ChessRules.CANNON:
 				var dx := signi(king%8-source%8)
@@ -246,47 +289,98 @@ func brush(source: int, target: int, white: bool) -> void:
 		if state.cells[scan] != 0: marker(scan,Color(.83,.36,.086,.96),true,1.14)
 		scan += step
 
+# Drive the displaced piece and the landing from the same clock. The victim
+# is the original scene instance, including on en passant. A new presentation
+# invalidates the entire pose and the accompanying impressions.
+func _capture(action: Dictionary) -> Dictionary:
+	var cell := int(action.to) - state.turn*8 if action.get("ep",false) else int(action.to)
+	if not pieces.has(cell): return {}
+	var victim: Node3D = pieces[cell]
+	var origin := point(cell)
+	var edge := Vector3(signf(origin.x)*2.65,HEIGHT-.04,origin.z*.92)
+	if state.cells[cell] == ChessRules.ROOK and ChessRules.uci(action) == "e4b7":
+		edge = to_local(get_parent().to_global(Vector3(1.32,.14,-.22)))
+	var imprint := MarkerScene.instantiate() as Node3D
+	imprint.position = origin+Vector3.UP*.014
+	var mesh: MeshInstance3D = imprint.get_node("Disc")
+	mesh.material_override = mesh.material_override.duplicate()
+	var tone := Color(.95,.71,.34,.83)
+	if family == "death": tone = Color(.53,.86,.92,.83)
+	elif family == "ink": tone = Color(.065,.12,.12,.8)
+	elif counter_style: tone = Color(.21,.40,.54,.85)
+	mesh.material_override.set_shader_parameter("color",tone)
+	mesh.material_override.set_shader_parameter("ring",family != "ink")
+	marker_root.add_child(imprint)
+	imprint.hide()
+	return {"piece":victim,"origin":origin,"edge":edge,"scale":victim.scale,"imprint":imprint,
+		"height":[0.,.36,.46,.5,.42,.56,.66,.14,.14][absi(state.cells[cell])]}
+
+func _displace(capture: Dictionary, weight: float) -> void:
+	if capture.is_empty() or weight <= 0.0: return
+	var victim: Node3D = capture.piece
+	var axis: Vector3 = (capture.edge-capture.origin).normalized()
+	var roll := smoothstep(.0,.55,weight)
+	var slide := 1.0-pow(1.0-weight,2.0)
+	var lift := sin(PI*weight)*(.12+float(capture.height)*.87)
+	victim.position = capture.origin.lerp(capture.edge,slide) + Vector3.UP*(lift+.11*roll)
+	victim.rotation.z = -signf(axis.x)*roll*1.43
+	victim.rotation.y = roll*.18
+	var retire := smoothstep(.80,1.0,weight)
+	victim.scale = capture.scale*(1.-.98*retire)
+	victim.visible = weight < 1.
+	var mark: Node3D = capture.imprint
+	mark.show()
+	var radius := .32+weight*(1.45 if family=="death" else .74)
+	mark.scale = Vector3(radius,1.,radius)
+
 func animate_action(action: Dictionary,next: BoardState,quick: bool = false) -> void:
 	var animation_epoch := presentation_epoch
 	clear_preview()
 	rook_choice.hide()
 	_clear(marker_root)
 	_clear(path_root)
+	if action.get("kind", "") == "return_pawn":
+		await animate_return(action,next,null,quick)
+		return
 	var source: int = action.from
 	var target: int = action.to
 	if not pieces.has(source):
 		present(next)
 		return
 	var moving: Node3D = pieces[source]
-	if action.get("kind","") == "cannon":
+	if action.get("kind","") in ["cannon","horse"]:
 		piece_root.remove_child(moving)
 		moving.queue_free()
-		moving = _piece(signi(state.cells[source])*ChessRules.CANNON)
+		moving = _piece(next.cells[target])
 		moving.position = point(source)
 		piece_root.add_child(moving)
 		pieces[source] = moving
-	var is_ink: bool = action.get("kind","") == "cannon" or absi(state.cells[source]) == ChessRules.CANNON
+	var is_horse: bool = absi(next.cells[target]) == ChessRules.XIANGQI_HORSE
+	var is_ink: bool = absi(next.cells[target]) == ChessRules.CANNON
+	if is_horse and not quick:
+		horse_path(source,target,Color(.75,.22,.10))
 	if is_ink and not quick:
 		brush(source,target,state.cells[source] > 0)
 		marker(source,Color(.75,.22,.10,.88),true,1.13)
-	var duration := .07 if quick else (.74 if is_ink else .43)
-	var lift := (.71 if is_ink else .24)
+	var capture := _capture(action)
+	var duration := .07 if quick else (.74 if is_ink else (.43 if capture.is_empty() else .64))
+	var lift := .79 if is_horse or is_ink or absi(state.cells[source]) == ChessRules.KNIGHT else (.24 if capture.is_empty() else .55)
 	active_tween = create_tween()
 	active_tween.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
 	active_tween.tween_property(moving,"position",point(source,HEIGHT+lift),duration*.25)
-	active_tween.tween_property(moving,"position",point(target,HEIGHT+lift),duration*.55)
+	if is_horse:
+		active_tween.tween_property(moving,"position",point(horse_leg(source,target),HEIGHT+lift),duration*.21)
+		active_tween.tween_property(moving,"position",point(target,HEIGHT+lift),duration*.34)
+	else:
+		active_tween.tween_property(moving,"position",point(target,HEIGHT+lift),duration*.55)
+	if not capture.is_empty():
+		# Start clearing the landing square while the attacker is in flight.
+		active_tween.parallel().tween_method(func(t:float)->void: _displace(capture,t),0.,1.,duration*.51).set_delay(duration*.16).set_trans(Tween.TRANS_LINEAR)
 	active_tween.tween_property(moving,"position",point(target),duration*.20)
 	var motion := active_tween
 	while motion.is_valid() and motion.is_running() and presentation_epoch == animation_epoch:
 		await get_tree().process_frame
 	if presentation_epoch != animation_epoch: return
-	var captured := target-int(signi(state.cells[source]))*8 if action.get("ep",false) else target
-	if pieces.has(captured) and not quick and not is_ink:
-		var burst := BurstScene.instantiate() as Node3D
-		burst.position = point(captured,HEIGHT+.22)
-		effect_root.add_child(burst)
-		burst.get_node("Particles").emitting = true
-		get_tree().create_timer(1.2,false).timeout.connect(burst.queue_free)
 	present(next)
 
 func fast_forward() -> void:
@@ -296,8 +390,11 @@ func fast_forward() -> void:
 
 func animate_with_actor(action: Dictionary,next: BoardState,actor: OpponentActor,quick: bool = false,previous_square: int = -1) -> void:
 	var animation_epoch := presentation_epoch
-	if quick or not pieces.has(int(action.from)):
-		await animate_action(action,next,true)
+	if action.get("kind", "") == "return_pawn":
+		await animate_return(action,next,actor,quick)
+		return
+	if quick or not pieces.has(int(action.from)) or action.get("kind","") in ["cannon","horse"]:
+		await animate_action(action,next,quick)
 		return
 	clear_preview()
 	rook_choice.hide()
@@ -306,6 +403,11 @@ func animate_with_actor(action: Dictionary,next: BoardState,actor: OpponentActor
 	var source := int(action.from)
 	var target := int(action.to)
 	var moving: Node3D = pieces[source]
+	if absi(state.cells[source]) == ChessRules.XIANGQI_HORSE:
+		horse_path(source,target,Color(.75,.22,.10))
+	if absi(state.cells[source]) == ChessRules.CANNON or action.get("kind","") == "cannon":
+		brush(source,target,state.cells[source] > 0)
+	var capture := _capture(action)
 	var remembered := previous_square >= 0
 	var previous := to_global(point(previous_square)) if remembered else Vector3.INF
 	var performance := actor.perform_move(to_global(point(source)),to_global(point(target)),1.0,previous,actor.contact_height_for(moving))
@@ -323,11 +425,11 @@ func animate_with_actor(action: Dictionary,next: BoardState,actor: OpponentActor
 			adjusted = maxf(duration*.515,elapsed-hold)
 		var progress := clampf(adjusted/duration,0.0,1.0)
 		actor.progress = progress
+		_displace(capture,clampf((progress-.52)/.26,0.,1.))
 		if progress >= .34 and progress < .78:
 			moving.global_position = actor.carried_position()
 		elif progress >= .78:
 			moving.position = point(target)
-			if pieces.has(target): pieces[target].hide()
 	actor.cancel_performance()
 	present(next)
 	if remembered:
@@ -360,7 +462,8 @@ func show_preview(next: BoardState, action: Dictionary, analysis: Dictionary) ->
 		if next.cells[index] == state.cells[index]: continue
 		if pieces.has(index): pieces[index].hide()
 		if next.cells[index] != 0: ghost(next.cells[index], index)
-	dashed(action.from, action.to, Color(.24,.48,.40,.9))
+	if action.get("kind", "") != "return_pawn": dashed(action.from, action.to, Color(.24,.48,.40,.9))
+	else: show_return_source(state.turn)
 	for guard: int in analysis.get("guards", []):
 		marker(guard, Color(.72,.32,.14,.9), true)
 		line(guard, action.to, Color(.72,.32,.14))
@@ -401,10 +504,79 @@ func dashed(source: int, target: int, color: Color) -> void:
 func hint_ghost(action: Dictionary) -> void:
 	clear_preview()
 	if action.is_empty(): return
+	if action.get("kind", "") == "return_pawn":
+		ghost(state.turn*ChessRules.PAWN,action.to)
+		show_return_source(state.turn)
+		return
 	var kind: int = state.cells[action.from]
 	if action.get("kind", "") == "cannon": kind = signi(kind) * ChessRules.CANNON
+	if action.get("kind", "") == "horse": kind = signi(kind) * ChessRules.XIANGQI_HORSE
 	ghost(kind, action.to)
-	dashed(action.from, action.to, Color(.31,.53,.41))
+	if absi(kind)==ChessRules.XIANGQI_HORSE:
+		horse_path(action.from,action.to,Color(.31,.53,.41))
+	else:
+		dashed(action.from, action.to, Color(.31,.53,.41))
+
+func show_return_source(side: int) -> void:
+	if not return_sources.has(side): return
+	var slot: Node3D = return_sources[side]
+	if slot.has_node("Halo"): slot.get_node("Halo").show()
+
+func animate_return(action: Dictionary, next: BoardState, actor: OpponentActor, quick: bool) -> void:
+	var epoch := presentation_epoch
+	var side := state.turn
+	var target := int(action.to)
+	var man := _piece(side*ChessRules.PAWN,true)
+	piece_root.add_child(man)
+	var source := point(target,HEIGHT+.5)
+	var slot: Node3D = return_sources.get(side)
+	if slot != null:
+		source = to_local(slot.global_position)
+		if slot.has_node("Pawn"): slot.get_node("Pawn").hide()
+	man.position = source
+	# The worn edge always faces the original owner after crossing the board edge.
+	man.rotation.y = PI if side == 1 else 0.0
+	if quick:
+		present(next)
+		return
+	if actor != null:
+		# He first checks the physical half-ticket, then reaches for its pawn.
+		if slot != null and slot.has_node("Ticket"):
+			var ticket: Node3D = slot.get_node("Ticket")
+			var resting := ticket.transform
+			var inspect := actor.perform_move(ticket.global_position,ticket.global_position+Vector3(0,.09,-.06),.8,Vector3.INF,.025)
+			inspect.pause()
+			var examined := 0.0
+			while examined < .8:
+				await get_tree().process_frame
+				if presentation_epoch != epoch: ticket.transform = resting; return
+				if get_tree().paused: continue
+				examined += get_process_delta_time()
+				actor.progress = clampf(examined/.8,0.0,1.0)
+				if actor.progress >= .34 and actor.progress < .78: ticket.global_position = actor.carried_position()
+				elif actor.progress >= .78: ticket.transform = resting
+			ticket.transform = resting
+			actor.cancel_performance()
+		var motion := actor.perform_move(to_global(source),to_global(point(target)),1.55,Vector3.INF,actor.contact_height_for(man))
+		motion.pause()
+		var elapsed := 0.0
+		while elapsed < 1.70:
+			await get_tree().process_frame
+			if presentation_epoch != epoch: return
+			if get_tree().paused: continue
+			elapsed += get_process_delta_time()
+			actor.progress = clampf(elapsed/1.70,0.0,1.0)
+			if actor.progress >= .34 and actor.progress < .78: man.global_position = actor.carried_position()
+			elif actor.progress >= .78: man.position = point(target)
+		actor.cancel_performance()
+	else:
+		active_tween = create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+		active_tween.tween_property(man,"position",source+Vector3.UP*.36,.20)
+		active_tween.tween_property(man,"position",point(target,HEIGHT+.36),.52)
+		active_tween.tween_property(man,"position",point(target),.23)
+		while active_tween.is_valid() and active_tween.is_running() and presentation_epoch == epoch:
+			await get_tree().process_frame
+	if presentation_epoch == epoch: present(next)
 
 func show_rook_choice(square: int) -> void:
 	rook_choice.position = point(square) + Vector3(0, .42, .40)

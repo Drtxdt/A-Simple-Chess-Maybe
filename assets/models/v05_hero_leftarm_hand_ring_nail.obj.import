@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://mgapqb603hsg"
+path="res://.godot/imported/v05_hero_leftarm_hand_ring_nail.obj-71fb1b062ebf100b7df9598211d525fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/v05_hero_leftarm_hand_ring_nail.obj-71fb1b062ebf100b7df9598211d525fa.mesh"]
+
+source_file="res://assets/models/v05_hero_leftarm_hand_ring_nail.obj"
+dest_files=["res://.godot/imported/v05_hero_leftarm_hand_ring_nail.obj-71fb1b062ebf100b7df9598211d525fa.mesh", "res://.godot/imported/v05_hero_leftarm_hand_ring_nail.obj-71fb1b062ebf100b7df9598211d525fa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

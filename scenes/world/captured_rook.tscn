@@ -1,0 +1,23 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_4.tscn" id="1"]
+[ext_resource type="Font" path="res://assets/fonts/Reading.tres" id="2"]
+
+[node name="CapturedRook" type="Node3D"]
+
+scale = Vector3(0.395,0.395,0.395)
+
+[node name="Rook" instance=ExtResource("1") parent="."]
+position = Vector3(0.00000, -0.24000, 0.00000)
+
+[node name="BottomSeal" type="Label3D" parent="."]
+text = "炮"
+font = ExtResource("2")
+font_size = 120
+pixel_size = 0.00225
+position = Vector3(0.00000, -0.24500, 0.00000)
+rotation = Vector3(1.57080, 0.00000, 0.00000)
+modulate = Color(0.63,0.056,0.012,1)
+outline_size = 0
+double_sided = false
+no_depth_test = false
+cast_shadow = 0

@@ -10,6 +10,11 @@ var halfmove: int = 0
 var fullmove: int = 1
 var white_relic: int = 0
 var black_relic: int = 0
+## The ruleset survives opening the last box. Each side can spend its single
+## box on either a rook/cannon or a bishop/blocked horse transaction.
+var court: bool = false
+var white_box: int = 0
+var black_box: int = 0
 ## One fixed, previously captured pawn per enabled side; captures never refill it.
 var white_ticket: int = 0
 var black_ticket: int = 0
@@ -30,6 +35,9 @@ func copy() -> BoardState:
 	other.fullmove = fullmove
 	other.white_relic = white_relic
 	other.black_relic = black_relic
+	other.court = court
+	other.white_box = white_box
+	other.black_box = black_box
 	other.white_ticket = white_ticket
 	other.black_ticket = black_ticket
 	other.repetition = repetition.duplicate()
@@ -44,6 +52,9 @@ func to_dict() -> Dictionary:
 	# Preserve the exact legacy serialization when no reserve remains.
 	if white_ticket != 0: result.white_ticket = white_ticket
 	if black_ticket != 0: result.black_ticket = black_ticket
+	if court: result.court = true
+	if white_box != 0: result.white_box = white_box
+	if black_box != 0: result.black_box = black_box
 	return result
 
 static func from_dict(data: Dictionary) -> BoardState:
@@ -52,7 +63,7 @@ static func from_dict(data: Dictionary) -> BoardState:
 	if not raw is Array or raw.size() != 64:
 		return null
 	for i in range(64):
-		if not (raw[i] is int or raw[i] is float) or raw[i] != int(raw[i]) or absi(int(raw[i])) > 7:
+		if not (raw[i] is int or raw[i] is float) or not is_finite(float(raw[i])) or absf(float(raw[i])) > 8 or raw[i] != int(raw[i]):
 			return null
 		result.cells[i] = int(raw[i])
 	if result.cells.count(6) != 1 or result.cells.count(-6) != 1:
@@ -68,12 +79,18 @@ static func from_dict(data: Dictionary) -> BoardState:
 	result.fullmove = maxi(1, int(data.get("fullmove", 1)))
 	result.white_relic = clampi(int(data.get("white_relic", 0)), 0, 1)
 	result.black_relic = clampi(int(data.get("black_relic", 0)), 0, 1)
-	for key in ["white_ticket", "black_ticket"]:
+	if not data.get("court",false) is bool: return null
+	result.court = data.get("court",false)
+	for key in ["white_ticket", "black_ticket", "white_box", "black_box"]:
 		var value: Variant = data.get(key, 0)
 		if not (value is int or value is float) or not is_finite(float(value)) or value < 0 or value > 1 or value != int(value):
 			return null
 	result.white_ticket = int(data.get("white_ticket", 0))
 	result.black_ticket = int(data.get("black_ticket", 0))
+	result.white_box = int(data.get("white_box", 0))
+	result.black_box = int(data.get("black_box", 0))
+	# The fourth table may award a black box without the court opponent.
+	if (result.court or result.white_box != 0 or result.black_box != 0) and (result.white_relic != 0 or result.black_relic != 0): return null
 	if data.get("repetition", {}) is Dictionary:
 		result.repetition = data.get("repetition", {}).duplicate()
 	if data.get("last_move", {}) is Dictionary:

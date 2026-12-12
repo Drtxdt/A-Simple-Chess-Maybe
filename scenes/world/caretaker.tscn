@@ -1,0 +1,1045 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/v05_braid.tres" id="north_v05_braid"]
+[ext_resource type="Material" path="res://assets/materials/v05_brass.tres" id="north_v05_brass"]
+[ext_resource type="Material" path="res://assets/materials/v05_bronze.tres" id="north_v05_bronze"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_apron.obj" id="north_v05_clerk_apron"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_binding.obj" id="north_v05_clerk_binding"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_collar.obj" id="north_v05_clerk_collar"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_epaulets.obj" id="north_v05_clerk_epaulets"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_band.obj" id="north_v05_clerk_head_band"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_cap.obj" id="north_v05_clerk_head_cap"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_chain.obj" id="north_v05_clerk_head_chain"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_eyesocket.obj" id="north_v05_clerk_head_eyesocket"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_facecuts.obj" id="north_v05_clerk_head_facecuts"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_features.obj" id="north_v05_clerk_head_features"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_glint.obj" id="north_v05_clerk_head_glint"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_lacquer.obj" id="north_v05_clerk_head_lacquer"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_light.obj" id="north_v05_clerk_head_light"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_mask.obj" id="north_v05_clerk_head_mask"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_oldpine.obj" id="north_v05_clerk_head_oldpine"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_rims.obj" id="north_v05_clerk_head_rims"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_silver.obj" id="north_v05_clerk_head_silver"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_head_veil.obj" id="north_v05_clerk_head_veil"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_cuff.obj" id="north_v05_clerk_leftarm_cuff"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_index_finger.obj" id="north_v05_clerk_leftarm_hand_index_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_index_nail.obj" id="north_v05_clerk_leftarm_hand_index_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_joints.obj" id="north_v05_clerk_leftarm_hand_joints"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_little_finger.obj" id="north_v05_clerk_leftarm_hand_little_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_little_nail.obj" id="north_v05_clerk_leftarm_hand_little_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_middle_finger.obj" id="north_v05_clerk_leftarm_hand_middle_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_middle_nail.obj" id="north_v05_clerk_leftarm_hand_middle_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_movingcuff.obj" id="north_v05_clerk_leftarm_hand_movingcuff"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_palm.obj" id="north_v05_clerk_leftarm_hand_palm"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_ring_finger.obj" id="north_v05_clerk_leftarm_hand_ring_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_ring_nail.obj" id="north_v05_clerk_leftarm_hand_ring_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_signet.obj" id="north_v05_clerk_leftarm_hand_signet"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_thumb_finger.obj" id="north_v05_clerk_leftarm_hand_thumb_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_hand_thumb_nail.obj" id="north_v05_clerk_leftarm_hand_thumb_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_reachforearm.obj" id="north_v05_clerk_leftarm_reachforearm"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_reachupper.obj" id="north_v05_clerk_leftarm_reachupper"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_leftarm_sleeve.obj" id="north_v05_clerk_leftarm_sleeve"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_mantle.obj" id="north_v05_clerk_mantle"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_neck.obj" id="north_v05_clerk_neck"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_pins.obj" id="north_v05_clerk_pins"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_pockets.obj" id="north_v05_clerk_pockets"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_cuff.obj" id="north_v05_clerk_rightarm_cuff"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_index_finger.obj" id="north_v05_clerk_rightarm_hand_index_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_index_nail.obj" id="north_v05_clerk_rightarm_hand_index_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_joints.obj" id="north_v05_clerk_rightarm_hand_joints"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_little_finger.obj" id="north_v05_clerk_rightarm_hand_little_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_little_nail.obj" id="north_v05_clerk_rightarm_hand_little_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_middle_finger.obj" id="north_v05_clerk_rightarm_hand_middle_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_middle_nail.obj" id="north_v05_clerk_rightarm_hand_middle_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_movingcuff.obj" id="north_v05_clerk_rightarm_hand_movingcuff"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_palm.obj" id="north_v05_clerk_rightarm_hand_palm"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_ring_finger.obj" id="north_v05_clerk_rightarm_hand_ring_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_ring_nail.obj" id="north_v05_clerk_rightarm_hand_ring_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_signet.obj" id="north_v05_clerk_rightarm_hand_signet"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_thumb_finger.obj" id="north_v05_clerk_rightarm_hand_thumb_finger"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_hand_thumb_nail.obj" id="north_v05_clerk_rightarm_hand_thumb_nail"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_reachforearm.obj" id="north_v05_clerk_rightarm_reachforearm"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_reachupper.obj" id="north_v05_clerk_rightarm_reachupper"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_rightarm_sleeve.obj" id="north_v05_clerk_rightarm_sleeve"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_clerk_tie.obj" id="north_v05_clerk_tie"]
+[ext_resource type="Material" path="res://assets/materials/v05_coal.tres" id="north_v05_coal"]
+[ext_resource type="Material" path="res://assets/materials/v05_cut.tres" id="north_v05_cut"]
+[ext_resource type="Material" path="res://assets/materials/v05_limewood.tres" id="north_v05_limewood"]
+[ext_resource type="Material" path="res://assets/materials/v05_navy.tres" id="north_v05_navy"]
+[ext_resource type="Material" path="res://assets/materials/v05_night.tres" id="north_v05_night"]
+[ext_resource type="Material" path="res://assets/materials/v05_oldwood.tres" id="north_v05_oldwood"]
+[ext_resource type="Material" path="res://assets/materials/v05_parchment.tres" id="north_v05_parchment"]
+[ext_resource type="Material" path="res://assets/materials/v05_silver.tres" id="north_v05_silver"]
+[ext_resource type="Material" path="res://assets/materials/v05_socket.tres" id="north_v05_socket"]
+[ext_resource type="Material" path="res://assets/materials/v05_spark.tres" id="north_v05_spark"]
+[ext_resource type="Material" path="res://assets/materials/v05_stubble.tres" id="north_v05_stubble"]
+[ext_resource type="Material" path="res://assets/materials/v05_tar.tres" id="north_v05_tar"]
+[ext_resource type="Script" path="res://scripts/view/opponent_actor.gd" id="1"]
+[ext_resource type="Material" path="res://assets/materials/sash.tres" id="2"]
+[ext_resource type="Material" path="res://assets/materials/reed.tres" id="3"]
+[ext_resource type="Material" path="res://assets/materials/robe.tres" id="4"]
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="5"]
+[ext_resource type="Material" path="res://assets/materials/glove.tres" id="6"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_body_mantle.obj" id="7"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_body_stole.obj" id="8"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_body_clasp.obj" id="9"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_head_veil.obj" id="10"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_head_reedhat.obj" id="11"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_head_hatcord.obj" id="12"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_head_tassel.obj" id="13"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_sleeve.obj" id="14"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_cuff.obj" id="15"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_hand_palm.obj" id="16"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_hand_signet.obj" id="17"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_hand_little_finger.obj" id="18"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_hand_ring_finger.obj" id="19"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_hand_middle_finger.obj" id="20"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_hand_index_finger.obj" id="21"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_leftarm_hand_thumb_finger.obj" id="22"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_sleeve.obj" id="23"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_cuff.obj" id="24"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_hand_palm.obj" id="25"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_hand_signet.obj" id="26"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_hand_little_finger.obj" id="27"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_hand_ring_finger.obj" id="28"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_hand_middle_finger.obj" id="29"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_hand_index_finger.obj" id="30"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_rightarm_hand_thumb_finger.obj" id="31"]
+[ext_resource type="Material" path="res://assets/materials/death_black.tres" id="32"]
+[ext_resource type="Material" path="res://assets/materials/death_gold.tres" id="33"]
+[ext_resource type="Material" path="res://assets/materials/death_white.tres" id="34"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_body_mantle.obj" id="35"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_body_stole.obj" id="36"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_body_clasp.obj" id="37"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_head_veil.obj" id="38"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_head_hood.obj" id="39"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_head_halo.obj" id="40"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_head_lantern.obj" id="41"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_sleeve.obj" id="42"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_cuff.obj" id="43"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_hand_palm.obj" id="44"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_hand_signet.obj" id="45"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_hand_little_finger.obj" id="46"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_hand_ring_finger.obj" id="47"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_hand_middle_finger.obj" id="48"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_hand_index_finger.obj" id="49"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_leftarm_hand_thumb_finger.obj" id="50"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_sleeve.obj" id="51"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_cuff.obj" id="52"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_palm.obj" id="53"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_signet.obj" id="54"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_little_finger.obj" id="55"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_ring_finger.obj" id="56"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_middle_finger.obj" id="57"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_index_finger.obj" id="58"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_rightarm_hand_thumb_finger.obj" id="59"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_mask.obj" id="60"]
+[ext_resource type="Material" path="res://assets/materials/page.tres" id="61"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_facecuts.obj" id="62"]
+[ext_resource type="Material" path="res://assets/materials/hair.tres" id="63"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_lacquer.obj" id="64"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_drape.obj" id="65"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_mortal_stitches.obj" id="66"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_mask.obj" id="67"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_halostud.obj" id="68"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_lappets.obj" id="69"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_ferryman_ribs.obj" id="70"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_listener_reachupper.obj" id="71"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_listener_reachforearm.obj" id="72"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_7.tscn" id="73"]
+
+[ext_resource type="Font" path="res://assets/fonts/Reading.tres" id="counter_font"]
+[ext_resource type="Material" path="res://assets/materials/counter_cloth.tres" id="counter_cloth"]
+[ext_resource type="Material" path="res://assets/materials/counter_cuff.tres" id="counter_cuff"]
+[ext_resource type="Material" path="res://assets/materials/counter_skin.tres" id="counter_skin"]
+[ext_resource type="Material" path="res://assets/materials/counter_carbon.tres" id="counter_carbon"]
+[ext_resource type="Material" path="res://assets/materials/counter_brass.tres" id="counter_brass"]
+[ext_resource type="Material" path="res://assets/materials/counter_ivory.tres" id="counter_ivory"]
+[ext_resource type="Material" path="res://assets/materials/counter_hair.tres" id="counter_hair"]
+[ext_resource type="Material" path="res://assets/materials/counter_paper.tres" id="counter_paper"]
+[ext_resource type="Material" path="res://assets/materials/counter_trim.tres" id="counter_trim"]
+[ext_resource type="Material" path="res://assets/materials/counter_leather.tres" id="counter_leather"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_face.obj" id="counter_face_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_features.obj" id="counter_features_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_hair.obj" id="counter_hair_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_cap.obj" id="counter_cap_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_band.obj" id="counter_band_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_rims.obj" id="counter_rims_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_light.obj" id="counter_light_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_neck.obj" id="counter_neck_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_apron.obj" id="counter_apron_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_collar.obj" id="counter_collar_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_binding.obj" id="counter_binding_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_tie.obj" id="counter_tie_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_pins.obj" id="counter_pins_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_epaulets.obj" id="counter_epaulets_mesh"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_coat.obj" id="counter_coat_mesh"]
+
+[sub_resource type="StandardMaterial3D" id="R1"]
+shading_mode = 0
+albedo_color = Color(0.008, 0.012, 0.016, 1)
+
+[sub_resource type="StandardMaterial3D" id="R2"]
+shading_mode = 0
+albedo_color = Color(0.52, 0.906, 0.961, 1)
+
+[sub_resource type="StandardMaterial3D" id="R3"]
+albedo_color = Color(0.044, 0.107, 0.132, 1)
+roughness = 0.965
+
+[sub_resource type="CylinderMesh" id="R4"]
+top_radius = 0.165
+bottom_radius = 0.205
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R5"]
+top_radius = 0.105
+bottom_radius = 0.163
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R6"]
+top_radius = 0.106
+bottom_radius = 0.119
+height = 0.061
+radial_segments = 20
+
+[sub_resource type="CylinderMesh" id="R7"]
+top_radius = 0.165
+bottom_radius = 0.205
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R8"]
+top_radius = 0.105
+bottom_radius = 0.163
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R9"]
+top_radius = 0.106
+bottom_radius = 0.119
+height = 0.061
+radial_segments = 20
+
+[sub_resource type="CylinderMesh" id="R10"]
+top_radius = 0.165
+bottom_radius = 0.205
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R11"]
+top_radius = 0.105
+bottom_radius = 0.163
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R12"]
+top_radius = 0.106
+bottom_radius = 0.119
+height = 0.061
+radial_segments = 20
+
+[sub_resource type="CylinderMesh" id="R13"]
+top_radius = 0.165
+bottom_radius = 0.205
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R14"]
+top_radius = 0.105
+bottom_radius = 0.163
+height = 1.0
+radial_segments = 16
+rings = 6
+
+[sub_resource type="CylinderMesh" id="R15"]
+top_radius = 0.106
+bottom_radius = 0.119
+height = 0.061
+radial_segments = 20
+
+[sub_resource type="Animation" id="R16"]
+resource_name = "offer"
+length = 1.8
+tracks/0/type = "value"
+tracks/0/path = NodePath("RightArm:rotation")
+tracks/0/interp = 1
+tracks/0/keys = {"times": PackedFloat32Array(0, 0.6, 1.1, 1.8), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Vector3(0,0,0), Vector3(-0.7,-0.3,-0.2), Vector3(-0.5,-0.3,-0.2), Vector3(0,0,0)]}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Head:rotation")
+tracks/1/interp = 1
+tracks/1/keys = {"times": PackedFloat32Array(0, 0.6, 1.8), "transitions": PackedFloat32Array(1, 1, 1), "update": 0, "values": [Vector3(0,0,0), Vector3(0.15,-0.12,0), Vector3(0,0,0)]}
+
+[sub_resource type="Animation" id="R17"]
+resource_name = "conceal"
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Head:rotation")
+tracks/0/interp = 2
+tracks/0/keys = {"times": PackedFloat32Array(0, 0.26, 0.72, 1), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Vector3(0.00000, 0.00000, 0.00000), Vector3(0.12000, -0.21000, -0.02500), Vector3(0.07000, -0.13000, 0.00000), Vector3(0.00000, 0.00000, 0.00000)]}
+
+[sub_resource type="Animation" id="R18"]
+resource_name = "hesitate"
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Head:rotation")
+tracks/0/interp = 2
+tracks/0/keys = {"times": PackedFloat32Array(0, 0.26, 0.72, 1), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Vector3(0.00000, 0.00000, 0.00000), Vector3(0.12000, 0.14000, 0.02500), Vector3(0.07000, -0.16000, 0.00000), Vector3(0.00000, 0.00000, 0.00000)]}
+
+[sub_resource type="Animation" id="R19"]
+resource_name = "continue"
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Head:rotation")
+tracks/0/interp = 2
+tracks/0/keys = {"times": PackedFloat32Array(0, 0.26, 0.72, 1), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Vector3(0.00000, 0.00000, 0.00000), Vector3(0.16000, -0.18000, 0.00000), Vector3(0.19000, -0.24000, 0.01500), Vector3(0.00000, 0.00000, 0.00000)]}
+
+[sub_resource type="Animation" id="R20"]
+resource_name = "move"
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Head:rotation")
+tracks/0/interp = 2
+tracks/0/keys = {"times": PackedFloat32Array(0, 0.26, 0.72, 1), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 0, "values": [Vector3(0.00000, 0.00000, 0.00000), Vector3(0.13000, 0.09000, 0.00000), Vector3(0.13000, -0.08000, 0.00000), Vector3(0.00000, 0.00000, 0.00000)]}
+
+[sub_resource type="AnimationLibrary" id="R21"]
+_data = {&"offer": SubResource("R16"), &"conceal": SubResource("R17"), &"hesitate": SubResource("R18"), &"continue": SubResource("R19"), &"move": SubResource("R20")}
+
+[sub_resource type="BoxMesh" id="R22"]
+size = Vector3(0.62000, 0.00900, 0.30000)
+
+[sub_resource type="BoxMesh" id="R23"]
+size = Vector3(0.62000, 0.01000, 0.30000)
+
+[sub_resource type="BoxMesh" id="R24"]
+size = Vector3(0.13800, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R25"]
+size = Vector3(0.07260, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R26"]
+size = Vector3(0.11454, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R27"]
+size = Vector3(0.11000, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R28"]
+size = Vector3(0.09108, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R29"]
+size = Vector3(0.09130, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R30"]
+size = Vector3(0.13800, 0.00180, 0.00800)
+
+[sub_resource type="BoxMesh" id="R31"]
+size = Vector3(0.07260, 0.00180, 0.00800)
+
+[sub_resource type="StandardMaterial3D" id="R32"]
+albedo_color = Color(0.52, 0.047, 0.019, 1)
+roughness = 0.73
+
+[sub_resource type="CylinderMesh" id="R33"]
+top_radius = 0.069
+bottom_radius = 0.075
+height = 0.011
+radial_segments = 13
+
+[sub_resource type="CylinderMesh" id="R34"]
+top_radius = 0.062
+bottom_radius = 0.057
+height = 0.004
+radial_segments = 16
+
+[sub_resource type="BoxMesh" id="R35"]
+size = Vector3(0.06100, 0.00100, 0.01100)
+
+
+[sub_resource type="CylinderMesh" id="CounterButtonA"]
+top_radius = 0.028
+bottom_radius = 0.028
+height = 0.012
+[sub_resource type="CylinderMesh" id="CounterButtonB"]
+top_radius = 0.020
+bottom_radius = 0.020
+height = 0.013
+
+[node name="Caretaker" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Head" type="Node3D" parent="."]
+position = Vector3(0.00000, 1.82000, 0.01400)
+scale = Vector3(0.80000, 0.80000, 0.80000)
+
+[node name="LeftArm" type="Node3D" parent="."]
+position = Vector3(-0.56000, 1.23200, 0.11800)
+
+[node name="Hand" type="Node3D" parent="LeftArm"]
+position = Vector3(0.09600, -0.49400, 0.75200)
+
+[node name="Little" type="Node3D" parent="LeftArm/Hand"]
+position = Vector3(-0.076500, -0.008000, 0.069000)
+
+[node name="Ring" type="Node3D" parent="LeftArm/Hand"]
+position = Vector3(-0.025500, -0.008000, 0.069000)
+
+[node name="Middle" type="Node3D" parent="LeftArm/Hand"]
+position = Vector3(0.025500, -0.008000, 0.069000)
+
+[node name="Index" type="Node3D" parent="LeftArm/Hand"]
+position = Vector3(0.076500, -0.008000, 0.069000)
+
+[node name="Thumb" type="Node3D" parent="LeftArm/Hand"]
+position = Vector3(0.10400, 0.00600, -0.01900)
+
+[node name="RightArm" type="Node3D" parent="."]
+position = Vector3(0.56000, 1.23200, 0.11800)
+
+[node name="Hand" type="Node3D" parent="RightArm"]
+position = Vector3(-0.09600, -0.49400, 0.75200)
+
+[node name="Little" type="Node3D" parent="RightArm/Hand"]
+position = Vector3(0.076500, -0.008000, 0.069000)
+
+[node name="Ring" type="Node3D" parent="RightArm/Hand"]
+position = Vector3(0.025500, -0.008000, 0.069000)
+
+[node name="Middle" type="Node3D" parent="RightArm/Hand"]
+position = Vector3(-0.025500, -0.008000, 0.069000)
+
+[node name="Index" type="Node3D" parent="RightArm/Hand"]
+position = Vector3(-0.076500, -0.008000, 0.069000)
+
+[node name="Thumb" type="Node3D" parent="RightArm/Hand"]
+position = Vector3(-0.10400, 0.00600, -0.01900)
+
+[node name="MortalMantle" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_mantle")
+material_override = ExtResource("north_v05_navy")
+visible = true
+
+[node name="MortalStole" type="MeshInstance3D" parent="."]
+mesh = ExtResource("8")
+material_override = ExtResource("2")
+visible = false
+
+[node name="MortalClasp" type="MeshInstance3D" parent="."]
+mesh = ExtResource("9")
+material_override = ExtResource("5")
+visible = false
+
+[node name="MortalVeil" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_veil")
+material_override = ExtResource("north_v05_stubble")
+visible = true
+
+[node name="MortalReedHat" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("11")
+material_override = ExtResource("3")
+visible = false
+
+[node name="MortalHatCord" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("12")
+material_override = ExtResource("5")
+visible = false
+
+[node name="MortalTassel" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("13")
+material_override = ExtResource("2")
+visible = false
+
+[node name="MortalSleeve" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("north_v05_clerk_leftarm_sleeve")
+material_override = ExtResource("north_v05_navy")
+visible = true
+
+[node name="MortalCuff" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("north_v05_clerk_leftarm_cuff")
+material_override = ExtResource("north_v05_braid")
+visible = true
+
+[node name="MortalPalm" type="MeshInstance3D" parent="LeftArm/Hand"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_palm")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalSignet" type="MeshInstance3D" parent="LeftArm/Hand"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_signet")
+material_override = ExtResource("north_v05_brass")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="LeftArm/Hand/Little"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_little_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="LeftArm/Hand/Ring"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_ring_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="LeftArm/Hand/Middle"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_middle_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="LeftArm/Hand/Index"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_index_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="LeftArm/Hand/Thumb"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_thumb_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalReachUpper" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("north_v05_clerk_leftarm_reachupper")
+material_override = ExtResource("north_v05_navy")
+visible = false
+
+[node name="MortalReachForearm" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("north_v05_clerk_leftarm_reachforearm")
+material_override = ExtResource("north_v05_navy")
+visible = false
+
+[node name="MortalMovingCuff" type="MeshInstance3D" parent="LeftArm/Hand"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_movingcuff")
+material_override = ExtResource("north_v05_braid")
+visible = false
+position = Vector3(0, 0.07, -0.163)
+rotation = Vector3(1.570796, 0, 0)
+
+[node name="MortalSleeve" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("north_v05_clerk_rightarm_sleeve")
+material_override = ExtResource("north_v05_navy")
+visible = true
+
+[node name="MortalCuff" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("north_v05_clerk_rightarm_cuff")
+material_override = ExtResource("north_v05_braid")
+visible = true
+
+[node name="MortalPalm" type="MeshInstance3D" parent="RightArm/Hand"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_palm")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalSignet" type="MeshInstance3D" parent="RightArm/Hand"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_signet")
+material_override = ExtResource("north_v05_brass")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="RightArm/Hand/Little"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_little_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="RightArm/Hand/Ring"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_ring_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="RightArm/Hand/Middle"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_middle_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="RightArm/Hand/Index"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_index_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFinger" type="MeshInstance3D" parent="RightArm/Hand/Thumb"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_thumb_finger")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalReachUpper" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("north_v05_clerk_rightarm_reachupper")
+material_override = ExtResource("north_v05_navy")
+visible = false
+
+[node name="MortalReachForearm" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("north_v05_clerk_rightarm_reachforearm")
+material_override = ExtResource("north_v05_navy")
+visible = false
+
+[node name="MortalMovingCuff" type="MeshInstance3D" parent="RightArm/Hand"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_movingcuff")
+material_override = ExtResource("north_v05_braid")
+visible = false
+position = Vector3(0, 0.07, -0.163)
+rotation = Vector3(1.570796, 0, 0)
+
+[node name="FerrymanMantle" type="MeshInstance3D" parent="."]
+mesh = ExtResource("35")
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanStole" type="MeshInstance3D" parent="."]
+mesh = ExtResource("36")
+material_override = SubResource("R3")
+visible = false
+
+[node name="FerrymanClasp" type="MeshInstance3D" parent="."]
+mesh = ExtResource("37")
+material_override = ExtResource("33")
+visible = false
+
+[node name="FerrymanVeil" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("38")
+material_override = SubResource("R1")
+visible = false
+
+[node name="FerrymanHood" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("39")
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanHalo" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("40")
+material_override = ExtResource("33")
+visible = false
+
+[node name="FerrymanLantern" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("41")
+material_override = SubResource("R2")
+visible = false
+
+[node name="FerrymanSleeve" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("42")
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanCuff" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("43")
+material_override = ExtResource("33")
+visible = false
+
+[node name="FerrymanPalm" type="MeshInstance3D" parent="LeftArm/Hand"]
+mesh = ExtResource("44")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanSignet" type="MeshInstance3D" parent="LeftArm/Hand"]
+mesh = ExtResource("45")
+material_override = ExtResource("33")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="LeftArm/Hand/Little"]
+mesh = ExtResource("46")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="LeftArm/Hand/Ring"]
+mesh = ExtResource("47")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="LeftArm/Hand/Middle"]
+mesh = ExtResource("48")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="LeftArm/Hand/Index"]
+mesh = ExtResource("49")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="LeftArm/Hand/Thumb"]
+mesh = ExtResource("50")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanReachUpper" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("71")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanReachForearm" type="MeshInstance3D" parent="LeftArm"]
+mesh = ExtResource("72")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanMovingCuff" type="MeshInstance3D" parent="LeftArm/Hand"]
+mesh = SubResource("R12")
+position = Vector3(0.00000, 0.07000, -0.16300)
+material_override = ExtResource("33")
+rotation = Vector3(1.57080, 0.00000, 0.00000)
+visible = false
+
+[node name="FerrymanSleeve" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("51")
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanCuff" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("52")
+material_override = ExtResource("33")
+visible = false
+
+[node name="FerrymanPalm" type="MeshInstance3D" parent="RightArm/Hand"]
+mesh = ExtResource("53")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanSignet" type="MeshInstance3D" parent="RightArm/Hand"]
+mesh = ExtResource("54")
+material_override = ExtResource("33")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="RightArm/Hand/Little"]
+mesh = ExtResource("55")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="RightArm/Hand/Ring"]
+mesh = ExtResource("56")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="RightArm/Hand/Middle"]
+mesh = ExtResource("57")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="RightArm/Hand/Index"]
+mesh = ExtResource("58")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanFinger" type="MeshInstance3D" parent="RightArm/Hand/Thumb"]
+mesh = ExtResource("59")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanReachUpper" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("71")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanReachForearm" type="MeshInstance3D" parent="RightArm"]
+mesh = ExtResource("72")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanMovingCuff" type="MeshInstance3D" parent="RightArm/Hand"]
+mesh = SubResource("R15")
+position = Vector3(0.00000, 0.07000, -0.16300)
+material_override = ExtResource("33")
+rotation = Vector3(1.57080, 0.00000, 0.00000)
+visible = false
+
+[node name="MortalMask" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_mask")
+material_override = ExtResource("north_v05_limewood")
+visible = true
+
+[node name="MortalFaceCuts" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_facecuts")
+material_override = ExtResource("north_v05_tar")
+visible = true
+
+[node name="MortalLacquer" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_lacquer")
+material_override = ExtResource("north_v05_parchment")
+visible = true
+
+[node name="MortalDrape" type="MeshInstance3D" parent="."]
+mesh = ExtResource("65")
+material_override = ExtResource("2")
+visible = false
+
+[node name="MortalStitches" type="MeshInstance3D" parent="."]
+mesh = ExtResource("66")
+material_override = ExtResource("5")
+visible = false
+
+[node name="FerrymanMask" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("67")
+material_override = ExtResource("33")
+visible = false
+
+[node name="FerrymanHaloStud" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("68")
+material_override = ExtResource("34")
+visible = false
+
+[node name="FerrymanLappets" type="MeshInstance3D" parent="."]
+mesh = ExtResource("69")
+material_override = ExtResource("32")
+visible = false
+
+[node name="FerrymanRibs" type="MeshInstance3D" parent="."]
+mesh = ExtResource("70")
+material_override = ExtResource("33")
+visible = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("R21")}
+
+[node name="ContinueProp" type="Node3D" parent="."]
+position = Vector3(0.80000, 0.17100, 0.25000)
+rotation = Vector3(0.00000, 3.03659, 0.00000)
+visible = false
+
+[node name="BottomLeaf" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R22")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("61")
+rotation = Vector3(0.00000, 0.04800, 0.00000)
+
+[node name="Page" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R23")
+position = Vector3(0.00000, 0.00900, 0.00000)
+material_override = ExtResource("61")
+
+[node name="Move0_0" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R24")
+position = Vector3(-0.18600, 0.01550, -0.09000)
+material_override = ExtResource("63")
+
+[node name="Move0_1" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R25")
+position = Vector3(-0.05270, 0.01550, -0.09000)
+material_override = ExtResource("63")
+
+[node name="Move1_0" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R26")
+position = Vector3(-0.19773, 0.01550, -0.03600)
+material_override = ExtResource("63")
+
+[node name="Move1_1" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R27")
+position = Vector3(-0.03400, 0.01550, -0.03600)
+material_override = ExtResource("63")
+
+[node name="Move2_0" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R28")
+position = Vector3(-0.20946, 0.01550, 0.01800)
+material_override = ExtResource("63")
+
+[node name="Move2_1" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R29")
+position = Vector3(-0.04335, 0.01550, 0.01800)
+material_override = ExtResource("63")
+
+[node name="Move3_0" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R30")
+position = Vector3(-0.18600, 0.01550, 0.07200)
+material_override = ExtResource("63")
+
+[node name="Move3_1" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R31")
+position = Vector3(-0.05270, 0.01550, 0.07200)
+material_override = ExtResource("63")
+
+[node name="Seal" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R33")
+position = Vector3(0.19200, 0.02200, 0.01200)
+material_override = SubResource("R32")
+
+[node name="Stamp" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R34")
+position = Vector3(0.19200, 0.02800, 0.01200)
+material_override = SubResource("R32")
+
+[node name="Cut" type="MeshInstance3D" parent="ContinueProp"]
+mesh = SubResource("R35")
+position = Vector3(0.19200, 0.03100, 0.01200)
+material_override = ExtResource("5")
+rotation = Vector3(0.00000, 0.55000, 0.00000)
+
+[node name="PressPoint" type="Marker3D" parent="ContinueProp"]
+position = Vector3(0.19200, 0.03200, 0.01200)
+
+[node name="HiddenSeal" parent="RightArm/Hand" instance=ExtResource("73")]
+position = Vector3(0.00000, 0.03500, -0.09000)
+scale = Vector3(0.43000, 0.43000, 0.43000)
+visible = false
+
+[node name="Nameplate" type="Label3D" parent="."]
+position = Vector3(0,1.075,0.405)
+text = "~speakers.clerk"
+font = ExtResource("counter_font")
+font_size = 38
+pixel_size = 0.0022
+modulate = Color(0.89,0.79,0.54,1)
+outline_size = 0
+cast_shadow = 0
+[node name="BrassButton" type="MeshInstance3D" parent="RightArm/Hand"]
+position = Vector3(-0.054, 0.173, -0.16)
+mesh = SubResource("CounterButtonA")
+material_override = ExtResource("counter_brass")
+[node name="HornButton" type="MeshInstance3D" parent="RightArm/Hand"]
+position = Vector3(0.03, 0.183, -0.17)
+mesh = SubResource("CounterButtonB")
+material_override = ExtResource("counter_carbon")
+[node name="Features" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_features")
+material_override = ExtResource("north_v05_tar")
+visible = true
+
+[node name="Hair" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("counter_hair_mesh")
+material_override = ExtResource("counter_hair")
+visible = false
+
+[node name="Cap" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_cap")
+material_override = ExtResource("north_v05_night")
+visible = true
+
+[node name="Band" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_band")
+material_override = ExtResource("north_v05_braid")
+visible = true
+
+[node name="Rims" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_rims")
+material_override = ExtResource("north_v05_brass")
+visible = true
+
+[node name="Light" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_light")
+material_override = ExtResource("north_v05_cut")
+visible = true
+
+[node name="Neck" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_neck")
+material_override = ExtResource("north_v05_oldwood")
+visible = true
+
+[node name="Apron" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_apron")
+material_override = ExtResource("north_v05_braid")
+visible = true
+
+[node name="Collar" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_collar")
+material_override = ExtResource("north_v05_parchment")
+visible = true
+
+[node name="Binding" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_binding")
+material_override = ExtResource("north_v05_oldwood")
+visible = true
+
+[node name="Tie" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_tie")
+material_override = ExtResource("north_v05_night")
+visible = true
+
+[node name="Pins" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_pins")
+material_override = ExtResource("north_v05_brass")
+visible = true
+
+[node name="Epaulets" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_epaulets")
+material_override = ExtResource("north_v05_night")
+visible = true
+
+[node name="MortalEyeSocket" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_eyesocket")
+material_override = ExtResource("north_v05_socket")
+visible = true
+
+[node name="MortalOldPine" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_oldpine")
+material_override = ExtResource("north_v05_oldwood")
+visible = true
+
+[node name="MortalGlint" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_glint")
+material_override = ExtResource("north_v05_spark")
+visible = true
+
+[node name="MortalSilver" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_silver")
+material_override = ExtResource("north_v05_silver")
+visible = true
+
+[node name="MortalChain" type="MeshInstance3D" parent="Head"]
+mesh = ExtResource("north_v05_clerk_head_chain")
+material_override = ExtResource("north_v05_brass")
+visible = true
+
+[node name="MortalPockets" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_clerk_pockets")
+material_override = ExtResource("north_v05_coal")
+visible = true
+
+[node name="MortalJoints" type="MeshInstance3D" parent="LeftArm/Hand"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_joints")
+material_override = ExtResource("north_v05_socket")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="LeftArm/Hand/Little"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_little_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="LeftArm/Hand/Ring"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_ring_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="LeftArm/Hand/Middle"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_middle_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="LeftArm/Hand/Index"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_index_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="LeftArm/Hand/Thumb"]
+mesh = ExtResource("north_v05_clerk_leftarm_hand_thumb_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalJoints" type="MeshInstance3D" parent="RightArm/Hand"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_joints")
+material_override = ExtResource("north_v05_socket")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="RightArm/Hand/Little"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_little_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="RightArm/Hand/Ring"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_ring_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="RightArm/Hand/Middle"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_middle_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="RightArm/Hand/Index"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_index_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true
+
+[node name="MortalNail" type="MeshInstance3D" parent="RightArm/Hand/Thumb"]
+mesh = ExtResource("north_v05_clerk_rightarm_hand_thumb_nail")
+material_override = ExtResource("north_v05_bronze")
+visible = true

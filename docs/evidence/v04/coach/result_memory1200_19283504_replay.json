@@ -1,0 +1,7 @@
+{
+  "cases": 256,
+  "checked_unplayed_alternatives": 148,
+  "failures": [],
+  "in_place": 108,
+  "input": "res://docs/evidence/v04/coach/result_memory1200_19283504.json"
+}

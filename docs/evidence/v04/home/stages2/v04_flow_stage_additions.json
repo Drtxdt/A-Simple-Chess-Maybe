@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "case": "ordinary_rook",
+      "elapsed_seconds": 10.966,
+      "moves": [
+        "e4b7",
+        "h5g4",
+        "b7g2",
+        "g4f5",
+        "a2f2"
+      ],
+      "prop": {
+        "actor_performance": "",
+        "actor_progress": 1.0,
+        "position": [
+          1.03999996185303,
+          0.759999990463257,
+          0.259999990463257
+        ],
+        "rotation": [
+          0.899999976158142,
+          0.0,
+          3.14159274101257
+        ],
+        "visible": false
+      },
+      "reduced_motion": false
+    },
+    {
+      "case": "ordinary_rook",
+      "elapsed_seconds": 0.567,
+      "moves": [
+        "e4b7",
+        "h5g4",
+        "b7g2",
+        "g4f5",
+        "a2f2"
+      ],
+      "prop": {
+        "actor_performance": "",
+        "actor_progress": 1.0,
+        "position": [
+          1.03999996185303,
+          0.759999990463257,
+          0.259999990463257
+        ],
+        "rotation": [
+          0.899999976158142,
+          0.0,
+          3.14159274101257
+        ],
+        "visible": false
+      },
+      "reduced_motion": true
+    },
+    {
+      "case": "farewell",
+      "elapsed_seconds": 1.891,
+      "reduced_motion": false,
+      "saved_moves": [
+        "P@h6",
+        "P@h7",
+        "e4e8"
+      ],
+      "saved_stage": "ending"
+    },
+    {
+      "case": "farewell",
+      "elapsed_seconds": 1.027,
+      "reduced_motion": true,
+      "saved_moves": [
+        "P@h6",
+        "P@h7",
+        "e4e8"
+      ],
+      "saved_stage": "ending"
+    }
+  ],
+  "checks": 76,
+  "failures": [],
+  "scope": "Actual ending alignment choice and actual ordinary Qxb7 first victory/verdict/prop sequence, headless button/controller calls and isolated saves. No native input, GPU or visual fidelity claim."
+}

@@ -2,10 +2,10 @@
 [ext_resource type="Shader" path="res://assets/shaders/surface.gdshader" id="1"]
 [resource]
 shader = ExtResource("1")
-shader_parameter/base_color = Color(0.09, 0.12, 0.1, 1)
+shader_parameter/base_color = Color(0.109, 0.154, 0.176, 1)
 shader_parameter/ink_color = Color(0.28, 0.3, 0.28, 1)
 shader_parameter/grain = 0.3
-shader_parameter/ferryman_color = Color(0.09, 0.12, 0.1, 1)
+shader_parameter/ferryman_color = Color(0.109, 0.154, 0.176, 1)
 shader_parameter/carved = 0.0
 shader_parameter/material_kind = 3
 shader_parameter/metallic_amount = 0

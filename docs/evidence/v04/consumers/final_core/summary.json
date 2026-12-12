@@ -1,0 +1,89 @@
+{
+  "scope": "Headless consumer legality and replay audit; four concurrent processes are not frame-performance evidence.",
+  "positions": 2112,
+  "id_coverage": "Exactly 0..2111, no duplicates or exclusions",
+  "checks": 124140,
+  "failures": [],
+  "summary": {
+    "consumer_returns": 634,
+    "free_ai": 1843,
+    "guided_ai": 1843,
+    "hint_fallbacks": 877,
+    "hint_proven": 71,
+    "hint_terminal": 269,
+    "hint_timeout": 845,
+    "hint_unresolved": 1772,
+    "king_losses": 0,
+    "malformed_return_shapes": 0,
+    "mutations": 0,
+    "preview_calls": 5718,
+    "preview_returns": 1057,
+    "proof_plies": 71,
+    "stall_actions": 283,
+    "ticket_signatures": 2112,
+    "white_policy": 895
+  },
+  "additional_multi_ply": {
+    "checks": 359,
+    "proofs": 11,
+    "proof_plies": 23,
+    "preview_calls": 10
+  },
+  "lesson_regression": {
+    "before": "SCRIPT ERROR at lesson_model.gd:108 on return reply without from",
+    "after_checks": 3,
+    "after_failures": []
+  },
+  "slow_examples": [
+    {
+      "id": 602,
+      "category": "white_policy",
+      "wall_ms": 1328.178
+    },
+    {
+      "id": 1950,
+      "category": "hint",
+      "wall_ms": 35.084
+    }
+  ],
+  "loaded_proofs_match_disk_at_aggregation": true,
+  "loaded_proofs_semantic_sha256": "066c761de46e294b3409bf133b43b4c50ec61dbd400bf9b73b4bd09367be8624",
+  "loaded_sources": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/chess_ai.gd": "124c4caca6fc6a75ebcdb6717df724cc26befd6c17718af2cb8b44c184999b07",
+    "scripts/core/coach_history.gd": "e68efa4cb453a318989cc064052f7cbfeddc45da214fc1b9705de43ed17202c3",
+    "scripts/core/coach_session.gd": "3801d6766ae1b093369e5c81ac91657bab158f1ff71d25c0d17dcf37ee2e82bf",
+    "scripts/core/coach_solver.gd": "8f06d10a5ec3bc2bbb1d195e26f8441ead079dd3851c8dcc1b1b4ee0789ea7b7",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/lost_found_campaign.gd": "2d896e49223e64b8fb7ebc13f507f0c5e65fc26ee8e1314f05a1a633669ed891",
+    "scripts/core/lost_found_content.gd": "2f20e243e8a45f92060a08c3d932e574a114ccc6765c480989a1645358ea718f",
+    "scripts/core/move_preview.gd": "c2073bd7dcc28fbc32ba86733944d41b7b7322b915b0d030f9d69baebc71234a",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/opponent_policy.gd": "d4052236ec3d0bc78d76e50919a6abe3730eb04370d59eef4f96eb5130f483b0",
+    "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/save_store.gd": "206641b63aa9b9e8804ff4b6e2018ecb7be7acc091c666aadd23cdabf3e4c008",
+    "tests/v04_consumers_matrix.gd": "f24d0d4ddd9a21df346622817e2bef2a261f5d8378b658d91bcabfeef3d4e71d",
+    "tests/v04_returns_reference.gd": "252e51b11171cb422a2851f03b5a7a32234021832b188f8b30eb711fc9aed51c"
+  },
+  "disk_drift_during_matrix": false,
+  "budget": {
+    "ai_depth": 1,
+    "ai_nodes": 256,
+    "hint_fallback": "production defaults; request deadline is not a global wrapper timeout",
+    "hint_requested_ms": 3,
+    "white_policy": "production defaults"
+  },
+  "matrix_commands": [
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/v04_consumers_matrix.gd -- --qa --start=0 --limit=528",
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/v04_consumers_matrix.gd -- --qa --start=528 --limit=528",
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/v04_consumers_matrix.gd -- --qa --start=1056 --limit=528",
+    "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe --headless --path . --script tests/v04_consumers_matrix.gd -- --qa --start=1584 --limit=528"
+  ],
+  "followup_commands": [
+    "godot --headless --path . --script tests/v04_consumers_proofs.gd -- --qa",
+    "godot --headless --path . --script tests/v04_consumers_lesson_probe.gd -- --qa",
+    "godot --headless --path . --script tests/v04_consumers_matrix.gd -- --qa --start=1936 --limit=16",
+    "godot --headless --path . --script tests/v04_consumers_matrix.gd -- --qa --start=592 --limit=16"
+  ]
+}

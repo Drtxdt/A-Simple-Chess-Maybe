@@ -2,7 +2,7 @@ class_name ChessAI
 extends RefCounted
 ## Deterministic, local mixed-rules search. Instances are isolated per worker.
 
-const VALUES := [0, 100, 315, 335, 510, 950, 0, 510]
+const VALUES := [0, 100, 315, 335, 510, 950, 0, 510, 285]
 const MATE := 100000
 # A small preference for unexplored moves. Even the cap costs less than a pawn.
 const REPEAT_PENALTY := 32
@@ -12,11 +12,15 @@ var limit: int = 18000
 var aborted: bool = false
 var track_fivefold: bool = false
 var endgame := EndgameGuide.new()
+var stop_requested: Callable
+var interrupted: bool = false
 
-func choose(state: BoardState, depth: int = 3, novice: bool = false, budget: int = 18000) -> Dictionary:
+func choose(state: BoardState, depth: int = 3, novice: bool = false, budget: int = 18000, teaching: bool = false) -> Dictionary:
 	nodes = 0
 	limit = budget
 	aborted = false
+	interrupted = false
+	if stop_requested.is_valid() and stop_requested.call(): return {}
 	var moves := ChessRules.legal_actions(state)
 	if moves.is_empty() or ChessRules.evaluate_outcome(state,moves) != "":
 		return {}
@@ -43,13 +47,15 @@ func choose(state: BoardState, depth: int = 3, novice: bool = false, budget: int
 			if aborted:
 				break
 		if not aborted:
-			ranked.sort_custom(func(a: Dictionary,b: Dictionary) -> bool: return a.score > b.score)
+			ranked.sort_custom(func(a: Dictionary,b: Dictionary) -> bool:
+				return a.score > b.score if a.score != b.score or not teaching else ChessRules.uci(a.move)<ChessRules.uci(b.move))
 			completed = ranked
 			moves.clear()
 			for entry: Dictionary in ranked:
 				moves.append(entry.move)
 		else:
 			break
+	if interrupted: return {}
 	if completed.is_empty():
 		return moves[0]
 	var best: Dictionary = completed[0]
@@ -62,11 +68,37 @@ func choose(state: BoardState, depth: int = 3, novice: bool = false, budget: int
 			if entry.score >= best.score-140 and entry.score > -MATE+100:
 				candidates.append(entry.move)
 		if not candidates.is_empty():
+			if teaching:
+				candidates.sort_custom(func(a:Dictionary,b:Dictionary)->bool:
+					var left := teaching_priority(state,a)
+					var right := teaching_priority(state,b)
+					return left>right if left != right else ChessRules.uci(a)<ChessRules.uci(b))
+				return candidates[0]
 			return candidates[posmod(hash(ChessRules.position_key(state)), mini(3,candidates.size()))]
 	return best.move
 
+## A fixed novice character among the same 140-centipawn candidate band used
+## by the legacy novice. It still recognizes immediate mates and avoids moves
+## that lose by force at the searched depth. Free play retains its old selector.
+static func teaching_priority(state: BoardState,action: Dictionary) -> int:
+	var after := ChessRules.apply_unchecked(state,action)
+	var target := int(action.to)
+	var kind := ChessRules.PAWN if action.get("kind","") == "return_pawn" else absi(state.cells[int(action.from)])
+	var score := 60 if state.cells[target] == 0 else 0
+	if not ChessRules.in_check(after,-state.turn): score += 30
+	if kind == ChessRules.CANNON:
+		var king := state.cells.find(-state.turn*ChessRules.KING)
+		if target%8 == king%8 or target/8 == king/8: score += 40
+		else: score += 20
+	elif kind == ChessRules.BISHOP: score += 15
+	return score
+
 func _search(state: BoardState, depth: int, alpha_in: int, beta: int, ply: int) -> int:
 	nodes += 1
+	if stop_requested.is_valid() and stop_requested.call():
+		interrupted = true
+		aborted = true
+		return 0
 	if nodes > limit:
 		aborted = true
 		return 0  # Discarded by the iterative deepening loop.
@@ -79,12 +111,17 @@ func _search(state: BoardState, depth: int, alpha_in: int, beta: int, ply: int) 
 		if draw: return 0
 		if depth == 0 and _king_can_step(state):
 			return _evaluate(state,false)
+	if depth == 0:
+		# A leaf needs only the existence of a legal reply. Enumerating every
+		# ticket placement here multiplied the work by thousands on dense boards.
+		# The rules' early-exit helper includes recursively legal pawn returns,
+		# so scores, mate precedence and the deterministic node budget are exact.
+		if not ChessRules._has_legal_action(state): return -MATE+ply if checked else 0
+		return 0 if draw else _evaluate(state,checked)
 	var moves := ChessRules.legal_actions(state)
 	if moves.is_empty():
 		return -MATE+ply if checked else 0
 	if draw: return 0
-	if depth == 0:
-		return _evaluate(state,checked)
 	_order(state,moves)
 	var alpha := alpha_in
 	var best := -MATE-1
@@ -106,6 +143,9 @@ func _king_can_step(state: BoardState) -> bool:
 			continue
 		var target := source+step.x+8*step.y
 		if state.cells[target] == 0 and not ChessRules.is_attacked(state,target,-state.turn):
+			# Vacating the source can unblock an opposing horse's leg.
+			if state.cells.has(-state.turn*ChessRules.XIANGQI_HORSE):
+				if ChessRules.in_check(ChessRules.apply_unchecked(state,{"from":source,"to":target}),state.turn): continue
 			return true
 	return false
 
@@ -113,6 +153,8 @@ func _order(state: BoardState,moves: Array) -> void:
 	moves.sort_custom(func(a: Dictionary,b: Dictionary) -> bool: return _priority(state,a) > _priority(state,b))
 
 func _priority(state: BoardState,move: Dictionary) -> int:
+	if move.get("kind","") == "return_pawn":
+		return 100 + (600 if ChessRules.in_check(ChessRules.apply_unchecked(state,move),-state.turn) else 0)
 	return VALUES[absi(state.cells[move.to])]*10 - VALUES[absi(state.cells[move.from])] + VALUES[int(move.get("promotion",0))]*8 + (100 if move.get("kind","") == "cannon" else 0)
 
 func _evaluate(state: BoardState,checked: bool) -> int:
@@ -131,6 +173,8 @@ func _evaluate(state: BoardState,checked: bool) -> int:
 		score += signi(piece)*(VALUES[kind]+positional)
 	var white_king := state.cells.find(ChessRules.KING)
 	var black_king := state.cells.find(-ChessRules.KING)
+	# A reserve is a real future pawn, not a piece already attacking the board.
+	score += 100*(state.white_ticket-state.black_ticket)
 	if material < 2200:
 		var distance := maxi(absi(white_king%8-black_king%8),absi(white_king/8-black_king/8))
 		var weak_king := black_king if score > 0 else white_king

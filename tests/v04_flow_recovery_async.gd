@@ -1,6 +1,10 @@
 extends "res://tests/v04_flow_recovery.gd"
 ## End-modal callbacks while an actual durable SaveCoordinator ticket is pending.
 
+func _initialize() -> void:
+	report_path = "res://tests/output/v04_flow_recovery_async.json"
+	call_deferred("run")
+
 func run() -> void:
 	for arg: String in OS.get_cmdline_user_args():
 		if arg.begins_with("--report="): report_path = arg.trim_prefix("--report=")
@@ -14,7 +18,7 @@ func run() -> void:
 	var old_epoch: int = game.generation
 	game._choose(0)
 	check(game.save_barrier_depth > 0, "Keeping the ticket is awaiting its own durable result")
-	game._choose(2)
+	game._choose(modal_index("再摆一盘"))
 	var new_id: String = game.counter.context.get("match_id", "")
 	var accepted_new: bool = game.generation > old_epoch and game.counter.context.get("fixture", "") == "free"
 	await idle()

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": 160,
+  "engine": "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+  "command": [
+    "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+    "--main-pack",
+    "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+    "--windowed",
+    "--resolution",
+    "1920x1080",
+    "--position",
+    "-32000,-32000",
+    "--script",
+    "E:\\my_code\\Creative\\chess\\tests\\runtime\\rook_screens_1797064411536777100\\rook_pack.gd",
+    "--",
+    "--qa"
+  ],
+  "sha256": {
+    "A-Simple-Chess-Maybe.exe": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd",
+    "rook_input.gd": "5a1c660c533db441949000a31c247111e079553d5e5aa4062cecfbd39ee54197",
+    "rook_pack.gd": "d000d049d26d94efe1601177ec6ea7b5b19b6f8fb08ebae5e2cb1f0c69526ef1",
+    "rook_overhead.png": "c4ddd72ce16d04943d223d0d6ecf8c78220c7ddf7a8347f60acffbeebba25719",
+    "rook_seated.png": "2562248f1904406faa863c269ddd38564f603912c480bd20d5c741c2b868b779"
+  }
+}

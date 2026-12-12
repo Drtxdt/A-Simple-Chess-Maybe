@@ -1,0 +1,47 @@
+from pathlib import Path
+from collections import Counter
+import json,struct,hashlib
+root=Path("docs/evidence/v04/home")
+first=Path("builds/A-Simple-Chess-Maybe-0.4.0-Windows/A-Simple-Chess-Maybe.exe")
+second=Path("builds/_verification/v04_final/project")/first
+def packed(path):
+ data=path.read_bytes()
+ prefix=len(data)-12-struct.unpack_from("<Q",data,len(data)-12)[0]
+ mark,version,*_,start,index=struct.unpack_from("<6IQQ",data,prefix)
+ assert version==4 and data[prefix:prefix+4]==b'GDPC'
+ p=prefix+index
+ n=struct.unpack_from('<I',data,p)[0]
+ p+=4
+ files={}
+ for i in range(n):
+  size=struct.unpack_from("<I",data,p)[0]
+  p+=4
+  name=data[p:p+size].rstrip(b'\0').decode()
+  p+=size
+  offset,amount,digest,flags=struct.unpack_from('<QQ16sI',data,p)
+  p+=36
+  payload=data[prefix+start+offset:prefix+start+offset+amount]
+  assert hashlib.md5(payload).digest()==digest,(name,len(payload),digest,flags)
+  assert name not in files
+  files[name]=payload
+ return hashlib.sha256(data[:prefix]).hexdigest(),files
+pre1,a=packed(first)
+pre2,b=packed(second)
+assert pre1==pre2 and a.keys()==b.keys()
+diff=[k for k in a if a[k]!=b[k]]
+print(len(a),len(diff),Counter(Path(k).suffix for k in diff),diff[:4])
+ranges={}
+for path in diff:
+ d=a[path]
+ other=b[path]
+ assert path.endswith('.scn') and len(d)==len(other)
+ tag=b'\x05\0\0\0\x09\0\0\0node_ids\0\x20\0\0\0'
+ assert d.count(tag)==other.count(tag)==1
+ word=d.index(tag)+len(tag)
+ length=struct.unpack_from('<I',d,word)[0]
+ i,j=word+4,word+4+4*length
+ assert j<=len(d) and d[:i]==other[:i] and d[j:]==other[j:]
+ ranges[path]=dict(offset=i,node_ids=length,changed_bytes=sum(x!=y for x,y in zip(d[i:j],other[i:j])))
+print('node_ids only',len(ranges))
+report=dict(same_runtime_prefix_sha256=pre1,embedded_count=len(a),same_paths=a.keys()==b.keys(),matching_bytes=len(a)-len(diff),only_node_ids_changed=ranges)
+(root/"embedded_comparison.json").write_text(json.dumps(report,indent=2),encoding="utf8")

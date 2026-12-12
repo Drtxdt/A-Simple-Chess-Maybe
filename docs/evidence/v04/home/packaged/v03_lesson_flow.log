@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"checks":61,"failures":[],"ledger_after":{"deaths":0.0,"debt_unlocked":false,"debts":0.0,"failures":0.0,"repaid":0.0,"retries":0.0,"revivals":0.0},"ledger_before":{"deaths":0,"debt_unlocked":false,"debts":0,"failures":0,"repaid":0,"retries":0,"revivals":0},"practices":["promotion","promotion_transfer","cannon","castle","en_passant","cannon_transfer","castle_transfer","en_passant_transfer"]}

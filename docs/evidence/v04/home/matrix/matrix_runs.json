@@ -1,0 +1,102 @@
+[
+  {
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--main-pack",
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--windowed",
+      "--resolution",
+      "1024x576",
+      "--position",
+      "-32000,-32000",
+      "--script",
+      "res://scripts/qa/display_matrix.gd",
+      "--",
+      "--qa",
+      "--matrix-size=1024x576",
+      "--matrix-all-shots",
+      "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_matrix4"
+    ],
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 6.867,
+    "checks": 3618,
+    "failures": [],
+    "exe_sha256": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd"
+  },
+  {
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--main-pack",
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--windowed",
+      "--resolution",
+      "1280x720",
+      "--position",
+      "-32000,-32000",
+      "--script",
+      "res://scripts/qa/display_matrix.gd",
+      "--",
+      "--qa",
+      "--matrix-size=1280x720",
+      "--matrix-all-shots",
+      "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_matrix4"
+    ],
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 7.67,
+    "checks": 3618,
+    "failures": [],
+    "exe_sha256": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd"
+  },
+  {
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--main-pack",
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--windowed",
+      "--resolution",
+      "1920x1080",
+      "--position",
+      "-32000,-32000",
+      "--script",
+      "res://scripts/qa/display_matrix.gd",
+      "--",
+      "--qa",
+      "--matrix-size=1920x1080",
+      "--matrix-all-shots",
+      "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_matrix4"
+    ],
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 10.279,
+    "checks": 3618,
+    "failures": [],
+    "exe_sha256": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd"
+  },
+  {
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--main-pack",
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--windowed",
+      "--resolution",
+      "2560x1440",
+      "--position",
+      "-32000,-32000",
+      "--script",
+      "res://scripts/qa/display_matrix.gd",
+      "--",
+      "--qa",
+      "--matrix-size=2560x1440",
+      "--matrix-all-shots",
+      "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_matrix4"
+    ],
+    "passed": true,
+    "exit_code": 0,
+    "seconds": 13.118,
+    "checks": 3618,
+    "failures": [],
+    "exe_sha256": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd"
+  }
+]

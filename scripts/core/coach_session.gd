@@ -3,7 +3,8 @@ extends RefCounted
 ## Pure session helpers. Rebuild only on a worker; it never runs black search.
 ## The caller must reject a worker result after its board/intent token changes.
 
-static func rebuild_history(data: Variant,intent: Dictionary) -> Dictionary:
+static func rebuild_history(data: Variant,intent: Dictionary,cancellation: CoachSolver.Cancellation = null) -> Dictionary:
+	if cancellation != null and cancellation.requested(): return _cancelled_rebuild()
 	var source: Dictionary = {}
 	if data is Array: source = {"snapshots":data}
 	elif data is Dictionary:
@@ -20,7 +21,8 @@ static func rebuild_history(data: Variant,intent: Dictionary) -> Dictionary:
 	source.snapshots = entries.filter(_safe_entry)
 	for key: String in ["checkpoint","nearest_anchor"]:
 		if not _safe_entry(source.get(key,{})): source[key] = {}
-	var normalized := CoachHistory.from_dict(source)
+	var normalized := CoachHistory.from_dict(source,cancellation)
+	if cancellation != null and cancellation.requested(): return _cancelled_rebuild()
 	if not entries.is_empty() and (normalized.snapshots.is_empty() or normalized.snapshots[-1].move_log != entries[-1].move_log or not SaveStore.same_state(BoardState.from_dict(normalized.snapshots[-1].state),BoardState.from_dict(entries[-1].state))):
 		var invalid := result.to_dict()
 		invalid["rebuild"] = diagnostics
@@ -41,18 +43,26 @@ static func rebuild_history(data: Variant,intent: Dictionary) -> Dictionary:
 	for extra: Dictionary in [normalized.checkpoint,normalized.nearest_anchor]:
 		if not extra.is_empty(): prior.append(extra)
 	for entry: Dictionary in prior:
+		if cancellation != null and cancellation.requested(): return _cancelled_rebuild()
 		if _prefix(entry.move_log,full_log): known[JSON.stringify(entry.move_log)] = entry
 	var solver := CoachSolver.new()
-	var board := CoachHistory.decision_origin(full_log)
+	solver.cancellation = cancellation
+	if cancellation != null: solver.policy.stop_requested = cancellation.requested
+	var origin_meta: Dictionary = latest.get("meta",{})
+	var board := CoachHistory.decision_origin(full_log,origin_meta)
 	if board == null:
 		var invalid := result.to_dict()
 		invalid["rebuild"] = diagnostics
 		return invalid
-	var log := full_log.slice(0,2)
-	for index in range(2,full_log.size()+1):
+	var offset := CoachHistory.decision_offset(origin_meta)
+	var log := full_log.slice(0,offset)
+	for index in range(offset,full_log.size()+1):
+		if cancellation != null and cancellation.requested(): return _cancelled_rebuild()
 		if board.turn == -1 and ChessRules.evaluate_outcome(board) == "":
 			var old: Dictionary = known.get(JSON.stringify(log),{})
-			result.capture(board,log,intent,old.get("meta",{"reconstructed":true}))
+			var meta: Dictionary = old.get("meta",origin_meta).duplicate(true)
+			meta["reconstructed"] = true
+			result.capture(board,log,intent,meta)
 			var proof := _graph_proof(board,intent,old.get("proof",{}),solver)
 			diagnostics.snapshots_checked += 1
 			if not proof.is_empty():
@@ -71,16 +81,23 @@ static func rebuild_history(data: Variant,intent: Dictionary) -> Dictionary:
 	diagnostics.trusted = true
 	# Discarded branches remain read-only and never supply an active anchor.
 	for branch: Variant in normalized.branches:
+		if cancellation != null and cancellation.requested(): return _cancelled_rebuild()
 		if not branch is Array: continue
 		var clean: Array = []
 		for raw: Variant in branch.slice(-CoachHistory.CAPACITY):
 			if not _safe_entry(raw): continue
-			var checked := CoachHistory.from_dict({"snapshots":[raw]})
+			var checked := CoachHistory.from_dict({"snapshots":[raw]},cancellation)
 			if not checked.snapshots.is_empty(): clean.append(checked.snapshots[0])
 		if not clean.is_empty(): result.branches.append(clean)
 	var rebuilt := result.to_dict()
+	if cancellation != null and cancellation.requested(): return _cancelled_rebuild()
 	rebuilt["rebuild"] = diagnostics
 	return rebuilt
+
+static func _cancelled_rebuild() -> Dictionary:
+	var result := CoachHistory.new().to_dict()
+	result["rebuild"] = {"trusted":false,"cancelled":true,"snapshots_checked":0,"proven":0,"search_nodes":0,"source_signature":""}
+	return result
 
 static func _safe_entry(raw: Variant) -> bool:
 	return raw is Dictionary and raw.get("state") is Dictionary and SaveStore.valid_board(raw.state) and raw.get("move_log") is Array and raw.move_log.size() <= SaveStore.MAX_HISTORY and raw.get("intent",{}) is Dictionary
@@ -89,12 +106,21 @@ static func _prefix(shorter: Array,longer: Array) -> bool:
 	return shorter.size() <= longer.size() and longer.slice(0,shorter.size()) == shorter
 
 static func _graph_proof(state: BoardState,intent: Dictionary,old: Dictionary,solver: CoachSolver) -> Dictionary:
+	if intent.get("chapter","") == "lost_found":
+		var line := solver._mapped(state,intent)
+		if line.is_empty() and old.get("status","") == "proven" and solver.verify_line(state,intent,old.get("line",[])): line = old.line.duplicate()
+		if line.is_empty(): return {}
+		var action := ChessRules.find_action(state,str(line[0]))
+		return {"status":"proven","move":action,"distance":(line.size()+1)/2,"line":line,
+			"signature":OpponentPolicy.signature(state,intent),"reason":CoachSolver.explain(state,action),
+			"nodes":0,"elapsed_ms":0,"timed_out":false,"source":"revalidated_chapter_or_saved_proof"}
 	var part: Dictionary = solver.policy.graph.variants.get(OpponentPolicy.variant(intent),solver.policy.graph.variants.first)
 	var candidates: Array = part.black.get(ChessRules.position_key(state),[]).duplicate()
 	if candidates.is_empty(): candidates = OpeningFreedom.candidates(state)
 	if old.get("status","") == "proven" and old.get("line",[]) is Array: candidates.append(old)
 	var best: Array = []
 	for candidate: Dictionary in candidates:
+		if solver._cancelled(): return {}
 		var line: Array = candidate.get("line",[])
 		if (best.is_empty() or line.size() < best.size()) and solver.verify_line(state,intent,line): best = line.duplicate()
 	if best.is_empty(): return {}
@@ -136,23 +162,23 @@ static func stall_reason(state: BoardState,recent: Array,proof: Dictionary,decli
 		var next := ChessRules.apply_unchecked(state,action,true)
 		var outcome := ChessRules.evaluate_outcome(next)
 		if outcome == "black_win":
-			return _with_action(_reason("mate_in_one","这一手就能结束。你来落子。",position,false),action)
+			return _with_action(_reason("mate_in_one",CourtText.line("guide.stall_reason_01"),position,false),action)
 		if outcome in ["stalemate","dead_position","fivefold","seventy_five"]: drawing.append(action)
 	# Don't recommend turning a winning lone rook into a drawn lone cannon,
 	# or ask the player to undo just because this position was seen before.
 	if RookGuide.can_finish(state) and (current_proof or proof.is_empty()):
 		return _reason("rook_finish","",position,false)
 	if not current_proof and not drawing.is_empty():
-		var safe := _with_action(_reason("draw_move","这一手可以守和。",position,false),drawing[0])
+		var safe := _with_action(_reason("draw_move",CourtText.line("guide.stall_reason_02"),position,false),drawing[0])
 		safe["unique_immediate_draw"] = drawing.size()==1
 		return safe
 	var claim := ChessRules.draw_claim(state)
 	if not current_proof and not claim.is_empty():
-		var available := _with_action(_reason("draw_claim","这盘棋可以申请和棋。",position,false),claim.get("move",{}))
+		var available := _with_action(_reason("draw_claim",CourtText.line("guide.stall_reason_03"),position,false),claim.get("move",{}))
 		available["claim"] = claim.duplicate(true)
 		return available
 	if legal.size() == 1:
-		return _with_action(_reason("forced_defence","先走这唯一合法的一手。",position,false),legal[0])
+		return _with_action(_reason("forced_defence",CourtText.line("guide.stall_reason_04"),position,false),legal[0])
 	if declined.has(position):
 		var quiet := _reason("none","",position,false)
 		quiet["declined"] = true
@@ -160,19 +186,21 @@ static func stall_reason(state: BoardState,recent: Array,proof: Dictionary,decli
 	var men := 0
 	for piece: int in state.cells:
 		if piece < 0: men += 1
-	if men == 1: return _reason("bare_king","只剩王了。继续守和，或回看还有办法的那一手。",position,true)
+	if men == 1 and state.black_ticket == 0: return _reason("bare_king",CourtText.line("guide.stall_reason_05"),position,true)
 	if int(state.repetition.get(position,0)) >= 2:
-		return _reason("repeat","这处棋形又出现了。换条已经看清的路？",position,true)
+		return _reason("repeat",CourtText.line("guide.stall_reason_06"),position,true)
 	var tail := samples.slice(-4)
 	var progress := _progress(tail)
 	var complete := tail.size() >= 4 and tail.all(func(item:Dictionary)->bool:return not item.has("black_move") or not item.black_move.is_empty())
 	if complete and not progress:
-		if _shuttle(tail): return _reason("shuttle","这枚棋又搬回来了。看看另一条路？",position,true)
+		if _shuttle(tail): return _reason("shuttle",CourtText.line("guide.stall_reason_07"),position,true)
 		if tail.all(func(item:Dictionary)->bool:return item.get("checked",false)):
-			return _reason("escaping_checks","这几回合一直在逃将。回看能反击的那一手？",position,true)
-		return _reason("no_progress","这几步还没接近将死。回看最近的岔路？",position,true)
+			return _reason("escaping_checks",CourtText.line("guide.stall_reason_08"),position,true)
+		if state.cells.has(-ChessRules.ROOK):
+			return _reason("no_progress",CourtText.line("guide.stall_reason_09"),position,true)
+		return _reason("no_progress",CourtText.line("guide.stall_reason_10"),position,true)
 	if not current_proof and proof.get("status","") == "unresolved":
-		return _reason("unproven","还没核实短胜路。可以换刚才那一步。",position,true)
+		return _reason("unproven",CourtText.line("guide.stall_reason_11"),position,true)
 	return _reason("none","",position,false)
 
 static func _reason(kind: String,text: String,position: String,recovery: bool) -> Dictionary:
@@ -212,9 +240,9 @@ static func _proof_matches(state: BoardState,samples: Array,proof: Dictionary) -
 	if not samples.is_empty() and samples[-1].get("position","") == ChessRules.position_key(state):
 		if signature != samples[-1].get("signature",""): return false
 	var action: Variant = proof.get("move",{})
-	if not action is Dictionary or not action.has("from") or not action.has("to"): return false
-	return ChessRules.legal_actions(state).any(func(candidate:Dictionary)->bool:
-		return candidate.from==action.from and candidate.to==action.to and candidate.get("kind","move")==action.get("kind","move") and candidate.get("promotion",0)==action.get("promotion",0))
+	if not action is Dictionary or not ChessRules.action_shape_valid(action): return false
+	var code := ChessRules.uci(action)
+	return ChessRules.legal_actions(state).any(func(candidate:Dictionary)->bool:return ChessRules.uci(candidate)==code)
 
 static func _progress(samples: Array) -> bool:
 	for index in range(1,samples.size()):

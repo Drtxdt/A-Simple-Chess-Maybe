@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "label": "v04_consumers_0_528",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_matrix.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2",
+        "--start=0",
+        "--limit=528"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 196.725,
+      "log_sha256": "e94de48c4fcc36e2e4a7d784c1580a8e7259b7332b1783cbea2197195be233e1"
+    },
+    {
+      "label": "v04_consumers_528_528",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_matrix.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2",
+        "--start=528",
+        "--limit=528"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 193.666,
+      "log_sha256": "8ece719ad0c7e619781a8c82a611e9ae67a8f87e89d20ee9e6ddbd16f7711897"
+    },
+    {
+      "label": "v04_consumers_1056_528",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_matrix.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2",
+        "--start=1056",
+        "--limit=528"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 191.729,
+      "log_sha256": "b54a2661efed2eb85024dd97bd6b61582c7ebb9f389e4d59fd1c59161aa80465"
+    },
+    {
+      "label": "v04_consumers_1584_528",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_matrix.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2",
+        "--start=1584",
+        "--limit=528"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 186.198,
+      "log_sha256": "19ed50c4faa6dcfb5a147c2aeadad4798d1544bac295cf0b0e178d14b99ad79d"
+    },
+    {
+      "label": "v04_consumers_proofs",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_proofs.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 3.031,
+      "log_sha256": "0f69f98e7c4934f867e75b4d0b24e49b6f0424763cc1e58555c2a87412a745f1"
+    },
+    {
+      "label": "v04_consumers_lesson_after",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_lesson_probe.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 1.05,
+      "log_sha256": "bca5014ff7c7e1f459b263044135b214c25c358fb3c6218c139fbc3b3a7a0ef5"
+    },
+    {
+      "label": "v04_consumers_592_16",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_matrix.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2",
+        "--start=592",
+        "--limit=16"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 10.523,
+      "log_sha256": "26a150b9c882f55872a83ed3f0bbb4e4e408d62d33a52361e0a80f73a6322743"
+    },
+    {
+      "label": "v04_consumers_1936_16",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "res://tests/v04_consumers_matrix.gd",
+        "--",
+        "--qa",
+        "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_consumers2",
+        "--start=1936",
+        "--limit=16"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 8.918,
+      "log_sha256": "07dcf1d7d38c8dfa1eaaa643602ed43074c2eed08f1440704ce8e7d04a0f217d"
+    }
+  ],
+  "elapsed_seconds": 221.137,
+  "scope": "four concurrent headless legality processes; no GPU/frame-performance claim"
+}

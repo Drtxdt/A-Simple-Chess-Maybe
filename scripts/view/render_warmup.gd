@@ -1,5 +1,5 @@
 extends RefCounted
-## Draw the actual three worlds behind an authored opaque loading page once.
+## Draw all actual worlds behind an authored opaque loading page once.
 ## Pipeline compilation belongs to entering the game, not to the first reveal.
 
 static func prepare(game: Node) -> Dictionary:
@@ -8,17 +8,27 @@ static func prepare(game: Node) -> Dictionary:
 	var cover: Control = game.get_node("UI/Root/CoachTable/Loading")
 	cover.show()
 	await RenderingServer.frame_post_draw
+	var first_visible_ms := (Time.get_ticks_usec()-began)/1000.0
 	var rehearsal := BoardState.new()
-	for kind in range(1,8):
+	for kind in range(1,9):
 		rehearsal.cells[kind-1] = kind
 		rehearsal.cells[55+kind] = -kind
 	var phases: Array = []
-	for family: String in ["hall","ink","death"]:
+	for prop in ["FieldBox","NorthPass","Supper","Volume"]:
+		var desk := game.get_node_or_null("World/"+prop)
+		if desk: desk.show()
+	for i in range(2): await RenderingServer.frame_post_draw
+	for prop in ["FieldBox","NorthPass","Supper","Volume"]:
+		var desk := game.get_node_or_null("World/"+prop)
+		if desk: desk.hide()
+	for family: String in ["hall","ink","death","counter"]:
 		if game.closing: break
 		var phase_start := Time.get_ticks_usec()
 		game.set_theme(family)
+		game.view.returned_squares = {0:1,56:-1} if family == "counter" else {}
 		game.view.present(rehearsal)
-		game.get_node("World/Opponent").show()
+		game.get_node("World/Opponent").visible = family != "counter"
+		if family == "counter": game.get_node("World/LostFound/Promotion").show()
 		game.view.ghost(ChessRules.CANNON,24)
 		game.view.show_rook_choice(59)
 		game.view.marker(27,Color(.8,.3,.1),true)
@@ -44,9 +54,11 @@ static func prepare(game: Node) -> Dictionary:
 		burst.queue_free()
 		phases.append({"world":family,"ms":(Time.get_ticks_usec()-phase_start)/1000.0})
 	if game.view.brush_tween and game.view.brush_tween.is_valid(): game.view.brush_tween.kill()
+	game.view.returned_squares.clear()
+	game.get_node("World/LostFound/Promotion").hide()
 	game.set_theme("hall")
 	game.view.present(game.board)
 	game.get_node("World/Opponent").cancel_performance()
 	await RenderingServer.frame_post_draw
 	cover.hide()
-	return {"rendered":true,"ms":(Time.get_ticks_usec()-began)/1000.0,"phases":phases}
+	return {"rendered":true,"first_visible_ms":first_visible_ms,"ms":(Time.get_ticks_usec()-began)/1000.0,"phases":phases}

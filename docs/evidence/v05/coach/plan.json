@@ -1,0 +1,15 @@
+{
+  "edition": "court-5-pressure-1",
+  "seed": 19283505,
+  "intent": {"chapter": "courtesy", "mode": "guided", "variant": "first", "seed": 0},
+  "evasion": ["h2g1","h2g2","h2g3","f7h6"],
+  "styles": ["capture","check","bishop","king","same_piece","rook","take_cannon","random"],
+  "per_cell": 8,
+  "max_attempts_per_cell": 512,
+  "definition": "Begin at the production answer to each legal evasion of the cannon. Take up to two leading suggestions from the verified introductory book, then choose two consecutive legal black moves distinct from each live recommendation. Use the requested style when available, otherwise draw from all alternatives. Include all production answers. Reject terminal cuts, singleton choices and repeated transcripts within this batch. Freeze all cuts before scoring. Do not resample based on the ability to win.",
+  "test": "From each fixed cut take at most ten further black decisions with a fresh solver. Use production responses. No restores, edits, claims or automatic takebacks.",
+  "training": "Expand one ply pair after each introductory root, then two pairs after all legal cannon evasions without reading any sample list. Production revalidates every edge. Audit overlap after scoring.",
+  "old": "docs/evidence/v032/coach/frozen_256.json",
+  "old_sha256": "c6ec0de2baee1998a084e83b1e2b419a5508fbe68d24c517a95eb3dda0eb6785",
+  "budgets_ms": [500,1200]
+}

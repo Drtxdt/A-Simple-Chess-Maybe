@@ -52,13 +52,14 @@ func choose(text: String) -> bool:
 	check(false, "Missing concrete UI choice: " + text + " in " + game.phase)
 	return false
 
-func fresh() -> void:
+func fresh(mode: String = "guided") -> void:
 	await idle()
 	game.begin_new()
+	game.profile.guide.mode = mode
 	game.advance()
 	game.advance()
 	check(game.phase == "memory_intro", "Actual arrival offers optional tutorial")
-	choose("我还记得棋规")
+	choose("我记得，回到桌前")
 	await move("e4h7")
 	check(game.phase == "battle" and SaveStore.same_state(game.board, Prologue.checkpoint()), "Real opening and cannon reveal reach the checkpoint")
 
@@ -109,6 +110,13 @@ func replay_contract() -> void:
 	check(FileAccess.get_file_as_string(game.store.root.path_join("profile.json")) == before_file, "Replay close preserves exact saved profile bytes")
 
 func find_plan(target: String) -> Dictionary:
+	# These are previously discovered production traces. Replay supplies only
+	# black clicks. A changed reply still fails the exact full score assertion.
+	if "--discover-plans" not in OS.get_cmdline_user_args():
+		var plans: Array = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/v04/repayment_plans.json"))
+		var plan: Dictionary = plans[death_traces.size()]
+		check((plan.outcome == "white_win") == (target == "loss"),"Original loss and draw tasks are unchanged")
+		return plan
 	# Offline planning chooses only future black inputs. White is not injected:
 	# the exact resulting plan is subsequently replayed through main's worker.
 	var rng := RandomNumberGenerator.new()
@@ -236,7 +244,7 @@ func run() -> void:
 		print("NARRATIVE_FLOW branch ", item.variant, " complete")
 	check(cases.size() == 4, "All four real first-victory branches and memory rematches completed")
 	# Reach a real loss by player inputs against the ordinary production policy.
-	await fresh()
+	await fresh("free")
 	await move("h2g3")
 	game.coach.set_mode("free")
 	await idle()
@@ -246,18 +254,20 @@ func run() -> void:
 		check(game.phase == "death_intro" and game.profile.ledger.deaths == 1, "Actual player loss enters first death room")
 		var before_receipt := JSON.stringify(game.profile)
 		game.toggle_pause()
-		choose("跳过残局 · 借一手")
+		choose("先回去　·　看借据")
 		check(not game.narrative.pending_loan.is_empty(), "Death's first pause already offers a concrete receipt")
-		choose("留在这里")
+		var terms: String = game.ui.get_node("Modal/Stack/Body").text
+		check(terms.contains("黑 ") and terms.contains("白 ") and terms.contains("原欠 0 盘"),"Receipt shows the real pair of removed moves and the balance")
+		choose("我留下解棋")
 		check(JSON.stringify(game.profile) == before_receipt and game.phase == "death_intro", "First-meeting cancellation preserves exact profile and current puzzle")
 		game.advance()
 		await move("g6h6")
 		check(game.phase == "death_fail", "A real nonmating death attempt reaches failure")
-		choose("借道返回")
-		choose("留在这里")
+		choose("看借据，先回去")
+		choose("我留下解棋")
 		check(game.phase == "death_fail" and game.modal_open and game.choices.size() == 3, "Cancelling from failure restores the retry choices")
 		var anchor: Dictionary = game.narrative._return_target()
-		choose("借道返回")
+		choose("看借据，先回去")
 		choose("回到")
 		await idle()
 		check(game.phase == "battle" and game.profile.ledger.debts == 1, "Confirmed first debt returns to play once")
@@ -273,7 +283,7 @@ func run() -> void:
 	print("NARRATIVE_FLOW death and repayment win complete")
 	# Additional debt and repayment loss/draw use the same real input route.
 	# No late terminal position is assigned to the scene.
-	await fresh()
+	await fresh("free")
 	for visit in range(2):
 		game.coach.set_mode("free")
 		await idle()
@@ -288,6 +298,7 @@ func run() -> void:
 	game.coach.set_mode("guided")
 	await idle()
 	if await guided_win():
+		game.profile.guide.mode = "free"
 		await inspect_and_verdict("spare")
 		choose("还他一盘")
 		await idle()
@@ -297,13 +308,14 @@ func run() -> void:
 		if await play_plan(repayment_loss):
 			check(game.phase == "repayment_done" and game.profile.ledger.debts == 1, "Actual repayment loss closes directly and pays only one")
 			check(game.narrative.offer_debt().is_empty(), "Repayment loss cannot borrow again")
-			choose("回到桌边")
+			choose("回到桌前")
 			choose("还他一盘")
 			await idle()
 			var draw: Dictionary = await find_plan("draw")
 			check(not draw.is_empty(), "Production-policy legal draw has a player-input trace")
 			if await play_plan(draw):
 				check(game.phase == "repayment_done" and game.profile.ledger.debts == 0, "Actual legal draw pays last debt without verdict")
+	check(death_traces.size() == 5, "Three actual deaths and both repayment outcomes")
 	var report := {"scope": "production_main_scene_player_selections_and_real_white_worker", "checks": checks, "cases": cases, "death_and_repayment": death_traces, "failures": failures}
 	var file := FileAccess.open("res://tests/output/v03_narrative_flow.json", FileAccess.WRITE)
 	file.store_string(JSON.stringify(report, "  "))

@@ -14,19 +14,20 @@ const ORIGINS := {
 
 static func fresh_progress() -> Dictionary:
 	return {"unlocked": false, "visited": false, "completed": {}, "memories": [], "kept_ticket": false,
-		"records": [], "settled": {}}
+		"records": [], "settled": {}, "keepsake": {}}
 
-static func fixture_origin(fixture: String) -> BoardState:
+static func fixture_origin(fixture: String, with_box: bool = false) -> BoardState:
 	if not ORIGINS.has(fixture): return null
 	var data: Array = ORIGINS[fixture]
 	var state := ChessRules.from_fen(data[0])
 	state.white_ticket = int(data[1])
 	state.black_ticket = int(data[2])
+	if with_box and fixture == "free": state.black_box = 1
 	state.repetition = {ChessRules.position_key(state): 1}
 	return state
 
 static func valid_origin(fixture: String, origin: Dictionary) -> bool:
-	var expected := fixture_origin(fixture)
+	var expected := fixture_origin(fixture,origin.get("black_box",0) == 1)
 	return expected != null and SaveStore.valid_board(origin) and SaveStore.same_state(expected, BoardState.from_dict(origin))
 
 static func _same(first: Variant, second: Variant) -> bool:
@@ -52,6 +53,7 @@ static func begin_match(profile: Dictionary, fixture: String, origin: BoardState
 	var result := {"accepted": false, "profile": updated}
 	if not updated.chapter2.unlocked or not _id(match_id) or origin == null: return result
 	if not valid_origin(fixture, origin.to_dict()) or not SaveStore._valid_intent(intent): return result
+	if origin.black_box == 1 and not updated.relic: return result
 	if updated.chapter2.settled.has(match_id): return result
 	var old: Dictionary = updated.get("session", {})
 	if old.get("chapter", "") == "lost_found" and old.get("chapter2", {}).get("match_id", "") == match_id: return result
@@ -224,6 +226,11 @@ static func valid_progress(progress: Dictionary) -> bool:
 		if record.outcome == "black_win": wins[witness.fixture] = true
 	for fixture: Variant in progress.completed:
 		if fixture not in FIXTURES or progress.completed[fixture] != true or not wins.has(fixture): return false
+	var choice: Variant = progress.get("keepsake",{})
+	if not choice is Dictionary: return false
+	if not choice.is_empty():
+		if choice.get("kind") not in ["ticket","pawn"] or not witnessed.has(choice.get("match_id","")): return false
+		if choice.get("hash","") != witnessed[choice.match_id].hash: return false
 	var retained: Dictionary = {}
 	for item: Variant in progress.records:
 		if not item is Dictionary or not _id(item.get("match_id")) or not item.get("record") is Dictionary: return false
@@ -282,24 +289,44 @@ static func settle_match(profile: Dictionary, state: BoardState, moves: Array, c
 	return result
 
 static func keep_ticket(profile: Dictionary, match_id: String) -> Dictionary:
+	return finish_receipt(profile,match_id,true)
+
+static func finish_receipt(profile: Dictionary, match_id: String, keep: bool) -> Dictionary:
 	var updated := profile.duplicate(true)
 	var result := {"accepted": false, "profile": updated}
 	if not updated.get("chapter2", {}).get("settled", {}).has(match_id): return result
 	if _witness_record(updated.chapter2.settled[match_id]).is_empty(): return result
-	updated.chapter2.kept_ticket = true
+	var witness: Dictionary = updated.chapter2.settled[match_id]
+	updated.chapter2.keepsake = {"kind":"ticket" if keep else "pawn","match_id":match_id,"hash":witness.record_hash}
+	if keep: updated.chapter2.kept_ticket = true
 	result.accepted = true
 	return result
+
+static func title_record(profile: Dictionary) -> Dictionary:
+	var chapter: Dictionary = profile.get("chapter2",{})
+	var choice: Dictionary = chapter.get("keepsake",{})
+	if choice.get("kind","") != "ticket": return {}
+	for row: Dictionary in chapter.get("records",[]):
+		if row.match_id == choice.match_id and row.record.hash == choice.hash and SaveStore.valid_record(row.record):
+			return {"kind":"receipt","record":row.record.duplicate(true)}
+	return {}
 
 static func ticket_record(profile: Dictionary) -> Dictionary:
 	# Read-only evidence lookup: return deep copies, never repair or award data.
 	var campaign: Dictionary = profile.get("campaign", {})
 	var branch: Dictionary = campaign.get("last_branch", {})
-	if SaveStore.valid_record(branch) and not branch.moves.is_empty():
-		return {"kind": "branch", "record": branch.duplicate(true)}
+	if not branch.is_empty():
+		if not SaveStore.valid_record(branch) or branch.moves.is_empty(): return {}
+		var cut: Dictionary = campaign.get("discard",{})
+		var ply := 0
+		if not cut.is_empty():
+			if cut.get("record_hash") != branch.hash or not SaveStore._integer(cut.get("ply"),0,branch.moves.size()-1): return {}
+			ply = int(cut.ply)
+		return {"kind": "branch", "record": branch.duplicate(true),"ply":ply}
 	var first: Dictionary = campaign.get("first_victory", {})
 	var record: Dictionary = first.get("record", {})
 	if first.get("fate", "") in ["execute", "spare", "release"] and SaveStore.valid_record(record) and record.outcome == "black_win":
-		return {"kind": "first_victory", "match_id": first.get("match_id", ""), "record": record.duplicate(true)}
+		return {"kind": "first_victory", "match_id": first.get("match_id", ""), "record": record.duplicate(true),"ply":maxi(0,record.moves.size()-1)}
 	return {}
 
 static func memories_for(profile: Dictionary, fixture: String, origin: BoardState) -> Array:

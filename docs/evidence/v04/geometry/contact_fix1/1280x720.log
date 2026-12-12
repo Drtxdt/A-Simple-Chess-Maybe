@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+geometry theirs_seated checks=508 failures=0
+geometry yours_seated checks=1311 failures=0
+geometry both_seated checks=1959 failures=0
+geometry free_seated checks=2644 failures=0
+geometry theirs_overhead checks=3275 failures=0
+geometry yours_overhead checks=4206 failures=0
+geometry both_overhead checks=4982 failures=0
+geometry free_overhead checks=5795 failures=0
+V04 geometry: 5983 checks, 0 failures; 7169 ms

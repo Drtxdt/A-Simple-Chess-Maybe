@@ -1,0 +1,1359 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://assets/materials/counter_walnut.tres" id="1"]
+[ext_resource type="Material" path="res://assets/materials/counter_honey.tres" id="2"]
+[ext_resource type="Material" path="res://assets/materials/counter_smoked.tres" id="3"]
+[ext_resource type="Material" path="res://assets/materials/counter_brass.tres" id="4"]
+[ext_resource type="Material" path="res://assets/materials/counter_paper.tres" id="5"]
+[ext_resource type="Material" path="res://assets/materials/counter_carbon.tres" id="6"]
+[ext_resource type="Material" path="res://assets/materials/counter_cloth.tres" id="7"]
+[ext_resource type="Material" path="res://assets/materials/counter_cuff.tres" id="8"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_archive_case.obj" id="9"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_archive_frame.obj" id="10"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_archive_wire.obj" id="11"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_archive_sky.obj" id="12"]
+[ext_resource type="Material" path="res://assets/materials/counter_glazing.tres" id="13"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_archive_pendant.obj" id="14"]
+[ext_resource type="Material" path="res://assets/materials/counter_light.tres" id="15"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_archive_labels.obj" id="16"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_linings_inset.obj" id="17"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_linings_stitches.obj" id="18"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_linings_suede.obj" id="19"]
+[ext_resource type="Material" path="res://assets/materials/counter_leather.tres" id="20"]
+[ext_resource type="PackedScene" path="res://scenes/world/case_drawer.tscn" id="21"]
+[ext_resource type="Font" path="res://assets/fonts/Reading.tres" id="22"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/white_return_1.tscn" id="23"]
+[ext_resource type="PackedScene" path="res://scenes/effects/marker.tscn" id="24"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_return_1.tscn" id="25"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_receipt_copy.obj" id="26"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_receipt_rules.obj" id="27"]
+[ext_resource type="ArrayMesh" path="res://assets/models/carved_counter_receipt_foil.obj" id="28"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_5.tscn" id="29"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_4.tscn" id="30"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_3.tscn" id="31"]
+[ext_resource type="PackedScene" path="res://scenes/pieces/black_2.tscn" id="32"]
+
+[sub_resource type="BoxMesh" id="R1"]
+size = Vector3(3.26000, 0.15000, 3.00000)
+
+[sub_resource type="BoxMesh" id="R2"]
+size = Vector3(3.20000, 0.45000, 0.12000)
+
+[sub_resource type="BoxMesh" id="R3"]
+size = Vector3(0.02500, 0.03500, 3.00000)
+
+[sub_resource type="BoxMesh" id="R4"]
+size = Vector3(0.02500, 0.03500, 3.00000)
+
+[sub_resource type="BoxMesh" id="R5"]
+size = Vector3(14.00000, 0.10000, 14.00000)
+
+[sub_resource type="BoxMesh" id="R6"]
+size = Vector3(12.00000, 5.00000, 0.16000)
+
+[sub_resource type="BoxMesh" id="R7"]
+size = Vector3(1.85000, 3.10000, 0.65000)
+
+[sub_resource type="BoxMesh" id="R8"]
+size = Vector3(0.35000, 0.02400, 0.32000)
+
+[sub_resource type="BoxMesh" id="R9"]
+size = Vector3(0.35000, 0.02400, 0.32000)
+
+[sub_resource type="BoxMesh" id="R10"]
+size = Vector3(1.85000, 3.10000, 0.65000)
+
+[sub_resource type="BoxMesh" id="R11"]
+size = Vector3(0.35000, 0.02400, 0.32000)
+
+[sub_resource type="BoxMesh" id="R12"]
+size = Vector3(0.35000, 0.02400, 0.32000)
+
+[sub_resource type="BoxMesh" id="R13"]
+size = Vector3(0.43000, 0.02500, 0.72000)
+
+[sub_resource type="BoxMesh" id="R14"]
+size = Vector3(0.01800, 0.04500, 0.74000)
+
+[sub_resource type="BoxMesh" id="R15"]
+size = Vector3(0.01800, 0.04500, 0.74000)
+
+[sub_resource type="BoxMesh" id="R16"]
+size = Vector3(0.43000, 0.04400, 0.02400)
+
+[sub_resource type="BoxMesh" id="R17"]
+size = Vector3(0.43000, 0.04400, 0.02400)
+
+[sub_resource type="CylinderMesh" id="R18"]
+top_radius = 0.116
+bottom_radius = 0.116
+height = 0.006
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R19"]
+top_radius = 0.103
+bottom_radius = 0.103
+height = 0.003
+radial_segments = 24
+
+[sub_resource type="BoxMesh" id="R20"]
+size = Vector3(0.27000, 0.00700, 0.20000)
+
+[sub_resource type="BoxMesh" id="R21"]
+size = Vector3(0.23000, 0.00100, 0.00800)
+
+[sub_resource type="BoxMesh" id="R22"]
+size = Vector3(0.23000, 0.00100, 0.00800)
+
+[sub_resource type="BoxMesh" id="R23"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R24"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R25"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R26"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R27"]
+size = Vector3(0.27000, 0.00150, 0.20000)
+
+[sub_resource type="BoxMesh" id="R28"]
+size = Vector3(0.27000, 0.00150, 0.20000)
+
+[sub_resource type="BoxMesh" id="R29"]
+size = Vector3(0.27000, 0.00150, 0.20000)
+
+[sub_resource type="CylinderMesh" id="R30"]
+top_radius = 0.033
+bottom_radius = 0.033
+height = 0.009
+radial_segments = 24
+
+[sub_resource type="BoxMesh" id="R31"]
+size = Vector3(0.43000, 0.02500, 0.72000)
+
+[sub_resource type="BoxMesh" id="R32"]
+size = Vector3(0.01800, 0.04500, 0.74000)
+
+[sub_resource type="BoxMesh" id="R33"]
+size = Vector3(0.01800, 0.04500, 0.74000)
+
+[sub_resource type="BoxMesh" id="R34"]
+size = Vector3(0.43000, 0.04400, 0.02400)
+
+[sub_resource type="BoxMesh" id="R35"]
+size = Vector3(0.43000, 0.04400, 0.02400)
+
+[sub_resource type="CylinderMesh" id="R36"]
+top_radius = 0.116
+bottom_radius = 0.116
+height = 0.006
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R37"]
+top_radius = 0.103
+bottom_radius = 0.103
+height = 0.003
+radial_segments = 24
+
+[sub_resource type="BoxMesh" id="R38"]
+size = Vector3(0.27000, 0.00700, 0.20000)
+
+[sub_resource type="BoxMesh" id="R39"]
+size = Vector3(0.23000, 0.00100, 0.00800)
+
+[sub_resource type="BoxMesh" id="R40"]
+size = Vector3(0.23000, 0.00100, 0.00800)
+
+[sub_resource type="BoxMesh" id="R41"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R42"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R43"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R44"]
+size = Vector3(0.01500, 0.00200, 0.00900)
+
+[sub_resource type="BoxMesh" id="R45"]
+size = Vector3(0.27000, 0.00150, 0.20000)
+
+[sub_resource type="BoxMesh" id="R46"]
+size = Vector3(0.27000, 0.00150, 0.20000)
+
+[sub_resource type="BoxMesh" id="R47"]
+size = Vector3(0.27000, 0.00150, 0.20000)
+
+[sub_resource type="CylinderMesh" id="R48"]
+top_radius = 0.033
+bottom_radius = 0.033
+height = 0.009
+radial_segments = 24
+
+[sub_resource type="BoxMesh" id="R49"]
+size = Vector3(1.09500, 0.04000, 0.36700)
+
+[sub_resource type="BoxMesh" id="R50"]
+size = Vector3(1.10000, 0.05200, 0.01900)
+
+[sub_resource type="BoxMesh" id="R51"]
+size = Vector3(1.09000, 0.00500, 0.02200)
+
+[sub_resource type="BoxMesh" id="R52"]
+size = Vector3(0.18000, 0.03400, 0.05400)
+
+[sub_resource type="BoxMesh" id="R53"]
+size = Vector3(0.48000, 0.01200, 0.32000)
+
+[sub_resource type="BoxMesh" id="R54"]
+size = Vector3(0.48000, 0.00700, 0.32000)
+
+[sub_resource type="BoxMesh" id="R55"]
+size = Vector3(0.48000, 0.00500, 0.32000)
+
+[sub_resource type="BoxMesh" id="R56"]
+size = Vector3(0.03500, 0.01500, 0.05000)
+
+[sub_resource type="BoxMesh" id="R57"]
+size = Vector3(0.48000, 0.01200, 0.32000)
+
+[sub_resource type="BoxMesh" id="R58"]
+size = Vector3(0.48000, 0.00700, 0.32000)
+
+[sub_resource type="BoxMesh" id="R59"]
+size = Vector3(0.48000, 0.00500, 0.32000)
+
+[sub_resource type="BoxMesh" id="R60"]
+size = Vector3(0.03500, 0.01500, 0.05000)
+
+[sub_resource type="BoxMesh" id="R61"]
+size = Vector3(1.55000, 0.02200, 0.31500)
+
+[sub_resource type="BoxMesh" id="R62"]
+size = Vector3(1.55600, 0.02100, 0.01500)
+
+[sub_resource type="BoxMesh" id="R63"]
+size = Vector3(1.55600, 0.02100, 0.01500)
+
+[sub_resource type="CylinderMesh" id="R64"]
+top_radius = 0.137
+bottom_radius = 0.137
+height = 0.007
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R65"]
+top_radius = 0.122
+bottom_radius = 0.122
+height = 0.006
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R66"]
+top_radius = 0.137
+bottom_radius = 0.137
+height = 0.007
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R67"]
+top_radius = 0.122
+bottom_radius = 0.122
+height = 0.006
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R68"]
+top_radius = 0.137
+bottom_radius = 0.137
+height = 0.007
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R69"]
+top_radius = 0.122
+bottom_radius = 0.122
+height = 0.006
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R70"]
+top_radius = 0.137
+bottom_radius = 0.137
+height = 0.007
+radial_segments = 24
+
+[sub_resource type="CylinderMesh" id="R71"]
+top_radius = 0.122
+bottom_radius = 0.122
+height = 0.006
+radial_segments = 24
+
+[sub_resource type="BoxMesh" id="R72"]
+size = Vector3(0.54000, 0.02000, 0.32000)
+
+[sub_resource type="BoxMesh" id="R73"]
+size = Vector3(0.54000, 0.02000, 0.32000)
+
+[sub_resource type="BoxMesh" id="R74"]
+size = Vector3(0.54000, 0.02000, 0.32000)
+
+[node name="LostFound" type="Node3D"]
+
+
+[node name="CounterTop" type="MeshInstance3D" parent="."]
+mesh = SubResource("R1")
+position = Vector3(0.00000, 0.02500, 0.00000)
+material_override = ExtResource("1")
+
+[node name="CounterFront" type="MeshInstance3D" parent="."]
+mesh = SubResource("R2")
+position = Vector3(0.00000, -0.24000, 1.48000)
+material_override = ExtResource("1")
+
+[node name="Edge-1.59" type="MeshInstance3D" parent="."]
+mesh = SubResource("R3")
+position = Vector3(-1.59000, 0.11000, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Edge1.59" type="MeshInstance3D" parent="."]
+mesh = SubResource("R4")
+position = Vector3(1.59000, 0.11000, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+mesh = SubResource("R5")
+position = Vector3(0.00000, -1.65000, 0.00000)
+material_override = ExtResource("3")
+
+[node name="BackWall" type="MeshInstance3D" parent="."]
+mesh = SubResource("R6")
+position = Vector3(0.00000, 0.80000, -4.10000)
+material_override = ExtResource("7")
+
+[node name="Case" type="MeshInstance3D" parent="."]
+mesh = ExtResource("9")
+material_override = ExtResource("1")
+
+[node name="Frame" type="MeshInstance3D" parent="."]
+mesh = ExtResource("10")
+material_override = ExtResource("3")
+
+[node name="Wire" type="MeshInstance3D" parent="."]
+mesh = ExtResource("11")
+material_override = ExtResource("4")
+
+[node name="Sky" type="MeshInstance3D" parent="."]
+mesh = ExtResource("12")
+material_override = ExtResource("13")
+
+[node name="Pendant" type="MeshInstance3D" parent="."]
+mesh = ExtResource("14")
+material_override = ExtResource("15")
+
+[node name="Labels" type="MeshInstance3D" parent="."]
+mesh = ExtResource("16")
+material_override = ExtResource("5")
+
+[node name="Inset" type="MeshInstance3D" parent="."]
+mesh = ExtResource("17")
+material_override = ExtResource("2")
+
+[node name="Stitches" type="MeshInstance3D" parent="."]
+mesh = ExtResource("18")
+material_override = ExtResource("4")
+
+[node name="Suede" type="MeshInstance3D" parent="."]
+mesh = ExtResource("19")
+material_override = ExtResource("20")
+
+[node name="CounterLight-1" type="OmniLight3D" parent="."]
+position = Vector3(-1.37000, 1.23200, -2.23000)
+light_color = Color(1,0.736,0.461,1)
+light_energy = 1.54
+omni_range = 2.71
+
+[node name="Cabinet-1" type="MeshInstance3D" parent="."]
+mesh = SubResource("R7")
+position = Vector3(-2.55000, 0.00000, -3.30000)
+material_override = ExtResource("3")
+
+[node name="Drawer-1_0_0" instance=ExtResource("21") parent="."]
+position = Vector3(-3.14000, -1.29000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_0_0"]
+text = "100"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_0_1" instance=ExtResource("21") parent="."]
+position = Vector3(-2.55000, -1.29000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_0_1"]
+text = "101"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_0_2" instance=ExtResource("21") parent="."]
+position = Vector3(-1.96000, -1.29000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_0_2"]
+text = "102"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_1_0" instance=ExtResource("21") parent="."]
+position = Vector3(-3.14000, -0.85000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_1_0"]
+text = "103"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_1_1" instance=ExtResource("21") parent="."]
+position = Vector3(-2.55000, -0.85000, -2.86000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_1_1"]
+text = "104"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_1_2" instance=ExtResource("21") parent="."]
+position = Vector3(-1.96000, -0.85000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_1_2"]
+text = "105"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_2_0" instance=ExtResource("21") parent="."]
+position = Vector3(-3.14000, -0.41000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_2_0"]
+text = "106"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_2_1" instance=ExtResource("21") parent="."]
+position = Vector3(-2.55000, -0.41000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_2_1"]
+text = "107"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_2_2" instance=ExtResource("21") parent="."]
+position = Vector3(-1.96000, -0.41000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_2_2"]
+text = "108"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_3_0" instance=ExtResource("21") parent="."]
+position = Vector3(-3.14000, 0.03000, -2.86000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_3_0"]
+text = "109"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_3_1" instance=ExtResource("21") parent="."]
+position = Vector3(-2.55000, 0.03000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_3_1"]
+text = "110"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_3_2" instance=ExtResource("21") parent="."]
+position = Vector3(-1.96000, 0.03000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_3_2"]
+text = "111"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_4_0" instance=ExtResource("21") parent="."]
+position = Vector3(-3.14000, 0.47000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_4_0"]
+text = "112"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_4_1" instance=ExtResource("21") parent="."]
+position = Vector3(-2.55000, 0.47000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_4_1"]
+text = "113"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_4_2" instance=ExtResource("21") parent="."]
+position = Vector3(-1.96000, 0.47000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_4_2"]
+text = "114"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_5_0" instance=ExtResource("21") parent="."]
+position = Vector3(-3.14000, 0.91000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_5_0"]
+text = "115"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_5_1" instance=ExtResource("21") parent="."]
+position = Vector3(-2.55000, 0.91000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_5_1"]
+text = "116"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_5_2" instance=ExtResource("21") parent="."]
+position = Vector3(-1.96000, 0.91000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_5_2"]
+text = "117"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_6_0" instance=ExtResource("21") parent="."]
+position = Vector3(-3.14000, 1.35000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_6_0"]
+text = "118"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_6_1" instance=ExtResource("21") parent="."]
+position = Vector3(-2.55000, 1.35000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_6_1"]
+text = "119"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer-1_6_2" instance=ExtResource("21") parent="."]
+position = Vector3(-1.96000, 1.35000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer-1_6_2"]
+text = "120"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="DrawerSlip-1_0" type="MeshInstance3D" parent="Drawer-1_4_1"]
+mesh = SubResource("R8")
+position = Vector3(0.00000, 0.16800, 0.00000)
+material_override = ExtResource("6")
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+
+[node name="DrawerSlip-1_1" type="MeshInstance3D" parent="Drawer-1_4_1"]
+mesh = SubResource("R9")
+position = Vector3(0.03700, 0.19300, 0.00000)
+material_override = ExtResource("5")
+rotation = Vector3(0.00000, 0.14400, 0.00000)
+
+[node name="CounterLight1" type="OmniLight3D" parent="."]
+position = Vector3(1.37000, 1.23200, -2.23000)
+light_color = Color(1,0.736,0.461,1)
+light_energy = 1.54
+omni_range = 2.71
+
+[node name="Cabinet1" type="MeshInstance3D" parent="."]
+mesh = SubResource("R10")
+position = Vector3(2.55000, 0.00000, -3.30000)
+material_override = ExtResource("3")
+
+[node name="Drawer1_0_0" instance=ExtResource("21") parent="."]
+position = Vector3(1.96000, -1.29000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_0_0"]
+text = "121"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_0_1" instance=ExtResource("21") parent="."]
+position = Vector3(2.55000, -1.29000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_0_1"]
+text = "122"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_0_2" instance=ExtResource("21") parent="."]
+position = Vector3(3.14000, -1.29000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_0_2"]
+text = "123"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_1_0" instance=ExtResource("21") parent="."]
+position = Vector3(1.96000, -0.85000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_1_0"]
+text = "124"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_1_1" instance=ExtResource("21") parent="."]
+position = Vector3(2.55000, -0.85000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_1_1"]
+text = "125"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_1_2" instance=ExtResource("21") parent="."]
+position = Vector3(3.14000, -0.85000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_1_2"]
+text = "126"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_2_0" instance=ExtResource("21") parent="."]
+position = Vector3(1.96000, -0.41000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_2_0"]
+text = "127"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_2_1" instance=ExtResource("21") parent="."]
+position = Vector3(2.55000, -0.41000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_2_1"]
+text = "128"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_2_2" instance=ExtResource("21") parent="."]
+position = Vector3(3.14000, -0.41000, -2.86000)
+
+[node name="Number" type="Label3D" parent="Drawer1_2_2"]
+text = "129"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_3_0" instance=ExtResource("21") parent="."]
+position = Vector3(1.96000, 0.03000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_3_0"]
+text = "130"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_3_1" instance=ExtResource("21") parent="."]
+position = Vector3(2.55000, 0.03000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_3_1"]
+text = "131"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_3_2" instance=ExtResource("21") parent="."]
+position = Vector3(3.14000, 0.03000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_3_2"]
+text = "132"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_4_0" instance=ExtResource("21") parent="."]
+position = Vector3(1.96000, 0.47000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_4_0"]
+text = "133"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_4_1" instance=ExtResource("21") parent="."]
+position = Vector3(2.55000, 0.47000, -2.86000)
+
+[node name="Number" type="Label3D" parent="Drawer1_4_1"]
+text = "134"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_4_2" instance=ExtResource("21") parent="."]
+position = Vector3(3.14000, 0.47000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_4_2"]
+text = "135"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_5_0" instance=ExtResource("21") parent="."]
+position = Vector3(1.96000, 0.91000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_5_0"]
+text = "136"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_5_1" instance=ExtResource("21") parent="."]
+position = Vector3(2.55000, 0.91000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_5_1"]
+text = "137"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_5_2" instance=ExtResource("21") parent="."]
+position = Vector3(3.14000, 0.91000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_5_2"]
+text = "138"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_6_0" instance=ExtResource("21") parent="."]
+position = Vector3(1.96000, 1.35000, -2.86000)
+
+[node name="Number" type="Label3D" parent="Drawer1_6_0"]
+text = "139"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_6_1" instance=ExtResource("21") parent="."]
+position = Vector3(2.55000, 1.35000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_6_1"]
+text = "140"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="Drawer1_6_2" instance=ExtResource("21") parent="."]
+position = Vector3(3.14000, 1.35000, -2.92000)
+
+[node name="Number" type="Label3D" parent="Drawer1_6_2"]
+text = "141"
+position = Vector3(0.00000, 0.05600, 0.19200)
+font = ExtResource("22")
+font_size = 33
+pixel_size = 0.00175
+modulate = Color(0.16,0.12,0.09,1)
+outline_size = 0
+cast_shadow = 0
+
+[node name="DrawerSlip1_0" type="MeshInstance3D" parent="Drawer1_4_1"]
+mesh = SubResource("R11")
+position = Vector3(0.00000, 0.16800, 0.00000)
+material_override = ExtResource("6")
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+
+[node name="DrawerSlip1_1" type="MeshInstance3D" parent="Drawer1_4_1"]
+mesh = SubResource("R12")
+position = Vector3(0.03700, 0.19300, 0.00000)
+material_override = ExtResource("5")
+rotation = Vector3(0.00000, 0.14400, 0.00000)
+
+[node name="Portrait" type="SpotLight3D" parent="."]
+position = Vector3(-0.56100, 2.30200, -0.43100)
+rotation = Vector3(-0.46000, -0.41100, 0.00000)
+light_color = Color(0.97,0.885,0.746,1)
+light_energy = 1.2
+spot_range = 3.0
+spot_angle = 37.0
+
+[node name="WhiteSlot" type="Node3D" parent="."]
+position = Vector3(-1.32000, 0.13000, -0.24000)
+
+[node name="Tray" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R13")
+position = Vector3(0.00000, -0.02000, 0.00000)
+material_override = ExtResource("6")
+
+[node name="Rim-0.222" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R14")
+position = Vector3(-0.22200, 0.00000, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Rim0.222" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R15")
+position = Vector3(0.22200, 0.00000, 0.00000)
+material_override = ExtResource("4")
+
+[node name="End-0.36" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R16")
+position = Vector3(0.00000, 0.00000, -0.36000)
+material_override = ExtResource("2")
+
+[node name="End0.36" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R17")
+position = Vector3(0.00000, 0.00000, 0.36000)
+material_override = ExtResource("2")
+
+[node name="Socket" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R18")
+position = Vector3(0.00000, -0.00400, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Bed" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R19")
+position = Vector3(0.00000, -0.00100, 0.00000)
+material_override = ExtResource("3")
+
+[node name="Pawn" instance=ExtResource("23") parent="WhiteSlot"]
+scale = Vector3(0.38000, 0.38000, 0.38000)
+rotation = Vector3(0.00000, 3.14159, 0.00000)
+
+[node name="Ticket" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R20")
+position = Vector3(0.00000, 0.00300, 0.23500)
+material_override = ExtResource("5")
+
+[node name="Rule-0.074" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R21")
+position = Vector3(0.00000, 0.00400, -0.07400)
+material_override = ExtResource("2")
+
+[node name="Rule0.074" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R22")
+position = Vector3(0.00000, 0.00400, 0.07400)
+material_override = ExtResource("2")
+
+[node name="Pin0" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R23")
+position = Vector3(-0.12000, 0.00400, -0.04200)
+material_override = ExtResource("6")
+
+[node name="Pin1" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R24")
+position = Vector3(-0.12000, 0.00400, -0.01400)
+material_override = ExtResource("6")
+
+[node name="Pin2" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R25")
+position = Vector3(-0.12000, 0.00400, 0.01400)
+material_override = ExtResource("6")
+
+[node name="Pin3" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R26")
+position = Vector3(-0.12000, 0.00400, 0.04200)
+material_override = ExtResource("6")
+
+[node name="Layer0" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R27")
+position = Vector3(0.00000, -0.00300, 0.00000)
+material_override = ExtResource("5")
+
+[node name="Layer1" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R28")
+position = Vector3(0.00100, -0.00470, 0.00000)
+material_override = ExtResource("6")
+
+[node name="Layer2" type="MeshInstance3D" parent="WhiteSlot/Ticket"]
+mesh = SubResource("R29")
+position = Vector3(0.00200, -0.00640, 0.00000)
+material_override = ExtResource("5")
+
+[node name="Used" type="MeshInstance3D" parent="WhiteSlot"]
+mesh = SubResource("R30")
+position = Vector3(0.00000, 0.01100, 0.23000)
+material_override = ExtResource("6")
+
+[node name="Halo" instance=ExtResource("24") parent="WhiteSlot"]
+visible = false
+
+[node name="BlackSlot" type="Node3D" parent="."]
+position = Vector3(1.32000, 0.13000, 0.05000)
+
+[node name="Tray" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R31")
+position = Vector3(0.00000, -0.02000, 0.00000)
+material_override = ExtResource("6")
+
+[node name="Rim-0.222" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R32")
+position = Vector3(-0.22200, 0.00000, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Rim0.222" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R33")
+position = Vector3(0.22200, 0.00000, 0.00000)
+material_override = ExtResource("4")
+
+[node name="End-0.36" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R34")
+position = Vector3(0.00000, 0.00000, -0.36000)
+material_override = ExtResource("2")
+
+[node name="End0.36" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R35")
+position = Vector3(0.00000, 0.00000, 0.36000)
+material_override = ExtResource("2")
+
+[node name="Socket" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R36")
+position = Vector3(0.00000, -0.00400, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Bed" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R37")
+position = Vector3(0.00000, -0.00100, 0.00000)
+material_override = ExtResource("3")
+
+[node name="Pawn" instance=ExtResource("25") parent="BlackSlot"]
+scale = Vector3(0.38000, 0.38000, 0.38000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+
+[node name="Ticket" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R38")
+position = Vector3(0.00000, 0.00300, 0.23500)
+material_override = ExtResource("5")
+
+[node name="Rule-0.074" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R39")
+position = Vector3(0.00000, 0.00400, -0.07400)
+material_override = ExtResource("2")
+
+[node name="Rule0.074" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R40")
+position = Vector3(0.00000, 0.00400, 0.07400)
+material_override = ExtResource("2")
+
+[node name="Pin0" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R41")
+position = Vector3(-0.12000, 0.00400, -0.04200)
+material_override = ExtResource("6")
+
+[node name="Pin1" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R42")
+position = Vector3(-0.12000, 0.00400, -0.01400)
+material_override = ExtResource("6")
+
+[node name="Pin2" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R43")
+position = Vector3(-0.12000, 0.00400, 0.01400)
+material_override = ExtResource("6")
+
+[node name="Pin3" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R44")
+position = Vector3(-0.12000, 0.00400, 0.04200)
+material_override = ExtResource("6")
+
+[node name="Layer0" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R45")
+position = Vector3(0.00000, -0.00300, 0.00000)
+material_override = ExtResource("5")
+
+[node name="Layer1" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R46")
+position = Vector3(0.00100, -0.00470, 0.00000)
+material_override = ExtResource("6")
+
+[node name="Layer2" type="MeshInstance3D" parent="BlackSlot/Ticket"]
+mesh = SubResource("R47")
+position = Vector3(0.00200, -0.00640, 0.00000)
+material_override = ExtResource("5")
+
+[node name="Used" type="MeshInstance3D" parent="BlackSlot"]
+mesh = SubResource("R48")
+position = Vector3(0.00000, 0.01100, 0.23000)
+material_override = ExtResource("6")
+
+[node name="Halo" instance=ExtResource("24") parent="BlackSlot"]
+visible = false
+
+[node name="Folio" type="Node3D" parent="."]
+position = Vector3(0.00000, 0.08800, 1.27000)
+
+[node name="Base" type="MeshInstance3D" parent="Folio"]
+mesh = SubResource("R49")
+position = Vector3(0.00000, 0.00000, 0.02000)
+material_override = ExtResource("3")
+
+[node name="Lip" type="MeshInstance3D" parent="Folio"]
+mesh = SubResource("R50")
+position = Vector3(0.00000, 0.01100, 0.20600)
+material_override = ExtResource("2")
+
+[node name="Edge" type="MeshInstance3D" parent="Folio"]
+mesh = SubResource("R51")
+position = Vector3(0.00000, 0.03700, 0.20600)
+material_override = ExtResource("4")
+
+[node name="Pull" type="MeshInstance3D" parent="Folio"]
+mesh = SubResource("R52")
+position = Vector3(0.00000, 0.01200, 0.23100)
+material_override = ExtResource("4")
+
+[node name="TicketLeft" type="Node3D" parent="."]
+position = Vector3(-0.27000, 0.13500, 1.27000)
+scale = Vector3(1.00000, 1.00000, 0.75000)
+
+[node name="Paper" type="MeshInstance3D" parent="TicketLeft"]
+mesh = SubResource("R53")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("5")
+
+[node name="CopyLayer" type="MeshInstance3D" parent="TicketLeft"]
+mesh = SubResource("R54")
+position = Vector3(0.00300, -0.00900, 0.00000)
+material_override = ExtResource("6")
+rotation = Vector3(0.00000, 0.00900, 0.00000)
+
+[node name="Tissue" type="MeshInstance3D" parent="TicketLeft"]
+mesh = SubResource("R55")
+position = Vector3(-0.00100, -0.01400, -0.00300)
+material_override = ExtResource("5")
+rotation = Vector3(0.00000, -0.02100, 0.00000)
+
+[node name="Copy" type="MeshInstance3D" parent="TicketLeft"]
+mesh = ExtResource("26")
+material_override = ExtResource("6")
+
+[node name="Rules" type="MeshInstance3D" parent="TicketLeft"]
+mesh = ExtResource("27")
+material_override = ExtResource("2")
+
+[node name="Foil" type="MeshInstance3D" parent="TicketLeft"]
+mesh = ExtResource("28")
+material_override = ExtResource("4")
+
+[node name="Notch" type="MeshInstance3D" parent="TicketLeft"]
+mesh = SubResource("R56")
+position = Vector3(0.22800, 0.00000, -0.06000)
+material_override = ExtResource("6")
+
+[node name="TicketRight" type="Node3D" parent="."]
+position = Vector3(0.27000, 0.13500, 1.27000)
+scale = Vector3(1.00000, 1.00000, 0.75000)
+
+[node name="Paper" type="MeshInstance3D" parent="TicketRight"]
+mesh = SubResource("R57")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("5")
+
+[node name="CopyLayer" type="MeshInstance3D" parent="TicketRight"]
+mesh = SubResource("R58")
+position = Vector3(0.00300, -0.00900, 0.00000)
+material_override = ExtResource("6")
+rotation = Vector3(0.00000, 0.00900, 0.00000)
+
+[node name="Tissue" type="MeshInstance3D" parent="TicketRight"]
+mesh = SubResource("R59")
+position = Vector3(-0.00100, -0.01400, -0.00300)
+material_override = ExtResource("5")
+rotation = Vector3(0.00000, -0.02100, 0.00000)
+
+[node name="Copy" type="MeshInstance3D" parent="TicketRight"]
+mesh = ExtResource("26")
+material_override = ExtResource("6")
+
+[node name="Rules" type="MeshInstance3D" parent="TicketRight"]
+mesh = ExtResource("27")
+material_override = ExtResource("2")
+
+[node name="Foil" type="MeshInstance3D" parent="TicketRight"]
+mesh = ExtResource("28")
+material_override = ExtResource("4")
+
+[node name="Notch" type="MeshInstance3D" parent="TicketRight"]
+mesh = SubResource("R60")
+position = Vector3(-0.22800, 0.00000, -0.06000)
+material_override = ExtResource("6")
+
+[node name="Promotion" type="Node3D" parent="."]
+position = Vector3(0.00000, 0.17400, 1.43200)
+visible = false
+
+[node name="Rack" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R61")
+position = Vector3(0.00000, -0.01600, 0.00000)
+material_override = ExtResource("3")
+
+[node name="Moulding-1" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R62")
+position = Vector3(0.00000, -0.00900, -0.15100)
+material_override = ExtResource("4")
+
+[node name="Moulding1" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R63")
+position = Vector3(0.00000, -0.00900, 0.15100)
+material_override = ExtResource("4")
+
+[node name="Socket0" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R64")
+position = Vector3(-0.55500, -0.00300, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Pad0" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R65")
+position = Vector3(-0.55500, -0.00100, 0.00000)
+material_override = ExtResource("8")
+
+[node name="P0" instance=ExtResource("29") parent="Promotion"]
+position = Vector3(-0.55500, 0.00000, 0.00000)
+scale = Vector3(0.34800, 0.34800, 0.34800)
+
+[node name="Socket1" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R66")
+position = Vector3(-0.18500, -0.00300, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Pad1" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R67")
+position = Vector3(-0.18500, -0.00100, 0.00000)
+material_override = ExtResource("8")
+
+[node name="P1" instance=ExtResource("30") parent="Promotion"]
+position = Vector3(-0.18500, 0.00000, 0.00000)
+scale = Vector3(0.34800, 0.34800, 0.34800)
+
+[node name="Socket2" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R68")
+position = Vector3(0.18500, -0.00300, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Pad2" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R69")
+position = Vector3(0.18500, -0.00100, 0.00000)
+material_override = ExtResource("8")
+
+[node name="P2" instance=ExtResource("31") parent="Promotion"]
+position = Vector3(0.18500, 0.00000, 0.00000)
+scale = Vector3(0.34800, 0.34800, 0.34800)
+
+[node name="Socket3" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R70")
+position = Vector3(0.55500, -0.00300, 0.00000)
+material_override = ExtResource("4")
+
+[node name="Pad3" type="MeshInstance3D" parent="Promotion"]
+mesh = SubResource("R71")
+position = Vector3(0.55500, -0.00100, 0.00000)
+material_override = ExtResource("8")
+
+[node name="P3" instance=ExtResource("32") parent="Promotion"]
+position = Vector3(0.55500, 0.00000, 0.00000)
+scale = Vector3(0.34800, 0.34800, 0.34800)
+
+[node name="Swatches" type="Node3D" parent="."]
+visible = false
+position = Vector3(0.00000, 0.14000, 1.22000)
+
+[node name="walnut" type="MeshInstance3D" parent="Swatches"]
+mesh = SubResource("R72")
+position = Vector3(-0.63000, 0.00000, 0.00000)
+material_override = ExtResource("1")
+
+[node name="honey" type="MeshInstance3D" parent="Swatches"]
+mesh = SubResource("R73")
+position = Vector3(0.00000, 0.00000, 0.00000)
+material_override = ExtResource("2")
+
+[node name="smoked" type="MeshInstance3D" parent="Swatches"]
+mesh = SubResource("R74")
+position = Vector3(0.63000, 0.00000, 0.00000)
+material_override = ExtResource("3")

@@ -1,0 +1,5 @@
+extra / reach {'in_place': 29, 'max_steps': 3, 'old_fallback_nonterminal': 30, 'old_fallback_in_place': 29, 'rewind': 1, 'terminal': 2}
+live / fixture {'in_place': 25, 'max_steps': 4, 'old_fallback_nonterminal': 26, 'old_fallback_in_place': 25, 'rewind': 1, 'terminal': 2}
+live / reach {'in_place': 375, 'max_steps': 10, 'old_fallback_nonterminal': 437, 'old_fallback_in_place': 367, 'rewind': 70, 'terminal': 4}
+rows=509 required=509 issues=0
+The CSV alone cannot prove move legality, reachability, correct adjudication, or UI behavior.

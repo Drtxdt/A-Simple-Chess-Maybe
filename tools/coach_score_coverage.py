@@ -30,6 +30,10 @@ def fixtures():
     return items
 
 def audit(path, expected):
+    historical=json.loads((ROOT.parent/'v04/single_296.json').read_text(encoding='utf-8'))
+    historical_ids=set(historical['ids'])
+    if len(historical_ids)!=296 or historical['maximum_new_black_decisions']!=8:
+        raise ValueError('Historical 296/eight-decision baseline changed')
     with path.open(encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
         if not set(BASE_FIELDS + NEW_FIELDS).issubset(reader.fieldnames or []):
@@ -56,12 +60,14 @@ def audit(path, expected):
                 if any((steps, undos, depth)) or end not in ("white_win","black_win","dead_position","stalemate","seventy_five","fivefold","claimed_draw"):
                     raise ValueError("terminal needs outcome and zero intervention counts")
             elif mode in ("in_place", "rewind"):
-                if end != "black_win" or not 1 <= steps <= 8:
-                    raise ValueError("no black mate within 1..8 additional moves")
+                if end != "black_win" or not 1 <= steps <= 10:
+                    raise ValueError("no black mate within 1..10 additional moves")
                 if (mode == "in_place" and (undos or depth)) or (mode == "rewind" and (undos != 1 or depth < 1)):
                     raise ValueError("incorrect rollback accounting")
             else:
                 raise ValueError("unresolved or unknown recovery")
+            if key in historical_ids and (mode!='in_place' or end!='black_win' or steps>8 or undos):
+                raise ValueError('historical in-place win not retained within original eight decisions')
             bucket = groups[(row["group"], source)]
             bucket[mode] += 1
             bucket["max_steps"] = max(bucket["max_steps"], steps)

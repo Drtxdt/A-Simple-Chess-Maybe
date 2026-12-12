@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "case": "settlement",
+      "match_id": "counter-1797004977339-3615271",
+      "moves": [
+        "P@d2",
+        "f2e3",
+        "d2d1n"
+      ],
+      "phase": "lost_found",
+      "settlements": 1
+    }
+  ],
+  "checks": 43,
+  "failures": [],
+  "scope": "actual main scene with headless scripted controller calls, live SaveCoordinator/AI/history and isolated test profiles; no native input/GPU claim"
+}

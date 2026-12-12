@@ -1,0 +1,121 @@
+{
+  "scope": "Isolated project, core from pre05 plus the eight files below. Text extraction took place in the working tree independently. The time-consuming runs retain those exact source hashes and the original changed files under before_text. Text expansion compares source as UTF-8 with normalized line endings. All changes inside the eight files were non-empty Chinese strings at this snapshot.",
+  "core": {
+    "board_state.gd": {
+      "during_verification": "9ef4d55b1da846bd75c450e5a618af1b1a927f28d4ea9464911e650da4e55323",
+      "after_extraction": "9ef4d55b1da846bd75c450e5a618af1b1a927f28d4ea9464911e650da4e55323",
+      "line_calls": 0,
+      "text_expansion_matches_verification": true,
+      "differing_lines": [],
+      "unchanged_logic_after_expanding_text": true
+    },
+    "rules.gd": {
+      "during_verification": "126b034f88c240c4a2d1a9d6901f17f87eaa353d5018dd8d192585eb8239fca7",
+      "after_extraction": "cc5c5178bb03f305e0902c1131d9f428a78bbd6015b7754ea33e620bc0a08dc2",
+      "line_calls": 7,
+      "text_expansion_matches_verification": false,
+      "differing_lines": [
+        "- \t\treturn \"这边已经没有可用的归还票。\"",
+        "+ \t\treturn \"这边的票已经用完了。\"",
+        "- \tif target < 8 or target >= 56: return \"兵只能回到第 2 至第 7 横线。\"",
+        "+ \tif target < 8 or target >= 56: return \"只能放在第 2 到第 7 横线。\"",
+        "- \tif state.cells[target] != 0: return \"归还只能落在空格，不能吃掉这里的棋子。\"",
+        "+ \tif state.cells[target] != 0: return \"领回的兵只能放在空格。\"",
+        "- \tif in_check(after, state.turn): return \"这里仍会让自己的王受到将军。\"",
+        "+ \tif in_check(after, state.turn): return \"放在这里，您的王还在被将军。\"",
+        "- \t\treturn \"归还这一步不能直接将死。对方需要仍有合法解将。\"",
+        "+ \t\treturn \"领兵能将军，但得留给对方一手解围。\"",
+        "- \tif not action_shape_valid(action): return {\"ok\": false, \"reason\": \"这一步的记录不完整。\"}",
+        "+ \tif not action_shape_valid(action): return {\"ok\": false, \"reason\": \"这手缺了记录。\"}",
+        "- \treturn {\"ok\": false, \"reason\": \"此步不能解除威胁。\"}",
+        "+ \treturn {\"ok\": false, \"reason\": \"这样走，王仍然不安全。\"}"
+      ],
+      "unchanged_logic_after_expanding_text": true
+    },
+    "chess_ai.gd": {
+      "during_verification": "109b7771acdc5c0452175c5b7a4bf83fd36c6764ff442070bc9a8c7128da02e5",
+      "after_extraction": "109b7771acdc5c0452175c5b7a4bf83fd36c6764ff442070bc9a8c7128da02e5",
+      "line_calls": 0,
+      "text_expansion_matches_verification": true,
+      "differing_lines": [],
+      "unchanged_logic_after_expanding_text": true
+    },
+    "opponent_policy.gd": {
+      "during_verification": "c9571621de523b2b5683ac678de596ca3b331740deb191bdfe69196251a9788b",
+      "after_extraction": "c9571621de523b2b5683ac678de596ca3b331740deb191bdfe69196251a9788b",
+      "line_calls": 0,
+      "text_expansion_matches_verification": true,
+      "differing_lines": [],
+      "unchanged_logic_after_expanding_text": true
+    },
+    "coach_solver.gd": {
+      "during_verification": "048ea3880d727c3b2e525ca742add905913c9aa31d42058f942ecf53ff24a44e",
+      "after_extraction": "230442b3a06717f1a212a320b42c55c989754dbefb760195c8e56a2fc374194f",
+      "line_calls": 22,
+      "text_expansion_matches_verification": true,
+      "differing_lines": [],
+      "unchanged_logic_after_expanding_text": true
+    },
+    "rook_guide.gd": {
+      "during_verification": "5c41d6f3e93d4b20de4e4dc5d34f3b2f25db489f9a66f5a31154f3a27a167f9b",
+      "after_extraction": "2022c3dbb1e098295f8aef56e424a2d6bcd543b0f54a654f3c60b185d4af7c73",
+      "line_calls": 8,
+      "text_expansion_matches_verification": true,
+      "differing_lines": [],
+      "unchanged_logic_after_expanding_text": true
+    },
+    "endgame_guide.gd": {
+      "during_verification": "4fbe7fa007d0e1d2d7d64251204b917dc41456cde944181d66ba798db21f3374",
+      "after_extraction": "e6525cffd931a84062bfd2bc968a40ab9d5150746d5205a971e9f460ee8d59b1",
+      "line_calls": 0,
+      "text_expansion_matches_verification": true,
+      "differing_lines": [],
+      "unchanged_logic_after_expanding_text": true
+    },
+    "opening_freedom.gd": {
+      "during_verification": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+      "after_extraction": "44f9a0465d5a8cd0b21f005fa123268a222ceb64488c2a9ac555c7badea0579e",
+      "line_calls": 5,
+      "text_expansion_matches_verification": true,
+      "differing_lines": [],
+      "unchanged_logic_after_expanding_text": true
+    }
+  },
+  "tests": {
+    "tests/v05_coach_async.gd": "348c95fd78e0d8c235b11267b4f6dbb0fb5163285c23b19fd8b49d7eb9460cae",
+    "tests/v05_coach_cohort.gd": "cf1cd984bcc5b52beda658b3107f6a963ee6e8288dffb745dbbde5e233a7547f",
+    "tests/v05_coach_extend.gd": "88ddb57e1442b8765196c224572770c866b7700c380ab50ca47bf3757b80f135",
+    "tests/v05_coach_frozen.gd": "9963e9a8ce92f56fd5551d0d4aa37335734d5dd80e4c9dcd7a47a0013d4986d0",
+    "tests/v05_coach_import.gd": "87441aaabeb3aff75c0b926beb09df674ddd1a701647dc4818c3f72000086614",
+    "tests/v05_coach_replay.gd": "d4874a911b603cbab51b2485d919c3da045c737038937dc2f390af2dc28a8b2c",
+    "tests/v05_pressure_replay.gd": "544cc6551e4828e0c536eb57aa91b95b159b762bd94536caf18676407676b92c",
+    "tests/v05_rule_boxes.gd": "432a2aab9a1999866b27e2b1dddf28471eb78698880784ddf4605302d562d70e",
+    "tests/v05_rule_mixed.gd": "2ad95e597f07d27bd3d8c779644242309f6769beca5ec38ea335a98401a1409c",
+    "tests/v05_rule_reference.gd": "69e0dfe6cece13eb16d6dc3e3552c504f14e3a94f0cb178eb8f2c4491d1ab325"
+  },
+  "tools": {
+    "tools/v05_coach_native.cpp": "008039b843cc324f4f48e4d6f60df040198dc78054f15fbf1b47194d3af16352",
+    "tools/v05_coach_report.py": "b454eb93115ae9849599996d950edf2ecdb9ce7f4290731061497d95674a6baa",
+    "tools/v05_coach_train.py": "e33f9b0048ae334cfe2462de3b98a684390acbb9605c07fe457d6a0ca457be71",
+    "tools/v05_coach_verify.py": "71e138a7f78136659fe710f642d25e5eb29a4b0bef22cfa797a01ebca510cd7b"
+  },
+  "assets": {
+    "assets/data/coach_proofs_v05.json": "b2f947142f25ca6fdfa4a57a9d5bf79311c1000acbd0d2cdcb378a7f4c92dbc1",
+    "assets/data/coach_proofs_v04.json": "67af94a8779aeef3b4610228cc60c2b882a19a81a0db715f8e03d0b35e1f1adc"
+  },
+  "catalog": {
+    "assets/data/text/zh_CN/archive.json": "b88cfb018365dd3b441bca055d1898217e226fe10d7361558d17afaf77ba5917",
+    "assets/data/text/zh_CN/cases.json": "bff6935b2a05afb6fb2a5c4232862c11467e6f13b62c5718df6a0880db1a2e1a",
+    "assets/data/text/zh_CN/court.json": "bc92e9f50b90476239973961a656a324eb56459d6f04b66dbba96293d32b86f5",
+    "assets/data/text/zh_CN/death.json": "fa79bb0303c7c1de4cf04dff5cf7e06218b02170093be1fc78d611cb99c19d04",
+    "assets/data/text/zh_CN/guide.json": "84a230d8c34f215bf0fc06aabe8df6d98481f8792a18a7c4f80a1e550a566919",
+    "assets/data/text/zh_CN/interface.json": "ab42321f5735c4a79a11d4425e8ba51e2e9c2e7df10bbf69aa2e2e6e55694d4f",
+    "assets/data/text/zh_CN/lessons.json": "4e01cce26821336390fc33207cc77ec6a8c380717ca27289626ff5e2c61234d7",
+    "assets/data/text/zh_CN/menu.json": "a1b9fb782d2e3a8d71802a3ba3107dcca5c27c2c0b6853c934f4be219917e31d",
+    "assets/data/text/zh_CN/rules.json": "b8bfdfb9cff95f91847d13247426ae9ef1a90c3e1dbf9b8db1e6618cdb4ca64a",
+    "assets/data/text/zh_CN/scorebook.json": "85e5d0d05856df7620464429a405602e6af726bcdc3a5b0924806a1ef43fda44",
+    "assets/data/text/zh_CN/speakers.json": "d4295b80f3c5d709d28c1ce5a8de8b770d357ab4be674016598a84efc4843af3"
+  },
+  "report_first_run_sha256": "910cc57a8a7254320d118ab253b5dd22d355efc26bb5143abdcad1fbd978d9b3",
+  "report_update": "The repeat-run equality check compares parsed JSON on both sides so numeric object keys round trip. The report contents did not change."
+}

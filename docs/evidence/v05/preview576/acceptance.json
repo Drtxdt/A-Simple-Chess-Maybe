@@ -1,0 +1,220 @@
+{
+	"actual_losses": [],
+	"adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"chapter2": {},
+	"checks": 35,
+	"coach_jobs": [
+		{
+			"latency_ms": 11,
+			"ms": 8,
+			"search_ms": 0,
+			"timeout": false
+		}
+	],
+	"completed": true,
+	"debt": 0,
+	"debug_bridge": false,
+	"engine": "4.7.2-stable (official)",
+	"executable": "E:/my_code/Creative/chess/builds/A-Simple-Chess-Maybe-0.5.0-Windows/A-Simple-Chess-Maybe.exe",
+	"failures": [],
+	"first_match": {},
+	"frame_outliers": [
+		{
+			"at_ms": 1426.769,
+			"busy": false,
+			"from_phase": "revival",
+			"ms": 47.856,
+			"pending_save": true,
+			"plies": 0,
+			"stage": "startup",
+			"to_phase": "death"
+		},
+		{
+			"at_ms": 3505.275,
+			"busy": false,
+			"from_phase": "revival",
+			"ms": 43.266,
+			"pending_save": true,
+			"plies": 0,
+			"stage": "startup",
+			"to_phase": "death"
+		},
+		{
+			"at_ms": 4063.103,
+			"busy": false,
+			"from_phase": "revival",
+			"ms": 59.525,
+			"pending_save": true,
+			"plies": 8,
+			"stage": "startup",
+			"to_phase": "battle"
+		}
+	],
+	"history_jobs": [],
+	"mode": "gpu",
+	"observer_note": "Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.",
+	"operations": [
+		{
+			"black": "g6g7",
+			"ms": 373.834,
+			"phase": "revival",
+			"stage": "startup"
+		},
+		{
+			"black": "e4h7",
+			"ms": 1476.615,
+			"phase": "death",
+			"stage": "startup"
+		},
+		{
+			"black": "h7h3",
+			"ms": 445.828,
+			"phase": "revival",
+			"stage": "startup"
+		},
+		{
+			"black": "b6b7",
+			"ms": 384.731,
+			"phase": "revival",
+			"stage": "startup"
+		},
+		{
+			"black": "c7b8",
+			"ms": 3108.408,
+			"phase": "death_intro",
+			"stage": "startup"
+		},
+		{
+			"black": "g6g7",
+			"ms": 446.13,
+			"phase": "revival",
+			"stage": "startup"
+		}
+	],
+	"performance": {
+		"startup": {
+			"fps": 236.534710615147,
+			"frames": 1524,
+			"max_ms": 59.525,
+			"median_ms": 4.165,
+			"p95_ms": 4.839,
+			"p99_ms": 5.06,
+			"sample_seconds": 6.44302900000001
+		}
+	},
+	"practice_count": 0,
+	"qa_shortened_motion": false,
+	"render_target": "(656.0, 369.0)",
+	"save_snapshot_ms": {
+		"fps": 7778.31793874575,
+		"frames": 16,
+		"max_ms": 0.647,
+		"median_ms": 0.051,
+		"p95_ms": 0.647,
+		"p99_ms": 0.647,
+		"sample_seconds": 0.002057
+	},
+	"save_write_ms": {
+		"fps": 173913.043478261,
+		"frames": 16,
+		"max_ms": 0.021,
+		"median_ms": 0.004,
+		"p95_ms": 0.021,
+		"p99_ms": 0.021,
+		"sample_seconds": 0.000092
+	},
+	"saved_fate": "",
+	"scope": "full_runtime",
+	"screenshots": [
+		{
+			"name": "01_title",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/01_title.png",
+			"phase": "title",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "02_book",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/02_book.png",
+			"phase": "title",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "03_classes",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/03_classes.png",
+			"phase": "title",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "04_teacher",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/04_teacher.png",
+			"phase": "tutorial",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "05_ferry",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/05_ferry.png",
+			"phase": "title",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "06_merchant_0",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/06_merchant_0.png",
+			"phase": "death",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "06_merchant_1",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/06_merchant_1.png",
+			"phase": "death",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "06_merchant_2",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/06_merchant_2.png",
+			"phase": "death",
+			"pixels": "(1024, 576)",
+			"ply": 0
+		},
+		{
+			"name": "07_last_turn",
+			"path": "E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\preview576/07_last_turn.png",
+			"phase": "battle",
+			"pixels": "(1024, 576)",
+			"ply": 8
+		}
+	],
+	"slowest_observed_coach_search": {},
+	"slowest_observed_save": {},
+	"source_or_package": "export",
+	"startup": {
+		"first_visible_ms": 428.645,
+		"ms": 805.731,
+		"phases": [
+			{
+				"ms": 116.597,
+				"world": "hall"
+			},
+			{
+				"ms": 139.819,
+				"world": "ink"
+			},
+			{
+				"ms": 45.636,
+				"world": "death"
+			},
+			{
+				"ms": 44.629,
+				"world": "counter"
+			}
+		],
+		"rendered": true
+	},
+	"window": "(1024, 576)"
+}

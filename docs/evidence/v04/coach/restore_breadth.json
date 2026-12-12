@@ -1,0 +1,102 @@
+{
+  "command": "D:/python/python.exe -X utf8 tools/v04_coach_breadth.py restore --jobs 6",
+  "source": "Restore checks historical cuts through ChessRules and accepted suffixes against OpponentPolicy, unaffected by rematch preference ordering. No write to shipped asset.",
+  "inputs": {
+    "docs\\evidence\\v04\\coach\\pre_breadth_book.json": "1451d27e0dcb3526b527e6fe9a1df5fc0cc9c504773baf3d3fa1728b66ed9400",
+    "docs\\evidence\\v04\\coach\\breadth_replay.json": "6b46aec912db544ba0c25ca84c3c1923985c6d0cfc768b38194a28a7d4da54fe",
+    "tools\\v04_coach_breadth.py": "41d4004d9c9f57e0d7ca2f8614620fe31b264f09d84c869974d7a2e604e3453d",
+    "tests\\v04_coach_import_proofs.gd": "a1202f3245481b9b33464f7734317366718c0a94b459a1586132923e4112771e",
+    "scripts\\core\\rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts\\core\\opponent_policy.gd": "d4052236ec3d0bc78d76e50919a6abe3730eb04370d59eef4f96eb5130f483b0"
+  },
+  "restored_sha256": "234e75a4311602683f01da0470785d4ff90e5eea8c7e552df5e40e022a1f988e",
+  "shipped_sha256": "234e75a4311602683f01da0470785d4ff90e5eea8c7e552df5e40e022a1f988e",
+  "identical_bytes": true,
+  "verified": 5795,
+  "workers": [
+    {
+      "index": 0,
+      "verified": 491,
+      "rejected": 0,
+      "suffixes": 2612,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2612,\"verified\":491,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 1,
+      "verified": 484,
+      "rejected": 0,
+      "suffixes": 2623,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2623,\"verified\":484,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 2,
+      "verified": 495,
+      "rejected": 0,
+      "suffixes": 2622,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2622,\"verified\":495,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 3,
+      "verified": 497,
+      "rejected": 0,
+      "suffixes": 2594,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2594,\"verified\":497,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 4,
+      "verified": 482,
+      "rejected": 0,
+      "suffixes": 2577,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2577,\"verified\":482,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 5,
+      "verified": 488,
+      "rejected": 0,
+      "suffixes": 2592,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2592,\"verified\":488,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 6,
+      "verified": 476,
+      "rejected": 0,
+      "suffixes": 2501,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2501,\"verified\":476,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 7,
+      "verified": 480,
+      "rejected": 0,
+      "suffixes": 2581,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2581,\"verified\":480,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 8,
+      "verified": 480,
+      "rejected": 0,
+      "suffixes": 2535,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2535,\"verified\":480,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 9,
+      "verified": 471,
+      "rejected": 0,
+      "suffixes": 2497,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2497,\"verified\":471,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 10,
+      "verified": 478,
+      "rejected": 0,
+      "suffixes": 2604,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2604,\"verified\":478,\"wrote_resource\":false}\n"
+    },
+    {
+      "index": 11,
+      "verified": 473,
+      "rejected": 0,
+      "suffixes": 2518,
+      "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\n100 checked, 99 accepted, 0 rejected\n200 checked, 199 accepted, 0 rejected\n300 checked, 299 accepted, 0 rejected\n400 checked, 399 accepted, 0 rejected\n{\"empty\":0,\"rejected\":0,\"suffixes\":2518,\"verified\":473,\"wrote_resource\":false}\n"
+    }
+  ]
+}

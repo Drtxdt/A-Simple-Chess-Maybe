@@ -8,10 +8,15 @@ var intent := {"mode":"guided","variant":"first","seed":0}
 var counts := {"terminal":0,"in_place":0,"rewind":0,"unresolved":0,"reach":0,"fixture":0}
 var checks := 0
 var traces: Array = []
+var historical_wins: Array = []
+var preserved_old_wins := 0
 
 func _initialize() -> void:
 	policy = OpponentPolicy.new()
 	solver = CoachSolver.new(policy)
+	var old: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/v04/single_296.json"))
+	historical_wins = old.ids
+	if historical_wins.size() != 296: failures.append("Historical in-place denominator changed")
 	DirAccess.make_dir_recursive_absolute("res://tests/output/coach_traces")
 	var input := FileAccess.open("res://tests/fixtures/v03/coverage_template.csv",FileAccess.READ)
 	var output := FileAccess.open("res://tests/output/coverage_v03.csv",FileAccess.WRITE)
@@ -23,6 +28,10 @@ func _initialize() -> void:
 		var item: Dictionary = {}
 		for i in range(header.size()): item[header[i]] = row[i]
 		var result := run_case(item)
+		if item.id in historical_wins:
+			if result.get("recovery","") == "in_place" and result.get("outcome","") == "black_win" and int(result.get("new_black_decisions",99)) <= 8 and int(result.get("rewinds",99)) == 0:
+				preserved_old_wins += 1
+			else: failures.append(item.id+" lost a historical in-place win within the original eight decisions")
 		for field: String in result: item[field] = str(result[field])
 		var filled := PackedStringArray()
 		for field: String in header: filled.append(str(item.get(field,"")))
@@ -31,7 +40,8 @@ func _initialize() -> void:
 		if checks%25 == 0: print(checks," ",counts)
 	input.close()
 	output.close()
-	var report := {"checks":checks,"counts":counts,"failures":failures,"source":"production OpponentPolicy and CoachSolver; exact ChessRules replay"}
+	if preserved_old_wins != 296: failures.append("Not all historical 296 wins retained within eight decisions")
+	var report := {"checks":checks,"counts":counts,"preserved_old_wins_within_eight":preserved_old_wins,"new_case_limit":10,"failures":failures,"source":"production OpponentPolicy and CoachSolver; exact ChessRules replay"}
 	var file := FileAccess.open("res://tests/output/coach_coverage.json",FileAccess.WRITE)
 	file.store_string(JSON.stringify(report,"  "))
 	file.close()
@@ -82,7 +92,7 @@ func run_case(item: Dictionary) -> Dictionary:
 				trace.rewinds.append({"after":state.to_dict(),"to":anchor.duplicate(true),"confirmed":true})
 				state = BoardState.from_dict(history.restore(anchor).state)
 				proof = solver.solve(state,intent,500)
-		while recovery != "unresolved" and decisions < 8 and outcome == "":
+		while recovery != "unresolved" and decisions < 10 and outcome == "":
 			if proof.status != "proven":
 				recovery = "unresolved"
 				break

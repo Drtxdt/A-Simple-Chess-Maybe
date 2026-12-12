@@ -24,6 +24,7 @@ var inputs: Dictionary = {}
 var disk_inputs: Dictionary = {}
 var loaded_proofs_hash := ""
 var report_path := ""
+var output_directory := "res://tests/output"
 
 func demand(ok: bool, label: String, id: int = -1) -> void:
 	checks += 1
@@ -35,7 +36,9 @@ func _initialize() -> void:
 	for arg: String in OS.get_cmdline_user_args():
 		if arg.begins_with("--start="): start_index = int(arg.trim_prefix("--start="))
 		if arg.begins_with("--limit="): limit = int(arg.trim_prefix("--limit="))
-	report_path = "res://tests/output/v04_consumers_%d_%d.json" % [start_index, limit]
+		if arg.begins_with("--evidence="): output_directory = arg.trim_prefix("--evidence=")
+	DirAccess.make_dir_recursive_absolute(output_directory)
+	report_path = output_directory.path_join("v04_consumers_%d_%d.json" % [start_index, limit])
 	call_deferred("run")
 
 func fingerprints() -> Dictionary:
@@ -296,15 +299,15 @@ func run() -> void:
 	if not raw is Dictionary:
 		quit(1)
 		return
-	DirAccess.make_dir_recursive_absolute("res://tests/output")
+	DirAccess.make_dir_recursive_absolute(output_directory)
 	var source_snapshot: Dictionary = {}
 	for path: String in SOURCES:
 		var source: Script = load("res://" + path)
 		source_snapshot[path] = source.source_code
-	var source_file := FileAccess.open("res://tests/output/v04_consumers_loaded_sources_%d_%d.json" % [start_index, limit], FileAccess.WRITE)
+	var source_file := FileAccess.open(output_directory.path_join("v04_consumers_loaded_sources_%d_%d.json" % [start_index, limit]), FileAccess.WRITE)
 	source_file.store_string(JSON.stringify(source_snapshot))
 	source_file.close()
-	var loaded := FileAccess.open("res://tests/output/v04_consumers_loaded_proofs_%d_%d.json" % [start_index, limit], FileAccess.WRITE)
+	var loaded := FileAccess.open(output_directory.path_join("v04_consumers_loaded_proofs_%d_%d.json" % [start_index, limit]), FileAccess.WRITE)
 	loaded.store_string(JSON.stringify(CoachSolver._proof_library))
 	loaded.close()
 	for index in range(start_index, mini(start_index + limit, raw.states.size())):

@@ -1,0 +1,79 @@
+{
+  "recorded_at": "2026-12-12T00:15:58.711799+08:00",
+  "head_at_audit": "801e215d706bc9bbe8745cd5a6eb6d9ad42f36c0",
+  "engine": "D:/Godot_v4.7.2/Godot_v4.7.2-stable_win64_console.exe",
+  "engine_sha256": "c8f0a6bc45a19b33541501e57f6f7cd972ab18453743266339d495cbbe846643",
+  "final_snapshot": "tests/runtime/v04_flow_stages_1797005332010600000/project",
+  "final_assertions": 199,
+  "final_close_restart_cases": 42,
+  "production_differences_after_snapshot": [
+    {
+      "path": "scripts/qa/lost_found_acceptance.gd",
+      "tested_sha256": "79d621e35c73bfadc0c0785dbf2e70636d788495c162ac33b9374c6565d52c78",
+      "current_sha256": "c4ff77975e1f8b6ba7987163d7f661fdba32b8d76d68fd8a024eee9fcd507b21"
+    },
+    {
+      "path": "scripts/view/opponent_actor.gd",
+      "tested_sha256": "7a700432e4edc0888012fb120efbdc1f171d29413b6cc17dab780e1971cdbf9b",
+      "current_sha256": "ab76199fe65bdaf26dae255de07c9a25a2fff663019e88c08734cac4ddbfb638"
+    },
+    {
+      "path": "scripts/view/render_warmup.gd",
+      "tested_sha256": "5265dd6f4632dc7b31b56e28e2fcb68d4f4e90589d6293a7a7471cb88567afc7",
+      "current_sha256": "56c166015dde5ee2cae68e68cf67943de1fb5e7a6e9734d914a2e6b22bf7da3d"
+    }
+  ],
+  "review2_test_assumption_failures": [
+    {
+      "case": "forced/rook_carry",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "forced/rook_flip",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "forced/rook_hold",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "forced/rook_paused_carry",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "forced/rook_paused_flip",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "graceful/rook_carry",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "graceful/rook_flip",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "graceful/rook_hold",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "graceful/rook_paused_carry",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    },
+    {
+      "case": "graceful/rook_paused_flip",
+      "logical_facts_unchanged": true,
+      "display_is_verified_record_frame": true
+    }
+  ],
+  "harness_sha256": "fdb8d1161641965e831e6a4e27ca0a0d9579b8fbebdc1327c9852db0d1076f71"
+}

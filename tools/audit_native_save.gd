@@ -192,9 +192,9 @@ func _initialize() -> void:
 	if check(envelope is Dictionary and envelope.get("body") is String,"Envelope object and string payload"):
 		check(unique_json_keys(text),"Envelope has no duplicate object keys")
 		body_hash = str(envelope.body).sha256_text()
-		check(int(envelope.get("version",0))==SaveStore.VERSION,"Envelope is current v3")
+		check(int(envelope.get("version",0))==SaveStore.VERSION,"Envelope is current")
 		check(body_hash==envelope.get("sha256",""),"Exact stored payload SHA-256 matches")
-		var profile: Variant = JSON.parse_string(envelope.body)
+		var profile: Variant = SaveStore._decode(text)
 		if check(profile is Dictionary and SaveStore._valid_profile(profile),"Full production profile schema and record checks pass"):
 			check(unique_json_keys(envelope.body),"Native payload has no duplicate object keys")
 			summary = audit_profile(profile,scenario)

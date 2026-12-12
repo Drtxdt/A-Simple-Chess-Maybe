@@ -85,6 +85,8 @@ func exercise(above: bool) -> Dictionary:
 		await settle()
 		demand(game.board.black_relic == 1,"no charge consumption")
 	demand(game.phase=="mate_view" and ChessRules.evaluate_outcome(game.board)=="black_win","true mate and inspection")
+	demand(game.move_log==["d8d7","e2f1","f4f3","f1e1","d7d8","e1f1","d8d1"],"same seven-ply waiting lesson in both views")
+	demand(screens.size()>=3 and screens[2].contains("d8") and screens[2].contains("f2"),"rook returns, king now covers f2")
 	var row := {"overhead":above,"warning":warning,"hints":screens,"moves":game.move_log.duplicate(),"phase":game.phase}
 	game.queue_free()
 	await process_frame

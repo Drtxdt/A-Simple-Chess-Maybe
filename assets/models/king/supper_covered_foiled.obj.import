@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cgjxx1bkye7vf"
+path="res://.godot/imported/supper_covered_foiled.obj-dc1518a4243c63d0c39bf593c15d830f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/supper_covered_foiled.obj-dc1518a4243c63d0c39bf593c15d830f.mesh"]
+
+source_file="res://assets/models/king/supper_covered_foiled.obj"
+dest_files=["res://.godot/imported/supper_covered_foiled.obj-dc1518a4243c63d0c39bf593c15d830f.mesh", "res://.godot/imported/supper_covered_foiled.obj-dc1518a4243c63d0c39bf593c15d830f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

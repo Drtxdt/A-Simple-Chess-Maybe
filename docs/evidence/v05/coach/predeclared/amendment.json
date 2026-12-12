@@ -1,0 +1,8 @@
+{
+  "prior": "court_255.json",
+  "sha256": "ea184ee9b7c86756b8054ed542c9715fe5c81fb94e1f5c3ea57e7754e3ce2a42",
+  "reason": "After 512 attempts the f7h6/check cell contained only 7 distinct accepted histories. All other cells filled. No rescue results exist at this point.",
+  "rule": "Preserve every prior accepted and rejected item. Replay all actual random draws and require the identical selections. Continue the same RNG stream for the missing cell only, using three leading verified suggestions rather than rotating between zero, one and two. Accept the first nonterminal new transcript under the original move selection and rejection rules. Permit 512 further attempts. Keep old and extended counts separate in the report.",
+  "max_extra": 512,
+  "leading": 3
+}

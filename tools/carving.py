@@ -440,7 +440,7 @@ def build_pieces(Scene,mat,v,c,cyl,ball,box,write):
                 s.save(f'scenes/pieces/{folder}{side}_{kind}.tscn')
 
 
-def _cloak(body, cape, thread, death):
+def _cloak(body, cape, thread, death, crest=True):
     # Deep folds run continuously through the expanding hem. The asymmetric
     # shoulder yoke covers the hinges without preventing the offer animation.
     body.loft([[(rx*sin(a)*(1+wave*cos(13*a+.28*y)),
@@ -472,7 +472,8 @@ def _cloak(body, cape, thread, death):
                       (.59*k,1.484,.161,.019,.019)],8)
     diamond = [(0,.124),(.081,0),(0,-.136),(-.081,0)]
     thread.plate(diamond,1.15,.466,.16,[(-.031,0),(-.03,1),(.018,1),(.052,0)])
-    body.plate(diamond,1.15,.466,.16,[(.032,.58),(.068,0)])
+    if crest:
+        body.plate(diamond,1.15,.466,.16,[(.032,.58),(.068,0)])
 
 
 def _traveller_head(mask, straw, cord, fabric):

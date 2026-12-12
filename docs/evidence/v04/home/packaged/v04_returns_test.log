@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+v04 independent positions 0/2112
+v04 independent positions 256/2112
+v04 independent positions 512/2112
+v04 independent positions 768/2112
+v04 independent positions 1024/2112
+v04 independent positions 1280/2112
+v04 independent positions 1536/2112
+v04 independent positions 1792/2112
+v04 independent positions 2048/2112
+{"branch_counts":{"first_moves":199,"illegal_king_captures":0,"white_replies":4796},"checks":249613,"compared_children":70781,"elapsed_ms":35087,"failures":[],"mixed":{"cannon":801,"castling":499,"checked":307,"conversion":727,"corpus_sha256":"5b6f831950ba497b6131f67b4e40a6642b41bfd40a860a6b4f26c1bf108fe48b","en_passant":74,"no_ticket":1019,"one_ticket":758,"returns":26353,"two_tickets":335},"positions":2112,"seed":40419283503}

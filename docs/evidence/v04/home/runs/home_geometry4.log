@@ -1,0 +1,4 @@
+1024x576: checks=6269 failures=0 exit=0 seconds=13.806
+1280x720: checks=6269 failures=0 exit=0 seconds=14.856
+1920x1080: checks=6269 failures=0 exit=0 seconds=14.067
+2560x1440: checks=6269 failures=0 exit=0 seconds=13.543

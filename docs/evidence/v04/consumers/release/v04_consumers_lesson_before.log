@@ -1,0 +1,9 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SCRIPT ERROR: Invalid access to property or key 'from' on a base object of type 'Dictionary'.
+   at: _promotion (res://scripts/core/lesson_model.gd:108)
+   GDScript backtrace (most recent call first):
+       [0] _promotion (res://scripts/core/lesson_model.gd:108)
+       [1] evaluate (res://scripts/core/lesson_model.gd:62)
+       [2] _initialize (res://tests/v04_consumers_lesson_probe.gd:10)
+{"action":{"from":9,"kind":"move","promotion":5,"to":1},"after":{"black_relic":0,"castling":0,"cells":[-6,-5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6],"en_passant":-1,"fullmove":2,"halfmove":0,"last_move":{"from":9,"kind":"move","promotion":5,"to":1},"repetition":{"[-6, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:tickets:1:0":1,"[-6, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0":1},"turn":1,"white_relic":0,"white_ticket":1},"answer":{},"before":{"black_relic":0,"castling":0,"cells":[-6,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6],"en_passant":-1,"fullmove":1,"halfmove":0,"last_move":{},"repetition":{"[-6, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0":1},"turn":-1,"white_relic":0,"white_ticket":1}}

@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="FontVariation" path="res://assets/fonts/Reading.tres" id="north_Reading"]
+[ext_resource type="Material" path="res://assets/materials/death_white.tres" id="north_death_white"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_death_8_body.obj" id="north_v05_death_8_body"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_death_8_inlay.obj" id="north_v05_death_8_inlay"]
+[ext_resource type="Material" path="res://assets/materials/v05_seal.tres" id="north_v05_seal"]
+
+[node name="Piece" type="Node3D"]
+
+[node name="Carving" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_death_8_body")
+material_override = ExtResource("north_death_white")
+
+[node name="Inlay" type="MeshInstance3D" parent="."]
+mesh = ExtResource("north_v05_death_8_inlay")
+material_override = ExtResource("north_v05_seal")
+
+[node name="Glyph" type="Label3D" parent="."]
+text = "馬"
+font = ExtResource("north_Reading")
+font_size = 120
+pixel_size = 0.0025500
+position = Vector3(0.000000, 0.180000, 0.000000)
+rotation = Vector3(-1.570796, 0, 0)
+modulate = Color(0.65490, 0.07843, 0.02353, 1)
+outline_size = 1
+outline_modulate = Color(0.65490, 0.07843, 0.02353, 1)
+double_sided = false
+no_depth_test = false
+cast_shadow = 0
+render_priority = 1

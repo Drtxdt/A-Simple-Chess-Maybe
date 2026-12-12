@@ -20,12 +20,12 @@ offset_top = -86.0
 offset_bottom = -35.0
 
 [node name="Trial" type="Button" parent="Tools"]
-text = "试摆"
+text = "~speakers.trial"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Box" type="Button" parent="Tools"]
-text = "棋盒"
+text = "~interface.coach_table_box"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
@@ -37,18 +37,18 @@ offset_right = 310.0
 offset_bottom = 355.0
 
 [node name="Reason" type="Label" parent="Recovery"]
-text = "有一处可以重新想想。"
+text = "~interface.coach_table_reason"
 autowrap_mode = 3
 custom_minimum_size = Vector2(240, 50)
 mouse_filter = 2
 
 [node name="Review" type="Button" parent="Recovery"]
-text = "看看刚才那一步"
+text = "~interface.coach_table_review"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Dismiss" type="Button" parent="Recovery"]
-text = "我想继续下"
+text = "~interface.coach_table_dismiss"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
@@ -60,27 +60,27 @@ offset_right = 310.0
 offset_bottom = 500.0
 
 [node name="Title" type="Label" parent="Preview"]
-text = "试摆 · 不计入棋谱"
+text = "~interface.coach_table_title"
 mouse_filter = 2
 
 [node name="Reason" type="Label" parent="Preview"]
-text = "棋影还没落定。"
+text = "~interface.coach_table_reason_02"
 autowrap_mode = 3
 custom_minimum_size = Vector2(245, 86)
 mouse_filter = 2
 
 [node name="Reply" type="Button" parent="Preview"]
-text = "看看一种应手"
+text = "~interface.coach_table_reply"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Commit" type="Button" parent="Preview"]
-text = "就走这一手"
+text = "~interface.coach_table_commit"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Cancel" type="Button" parent="Preview"]
-text = "拿回手里"
+text = "~interface.coach_table_cancel"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
@@ -92,32 +92,32 @@ offset_right = 310.0
 offset_bottom = 360.0
 
 [node name="Level" type="Label" parent="Hint"]
-text = "提示 · 1 / 3"
+text = "~interface.coach_table_level"
 mouse_filter = 2
 
 [node name="Reason" type="Label" parent="Hint"]
-text = "先看清眼前这条线。"
+text = "~interface.coach_table_reason_03"
 autowrap_mode = 3
 custom_minimum_size = Vector2(245, 70)
 mouse_filter = 2
 
 [node name="More" type="Button" parent="Hint"]
-text = "再给一点线索"
+text = "~interface.coach_table_more"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Direct" type="Button" parent="Hint"]
-text = "直接指给我看"
+text = "~interface.coach_table_direct"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Recover" type="Button" parent="Hint"]
-text = "回看有办法的那一手"
+text = "~interface.coach_table_recover"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Free" type="Button" parent="Hint"]
-text = "继续下，给个走法"
+text = "~interface.coach_table_free"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
@@ -133,22 +133,22 @@ offset_top = -90.0
 offset_bottom = -30.0
 
 [node name="Back" type="Button" parent="Replay"]
-text = "上一手"
+text = "~interface.coach_table_back"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Forward" type="Button" parent="Replay"]
-text = "下一手"
+text = "~interface.coach_table_forward"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Trial" type="Button" parent="Replay"]
-text = "从这里试摆"
+text = "~interface.coach_table_trial"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
 [node name="Close" type="Button" parent="Replay"]
-text = "回到原局"
+text = "~interface.coach_table_close"
 custom_minimum_size = Vector2(0, 46)
 alignment = 0
 
@@ -171,6 +171,6 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Title" type="Label" parent="Loading/Center"]
-text = "入席"
+text = "~interface.coach_table_title_02"
 theme_override_colors/font_color = Color(0.16, 0.15, 0.115, 1)
 theme_override_font_sizes/font_size = 32

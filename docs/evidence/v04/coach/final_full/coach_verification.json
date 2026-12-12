@@ -1,0 +1,106 @@
+[
+  {
+    "test": "v03_coach_smoke",
+    "passed": true,
+    "seconds": 2.17
+  },
+  {
+    "test": "v03_coach_contracts",
+    "passed": true,
+    "seconds": 1.98
+  },
+  {
+    "test": "v03_coach_history",
+    "passed": true,
+    "seconds": 3.91
+  },
+  {
+    "test": "v03_coach_rematch",
+    "passed": true,
+    "seconds": 2.9
+  },
+  {
+    "test": "v03_coach_actual_memory",
+    "passed": true,
+    "seconds": 4.59
+  },
+  {
+    "test": "v03_coach_variety",
+    "passed": true,
+    "seconds": 5.03
+  },
+  {
+    "test": "v03_coach_roots",
+    "passed": true,
+    "seconds": 4.18
+  },
+  {
+    "test": "v04_coach_cache",
+    "passed": true,
+    "seconds": 2.07
+  },
+  {
+    "test": "v04_coach_cancel",
+    "passed": true,
+    "seconds": 3.63
+  },
+  {
+    "test": "v04_coach_returns",
+    "passed": true,
+    "seconds": 2.72
+  },
+  {
+    "test": "v04_coach_opening",
+    "passed": true,
+    "seconds": 4.27
+  },
+  {
+    "test": "v03_coach_coverage",
+    "passed": true,
+    "seconds": 254.74
+  },
+  {
+    "test": "v03_coach_double",
+    "passed": true,
+    "seconds": 431.01
+  },
+  {
+    "test": "v03_coach_two_ply",
+    "passed": true,
+    "seconds": 688.91
+  },
+  {
+    "test": "v03_coach_rematch_short",
+    "passed": true,
+    "seconds": 57.93
+  },
+  {
+    "test": "v03_coach_long",
+    "passed": true,
+    "seconds": 14.04
+  },
+  {
+    "test": "v03_coach_replay",
+    "passed": true,
+    "seconds": 135.07
+  },
+  {
+    "test": "v04_coach_single_extension",
+    "passed": true,
+    "seconds": 20.4
+  },
+  {
+    "test": "v04_coach_modes",
+    "passed": true,
+    "seconds": 82.3
+  },
+  {
+    "test": "v04_coach_habits",
+    "passed": true,
+    "seconds": 90.46
+  },
+  {
+    "test": "coverage_csv_audit",
+    "passed": true
+  }
+]

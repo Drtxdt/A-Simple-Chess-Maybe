@@ -1,0 +1,48 @@
+{
+  "exe_sha256": "c00a63f2d36aa071a5aaf24bc105a3225855b26aa5ac7e5d938c571fd2be7d5f",
+  "completed": true,
+  "failures": [],
+  "checks": 167,
+  "render_target": "(1024.0, 576.0)",
+  "performance": {
+    "casebook": {
+      "fps": 239.449213988147,
+      "frames": 14144,
+      "max_ms": 67.346,
+      "median_ms": 4.164,
+      "p95_ms": 4.773,
+      "p99_ms": 4.912,
+      "sample_seconds": 59.0688930000001
+    },
+    "startup": {
+      "fps": 236.567294094641,
+      "frames": 1488,
+      "max_ms": 52.993,
+      "median_ms": 4.162,
+      "p95_ms": 4.785,
+      "p99_ms": 5.023,
+      "sample_seconds": 6.28996500000002
+    },
+    "supper": {
+      "fps": 232.666356444858,
+      "frames": 113,
+      "max_ms": 19.871,
+      "median_ms": 4.142,
+      "p95_ms": 4.793,
+      "p99_ms": 19.861,
+      "sample_seconds": 0.485674
+    },
+    "true_loss": {
+      "fps": 238.93707972436,
+      "frames": 3580,
+      "max_ms": 55.326,
+      "median_ms": 4.168,
+      "p95_ms": 4.791,
+      "p99_ms": 4.918,
+      "sample_seconds": 14.983024
+    }
+  },
+  "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "mode": "gpu",
+  "source_or_package": "export"
+}

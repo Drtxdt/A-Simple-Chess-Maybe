@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"action":{"from":9,"kind":"move","promotion":5,"to":1},"answer":{"context":{},"details":{},"explanation":"升后没有同时盯住王和炮。它可以先把炮挪走。","legal":true,"next_hint":"","reply":{},"status":"retry","success":false,"text":"升后没有同时盯住王和炮。它可以先把炮挪走。"},"checks":3,"failures":[],"fen":"7K/8/8/8/8/8/1p6/k7 b - - 0 1"}

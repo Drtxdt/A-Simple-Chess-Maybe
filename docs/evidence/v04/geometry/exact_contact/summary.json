@@ -1,0 +1,573 @@
+{
+  "schema": 1,
+  "scope": "headless actual scene numerical geometry and synthetic Viewport input",
+  "limitations": [
+    "No GPU or screenshot occlusion verification",
+    "No native mouse or keyboard events",
+    "No OS DPI changes or monitor-dependent scaling claim",
+    "Contact distances are authored hand vertex to item triangle upper bounds; not penetration tests",
+    "Background coach searches suppressed using an unstarted reserved worker"
+  ],
+  "script_sha256": "8dac8cc95ec9b6b6dc9a0acc4cb6f2de9a88eff37cbf92059c12cd074ea10a14",
+  "runner_sha256": "14f8be79346c6e02bbcba01fd779cb99abceff1b6210a496db01e76250632d33",
+  "main_pack": null,
+  "main_pack_sha256": null,
+  "requested_sizes": [
+    "1280x720"
+  ],
+  "results": [
+    {
+      "size": "1280x720",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\v04_geometry_test.gd",
+        "--",
+        "--qa",
+        "--geometry-size=1280x720",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\geometry\\exact_contact"
+      ],
+      "returncode": 1,
+      "timeout": false,
+      "script_error": false,
+      "elapsed_seconds": 13.633,
+      "checks": 5979,
+      "failures": [
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/RightArm/Hand",
+            "best_hand_contact": 0.0900510800630992,
+            "carried_target": [
+              1.32000005245209,
+              0.129999995231628,
+              0.0500000007450581
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.0900510800630992,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  1.35801589488983,
+                  0.352213054895401,
+                  0.143764585256577
+                ],
+                [
+                  1.33225548267365,
+                  0.299515187740326,
+                  0.0754378959536552
+                ]
+              ],
+              "upper_bound_world": 0.0900510800630992
+            },
+            "item": [
+              1.32000005245209,
+              0.129999995231628,
+              0.0500000044703484
+            ],
+            "kind": "return_-1_a2",
+            "progress": 0.34,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/RightArm/Hand",
+            "best_hand_contact": 0.0900509818125365,
+            "carried_target": [
+              1.11360001564026,
+              0.349799990653992,
+              -0.29899999499321
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.0900509818125365,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  1.151615858078,
+                  0.572013020515442,
+                  -0.205235451459885
+                ],
+                [
+                  1.12585544586182,
+                  0.519315421581268,
+                  -0.27356219291687
+                ]
+              ],
+              "upper_bound_world": 0.0900509818125365
+            },
+            "item": [
+              1.11360001564026,
+              0.349800020456314,
+              -0.29899999499321
+            ],
+            "kind": "return_-1_a2",
+            "progress": 0.53,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/RightArm/Hand",
+            "best_hand_contact": 0.101263578381581,
+            "carried_target": [
+              0.90719997882843,
+              0.129599988460541,
+              -0.648000001907349
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.101263578381581,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  0.938511312007904,
+                  0.402794182300568,
+                  -0.597160339355469
+                ],
+                [
+                  0.9144526720047,
+                  0.307065665721893,
+                  -0.635653793811798
+                ]
+              ],
+              "upper_bound_world": 0.101263578381581
+            },
+            "item": [
+              0.907200038433075,
+              0.129600003361702,
+              -0.648000061511993
+            ],
+            "kind": "return_-1_a2",
+            "progress": 0.78,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/RightArm/Hand",
+            "best_hand_contact": 0.0900510645498596,
+            "carried_target": [
+              1.32000005245209,
+              0.129999995231628,
+              0.0500000007450581
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.0900510645498596,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  1.35801589488983,
+                  0.352213054895401,
+                  0.143764570355415
+                ],
+                [
+                  1.33225548267365,
+                  0.299515217542648,
+                  0.0754378959536552
+                ]
+              ],
+              "upper_bound_world": 0.0900510645498596
+            },
+            "item": [
+              1.32000005245209,
+              0.129999995231628,
+              0.0500000044703484
+            ],
+            "kind": "return_-1_h7",
+            "progress": 0.34,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/LeftArm/Hand",
+            "best_hand_contact": 0.151767864900812,
+            "carried_target": [
+              0.206400036811829,
+              0.549799978733063,
+              0.349000006914139
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.154581278637789,
+              "lower_bound_world": 0.0136749595403671,
+              "pair": [
+                [
+                  0.109105855226517,
+                  0.858240842819214,
+                  0.348166763782501
+                ],
+                [
+                  0.182889074087143,
+                  0.722324967384338,
+                  0.349000006914139
+                ]
+              ],
+              "upper_bound_world": 0.154581278637789
+            },
+            "item": [
+              0.206400036811829,
+              0.549800038337708,
+              0.349000006914139
+            ],
+            "kind": "return_-1_h7",
+            "other_contact": {
+              "exact_triangle_distance_world": 0.151767864900812,
+              "lower_bound_world": 0.0163658857345581,
+              "pair": [
+                [
+                  0.299349933862686,
+                  0.857315421104431,
+                  0.34785458445549
+                ],
+                [
+                  0.226943582296371,
+                  0.723935842514038,
+                  0.349000006914139
+                ]
+              ],
+              "upper_bound_world": 0.151767864900812
+            },
+            "progress": 0.53,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/LeftArm/Hand",
+            "best_hand_contact": 0.101241650325381,
+            "carried_target": [
+              -0.90719997882843,
+              0.129599988460541,
+              0.648000001907349
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.101241650325381,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  -0.938511312007904,
+                  0.402794241905212,
+                  0.698839545249939
+                ],
+                [
+                  -0.914452791213989,
+                  0.307065665721893,
+                  0.660346269607544
+                ]
+              ],
+              "upper_bound_world": 0.101241650325381
+            },
+            "item": [
+              -0.907200038433075,
+              0.129600003361702,
+              0.648000061511993
+            ],
+            "kind": "return_-1_h7",
+            "progress": 0.78,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/LeftArm/Hand",
+            "best_hand_contact": 0.0891430315032206,
+            "carried_target": [
+              -1.32000005245209,
+              0.129999995231628,
+              -0.239999994635582
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.0891430315032206,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  -1.34952557086945,
+                  0.354081094264984,
+                  -0.145895630121231
+                ],
+                [
+                  -1.32614624500275,
+                  0.300260841846466,
+                  -0.213002026081085
+                ]
+              ],
+              "upper_bound_world": 0.0891430315032206
+            },
+            "item": [
+              -1.32000005245209,
+              0.129999995231628,
+              -0.239999994635582
+            ],
+            "kind": "return_1_a2",
+            "progress": 0.34,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/RightArm/Hand",
+            "best_hand_contact": 0.151767913992755,
+            "carried_target": [
+              -0.206400036811829,
+              0.549799978733063,
+              -0.444000005722046
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.154581290687405,
+              "lower_bound_world": 0.0150390341877937,
+              "pair": [
+                [
+                  -0.109105832874775,
+                  0.858240842819214,
+                  -0.444833278656006
+                ],
+                [
+                  -0.182889059185982,
+                  0.722324967384338,
+                  -0.444000035524368
+                ]
+              ],
+              "upper_bound_world": 0.154581290687405
+            },
+            "item": [
+              -0.206400036811829,
+              0.549800038337708,
+              -0.444000035524368
+            ],
+            "kind": "return_1_a2",
+            "other_contact": {
+              "exact_triangle_distance_world": 0.151767913992755,
+              "lower_bound_world": 0.0149970352649689,
+              "pair": [
+                [
+                  -0.299349933862686,
+                  0.857315480709076,
+                  -0.445145457983017
+                ],
+                [
+                  -0.226943552494049,
+                  0.723935842514038,
+                  -0.444000035524368
+                ]
+              ],
+              "upper_bound_world": 0.151767913992755
+            },
+            "progress": 0.53,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/RightArm/Hand",
+            "best_hand_contact": 0.101263693344194,
+            "carried_target": [
+              0.90719997882843,
+              0.129599988460541,
+              -0.648000001907349
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.101263693344194,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  0.938511312007904,
+                  0.402794301509857,
+                  -0.597160339355469
+                ],
+                [
+                  0.9144526720047,
+                  0.307065665721893,
+                  -0.635653793811798
+                ]
+              ],
+              "upper_bound_world": 0.101263693344194
+            },
+            "item": [
+              0.907200038433075,
+              0.129600003361702,
+              -0.648000061511993
+            ],
+            "kind": "return_1_a2",
+            "progress": 0.78,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/LeftArm/Hand",
+            "best_hand_contact": 0.0891430680694927,
+            "carried_target": [
+              -1.32000005245209,
+              0.129999995231628,
+              -0.239999994635582
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.0891430680694927,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  -1.34952557086945,
+                  0.354081034660339,
+                  -0.145895525813103
+                ],
+                [
+                  -1.32614624500275,
+                  0.300260841846466,
+                  -0.213002011179924
+                ]
+              ],
+              "upper_bound_world": 0.0891430680694927
+            },
+            "item": [
+              -1.32000005245209,
+              0.129999995231628,
+              -0.239999994635582
+            ],
+            "kind": "return_1_h7",
+            "progress": 0.34,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/LeftArm/Hand",
+            "best_hand_contact": 0.0891429688181479,
+            "carried_target": [
+              -1.11360001564026,
+              0.349799990653992,
+              0.204000011086464
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.0891429688181479,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  -1.14312553405762,
+                  0.573880970478058,
+                  0.29810443520546
+                ],
+                [
+                  -1.11974620819092,
+                  0.520060896873474,
+                  0.230997979640961
+                ]
+              ],
+              "upper_bound_world": 0.0891429688181479
+            },
+            "item": [
+              -1.11360001564026,
+              0.349800020456314,
+              0.204000011086464
+            ],
+            "kind": "return_1_h7",
+            "progress": 0.53,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        },
+        {
+          "case": "actual_actor_contacts",
+          "detail": {
+            "active_hand": "/root/Main/World/Caretaker/LeftArm/Hand",
+            "best_hand_contact": 0.101241668723392,
+            "carried_target": [
+              -0.90719997882843,
+              0.129599988460541,
+              0.648000001907349
+            ],
+            "contact": {
+              "exact_triangle_distance_world": 0.101241668723392,
+              "lower_bound_world": 0.0,
+              "pair": [
+                [
+                  -0.938511312007904,
+                  0.402794271707535,
+                  0.698839545249939
+                ],
+                [
+                  -0.914452791213989,
+                  0.307065665721893,
+                  0.660346269607544
+                ]
+              ],
+              "upper_bound_world": 0.101241668723392
+            },
+            "item": [
+              -0.907200038433075,
+              0.129600003361702,
+              0.648000061511993
+            ],
+            "kind": "return_1_h7",
+            "progress": 0.78,
+            "reach_errors": {
+              "LeftArm": 0.0,
+              "RightArm": 0.0
+            }
+          },
+          "message": "actual hand surface is within 0.06 world units of held object surface"
+        }
+      ],
+      "report": "1280x720.json",
+      "passed": false
+    }
+  ],
+  "elapsed_seconds": 13.634,
+  "checks": 5979,
+  "passed": false
+}

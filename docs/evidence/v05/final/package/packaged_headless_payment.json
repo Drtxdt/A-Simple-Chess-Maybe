@@ -1,0 +1,102 @@
+{
+	"actual_losses": [],
+	"adapter": "headless",
+	"chapter2": {},
+	"checks": 39,
+	"coach_jobs": [
+		{
+			"latency_ms": 13,
+			"ms": 5,
+			"search_ms": 0,
+			"timeout": false
+		}
+	],
+	"completed": true,
+	"debt": 0.0,
+	"debug_bridge": false,
+	"engine": "4.7.2-stable (official)",
+	"executable": "E:/my_code/Creative/chess/builds/A-Simple-Chess-Maybe-0.5.0-Final-Windows/A-Simple-Chess-Maybe.exe",
+	"failures": [],
+	"first_match": {},
+	"frame_outliers": [],
+	"history_jobs": [],
+	"mode": "headless",
+	"observer_note": "Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.",
+	"operations": [
+		{
+			"black": "e4b1",
+			"ms": 206.975,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "a2e2",
+			"ms": 193.174,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "d6c7",
+			"ms": 186.326,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "e2e5",
+			"ms": 193.235,
+			"phase": "battle",
+			"stage": "startup"
+		},
+		{
+			"black": "c7b8",
+			"ms": 275.135,
+			"phase": "death_intro",
+			"stage": "startup"
+		},
+		{
+			"black": "e4h7",
+			"ms": 241.503,
+			"phase": "death",
+			"stage": "startup"
+		},
+		{
+			"black": "h7h3",
+			"ms": 82.774,
+			"phase": "revival",
+			"stage": "startup"
+		}
+	],
+	"performance": {},
+	"practice_count": 0,
+	"qa_shortened_motion": true,
+	"render_target": "none",
+	"save_snapshot_ms": {
+		"fps": 6960.55684454756,
+		"frames": 21,
+		"max_ms": 0.47,
+		"median_ms": 0.07,
+		"p95_ms": 0.299,
+		"p99_ms": 0.47,
+		"sample_seconds": 0.003017
+	},
+	"save_write_ms": {
+		"fps": 181.337754520491,
+		"frames": 21,
+		"max_ms": 33.242,
+		"median_ms": 3.352,
+		"p95_ms": 19.139,
+		"p99_ms": 33.242,
+		"sample_seconds": 0.115806
+	},
+	"saved_fate": "",
+	"scope": "full_runtime",
+	"screenshots": [],
+	"slowest_observed_coach_search": {},
+	"slowest_observed_save": {},
+	"source_or_package": "export",
+	"startup": {
+		"ms": 0.0,
+		"rendered": false
+	},
+	"window": "(64, 64)"
+}

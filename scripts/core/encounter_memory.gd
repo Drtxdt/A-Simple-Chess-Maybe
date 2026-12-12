@@ -67,6 +67,16 @@ static func choose_variant(record: Dictionary) -> String:
 		if item.get("move", "") == "e6d7": return "C"
 	return "D"
 
+# Only remember a genuine Qxb7 ... Rf2# from the orthodox table. A letter
+# assigned to a later encounter is not evidence that this capture happened.
+static func _rook_loss(record: Dictionary) -> bool:
+	if record.get("moves",[]) != ["e4b7","h5g4","b7g2","g4f5","a2f2"]: return false
+	if record.get("hash","") != record_hash(record): return false
+	var final := BoardState.from_dict(record.get("final",{}))
+	if final == null or ChessRules.evaluate_outcome(final) != "black_win": return false
+	var replay := make_record(OpeningFreedom.plain_opening(), record.moves, final, record.get("intent",{}))
+	return replay.get("hash","") == record.hash
+
 static func changes_for(record: Dictionary, variant: String) -> Array:
 	var changes: Array = []
 	if record.is_empty() or record.get("outcome", "") != "black_win": return changes
@@ -74,24 +84,27 @@ static func changes_for(record: Dictionary, variant: String) -> Array:
 		var old := str(item.get("move", ""))
 		var replacement := ""
 		var cause := ""
-		if variant == "A" and old == "g7g6":
+		if old == "g4f5" and _rook_loss(record):
+			replacement = "g4h4"
+			cause = CourtText.line("archive.changes_for_01")
+		elif variant == "A" and old == "g7g6":
 			replacement = "g7g1"
-			cause = "他把上次堵住的退路空了出来。"
+			cause = CourtText.line("archive.changes_for_02")
 		elif variant == "B" and old == "h5h4":
 			replacement = "e6f5"
-			cause = "这次，他先把象送了出来。"
+			cause = CourtText.line("archive.changes_for_03")
 		elif variant == "C" and old == "e6d7":
 			replacement = "h5h4"
-			cause = "这次，他先把王挪开了。"
+			cause = CourtText.line("archive.changes_for_04")
 		elif variant == "D" and old == "h7h5":
 			replacement = "h7h6"
-			cause = "他没有再用炮占住王的退路。"
+			cause = CourtText.line("archive.changes_for_05")
 		elif variant == "D" and old == "e6d7":
 			replacement = "h5h4"
-			cause = "他不再把那条横线让给你的车。"
+			cause = CourtText.line("archive.changes_for_06")
 		elif variant == "D" and old == "e6f7":
 			replacement = "e6d5"
-			cause = "这次，他用象截住了车的横线。"
+			cause = CourtText.line("archive.changes_for_07")
 		if replacement.is_empty() or not item.get("board") is Dictionary: continue
 		var board := BoardState.from_dict(item.board)
 		if board == null or ChessRules.evaluate_outcome(board) != "": continue
@@ -114,7 +127,7 @@ static func memory_change(state: BoardState, intent: Dictionary) -> Dictionary:
 static func terminal_facts(state: BoardState, moves: Array = []) -> Dictionary:
 	var outcome := ChessRules.evaluate_outcome(state)
 	var facts := {"outcome": outcome, "attackers": [], "screens": [], "borrowed": false,
-		"final_kind": 0, "ordinary_mate": false, "line": "将军，还不是将死。"}
+		"final_kind": 0, "ordinary_mate": false, "line": CourtText.line("archive.sealed_fact_01")}
 	for i in range(moves.size()):
 		if i % 2 == 0 and str(moves[i]).ends_with("c"): facts.borrowed = true
 	if outcome not in ["black_win", "white_win"]: return facts
@@ -134,16 +147,16 @@ static func terminal_facts(state: BoardState, moves: Array = []) -> Dictionary:
 				facts.screens.append({"square": cell, "piece": state.cells[cell], "owner": "own" if signi(state.cells[cell]) == winner else "opponent"})
 			cell += step.x + step.y * 8
 	facts.ordinary_mate = not cannon_check
-	facts.line = "没有能解开的将军了。"
+	facts.line = CourtText.line("archive.sealed_fact_02")
 	if not cannon_check:
-		facts.line = "国际象棋。足够了。"
+		facts.line = CourtText.line("archive.sealed_fact_03")
 	else:
 		for screen: Dictionary in facts.screens:
 			if screen.owner == "opponent":
-				facts.line = "……你借的是它。"
+				facts.line = CourtText.line("archive.sealed_fact_04")
 				break
 			if absi(int(screen.piece)) == ChessRules.KING:
-				facts.line = "原来，你的王也能当炮架。"
+				facts.line = CourtText.line("archive.sealed_fact_05")
 	return facts
 
 static func make_record(start: BoardState, moves: Array, final: BoardState, intent: Dictionary = {}) -> Dictionary:
@@ -236,7 +249,7 @@ static func prepare_loan(profile: Dictionary, visit_id: String, destination: Str
 	var receipt_id := id + "/" + visit_id
 	if profile.campaign.loan_receipts.has(receipt_id): return {}
 	return {"id": receipt_id, "match_id": id, "visit_id": visit_id, "destination": destination,
-		"debts_before": int(profile.ledger.debts), "text": "回到上一处有解的局面 · 欠一盘" if destination == "anchor" else "回到炮落下时 · 欠一盘"}
+		"debts_before": int(profile.ledger.debts), "text": CourtText.line("archive.prepare_loan_01") if destination == "anchor" else CourtText.line("archive.prepare_loan_02")}
 
 static func confirm_loan(profile: Dictionary, receipt: Dictionary) -> Dictionary:
 	var updated := profile.duplicate(true)

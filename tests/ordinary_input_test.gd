@@ -88,7 +88,8 @@ func verify(first: String, drag: bool) -> void:
 func verify_receipt() -> void:
 	var past: Array = game.move_log.duplicate()
 	game.advance()
-	if not expect(game.phase=="verdict" and game.verdict_line().contains("炮"),"Find the unplayed cannon after mate"): return
+	var prop: Node3D = game.get_node("World/CapturedRook")
+	if not expect(game.phase=="verdict" and prop.is_visible_in_tree() and is_equal_approx(prop.rotation.z,PI) and prop.get_node("BottomSeal").text=="炮" and not game.board.cells.has(ChessRules.CANNON),"The real seal faces the player before the verdict without adding a cannon"): return
 	game.choose_verdict("spare")
 	if not await settle(): return
 	if not expect(game.phase=="rematch_offer" and game.profile.campaign.last_record.moves==past,"Unforced rematch after the seal"): return

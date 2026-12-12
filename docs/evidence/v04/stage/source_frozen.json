@@ -1,0 +1,16 @@
+{
+  "tools/author_scene.py": "19448cd2468de623e3ca33015868298083e87478fd5d748bd3c07aee0d719048",
+  "tools/author_lost_found.py": "24a540b8adfeb607811ae5e2d3330d66fbedbda56f080849ddd10d0b22b3210b",
+  "tools/stage_workshop.py": "01812a1e7e28a4d7ad30738620b4305f90b87b3c17a46f949a13bbf72abb28e1",
+  "tools/carving.py": "56cc5e26caed25a930acd1d66ef5da35669dd70e0bc93814b8e9709b54aedcb0",
+  "scripts/view/opponent_actor.gd": "8fe3aab04d13ca392b2095699e6935a03b629bc3127891c59f46a9826001b7bc",
+  "assets/shaders/surface.gdshader": "bce7c3dc09d5435b51734c42530826a78fc6fcc967d6732633a841d437a502c0",
+  "assets/shaders/mountains.gdshader": "94965efd05e65f890b4b86448761db174d71bb83a05cb13d5e6cf9595db9b71d",
+  "assets/shaders/water.gdshader": "69a8e830365721f2b54775f33cec96ea4753558eb0ec7d8106f810ede54e7fb6",
+  "scenes/world/board.tscn": "0eca7174ed65fde214d2fefd378c3ac8f8df7673f415791d8b9b2311c1569c22",
+  "scenes/world/lost_found.tscn": "d7c3c65e5172654b61d2371b2e7bc4857e77fe7d09f278cc0f40f0428b5d01ae",
+  "scenes/world/caretaker.tscn": "247ae08011e4205b008a384d520b02ec45f2c92d7fd102a48e0ed6777ecf44fc",
+  "scenes/world/keepsake.tscn": "657bd15256dcb978b6924abd122223dfcbf0d93c9e7d8dbe8294580eb160130c",
+  "scenes/world/listener.tscn": "feda5a29da13aaf2a68056f0afd6e66cf3852c6b642b9c9d5485bf4d661ff7a1",
+  "scenes/world/case_drawer.tscn": "2e3260a8f1dbdf801f1bdf6e4162788d77c8756df1c09637f1cf61e28ee42a56"
+}

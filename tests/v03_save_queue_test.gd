@@ -149,7 +149,7 @@ func run() -> void:
 	check(saves.flush_sync() and saves.outcome(sync).success, "Explicit synchronous compatibility barrier drains actual work")
 	for failure in [false, true]:
 		var slot := base.path_join("close_retry" if failure else "close")
-		var args := PackedStringArray(["--headless", "--path", ProjectSettings.globalize_path("res://"), "--script", "res://tests/v03_save_queue_test.gd", "--", "--qa", "--close-child", "--slot=" + slot])
+		var args := PackedStringArray(["--headless", "--path", ProjectSettings.globalize_path("res://"), "--script", "res://tests/v03_save_queue_test.gd", "--", "--qa", "--legacy-contract", "--close-child", "--slot=" + slot])
 		if failure: args.append("--fail-first")
 		var output: Array = []
 		var code := OS.execute(OS.get_executable_path(), args, output, true)

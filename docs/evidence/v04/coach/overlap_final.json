@@ -1,0 +1,102 @@
+{
+  "final1200": {
+    "scope": "Post-scoring audit only. Complete UCI trajectory from the opening through the second white reply. Cohorts, not UID, clock, position or caller intent, are compared by trajectory string. Training overlap counts exhaustive enumeration, including attempts without any proof.",
+    "cohorts": {
+      "fixed": {
+        "trials_sha256": "704a4b6e769a79eab44941625fae0da404326588f473f5488ac76bddf90a1e1f",
+        "n": 256,
+        "won": 101,
+        "matches_enumeration": 94,
+        "matches_won": 25
+      },
+      "19283503": {
+        "trials_sha256": "e38efd2c49ec41a26ec365de057dfeac39993ae598bceb35aea9c7fef4ae8415",
+        "n": 256,
+        "won": 123,
+        "matches_enumeration": 256,
+        "matches_won": 123
+      },
+      "19283504": {
+        "trials_sha256": "c9a5a94902c48ae3c1a6bbc03979142243c09e149376adb8bac32dc1cff6169b",
+        "n": 256,
+        "won": 108,
+        "matches_enumeration": 256,
+        "matches_won": 108
+      },
+      "19283505": {
+        "trials_sha256": "d8e1bcdf70f417555f7b6c42ff59d4ae390e11ac1ca37eb2397021dfba2bd135",
+        "n": 256,
+        "won": 121,
+        "matches_enumeration": 256,
+        "matches_won": 121
+      }
+    },
+    "common_paths": {
+      "fixed and 19283503": 45,
+      "fixed and 19283504": 9,
+      "fixed and 19283505": 18,
+      "19283503 and 19283504": 40,
+      "19283503 and 19283505": 37,
+      "19283504 and 19283505": 32
+    },
+    "paths_by_multiplicity": {
+      "1": 766,
+      "2": 85,
+      "4": 4,
+      "3": 24
+    },
+    "paths_union": 879,
+    "paths_won_consistently": 379,
+    "paths_with_mixed_outcome": 0
+  },
+  "final500": {
+    "scope": "Post-scoring audit only. Complete UCI trajectory from the opening through the second white reply. Cohorts, not UID, clock, position or caller intent, are compared by trajectory string. Training overlap counts exhaustive enumeration, including attempts without any proof.",
+    "cohorts": {
+      "fixed": {
+        "trials_sha256": "1e2f7aa0a394a3bcd01e7fefc7f7d1529de0888b350cafdcf688d0bdbdb80ca3",
+        "n": 256,
+        "won": 100,
+        "matches_enumeration": 94,
+        "matches_won": 25
+      },
+      "19283503": {
+        "trials_sha256": "a6dddab6c7c11cc6679ae739e6aac03802aa2f3fa67e227f832f769466a3209e",
+        "n": 256,
+        "won": 121,
+        "matches_enumeration": 256,
+        "matches_won": 121
+      },
+      "19283504": {
+        "trials_sha256": "3d8cacc0ea3b0f0c593dac13e59219d234aa41714db4a1f71d1a896445062f9b",
+        "n": 256,
+        "won": 107,
+        "matches_enumeration": 256,
+        "matches_won": 107
+      },
+      "19283505": {
+        "trials_sha256": "7b9b8319e32a0f19a53a9a518320733a6c9e4f99b677f8b517260dc1b634cf86",
+        "n": 256,
+        "won": 118,
+        "matches_enumeration": 256,
+        "matches_won": 118
+      }
+    },
+    "common_paths": {
+      "fixed and 19283503": 45,
+      "fixed and 19283504": 9,
+      "fixed and 19283505": 18,
+      "19283503 and 19283504": 40,
+      "19283503 and 19283505": 37,
+      "19283504 and 19283505": 32
+    },
+    "paths_by_multiplicity": {
+      "1": 766,
+      "2": 85,
+      "4": 4,
+      "3": 24
+    },
+    "paths_union": 879,
+    "paths_won_consistently": 373,
+    "paths_with_mixed_outcome": 0
+  }
+}

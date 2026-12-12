@@ -1,0 +1,552 @@
+{
+  "method": "Two separate sets of trajectories. The legacy rules apply only to old. Exact prefix and position overlap are audited after scoring. Prefix matches count accepted native proposals, not all positions considered by the generator.",
+  "attempts": 809,
+  "rejected": {
+    "duplicate_two_error_sequence": 543,
+    "terminal_after_error_2": 5,
+    "only_one_legal_black_action": 3,
+    "terminal_after_error_1": 2
+  },
+  "rejected_terminal": {
+    "stalemate": 5,
+    "dead_position": 2
+  },
+  "lead_in_black_suggestions": {
+    "1.0": 85,
+    "2.0": 86,
+    "0.0": 84,
+    "3": 1
+  },
+  "old": {
+    "500": {
+      "won": 100,
+      "n": 256,
+      "unproven": {
+        "timeout_unproven": 156
+      },
+      "first_request_ms_percentiles": {
+        "50": 501,
+        "95": 600,
+        "99": 901,
+        "100": 1171
+      },
+      "all_requests_ms_percentiles": {
+        "50": 219,
+        "95": 565,
+        "99": 820,
+        "100": 1171
+      },
+      "first_requests_over_budget_plus_50ms": 17,
+      "win_source": {
+        "replayed_search": 22,
+        "reproved_position_candidate": 76,
+        "mate_in_one": 2
+      },
+      "decisions_to_mate": {
+        "4": 18,
+        "2": 5,
+        "7": 8,
+        "3": 25,
+        "8": 8,
+        "5": 14,
+        "6": 8,
+        "10": 7,
+        "9": 5,
+        "1": 2
+      },
+      "unwon_material": {
+        "BN": 37,
+        "BC": 33,
+        "NR": 3,
+        "BCN": 18,
+        "CN": 5,
+        "BR": 11,
+        "BNR": 3,
+        "B": 40,
+        "R": 2,
+        "N": 2,
+        "C": 2
+      },
+      "unwon_in_check": 29,
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "e6d7",
+          "a2a7",
+          "h5g4",
+          "a7d7",
+          "h7d7",
+          "d6b8",
+          "d7d5"
+        ],
+        "shape": {
+          "black": "NB",
+          "black_relic": 1,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "C",
+          "white_king_steps": 5
+        },
+        "searches": [
+          {
+            "elapsed_ms": 500,
+            "nodes": 411,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 7
+        },
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "f7h6",
+            "g4h3",
+            "a7h7c"
+          ],
+          "ply": 6,
+          "would_remove": [
+            "a7d7",
+            "h7d7",
+            "d6b8",
+            "d7d5"
+          ]
+        }
+      },
+      "independently_verified_alternatives": 156,
+      "confirmed_recoveries": 0,
+      "retained": [
+        "h2g2-early_cannon-0097",
+        "h2g2-same_piece-0113",
+        "h2g2-same_piece-0118",
+        "h2g2-take_cannon-0132",
+        "h2g2-random-0143",
+        "h2g3-check-0156"
+      ]
+    },
+    "1200": {
+      "won": 106,
+      "n": 256,
+      "unproven": {
+        "timeout_unproven": 150
+      },
+      "first_request_ms_percentiles": {
+        "50": 1201,
+        "95": 1204,
+        "99": 1208,
+        "100": 1341
+      },
+      "all_requests_ms_percentiles": {
+        "50": 238,
+        "95": 1202,
+        "99": 1206,
+        "100": 1341
+      },
+      "first_requests_over_budget_plus_50ms": 1,
+      "win_source": {
+        "replayed_search": 22,
+        "reproved_position_candidate": 76,
+        "search": 6,
+        "mate_in_one": 2
+      },
+      "decisions_to_mate": {
+        "4": 18,
+        "2": 5,
+        "7": 9,
+        "3": 25,
+        "8": 12,
+        "5": 14,
+        "6": 8,
+        "10": 8,
+        "9": 5,
+        "1": 2
+      },
+      "unwon_material": {
+        "BN": 37,
+        "BC": 31,
+        "NR": 2,
+        "BCN": 15,
+        "CN": 5,
+        "BR": 11,
+        "BNR": 3,
+        "B": 40,
+        "R": 2,
+        "N": 2,
+        "C": 2
+      },
+      "unwon_in_check": 27,
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "e6d7",
+          "a2a7",
+          "h5g4",
+          "a7d7",
+          "h7d7",
+          "d6b8",
+          "d7d5"
+        ],
+        "shape": {
+          "black": "NB",
+          "black_relic": 1,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "C",
+          "white_king_steps": 5
+        },
+        "searches": [
+          {
+            "elapsed_ms": 1200,
+            "nodes": 1096,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 7
+        },
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "f7h6",
+            "g4h3",
+            "a7h7c"
+          ],
+          "ply": 6,
+          "would_remove": [
+            "a7d7",
+            "h7d7",
+            "d6b8",
+            "d7d5"
+          ]
+        }
+      },
+      "independently_verified_alternatives": 150,
+      "confirmed_recoveries": 0,
+      "retained": [
+        "h2g2-early_cannon-0097",
+        "h2g2-same_piece-0113",
+        "h2g2-same_piece-0118",
+        "h2g2-take_cannon-0132",
+        "h2g2-random-0143",
+        "h2g3-check-0156"
+      ]
+    },
+    "only_won_under_500ms": [],
+    "only_won_under_1200ms": [
+      "f7h6-same_piece-0270",
+      "h2g1-take_cannon-0056",
+      "h2g3-check-0157",
+      "h2g3-check-0158",
+      "h2g3-check-0174",
+      "h2g3-rook-0204"
+    ]
+  },
+  "court": {
+    "500": {
+      "won": 130,
+      "n": 256,
+      "unproven": {
+        "timeout_unproven": 126
+      },
+      "first_request_ms_percentiles": {
+        "50": 431,
+        "95": 503,
+        "99": 505,
+        "100": 508
+      },
+      "all_requests_ms_percentiles": {
+        "50": 38,
+        "95": 502,
+        "99": 504,
+        "100": 508
+      },
+      "first_requests_over_budget_plus_50ms": 0,
+      "win_source": {
+        "mapped": 83,
+        "search": 47
+      },
+      "decisions_to_mate": {
+        "6": 13,
+        "3": 38,
+        "7": 7,
+        "4": 16,
+        "8": 11,
+        "5": 11,
+        "2": 11,
+        "9": 17,
+        "10": 6
+      },
+      "unwon_material": {
+        "BN": 29,
+        "BNR": 42,
+        "BR": 37,
+        "B": 18
+      },
+      "unwon_in_check": 33,
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "h7g7",
+          "a2a5",
+          "g7g5",
+          "f7g5",
+          "e6c4",
+          "a5d5",
+          "c4d5"
+        ],
+        "shape": {
+          "black": "NB",
+          "black_box": 0,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "B",
+          "white_box": 0,
+          "white_king_steps": 5
+        },
+        "searches": [
+          {
+            "elapsed_ms": 501,
+            "nodes": 2201,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 5
+        },
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "g5f3",
+            "h5g4",
+            "g1f2",
+            "c4d3",
+            "a5g5",
+            "g4h3",
+            "g5g3"
+          ],
+          "ply": 8,
+          "would_remove": [
+            "a5d5",
+            "c4d5"
+          ]
+        }
+      },
+      "independently_verified_alternatives": 126,
+      "confirmed_recoveries": 0,
+      "original_255_won": 130,
+      "extension_won": false,
+      "evasion_wins": {
+        "h2g1": 32,
+        "h2g2": 29,
+        "h2g3": 39,
+        "f7h6": 30
+      },
+      "history_prefix_of_proposed_line": 32,
+      "such_prefixes_won": 32,
+      "position_and_rights_in_final_candidate_index": 89,
+      "indexed_won": 89,
+      "opening_workers": {
+        "wall_us_percentiles": {
+          "50": 55509,
+          "95": 501744,
+          "99": 503187,
+          "100": 503187
+        },
+        "launch_us_percentiles": {
+          "50": 68,
+          "95": 89,
+          "99": 114,
+          "100": 114
+        },
+        "no_proof": [
+          "e4g4",
+          "e4g6",
+          "e4d5",
+          "e4b1"
+        ]
+      }
+    },
+    "1200": {
+      "won": 149,
+      "n": 256,
+      "unproven": {
+        "timeout_unproven": 107
+      },
+      "first_request_ms_percentiles": {
+        "50": 511,
+        "95": 1204,
+        "99": 1207,
+        "100": 1211
+      },
+      "all_requests_ms_percentiles": {
+        "50": 39,
+        "95": 1202,
+        "99": 1205,
+        "100": 1211
+      },
+      "first_requests_over_budget_plus_50ms": 0,
+      "win_source": {
+        "mapped": 83,
+        "search": 66
+      },
+      "decisions_to_mate": {
+        "6": 15,
+        "3": 39,
+        "7": 8,
+        "4": 24,
+        "8": 12,
+        "5": 12,
+        "2": 11,
+        "9": 20,
+        "10": 8
+      },
+      "unwon_material": {
+        "BN": 29,
+        "BNR": 29,
+        "BR": 31,
+        "B": 18
+      },
+      "unwon_in_check": 23,
+      "first_unwon": {
+        "id": "h2g1-capture-0001",
+        "historical_moves": [
+          "e4h7",
+          "b7h7c",
+          "h2g1",
+          "h7g7",
+          "a2a5",
+          "g7g5",
+          "f7g5",
+          "e6c4",
+          "a5d5",
+          "c4d5"
+        ],
+        "shape": {
+          "black": "NB",
+          "black_box": 0,
+          "highest_repetition": 1,
+          "must_evade": false,
+          "white": "B",
+          "white_box": 0,
+          "white_king_steps": 5
+        },
+        "searches": [
+          {
+            "elapsed_ms": 1200,
+            "nodes": 5484,
+            "source": "search",
+            "status": "unresolved"
+          }
+        ],
+        "decisions": 0,
+        "failure_kind": "timeout_unproven",
+        "fallback_move": {
+          "from": 6,
+          "kind": "move",
+          "promotion": 0,
+          "to": 5
+        },
+        "optional_recovery": {
+          "current_policy_replay": true,
+          "line": [
+            "g5f3",
+            "h5g4",
+            "g1f2",
+            "c4d3",
+            "a5g5",
+            "g4h3",
+            "g5g3"
+          ],
+          "ply": 8,
+          "would_remove": [
+            "a5d5",
+            "c4d5"
+          ]
+        }
+      },
+      "independently_verified_alternatives": 107,
+      "confirmed_recoveries": 0,
+      "original_255_won": 149,
+      "extension_won": false,
+      "evasion_wins": {
+        "h2g1": 37,
+        "h2g2": 34,
+        "h2g3": 43,
+        "f7h6": 35
+      },
+      "history_prefix_of_proposed_line": 32,
+      "such_prefixes_won": 32,
+      "position_and_rights_in_final_candidate_index": 89,
+      "indexed_won": 89,
+      "opening_workers": {
+        "wall_us_percentiles": {
+          "50": 57115,
+          "95": 1201476,
+          "99": 1206770,
+          "100": 1206770
+        },
+        "launch_us_percentiles": {
+          "50": 69,
+          "95": 91,
+          "99": 92,
+          "100": 92
+        },
+        "no_proof": [
+          "e4g4",
+          "e4g6",
+          "e4d5",
+          "e4b1"
+        ]
+      }
+    },
+    "only_won_under_500ms": [],
+    "only_won_under_1200ms": [
+      "f7h6-check-0242",
+      "f7h6-king-0760",
+      "f7h6-rook-0784",
+      "f7h6-rook-0785",
+      "f7h6-take_cannon-0793",
+      "h2g1-bishop-0028",
+      "h2g1-check-0017",
+      "h2g1-check-0023",
+      "h2g1-check-0026",
+      "h2g1-random-0083",
+      "h2g2-bishop-0103",
+      "h2g2-bishop-0109",
+      "h2g2-bishop-0110",
+      "h2g2-capture-0089",
+      "h2g2-same_piece-0122",
+      "h2g3-bishop-0185",
+      "h2g3-check-0172",
+      "h2g3-check-0176",
+      "h2g3-same_piece-0203"
+    ]
+  }
+}

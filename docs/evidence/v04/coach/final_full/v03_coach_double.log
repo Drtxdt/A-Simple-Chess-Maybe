@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+double 16 rejected 1 failures 0
+double 32 rejected 5 failures 0
+double 48 rejected 5 failures 0
+double 64 rejected 7 failures 0
+double 80 rejected 14 failures 0
+double 96 rejected 17 failures 0
+double 112 rejected 18 failures 0
+double 128 rejected 18 failures 0
+double 144 rejected 57 failures 0
+double 160 rejected 57 failures 0
+double 176 rejected 58 failures 0
+double 192 rejected 59 failures 0
+double 208 rejected 68 failures 0
+double 224 rejected 69 failures 0
+double 240 rejected 70 failures 0
+double 256 rejected 70 failures 0
+{"attempts":326,"failures":[],"in_place":118,"max_decisions":10,"rejected":70,"rewind":138,"samples":256,"seed":19283503,"unpromised_second_hint":59}

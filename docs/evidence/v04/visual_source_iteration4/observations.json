@@ -1,0 +1,205 @@
+{
+  "observations": [
+    {
+      "actor": "",
+      "name": "01_counter_intro",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "introduction",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "02_counter_seated",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "03_counter_overhead",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "04_material_trials",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "05_return_targets",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "06_promotion",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "07_wave_15",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.150173350970017
+    },
+    {
+      "actor": "",
+      "name": "07_wave_35",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.350006746031745
+    },
+    {
+      "actor": "",
+      "name": "07_wave_55",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.550686807760148
+    },
+    {
+      "actor": "",
+      "name": "07_wave_75",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.0,
+      "stage": "transition",
+      "transition_progress": 0.750020141093488
+    },
+    {
+      "actor": "move",
+      "name": "08_white_hand_0",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.519990833333333,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "08_white_hand_1",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 0.724777962962963,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "09_both_returned",
+      "paper_left": "(-0.27, 0.135, 1.27)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "battle",
+      "progress": 1.0,
+      "stage": "playing",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_13",
+      "paper_left": "(-0.256366, 0.455008, 0.365614)",
+      "paper_right": "(0.27, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 0.51845037037037,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_14",
+      "paper_left": "(-0.24, 0.36, -0.72)",
+      "paper_right": "(0.241607, 0.384799, -0.613387)",
+      "phase": "lost_found",
+      "progress": 0.666662222222221,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_15",
+      "paper_left": "(-0.319013, 0.36, -0.72)",
+      "paper_right": "(0.319013, 0.36, -0.72)",
+      "phase": "lost_found",
+      "progress": 0.5,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_16",
+      "paper_left": "(-0.24587, 0.36, -0.72)",
+      "paper_right": "(0.24587, 0.36, -0.72)",
+      "phase": "lost_found",
+      "progress": 0.5,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "move",
+      "name": "10_receipt_17",
+      "paper_left": "(-0.24, 0.135, 1.27)",
+      "paper_right": "(0.24, 0.36, -0.72)",
+      "phase": "lost_found",
+      "progress": 0.154296296296296,
+      "stage": "ending_animation",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "11_receipt_choices",
+      "paper_left": "(-0.24, 0.135, 1.27)",
+      "paper_right": "(0.24, 0.135, 1.27)",
+      "phase": "lost_found",
+      "progress": 1.0,
+      "stage": "ending",
+      "transition_progress": 1.0
+    },
+    {
+      "actor": "",
+      "name": "12_captured_rook_bottom",
+      "paper_left": "(-0.24, 0.135, 1.27)",
+      "paper_right": "(0.24, 0.135, 1.27)",
+      "phase": "other_continue",
+      "progress": 1.0,
+      "stage": "",
+      "transition_progress": 1.0
+    }
+  ],
+  "scope": "source GPU fixture/controller presentation; not native input or isolated performance"
+}

@@ -1,0 +1,12 @@
+{
+  "proofs": 3738,
+  "positions": 2415,
+  "bytes": 1040213,
+  "sha256": "1451d27e0dcb3526b527e6fe9a1df5fc0cc9c504773baf3d3fa1728b66ed9400",
+  "training_positions": 1482,
+  "training_verified": 839,
+  "training_rejected_proposals": 0,
+  "heldout_used_for_training": false,
+  "rules_version": "mixed-4-return-1",
+  "policy_version": "guided-4-search-2"
+}

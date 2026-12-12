@@ -1,0 +1,77 @@
+{
+  "scope": "Re-merge of the independent restore shards after removal of all three lines that used the superseded lone-rook opponent. Recheck that no surviving black move requesting a white reply reaches the changed policy condition.",
+  "retired_trajectories": [
+    "e4h7 b7h7c f7h6 e6f7 h2h3 h7g7 h6f7 g7g6 h3g3 g6h6 f7g5 h5g5",
+    "e4h7 b7h7c h2g1 e6d7 d6f8 h5g6 a2a7 g6f7",
+    "e4h7 b7h7c h2g1 e6d7 d6f8 h5g6 a2h2 g6f7"
+  ],
+  "restored_shards": [
+    {
+      "index": 0,
+      "sha256": "b2001edd33713b6812c856904108be5f76e6e0a7f912577a2fa10d4a2bd46f57",
+      "verified": 491
+    },
+    {
+      "index": 1,
+      "sha256": "65122424eaf875a910228b8d0d7ebc377f0c4cff4943cbbb6591ba0e185665af",
+      "verified": 484
+    },
+    {
+      "index": 2,
+      "sha256": "19766a323c43f840da868eb3bc633b4f44040de13615c8ff3c8be787b02d0047",
+      "verified": 495
+    },
+    {
+      "index": 3,
+      "sha256": "675b66467d8d91b9ed409a14e2b4fefca0bfe5b27d12dd808542c12ce1c2bb63",
+      "verified": 497
+    },
+    {
+      "index": 4,
+      "sha256": "0581cf40ab12d8a7073880fc4b3066925615bed5c1c1870534114a96bfd30c01",
+      "verified": 482
+    },
+    {
+      "index": 5,
+      "sha256": "33b83ec6b3c5b26c1ba61dccbb7f3378f8e14947ce641454c3e8bd146d68c507",
+      "verified": 488
+    },
+    {
+      "index": 6,
+      "sha256": "dec8db58a6e649663e1786cc3723c811db24d0bd0aa2bc2e4f31c57d3ad06a1e",
+      "verified": 476
+    },
+    {
+      "index": 7,
+      "sha256": "65582ee902fcb80ba931caae065f87d5d83ddc05ded2e8fc4badcd67b67ac7e1",
+      "verified": 480
+    },
+    {
+      "index": 8,
+      "sha256": "99a88b16d8251219831ce1d1ce9f3a0a49a80f6680662d58ff96d4f8eebe7b85",
+      "verified": 480
+    },
+    {
+      "index": 9,
+      "sha256": "9045348dd890a413dbc709748db34596e3ba0ade1b5caddb348d8f7ebe92573d",
+      "verified": 471
+    },
+    {
+      "index": 10,
+      "sha256": "7fdd118c285b369d2b7314b7b0b8121d60548ffccd99ef826912ebf6981edc53",
+      "verified": 478
+    },
+    {
+      "index": 11,
+      "sha256": "2cd48f817fa8ec23dee6b063df2138568d3ef6428257165d7e53f45d6b246693",
+      "verified": 473
+    }
+  ],
+  "surviving_king_rook_vs_king_replies": 0,
+  "scanned_moves": 107242,
+  "scanned_candidates": 13330,
+  "live_book": "67af94a8779aeef3b4610228cc60c2b882a19a81a0db715f8e03d0b35e1f1adc",
+  "retained_verified": 5792,
+  "restored_sha256": "67af94a8779aeef3b4610228cc60c2b882a19a81a0db715f8e03d0b35e1f1adc",
+  "identical_bytes": true
+}

@@ -77,7 +77,7 @@ manifest={'version':LOCK['version'],'milestone':args.milestone,'engine':LOCK['go
           'source_files':{str(p.relative_to(STAGE)).replace('\\','/'):sha(p) for folder in ('assets','scenes','scripts') for p in sorted((STAGE/folder).rglob('*')) if p.is_file() and p.suffix not in ('.import','.uid')},
           'offline':True,'audio':False,'debug_bridge':False}
 manifest['source_files'].update({name:sha(STAGE/name) for name in ('project.godot','export_presets.cfg','icon.svg')})
-manifest['baseline']='8530be0c275d7575a4b87261157b306e0ffcb174'
+manifest['baseline']='801e215 + preserved local 0.4.0 (see docs/evidence/v05/baseline.json)'
 (DEST/'build.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
 archive=None
 if not args.no_zip:

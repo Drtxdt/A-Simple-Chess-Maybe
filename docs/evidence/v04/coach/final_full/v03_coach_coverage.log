@@ -1,0 +1,23 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+25 { "terminal": 0, "in_place": 22, "rewind": 3, "unresolved": 0, "reach": 25, "fixture": 0 }
+50 { "terminal": 0, "in_place": 40, "rewind": 10, "unresolved": 0, "reach": 50, "fixture": 0 }
+75 { "terminal": 0, "in_place": 63, "rewind": 12, "unresolved": 0, "reach": 75, "fixture": 0 }
+100 { "terminal": 0, "in_place": 86, "rewind": 14, "unresolved": 0, "reach": 100, "fixture": 0 }
+125 { "terminal": 2, "in_place": 104, "rewind": 19, "unresolved": 0, "reach": 125, "fixture": 0 }
+150 { "terminal": 2, "in_place": 124, "rewind": 24, "unresolved": 0, "reach": 150, "fixture": 0 }
+175 { "terminal": 2, "in_place": 146, "rewind": 27, "unresolved": 0, "reach": 175, "fixture": 0 }
+200 { "terminal": 2, "in_place": 166, "rewind": 32, "unresolved": 0, "reach": 190, "fixture": 10 }
+225 { "terminal": 4, "in_place": 188, "rewind": 33, "unresolved": 0, "reach": 197, "fixture": 28 }
+250 { "terminal": 4, "in_place": 211, "rewind": 35, "unresolved": 0, "reach": 222, "fixture": 28 }
+275 { "terminal": 4, "in_place": 231, "rewind": 40, "unresolved": 0, "reach": 247, "fixture": 28 }
+300 { "terminal": 4, "in_place": 255, "rewind": 41, "unresolved": 0, "reach": 272, "fixture": 28 }
+325 { "terminal": 4, "in_place": 279, "rewind": 42, "unresolved": 0, "reach": 297, "fixture": 28 }
+350 { "terminal": 5, "in_place": 303, "rewind": 42, "unresolved": 0, "reach": 322, "fixture": 28 }
+375 { "terminal": 5, "in_place": 322, "rewind": 48, "unresolved": 0, "reach": 347, "fixture": 28 }
+400 { "terminal": 5, "in_place": 341, "rewind": 54, "unresolved": 0, "reach": 372, "fixture": 28 }
+425 { "terminal": 5, "in_place": 359, "rewind": 61, "unresolved": 0, "reach": 397, "fixture": 28 }
+450 { "terminal": 5, "in_place": 379, "rewind": 66, "unresolved": 0, "reach": 422, "fixture": 28 }
+475 { "terminal": 6, "in_place": 398, "rewind": 71, "unresolved": 0, "reach": 447, "fixture": 28 }
+500 { "terminal": 8, "in_place": 420, "rewind": 72, "unresolved": 0, "reach": 472, "fixture": 28 }
+{"checks":509,"counts":{"fixture":28,"in_place":429,"reach":481,"rewind":72,"terminal":8,"unresolved":0},"failures":[],"new_case_limit":10,"preserved_old_wins_within_eight":296,"source":"production OpponentPolicy and CoachSolver; exact ChessRules replay"}

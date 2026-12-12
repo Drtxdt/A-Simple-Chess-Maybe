@@ -1,0 +1,848 @@
+{
+  "cases": 55,
+  "failures": [],
+  "results": [
+    {
+      "candidate_count": 1,
+      "cold_us": 12149,
+      "first": "a2b2",
+      "index_us": 13,
+      "policy_first_us": 1193,
+      "policy_repeat_us": 33,
+      "reply": "b7b4",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "h7h3"
+      ],
+      "warm_us": 10795
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11760,
+      "first": "a2c2",
+      "index_us": 14,
+      "policy_first_us": 1183,
+      "policy_repeat_us": 35,
+      "reply": "e6f5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "c2c4"
+      ],
+      "warm_us": 9614
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 10488,
+      "first": "a2d2",
+      "index_us": 15,
+      "policy_first_us": 1131,
+      "policy_repeat_us": 31,
+      "reply": "e6f5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "d2d4"
+      ],
+      "warm_us": 10098
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 10462,
+      "first": "a2e2",
+      "index_us": 22,
+      "policy_first_us": 1307,
+      "policy_repeat_us": 42,
+      "reply": "e6f5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "e2e4"
+      ],
+      "warm_us": 11003
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12401,
+      "first": "a2f2",
+      "index_us": 31,
+      "policy_first_us": 1257,
+      "policy_repeat_us": 32,
+      "reply": "b7e7",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "f2f4"
+      ],
+      "warm_us": 11966
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 7996,
+      "first": "a2g2",
+      "index_us": 16,
+      "policy_first_us": 1503,
+      "policy_repeat_us": 43,
+      "reply": "b7b4",
+      "verified": [
+        "g2g5"
+      ],
+      "warm_us": 7218
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12109,
+      "first": "a2a3",
+      "index_us": 14,
+      "policy_first_us": 1319,
+      "policy_repeat_us": 35,
+      "reply": "b7b4",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "a3g3"
+      ],
+      "warm_us": 11803
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11039,
+      "first": "a2a4",
+      "index_us": 15,
+      "policy_first_us": 1458,
+      "policy_repeat_us": 43,
+      "reply": "e6c4",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "a4c4"
+      ],
+      "warm_us": 10893
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11395,
+      "first": "a2a5",
+      "index_us": 13,
+      "policy_first_us": 1051,
+      "policy_repeat_us": 34,
+      "reply": "e6f5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "f5h3"
+      ],
+      "warm_us": 10390
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11298,
+      "first": "a2a6",
+      "index_us": 15,
+      "policy_first_us": 1190,
+      "policy_repeat_us": 32,
+      "reply": "e6f5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "f5h3"
+      ],
+      "warm_us": 9370
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11452,
+      "first": "a2a7",
+      "index_us": 15,
+      "policy_first_us": 1586,
+      "policy_repeat_us": 44,
+      "reply": "b7e7",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "h7h3"
+      ],
+      "warm_us": 9697
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 10771,
+      "first": "a2a8",
+      "index_us": 15,
+      "policy_first_us": 1182,
+      "policy_repeat_us": 38,
+      "reply": "e6f5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "a8h8"
+      ],
+      "warm_us": 10797
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 13531,
+      "first": "a2a1",
+      "index_us": 16,
+      "policy_first_us": 1546,
+      "policy_repeat_us": 46,
+      "reply": "b7b4",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "h7h3"
+      ],
+      "warm_us": 14235
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11982,
+      "first": "h2g2",
+      "index_us": 14,
+      "policy_first_us": 1250,
+      "policy_repeat_us": 38,
+      "reply": "b7b4",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "h7h3"
+      ],
+      "warm_us": 11487
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12065,
+      "first": "h2h1",
+      "index_us": 17,
+      "policy_first_us": 1823,
+      "policy_repeat_us": 50,
+      "reply": "b7b4",
+      "verified": [
+        "a2h2",
+        "e6h3",
+        "h2h3"
+      ],
+      "warm_us": 10520
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 8490,
+      "first": "h2g3",
+      "index_us": 15,
+      "policy_first_us": 1224,
+      "policy_repeat_us": 41,
+      "reply": "b7b4",
+      "verified": [
+        "e4h7"
+      ],
+      "warm_us": 7025
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11290,
+      "first": "h2g1",
+      "index_us": 15,
+      "policy_first_us": 1329,
+      "policy_repeat_us": 38,
+      "reply": "b7b4",
+      "verified": [
+        "a2h2",
+        "e6h3",
+        "h2h3"
+      ],
+      "warm_us": 12577
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12291,
+      "first": "e4f4",
+      "index_us": 23,
+      "policy_first_us": 1909,
+      "policy_repeat_us": 59,
+      "reply": "b7b5",
+      "verified": [
+        "f4h6",
+        "h5g4",
+        "h6h3"
+      ],
+      "warm_us": 10931
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11213,
+      "first": "e4g4",
+      "index_us": 20,
+      "policy_first_us": 1078,
+      "policy_repeat_us": 52,
+      "reply": "e6g4",
+      "verified": [
+        "a2a5",
+        "h5h4",
+        "d6g3"
+      ],
+      "warm_us": 9420
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12601,
+      "first": "e4h4",
+      "index_us": 15,
+      "policy_first_us": 988,
+      "policy_repeat_us": 33,
+      "reply": "h5g6",
+      "verified": [
+        "f7e5",
+        "g6f5",
+        "a2f2"
+      ],
+      "warm_us": 11053
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 13774,
+      "first": "e4d4",
+      "index_us": 15,
+      "policy_first_us": 1295,
+      "policy_repeat_us": 35,
+      "reply": "b7b4",
+      "verified": [
+        "d4h8",
+        "h5g4",
+        "h8h3"
+      ],
+      "warm_us": 10343
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11250,
+      "first": "e4c4",
+      "index_us": 16,
+      "policy_first_us": 1249,
+      "policy_repeat_us": 40,
+      "reply": "b7b2",
+      "verified": [
+        "c4e2",
+        "h5h4",
+        "d6g3"
+      ],
+      "warm_us": 9352
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 10738,
+      "first": "e4b4",
+      "index_us": 16,
+      "policy_first_us": 1485,
+      "policy_repeat_us": 44,
+      "reply": "h5g6",
+      "verified": [
+        "a2g2",
+        "g6f5",
+        "b4f4"
+      ],
+      "warm_us": 10752
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11958,
+      "first": "e4a4",
+      "index_us": 16,
+      "policy_first_us": 1256,
+      "policy_repeat_us": 166,
+      "reply": "b7a7",
+      "verified": [
+        "a4d1",
+        "h5h4",
+        "d6g3"
+      ],
+      "warm_us": 11113
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12412,
+      "first": "e4e5",
+      "index_us": 13,
+      "policy_first_us": 1034,
+      "policy_repeat_us": 32,
+      "reply": "h5g4",
+      "verified": [
+        "e5f4",
+        "g4h5",
+        "f4g5"
+      ],
+      "warm_us": 10416
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11114,
+      "first": "e4e6",
+      "index_us": 14,
+      "policy_first_us": 789,
+      "policy_repeat_us": 33,
+      "reply": "b7e7",
+      "verified": [
+        "a2a5",
+        "h5h4",
+        "e6h3"
+      ],
+      "warm_us": 9356
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12968,
+      "first": "e4e3",
+      "index_us": 17,
+      "policy_first_us": 1358,
+      "policy_repeat_us": 37,
+      "reply": "b7b5",
+      "verified": [
+        "e3h6",
+        "h5g4",
+        "h6h3"
+      ],
+      "warm_us": 10444
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11157,
+      "first": "e4e2",
+      "index_us": 16,
+      "policy_first_us": 970,
+      "policy_repeat_us": 33,
+      "reply": "e6g4",
+      "verified": [
+        "a2a5",
+        "h5h4",
+        "e2e1"
+      ],
+      "warm_us": 10599
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12478,
+      "first": "e4e1",
+      "index_us": 15,
+      "policy_first_us": 1187,
+      "policy_repeat_us": 34,
+      "reply": "h5g4",
+      "verified": [
+        "a2g2",
+        "g4f3",
+        "g2g3"
+      ],
+      "warm_us": 11482
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 9172,
+      "first": "e4f5",
+      "index_us": 15,
+      "policy_first_us": 1017,
+      "policy_repeat_us": 50,
+      "reply": "h5h4",
+      "verified": [
+        "f5g5"
+      ],
+      "warm_us": 6861
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 6762,
+      "first": "e4g6",
+      "index_us": 13,
+      "policy_first_us": 1171,
+      "policy_repeat_us": 36,
+      "reply": "h5h4",
+      "verified": [
+        "g6g5"
+      ],
+      "warm_us": 7429
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 7388,
+      "first": "e4f3",
+      "index_us": 28,
+      "policy_first_us": 1487,
+      "policy_repeat_us": 48,
+      "reply": "h5h4",
+      "verified": [
+        "d6g3"
+      ],
+      "warm_us": 7693
+    },
+    {
+      "candidate_count": 2,
+      "cold_us": 9449,
+      "first": "e4g2",
+      "index_us": 15,
+      "policy_first_us": 1136,
+      "policy_repeat_us": 32,
+      "reply": "h5h4",
+      "verified": [
+        "g2g5"
+      ],
+      "warm_us": 10035
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11261,
+      "first": "e4h1",
+      "index_us": 17,
+      "policy_first_us": 1927,
+      "policy_repeat_us": 58,
+      "reply": "h5h4",
+      "verified": [
+        "h2g2",
+        "h4g4",
+        "h1h3"
+      ],
+      "warm_us": 11033
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12495,
+      "first": "e4d5",
+      "index_us": 19,
+      "policy_first_us": 995,
+      "policy_repeat_us": 32,
+      "reply": "h5g4",
+      "verified": [
+        "a2g2",
+        "g4h4",
+        "d5g5"
+      ],
+      "warm_us": 10448
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12297,
+      "first": "e4c6",
+      "index_us": 14,
+      "policy_first_us": 1188,
+      "policy_repeat_us": 33,
+      "reply": "h5g4",
+      "verified": [
+        "c6g2",
+        "g4h4",
+        "g2g5"
+      ],
+      "warm_us": 10389
+    },
+    {
+      "candidate_count": 53,
+      "cold_us": 511376,
+      "first": "e4b7",
+      "index_us": 52,
+      "policy_first_us": 728,
+      "policy_repeat_us": 31,
+      "reply": "h5g4",
+      "verified": [
+        "b7g2",
+        "g4f5",
+        "a2f2"
+      ],
+      "warm_us": 441091
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12391,
+      "first": "e4d3",
+      "index_us": 47,
+      "policy_first_us": 1572,
+      "policy_repeat_us": 52,
+      "reply": "h5h4",
+      "verified": [
+        "d3g3",
+        "h4h5",
+        "g3g5"
+      ],
+      "warm_us": 11688
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12218,
+      "first": "e4c2",
+      "index_us": 14,
+      "policy_first_us": 1575,
+      "policy_repeat_us": 41,
+      "reply": "h5h4",
+      "verified": [
+        "c2h7",
+        "h4g4",
+        "h7h3"
+      ],
+      "warm_us": 11333
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12233,
+      "first": "e4b1",
+      "index_us": 15,
+      "policy_first_us": 1520,
+      "policy_repeat_us": 44,
+      "reply": "h5h4",
+      "verified": [
+        "b1h7",
+        "h4g4",
+        "h7h3"
+      ],
+      "warm_us": 12109
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11745,
+      "first": "d6e7",
+      "index_us": 15,
+      "policy_first_us": 1681,
+      "policy_repeat_us": 44,
+      "reply": "e6f7",
+      "verified": [
+        "e4f5",
+        "h5h6",
+        "e7f8"
+      ],
+      "warm_us": 11687
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11899,
+      "first": "d6f8",
+      "index_us": 16,
+      "policy_first_us": 2200,
+      "policy_repeat_us": 57,
+      "reply": "e6d5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "f5h3"
+      ],
+      "warm_us": 11537
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12875,
+      "first": "d6e5",
+      "index_us": 15,
+      "policy_first_us": 1195,
+      "policy_repeat_us": 32,
+      "reply": "e6f5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "f5h3"
+      ],
+      "warm_us": 12566
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12225,
+      "first": "d6f4",
+      "index_us": 16,
+      "policy_first_us": 1245,
+      "policy_repeat_us": 34,
+      "reply": "h5g4",
+      "verified": [
+        "a2g2",
+        "g4h4",
+        "e4h7"
+      ],
+      "warm_us": 10851
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12272,
+      "first": "d6g3",
+      "index_us": 14,
+      "policy_first_us": 1189,
+      "policy_repeat_us": 32,
+      "reply": "b7e7",
+      "verified": [
+        "a2a5",
+        "e6d5",
+        "e4f5"
+      ],
+      "warm_us": 10166
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12866,
+      "first": "d6c7",
+      "index_us": 17,
+      "policy_first_us": 1368,
+      "policy_repeat_us": 43,
+      "reply": "b7b4",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "h7h3"
+      ],
+      "warm_us": 10646
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11279,
+      "first": "d6b8",
+      "index_us": 15,
+      "policy_first_us": 1251,
+      "policy_repeat_us": 38,
+      "reply": "b7e7",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "h7h3"
+      ],
+      "warm_us": 10411
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 13050,
+      "first": "d6c5",
+      "index_us": 15,
+      "policy_first_us": 1395,
+      "policy_repeat_us": 45,
+      "reply": "e6c4",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "f5h3"
+      ],
+      "warm_us": 11515
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11829,
+      "first": "d6b4",
+      "index_us": 16,
+      "policy_first_us": 1187,
+      "policy_repeat_us": 44,
+      "reply": "e6d5",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "f5h3"
+      ],
+      "warm_us": 10546
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 11853,
+      "first": "d6a3",
+      "index_us": 17,
+      "policy_first_us": 1588,
+      "policy_repeat_us": 92,
+      "reply": "e6c4",
+      "verified": [
+        "e4f5",
+        "h5h4",
+        "f5h3"
+      ],
+      "warm_us": 10612
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 12453,
+      "first": "f7h8",
+      "index_us": 17,
+      "policy_first_us": 1989,
+      "policy_repeat_us": 48,
+      "reply": "h5g5",
+      "verified": [
+        "e4g6",
+        "g5h4",
+        "d6g3"
+      ],
+      "warm_us": 10550
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 13044,
+      "first": "f7d8",
+      "index_us": 17,
+      "policy_first_us": 1383,
+      "policy_repeat_us": 40,
+      "reply": "h5g5",
+      "verified": [
+        "d8e6",
+        "g5f6",
+        "a2f2"
+      ],
+      "warm_us": 10842
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 20806,
+      "first": "f7g5",
+      "index_us": 24,
+      "policy_first_us": 2627,
+      "policy_repeat_us": 53,
+      "reply": "b7h7",
+      "verified": [
+        "e4h7",
+        "h5g4",
+        "a2g2"
+      ],
+      "warm_us": 20289
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 22880,
+      "first": "f7h6",
+      "index_us": 24,
+      "policy_first_us": 2445,
+      "policy_repeat_us": 51,
+      "reply": "e6f7",
+      "verified": [
+        "e4f5",
+        "h5h6",
+        "d6f8"
+      ],
+      "warm_us": 20574
+    },
+    {
+      "candidate_count": 1,
+      "cold_us": 21519,
+      "first": "f7e5",
+      "index_us": 24,
+      "policy_first_us": 2970,
+      "policy_repeat_us": 60,
+      "reply": "b7h7",
+      "verified": [
+        "e4g6",
+        "h5h4",
+        "e5f3"
+      ],
+      "warm_us": 20242
+    }
+  ],
+  "scope": "All 55 ordinary openings. First/repeated reply, indexed candidates, first/repeated mapped proof against same opponent. Headless wall time in microseconds.",
+  "timings": {
+    "cold": {
+      "median_us": 11982,
+      "p95_us": 21519,
+      "worst_us": 511376
+    },
+    "index": {
+      "median_us": 15,
+      "p95_us": 31,
+      "worst_us": 52
+    },
+    "policy_first": {
+      "median_us": 1257,
+      "p95_us": 2445,
+      "worst_us": 2970
+    },
+    "policy_repeat": {
+      "median_us": 40,
+      "p95_us": 60,
+      "worst_us": 166
+    },
+    "warm": {
+      "median_us": 10752,
+      "p95_us": 20289,
+      "worst_us": 441091
+    }
+  },
+  "white_cache_entries": 200
+}

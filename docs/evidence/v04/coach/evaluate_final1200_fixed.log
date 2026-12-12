@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+v04 frozen 16 wins 7 elapsed 1209
+v04 frozen 32 wins 13 elapsed 1202
+v04 frozen 48 wins 24 elapsed 74
+v04 frozen 64 wins 31 elapsed 1203
+v04 frozen 80 wins 37 elapsed 1202
+v04 frozen 96 wins 47 elapsed 63
+v04 frozen 112 wins 53 elapsed 1203
+v04 frozen 128 wins 62 elapsed 3355
+v04 frozen 144 wins 68 elapsed 1209
+v04 frozen 160 wins 70 elapsed 7100
+v04 frozen 176 wins 71 elapsed 1201
+v04 frozen 192 wins 77 elapsed 1201
+v04 frozen 208 wins 83 elapsed 825
+v04 frozen 224 wins 88 elapsed 1202
+v04 frozen 240 wins 95 elapsed 2290
+v04 frozen 256 wins 101 elapsed 3646
+{"budget_ms":1200,"cases":256,"failures":[],"in_place":101,"preserved":[{"id":"h2g2-early_cannon-0097","retained":true},{"id":"h2g2-same_piece-0113","retained":true},{"id":"h2g2-same_piece-0118","retained":true},{"id":"h2g2-take_cannon-0132","retained":true},{"id":"h2g2-random-0143","retained":true},{"id":"h2g3-check-0156","retained":true}]}

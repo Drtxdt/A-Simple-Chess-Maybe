@@ -9,7 +9,10 @@ uniform float grain = .3;
 uniform float metallic_amount = .05;
 uniform float roughness_amount = .8;
 uniform float carved = 0.0;
-// 0 timber, 1 paper/ink, 2 cut stone, 3 cloth, 4 patinated metal.
+// Counter reveal travels through existing geometry; it never covers the board.
+uniform float archive_reveal = 1.0;
+uniform vec3 archive_origin = vec3(0.0,0.13,1.27);
+// 0 timber, 1 paper/ink, 2 cut stone, 3 cloth, 4 patinated metal, 5 lamp glass.
 uniform int material_kind = 0;
 uniform vec2 wave_origin = vec2(1.35,1.35);
 uniform float wave_scale = 1.0;
@@ -50,7 +53,7 @@ void vertex() {
     VERTEX=mix(VERTEX,bent,torso_weight);
     float nc=cos(torso_angle*torso_weight), ns=sin(torso_angle*torso_weight);
     NORMAL=normalize(vec3(NORMAL.x,NORMAL.y*nc-NORMAL.z*ns,NORMAL.y*ns+NORMAL.z*nc));
-    local_p = VERTEX;
+    local_p = rest_vertex;
     local_n = NORMAL;
     world_p = (MODEL_MATRIX*vec4(VERTEX,1.)).xyz;
     wave_world_p = wave_rest_enabled
@@ -64,34 +67,70 @@ void fragment() {
     float patina = noise2(uv*20.)*.65+noise2(uv*41.)*.35;
     vec3 timber_p = mix(world_p,local_p,carved);
     float endgrain = filtered_wave(length(timber_p.xz+vec2(.027,-.019))*175.+broad*8.);
-    float longgrain = filtered_wave(timber_p.x*91.+timber_p.z*2.1+noise2(timber_p.xz*vec2(3.,.4))*14.);
+    vec2 oat = vec2(timber_p.x+.34*timber_p.y,timber_p.z+timber_p.y);
+    float longgrain = filtered_wave(oat.x*89.+oat.y*2.2+noise2(oat*vec2(4.,.73))*22.+patina*3.);
     float wood = mix(longgrain,endgrain,pow(abs(local_n.y),5.)*carved);
     float pores = smoothstep(.61,.78,noise2(uv*vec2(76.,11.)));
-    float surface = .91+.12*patina+grain*(wood-.5)*.17-pores*grain*.055;
+    float surface = .85+.13*patina+.133*broad+grain*(wood-.5)*.272-pores*grain*.103;
+    float facing = max(0.,abs(dot(normalize(NORMAL),VIEW)));
+    float worn = smoothstep(.44,.87,patina + .31*max(0.,local_n.y));
     if (material_kind == 2) {
         float cutmarks = filtered_wave(local_p.y*119.+local_p.x*42.+broad*14.);
         surface = .84+.17*patina+.07*cutmarks;
     } else if (material_kind == 3) {
         float warp = filtered_wave(local_p.y*160.);
         float weft = filtered_wave((local_p.x+local_p.z)*149.);
-        surface = .87+.10*broad+.075*warp*weft;
+        surface = .84+.13*broad+.116*warp*weft+.075*patina;
+    } else if (material_kind == 4) {
+        surface = .77+.32*patina+.16*worn;
+    } else if (material_kind == 5) {
+        surface = .68+.35*patina+.21*broad;
     }
     vec2 wave_p = (p-wave_origin)/max(.01,wave_scale);
     float radius = length(wave_p) + (noise2(wave_p*8.)-.5)*.22;
     float t = ink_blend*5.25;
     float reveal = smoothstep(radius-.14,radius+.14,t)*smoothstep(0.,.03,ink_blend);
     reveal = mix(reveal,1.,smoothstep(.72,1.,ink_blend));
-    float seam = exp(-abs(t-radius)*12.)*smoothstep(.0,.12,ink_blend)*(1.-smoothstep(.85,1.,ink_blend));
     float fibers = noise2(uv*vec2(17.,109.));
     float feather = noise2(uv*vec2(64.,13.));
+    float soak = abs(t-radius+(fibers-.5)*.085);
+    float seam = (.66*exp(-soak*14.)+.45*exp(-soak*4.)*feather)
+        *smoothstep(.0,.12,ink_blend)*(1.-smoothstep(.85,1.,ink_blend));
     vec3 timber = base_color.rgb*surface;
     vec3 paper = ink_color.rgb*(.92+.055*fibers+.045*broad+.022*feather);
     vec3 bone = ferryman_color.rgb*(.89+.14*patina);
     vec3 hue = mix(mix(timber,paper,reveal),bone,death_blend);
+    float press = 0.;
+    if (archive_reveal < .99999) {
+        // Two irregular advancing lines, the bleached pressure line and the
+        // blue-black edge of the carbon copy. Fixed in the room while held.
+        vec3 delta = world_p-archive_origin;
+        float d = length(delta*vec3(.74,.83,1.))+.097*(patina-.5)+.047*(feather-.5);
+        float front = archive_reveal*5.83-.06;
+        float weight = smoothstep(d-.18,d+.12,front);
+        float luma = dot(hue,vec3(.2126,.7152,.0722));
+        float grain_mark = smoothstep(.16,.88,fibers+.26*feather);
+        vec3 carbon_trace = vec3(.013,.037,.064)*(.49+.65*grain_mark)+luma*vec3(.396,.555,.673);
+        carbon_trace *= .67+.42*smoothstep(.03,.82,facing);
+        hue = mix(carbon_trace,hue,weight);
+        press = exp(-abs(front-d+.05)*22.)*(.72+.28*fibers);
+        hue *= 1.-.64*exp(-abs(front-d-.037)*24.);
+    }
     ALBEDO = hue*(1.-.81*seam);
     // Shape is read by physical bevels; ordinary pieces have no fluorescent outline.
-    EMISSION = hue*(reveal*.16+death_blend*.035);
+    float glancing = (1.-smoothstep(.08,.62,facing))*(.42+.58*patina);
+    float polished = carved*glancing*(1.-reveal);
+    vec3 reflection = mix(vec3(.113,.137,.151),vec3(.193,.126,.061),worn);
+    EMISSION = hue*(reveal*.16+death_blend*.035)+polished*reflection*.78;
+    EMISSION += vec3(.13,.267,.287)*press;
+    if (material_kind == 3) {
+        EMISSION += glancing*vec3(.026,.031,.036)*(1.-.61*reveal);
+    } else if (material_kind == 4) {
+        EMISSION += hue*(.057+.16*glancing)*(1.-reveal);
+    } else if (material_kind == 5) {
+        EMISSION += hue*(1.07+.13*broad)*(1.-.83*reveal);
+    }
     METALLIC = metallic_amount*(1.-.9*reveal);
-    ROUGHNESS = clamp(mix(roughness_amount,.96,reveal)+.075*(patina-.5),.46,1.);
-    SPECULAR = material_kind == 4 ? .34 : .2;
+    ROUGHNESS = clamp(mix(roughness_amount-carved*worn*.31,.96,reveal)+.124*(patina-.5),.39,1.);
+    SPECULAR = material_kind == 4 ? .43 : .19+.128*carved;
 }

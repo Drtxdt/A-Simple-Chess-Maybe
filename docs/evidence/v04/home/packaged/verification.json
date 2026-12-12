@@ -1,0 +1,963 @@
+[
+  {
+    "test": "v04_returns_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 249613,
+    "seconds": 35.64,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_returns_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_geometry_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 6269,
+    "seconds": 14.53,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_geometry_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "ordinary_input_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 822,
+    "seconds": 50.57,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/ordinary_input_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "content_test",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.41,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/content_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "endgame_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 320,
+    "seconds": 0.76,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/endgame_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "rules_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 7280,
+    "seconds": 5.05,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/rules_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_save_lifecycle_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 40,
+    "seconds": 55.82,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_save_lifecycle_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "ai_loop_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 16,
+    "seconds": 0.76,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/ai_loop_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "ink_reversal_proof",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.66,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/ink_reversal_proof.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "campaign_test",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 11.61,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/campaign_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_smoke",
+    "passed": true,
+    "exit": 0,
+    "checks": 25,
+    "seconds": 0.77,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_smoke.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_contracts",
+    "passed": true,
+    "exit": 0,
+    "checks": 16,
+    "seconds": 0.77,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_contracts.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_history",
+    "passed": true,
+    "exit": 0,
+    "checks": 49,
+    "seconds": 1.52,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_history.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_rematch",
+    "passed": true,
+    "exit": 0,
+    "checks": 60,
+    "seconds": 1.17,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_rematch.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "flow_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 182,
+    "seconds": 68.37,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/flow_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_actual_memory",
+    "passed": true,
+    "exit": 0,
+    "checks": 120,
+    "seconds": 1.77,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_actual_memory.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_variety",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 2.07,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_variety.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_roots",
+    "passed": true,
+    "exit": 0,
+    "checks": 13,
+    "seconds": 1.72,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_roots.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_memory_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 272,
+    "seconds": 1.17,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_memory_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_persistence_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 149,
+    "seconds": 0.86,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_persistence_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_memory_native_variant",
+    "passed": true,
+    "exit": 0,
+    "checks": 220,
+    "seconds": 1.62,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_memory_native_variant.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_save_transaction_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 43,
+    "seconds": 3.28,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_save_transaction_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_save_queue_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 47,
+    "seconds": 5.0,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_save_queue_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_narrative_preparation_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 33,
+    "seconds": 4.65,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_narrative_preparation_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "demo_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 132,
+    "seconds": 32.93,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/demo_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_preview_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 20,
+    "seconds": 0.61,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_preview_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_lessons_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 183,
+    "seconds": 0.71,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_lessons_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_controller_contracts",
+    "passed": true,
+    "exit": 0,
+    "checks": 56,
+    "seconds": 9.43,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_controller_contracts.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_coach_session",
+    "passed": true,
+    "exit": 0,
+    "checks": 410,
+    "seconds": 21.68,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_coach_session.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_narrative_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 195,
+    "seconds": 2.32,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_narrative_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "camera_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 529,
+    "seconds": 1.31,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/camera_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_lesson_flow",
+    "passed": true,
+    "exit": 0,
+    "checks": 61,
+    "seconds": 13.57,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_lesson_flow.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "ink_set_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 218,
+    "seconds": 0.56,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/ink_set_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_slice_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 27,
+    "seconds": 13.38,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_slice_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "rook_branches",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.56,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/rook_branches.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "rook_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 7844,
+    "seconds": 1.07,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/rook_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "rook_input",
+    "passed": true,
+    "exit": 0,
+    "checks": 156,
+    "seconds": 3.59,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/rook_input.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "opening_freedom_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 5622,
+    "seconds": 3.43,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/opening_freedom_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_returns_fourth_probe",
+    "passed": true,
+    "exit": 0,
+    "checks": 276,
+    "seconds": 0.97,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_returns_fourth_probe.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "rook_coach_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 892,
+    "seconds": 4.09,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/rook_coach_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "routes_input_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 106,
+    "seconds": 53.11,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/routes_input_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_coach_returns",
+    "passed": true,
+    "exit": 0,
+    "checks": 61,
+    "seconds": 1.06,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_coach_returns.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_save_migration",
+    "passed": true,
+    "exit": 0,
+    "checks": 91,
+    "seconds": 6.96,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_save_migration.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_flow_recovery",
+    "passed": true,
+    "exit": 0,
+    "checks": 43,
+    "seconds": 6.6,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_flow_recovery.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_flow_recovery_async",
+    "passed": true,
+    "exit": 0,
+    "checks": 16,
+    "seconds": 5.65,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_flow_recovery_async.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_save_campaign",
+    "passed": true,
+    "exit": 0,
+    "checks": 328,
+    "seconds": 13.32,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_save_campaign.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_flow_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 103,
+    "seconds": 23.78,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_flow_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_narrative_flow",
+    "passed": true,
+    "exit": 0,
+    "checks": 879,
+    "seconds": 290.25,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_narrative_flow.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_narrative_interruption",
+    "passed": true,
+    "exit": 0,
+    "checks": 17,
+    "seconds": 13.37,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_narrative_flow.gd",
+      "--",
+      "--qa",
+      "--interruption-only"
+    ]
+  },
+  {
+    "test": "presentation_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 34,
+    "seconds": 1.7,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--fixed-fps",
+      "60",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/presentation_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v03_reveal_test",
+    "passed": true,
+    "exit": 0,
+    "checks": 265,
+    "seconds": 3.3,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--fixed-fps",
+      "60",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v03_reveal_test.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_flow_stages",
+    "passed": true,
+    "exit": 0,
+    "checks": 64,
+    "seconds": 33.36,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_flow_stages.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v04_flow_stage_additions",
+    "passed": true,
+    "exit": 0,
+    "checks": 78,
+    "seconds": 22.35,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v04_flow_stage_additions.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "packaged_headless",
+    "passed": true,
+    "exit": 0,
+    "checks": 514,
+    "seconds": 71.14,
+    "command": [
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--headless",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa",
+      "--acceptance",
+      "--report=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4\\packaged_headless.json"
+    ]
+  },
+  {
+    "test": "packaged_gpu",
+    "passed": false,
+    "exit": "focus_requested",
+    "checks": null,
+    "seconds": 0.65,
+    "command": [
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--position",
+      "-32000,-32000",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa",
+      "--acceptance",
+      "--report=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4\\packaged_gpu.json",
+      "--capture",
+      "--evidence=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4\\packaged_gpu_screens"
+    ]
+  },
+  {
+    "test": "package_audit",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.31,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--main-pack",
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.4.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--script",
+      "res://scripts/qa/package_audit.gd",
+      "--",
+      "--qa",
+      "--report=E:\\my_code\\Creative\\chess\\tests\\output\\home_release4\\package_audit.json"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "session": "court_live",
+  "exe_sha256": "c00a63f2d36aa071a5aaf24bc105a3225855b26aa5ac7e5d938c571fd2be7d5f",
+  "requested_resolution": "1280x720",
+  "monitors": [
+    {
+      "device": "\\\\.\\DISPLAY1",
+      "pixels": [
+        0,
+        0,
+        2560,
+        1600
+      ],
+      "work_pixels": [
+        0,
+        0,
+        2560,
+        1528
+      ],
+      "primary": true,
+      "effective_dpi": [
+        144,
+        144
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "dpi": 144,
+      "client_pixels": [
+        1280,
+        720
+      ],
+      "window_pixels": [
+        69,
+        35,
+        1371,
+        811
+      ],
+      "elapsed_seconds": 1.125
+    }
+  ],
+  "driver": "Actual production EXE with no QA flag. Input is supplied separately by Computer Use or a person.",
+  "offline_enforcement": "Not provided by this launcher; any separate network isolation must be recorded.",
+  "exit_code": 0,
+  "elapsed_seconds": 3455.412,
+  "profile_sha256": {
+    "appdata/TheLastCourtesy/demo_05/register/profile.backup.json": "bb773ce8ec8bb95b7d36900a193a7e092f86d8aa6ef73689bfe3efbf30d9fe12",
+    "appdata/TheLastCourtesy/demo_05/register/profile.json": "9c3e32badaab3047d6c58b67f8c90b09d6385a1e63ce19b4528568e2dec20474"
+  }
+}

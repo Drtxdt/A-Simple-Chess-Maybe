@@ -51,7 +51,7 @@ func test_migration(phase: String, moves: Array, position: BoardState, trust: bo
 	var store := SaveStore.new(new_directory)
 	var result := store.load_or_migrate(old_directory)
 	check(store.migrated, "Migrated " + phase)
-	check(result.schema_version == 3 and result.ledger.debts == 2, "Fields preserved " + phase)
+	check(result.schema_version == SaveStore.VERSION and result.ledger.debts == 2, "Fields preserved " + phase)
 	check(result.session.board == JSON.parse_string(JSON.stringify(position.to_dict())), "Board exactly preserved " + phase)
 	check(result.session.history_trusted == trust, "Replay trust " + phase)
 	check(FileAccess.get_file_as_string(old_directory.path_join("profile.json")) == original, "Old file byte preserved " + phase)

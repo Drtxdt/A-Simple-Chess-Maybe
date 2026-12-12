@@ -1,0 +1,36 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+v04 consumers 16/528 last=1071 failures=0 elapsed_ms=4202
+v04 consumers 32/528 last=1087 failures=0 elapsed_ms=12839
+v04 consumers 48/528 last=1103 failures=0 elapsed_ms=16247
+v04 consumers 64/528 last=1119 failures=0 elapsed_ms=21343
+v04 consumers 80/528 last=1135 failures=0 elapsed_ms=26318
+v04 consumers 96/528 last=1151 failures=0 elapsed_ms=32458
+v04 consumers 112/528 last=1167 failures=0 elapsed_ms=39039
+v04 consumers 128/528 last=1183 failures=0 elapsed_ms=45774
+v04 consumers 144/528 last=1199 failures=0 elapsed_ms=49707
+v04 consumers 160/528 last=1215 failures=0 elapsed_ms=53367
+v04 consumers 176/528 last=1231 failures=0 elapsed_ms=56911
+v04 consumers 192/528 last=1247 failures=0 elapsed_ms=63505
+v04 consumers 208/528 last=1263 failures=0 elapsed_ms=71125
+v04 consumers 224/528 last=1279 failures=0 elapsed_ms=80419
+v04 consumers 240/528 last=1295 failures=0 elapsed_ms=83382
+v04 consumers 256/528 last=1311 failures=0 elapsed_ms=87679
+v04 consumers 272/528 last=1327 failures=0 elapsed_ms=91048
+v04 consumers 288/528 last=1343 failures=0 elapsed_ms=96667
+v04 consumers 304/528 last=1359 failures=0 elapsed_ms=101783
+v04 consumers 320/528 last=1375 failures=0 elapsed_ms=107917
+v04 consumers 336/528 last=1391 failures=0 elapsed_ms=111699
+v04 consumers 352/528 last=1407 failures=0 elapsed_ms=118039
+v04 consumers 368/528 last=1423 failures=0 elapsed_ms=123488
+v04 consumers 384/528 last=1439 failures=0 elapsed_ms=135692
+v04 consumers 400/528 last=1455 failures=0 elapsed_ms=142207
+v04 consumers 416/528 last=1471 failures=0 elapsed_ms=148675
+v04 consumers 432/528 last=1487 failures=0 elapsed_ms=152847
+v04 consumers 448/528 last=1503 failures=0 elapsed_ms=161632
+v04 consumers 464/528 last=1519 failures=0 elapsed_ms=164600
+v04 consumers 480/528 last=1535 failures=0 elapsed_ms=175161
+v04 consumers 496/528 last=1551 failures=0 elapsed_ms=180357
+v04 consumers 512/528 last=1567 failures=0 elapsed_ms=185888
+v04 consumers 528/528 last=1583 failures=0 elapsed_ms=188872
+{"checks":30914,"elapsed_ms":188920,"failures":[],"processed":528,"summary":{"consumer_returns":151,"free_ai":460,"guided_ai":460,"hint_fallbacks":230,"hint_proven":11,"hint_terminal":68,"hint_timeout":221,"hint_unresolved":449,"king_losses":0,"malformed_return_shapes":0,"mutations":0,"preview_calls":1434,"preview_returns":246,"proof_plies":11,"stall_actions":61,"ticket_signatures":528,"white_policy":219},"timing":{"free_ai":{"calls":528,"max_ms":92.313,"median_ms":15.767,"p95_ms":52.181},"guided_ai":{"calls":528,"max_ms":245.417,"median_ms":22.163,"p95_ms":99.737},"hint":{"calls":528,"max_ms":104.809,"median_ms":4.995,"p95_ms":30.943},"preview":{"calls":1434,"max_ms":75.859,"median_ms":8.14,"p95_ms":22.822},"white_policy":{"calls":257,"max_ms":3549.012,"median_ms":139.205,"p95_ms":1775.866}}}

@@ -1,16 +1,16 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/models/carved_hall_4_carving.obj" id="1"]
-[ext_resource type="Material" path="res://assets/materials/black.tres" id="2"]
-[ext_resource type="ArrayMesh" path="res://assets/models/carved_hall_4_inlay.obj" id="3"]
-[ext_resource type="Material" path="res://assets/materials/gold.tres" id="4"]
+[ext_resource type="Material" path="res://assets/materials/black.tres" id="north_black"]
+[ext_resource type="Material" path="res://assets/materials/gold.tres" id="north_gold"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_hall_4_body.obj" id="north_v05_hall_4_body"]
+[ext_resource type="ArrayMesh" path="res://assets/models/v05_hall_4_inlay.obj" id="north_v05_hall_4_inlay"]
 
 [node name="Piece" type="Node3D"]
 
 [node name="Carving" type="MeshInstance3D" parent="."]
-mesh = ExtResource("1")
-material_override = ExtResource("2")
+mesh = ExtResource("north_v05_hall_4_body")
+material_override = ExtResource("north_black")
 
 [node name="Inlay" type="MeshInstance3D" parent="."]
-mesh = ExtResource("3")
-material_override = ExtResource("4")
+mesh = ExtResource("north_v05_hall_4_inlay")
+material_override = ExtResource("north_gold")

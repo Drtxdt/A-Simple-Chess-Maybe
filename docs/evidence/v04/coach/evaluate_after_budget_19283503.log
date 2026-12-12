@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+v04 frozen 16 wins 6 elapsed 501
+v04 frozen 32 wins 8 elapsed 500
+v04 frozen 48 wins 12 elapsed 501
+v04 frozen 64 wins 15 elapsed 414
+v04 frozen 80 wins 17 elapsed 500
+v04 frozen 96 wins 18 elapsed 501
+v04 frozen 112 wins 20 elapsed 501
+v04 frozen 128 wins 21 elapsed 501
+v04 frozen 144 wins 22 elapsed 501
+v04 frozen 160 wins 23 elapsed 501
+v04 frozen 176 wins 23 elapsed 501
+v04 frozen 192 wins 24 elapsed 501
+v04 frozen 208 wins 26 elapsed 501
+v04 frozen 224 wins 28 elapsed 501
+v04 frozen 240 wins 32 elapsed 500
+v04 frozen 256 wins 35 elapsed 502
+{"budget_ms":500,"cases":256,"failures":["below 64/256 in-place target"],"in_place":35,"preserved":[]}

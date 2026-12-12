@@ -1,0 +1,43 @@
+extends SceneTree
+## Run against the actual embedded pack. No game scene or write methods.
+const SLOTS := ["home_counter","home_death","home_final","home_ink","home_endv4","home_receipt"]
+
+func _initialize() -> void:
+	var rows := {}
+	var failed := []
+	var directory := OS.get_environment("APPDATA").replace("\\","/").simplify_path()
+	if not directory.ends_with("/chess/tests/runtime/native_final/audit4") or not "--qa" in OS.get_cmdline_user_args():
+		quit(2)
+		return
+	for slot: String in SLOTS:
+		var base := directory.get_base_dir()+"/"+slot+"/appdata/TheLastCourtesy/demo_04/"
+		var path := base+"profile.json"
+		var fingerprint := FileAccess.get_sha256(path)
+		var profile := SaveStore._decode(FileAccess.get_file_as_string(path))
+		if profile.is_empty() or FileAccess.get_sha256(path) != fingerprint:
+			failed.append(slot)
+			continue
+		var session: Dictionary = profile.session
+		var row := {"file":fingerprint,"phase":session.get("phase",""),"moves":session.get("move_log",[]),"ledger":profile.ledger,
+			"finished":{},"keepsake":profile.chapter2.keepsake,"first":profile.campaign.first_victory.get("record",{}).get("moves",[])}
+		if session.has("board"):
+			row["position"] = MovePreview.signature(BoardState.from_dict(session.board))
+			row["status"] = ChessRules.evaluate_outcome(BoardState.from_dict(session.board))
+		for key: String in profile.chapter2.settled:
+			var witness: Dictionary = profile.chapter2.settled[key]
+			var state := BoardState.from_dict(witness.origin)
+			var signatures := [MovePreview.signature(state)]
+			for code: String in witness.moves:
+				var move := ChessRules.find_action(state,code)
+				if move.is_empty() or ChessRules.evaluate_outcome(state) != "" or absi(state.cells[move.to])==ChessRules.KING:
+					failed.append([slot,key,code])
+					break
+				state = ChessRules.apply_action(state,move).state
+				signatures.append(MovePreview.signature(state))
+			var outcome := ChessRules.evaluate_outcome(state)
+			if outcome == "" and ChessRules.can_claim_draw(state) and witness.outcome == "claimed_draw": outcome = "claimed_draw"
+			if outcome != witness.outcome or not SaveStore.same_state(state,BoardState.from_dict(witness.final)): failed.append([slot,key,"result"])
+			row.finished[key] = {"fixture":witness.fixture,"start":witness.origin,"moves":witness.moves,"signatures":signatures,"final":witness.final,"outcome":outcome,"record_hash":witness.record_hash}
+		rows[slot] = row
+	print(JSON.stringify({"scope":"Test profiles decoded and checked with the exported rules. Generated setup is labeled separately.","failed":failed,"profiles":rows}))
+	quit(0 if failed.is_empty() else 1)

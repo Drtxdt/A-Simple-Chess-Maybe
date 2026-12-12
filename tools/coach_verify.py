@@ -20,15 +20,23 @@ env = os.environ.copy()
 env.pop('OPENAI_API_KEY', None)
 env['APPDATA'] = str(ROOT/'tests/runtime/coach/appdata')
 env['LOCALAPPDATA'] = str(ROOT/'tests/runtime/coach/local')
-suites = ['v03_coach_smoke', 'v03_coach_contracts', 'v03_coach_history', 'v03_coach_rematch', 'v03_coach_actual_memory', 'v03_coach_variety', 'v03_coach_roots']
+suites = ['v03_coach_smoke', 'v03_coach_contracts', 'v03_coach_history', 'v03_coach_rematch', 'v03_coach_actual_memory', 'v03_coach_variety', 'v03_coach_roots',
+          'v04_coach_cache', 'v04_coach_cancel', 'v04_coach_returns', 'v04_coach_opening']
 if args.full:
-    suites += ['v03_coach_coverage', 'v03_coach_double', 'v03_coach_two_ply', 'v03_coach_rematch_short', 'v03_coach_long', 'v03_coach_replay']
+    suites += ['v03_coach_coverage', 'v03_coach_double', 'v03_coach_two_ply', 'v03_coach_rematch_short', 'v03_coach_long', 'v03_coach_replay',
+               'v04_coach_single_extension', 'v04_coach_modes', 'v04_coach_habits']
 results = []
 tracked = [ROOT/'scripts/core'/name for name in (
     'board_state.gd','rules.gd','chess_ai.gd','endgame_guide.gd','prologue.gd',
     'opponent_policy.gd','coach_solver.gd','coach_history.gd','coach_session.gd',
     'opening_freedom.gd','rook_guide.gd')]+[ROOT/'assets/data/coach_graph.json',ROOT/'assets/data/krk.bin']
 tracked += [ROOT/'scripts/core/save_store.gd',ROOT/'scripts/core/encounter_memory.gd']
+tracked += [ROOT/'scripts/core/lost_found_campaign.gd',ROOT/'scripts/core/lost_found_content.gd',ROOT/'assets/data/coach_proofs_v04.json']
+tracked += [ROOT/f'tests/{suite}.gd' for suite in suites]
+tracked += [ROOT/name for name in ('tests/fixtures/v03/goal_baseline.json','tests/fixtures/v03/coverage_template.csv',
+    'tests/fixtures/v04/single_296.json','docs/evidence/v032/coach/coverage_v03.csv','docs/evidence/v032/coach/frozen_256.json',
+    'tools/coach_verify.py','tools/coach_score_coverage.py')]
+tracked += sorted((ROOT/'tests/fixtures/v03').glob('detour_*.json'))
 fingerprint = {str(path.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(path.read_bytes()).hexdigest() for path in tracked}
 started_at = time.time()
 def run_suite(suite):
@@ -53,7 +61,8 @@ else:
     # Every worker writes different reports. Explicitly wait for upstream
     # evidence used by replay and rematch_short. Never validate stale outputs.
     dependencies = {'v03_coach_replay': ('v03_coach_coverage', 'v03_coach_double'),
-                    'v03_coach_rematch_short': ('v03_coach_actual_memory',)}
+                    'v03_coach_rematch_short': ('v03_coach_actual_memory',),
+                    'v04_coach_single_extension': ('v03_coach_coverage',)}
     longest = ('v03_coach_two_ply','v03_coach_double','v03_coach_coverage','v03_coach_actual_memory')
     queue = [s for s in longest if s in suites] + [s for s in suites if s not in longest]
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:

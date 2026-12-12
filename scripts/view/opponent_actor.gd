@@ -10,13 +10,15 @@ signal performance_finished(kind: String)
 @export var reach_lean_height := -.20
 const UPPER_ARM_LENGTH := .65
 const FOREARM_LENGTH := .75
+const PAGE_GRIP := Vector3(0,.048,-.169)
 var reach_errors: Dictionary = {}
 
 var performance: String = ""
+var _sampling_strike := false
 var progress: float = 0.0:
 	set(value):
 		progress = clampf(value,0.0,1.0)
-		if is_node_ready(): _pose()
+		if is_node_ready() and not _sampling_strike: _pose()
 var old_target: Vector3 = Vector3.INF
 var from_point: Vector3
 var to_point: Vector3
@@ -40,12 +42,17 @@ var _handoff := false
 var _hands_rest: Dictionary = {}
 var _torso_shift := Vector3.ZERO
 var _torso_angle := 0.0
+var _gaze_generation := 0
+var _gaze_offset := Vector3.ZERO
+var _keeper := false
+var archive_nod := Vector3.ZERO
 @onready var hand: Node3D = $RightArm/Hand
 @onready var arm: Node3D = $RightArm
 @onready var player: AnimationPlayer = $AnimationPlayer
 @onready var bookmark: Node3D = $ContinueProp
 
 func _ready() -> void:
+	_keeper = name == "Caretaker"
 	_hand_rest = hand.position
 	_head_rest = $Head.rotation
 	_pressed_origin = bookmark.position
@@ -57,17 +64,36 @@ func _ready() -> void:
 	_idle_pose()
 
 func _process(delta: float) -> void:
+	if not is_visible_in_tree(): return
 	var frozen := performance == "continue" and progress >= .46 and progress <= .74
 	if not frozen:
 		_water_clock += delta
 		_touch_age += delta
 	var water := get_parent().get_node_or_null("Water") as MeshInstance3D
-	if water and water.material_override is ShaderMaterial:
+	if water and water.visible and not _keeper and water.material_override is ShaderMaterial:
 		water.material_override.set_shader_parameter("clock",_water_clock)
 		water.material_override.set_shader_parameter("touch_age",_touch_age)
 		water.material_override.set_shader_parameter("touch_point",_touch_point)
 	# Legacy theme switching changes all prefixed mesh visibility. Keep pose helpers hidden at rest.
 	if performance.is_empty(): _idle_pose()
+
+# A glance has no game-side effects. An interrupted cue may finish for any
+# awaiters, but it cannot overwrite a newer gesture or reapply an old pose.
+func look_at_square(world_pos: Vector3, seconds: float) -> Tween:
+	_gaze_generation += 1
+	var epoch := _gaze_generation
+	var target: Vector3 = to_local(world_pos)-$Head.position
+	var yaw := clampf(atan2(target.x,maxf(.12,target.z)),-.67,.67)
+	var nod := clampf(atan2(-target.y,Vector2(target.x,target.z).length())*.34,.08,.39)
+	var glance := Vector3(nod,yaw,-yaw*.113)
+	var start := _gaze_offset
+	var cue := create_tween()
+	cue.tween_method(func(t: float) -> void:
+		if epoch != _gaze_generation: return
+		_gaze_offset = start.lerp(glance,smoothstep(0.0,.29,t))*(1.0-smoothstep(.72,1.0,t))
+		if performance.is_empty() and not player.is_playing():
+			$Head.rotation = _head_rest+_gaze_offset,0.0,1.0,maxf(seconds,.01))
+	return cue
 
 func perform_move(source: Vector3, destination: Vector3, duration: float = 1.2,
 		previous_target: Vector3 = Vector3.INF, contact_height: float = .34) -> Tween:
@@ -80,6 +106,30 @@ func perform_move(source: Vector3, destination: Vector3, duration: float = 1.2,
 	to_point = destination + carry_offset
 	old_target = previous_target + carry_offset if previous_target.is_finite() else Vector3.INF
 	return _start("move",duration)
+
+# A single continuous hand carries the chosen seal from the belt to the
+# source square. The thrown move that follows does not abduct the other arm
+# for a phantom mid-board handoff. Every sample is independent of the last.
+func strike_rest() -> Vector3:
+	return _support_point(_source_side)
+
+func pose_strike(p: float, contact: Vector3, focus: Vector3, grip: float) -> void:
+	_sampling_strike = true
+	progress = .22*smoothstep(.137,.262,p)+.54*smoothstep(.262,.388,p)+.24*smoothstep(.388,.65,p)
+	_sampling_strike = false
+	_handoff = false
+	_set_active_hand(_source_side)
+	_pose_body()
+	var rest := strike_rest()
+	var target := rest.lerp(contact,smoothstep(0.,.117,p)*(1.-smoothstep(.395,.63,p)))
+	target += Vector3.UP*.09*sin(PI*smoothstep(0.,.117,p))
+	_point_hand(target,grip)
+	var local_focus: Vector3 = to_local(focus)-$Head.position
+	var yaw := clampf(atan2(local_focus.x,maxf(.1,local_focus.z)),-.63,.63)
+	var bow := .081 + .129*smoothstep(.105,.29,p)-.084*smoothstep(.34,.43,p)
+	var interest := smoothstep(.0,.095,p)*(1.-smoothstep(.66,.96,p))
+	$Head.rotation += Vector3(bow,yaw,-yaw*.10)*interest
+	$RightArm/Hand/HiddenSeal.hide()
 
 func play_memory(kind: String, duration: float = 1.8) -> Tween:
 	cancel_performance()
@@ -123,11 +173,28 @@ func _start(kind: String, duration: float) -> Tween:
 	return tween
 
 func cancel_performance() -> void:
+	_gaze_generation += 1
+	_gaze_offset = Vector3.ZERO
 	if tween and tween.is_valid(): tween.kill()
 	if is_node_ready():
 		player.stop()
 		performance = ""
 		_idle_pose()
+
+func hold_receipt(left_point: Vector3, right_point: Vector3) -> void:
+	# The same bounded shoulder/elbow solver holds both real paper halves.
+	performance = "move"
+	_handoff = true
+	_source_side = "LeftArm"
+	carry_offset = Vector3.UP*.022
+	from_point = left_point
+	to_point = right_point
+	progress = .5
+	for iteration in range(4):
+		_shift_for_reach("LeftArm",left_point,.35)
+		_shift_for_reach("RightArm",right_point,.35)
+	_pose_arm("LeftArm",left_point,.35)
+	_pose_arm("RightArm",right_point,.35)
 
 func _smooth(t: float) -> float:
 	return smoothstep(0.0,1.0,clampf(t,0.0,1.0))
@@ -156,7 +223,11 @@ func _pose() -> void:
 		elif p < .72:
 			var travel := (p-.34)/.38
 			var t := _smooth(travel)
-			target = from_point.lerp(to_point,t)+Vector3(0,sin(t*PI)*(.42 if _handoff else .22),0)
+			var clearance := .42 if _handoff else .22
+			if carry_offset.y < .04 and absf(from_point.z-to_point.z) > 1.0:
+				# The leading and trailing edges of a broad slip must clear tall crowns too.
+				clearance = .46
+			target = from_point.lerp(to_point,t)+Vector3(0,sin(t*PI)*clearance,0)
 			if old_target.is_finite():
 				# The hand really reaches the previous square and holds above it.
 				var remembered := old_target+Vector3(0,.13,0)
@@ -189,6 +260,7 @@ func _pose() -> void:
 		_pose_handoff(target,grip,p)
 	else:
 		_point_hand(target,grip)
+	if _keeper: _badge_pose()
 	if not _grasp_sent and p >= .34:
 		_grasp_sent = true
 		grasped.emit()
@@ -204,6 +276,23 @@ func _point_hand(target: Vector3, grip: float) -> void:
 	var other := "LeftArm" if _active_side == "RightArm" else "RightArm"
 	_pose_arm(other,_support_point(other),0.0)
 
+func _badge_pose() -> void:
+	# Label3D cannot run the surface vertex shader. Carry its origin by the
+	# apron bend weight as well, or the letters slip below the metal frame.
+	var plate: Label3D = $Nameplate
+	var rest: Transform3D = _body_rest[plate]
+	var amount := smoothstep(.42,1.22,rest.origin.y)
+	var waist := Vector3.UP*.55
+	var lean := Basis(Vector3.RIGHT,_torso_angle)
+	var moved := waist+lean*(rest.origin-waist)+_torso_shift
+	plate.position = rest.origin.lerp(moved,amount)
+	# A raised pin turns more sharply than the padded coat it is sewn to.
+	# Approximate the local cloth tangent from two points on either side.
+	var by := rest.origin+Vector3.UP*.034
+	var by_warped := waist+lean*(by-waist)+_torso_shift
+	var slope := by.lerp(by_warped,smoothstep(.42,1.22,by.y))-plate.position
+	plate.rotation.x = atan2(slope.z,slope.y)
+
 func carried_position() -> Vector3:
 	return _carry_position
 
@@ -212,7 +301,10 @@ static func contact_height_for(piece: Node3D) -> float:
 	for mesh: MeshInstance3D in piece.find_children("*","MeshInstance3D",true,false):
 		var bounds: AABB = mesh.global_transform*mesh.get_aabb()
 		top = maxf(top,bounds.end.y)
-	return clampf(top-piece.global_position.y+.16,.20,.70)
+	var height := top-piece.global_position.y
+	# The small pawn is pinched lower than a tall crown. A crown-sized clearance
+	# leaves its entire body visibly below the fingertips at the counter scale.
+	return clampf(height+(.025 if height < .20 else .16),.16,.70)
 
 func _set_active_hand(side: String) -> void:
 	_active_side = side
@@ -229,8 +321,9 @@ func _pose_handoff(target: Vector3,grip: float,p: float) -> void:
 	var receiver_target := receiver_rest.lerp(middle,_smooth((p-.25)/.28)) if p < .53 else target
 	var contact := _smooth((p-.46)/.06)*(1.0-_smooth((p-.54)/.06))
 	var side := 1.0 if _source_side == "RightArm" else -1.0
-	source_target.x += side*.095*contact
-	receiver_target.x -= side*.095*contact
+	var spacing := .035 if carry_offset.y < .30 else .095
+	source_target.x += side*spacing*contact
+	receiver_target.x -= side*spacing*contact
 	var source_grip := grip*(1.0-_smooth((p-.52)/.07))
 	var receiver_grip := grip*_smooth((p-.47)/.06)
 	for iteration in range(4):
@@ -245,11 +338,17 @@ func _pose_arm(side: String,target: Vector3,grip: float,yaw: float = 0.0) -> voi
 	var posed_hand: Node3D = posed_arm.get_node("Hand")
 	var outward := 1.0 if side == "RightArm" else -1.0
 	posed_arm.rotation = Vector3.ZERO
+	# Paper rests under the tips at the far edge. A pawn is gripped from
+	# the sides. Moving the paper through a closed fist would obscure the copy.
+	var paper := performance == "move" and carry_offset.y < .04 and (side == _active_side or _handoff)
+	if paper:
+		target += PAGE_GRIP
+		grip *= .135
 	posed_hand.global_position = target+Vector3.RIGHT*outward*.085*grip
-	posed_hand.rotation = Vector3(.18,yaw,-outward*.22*grip)
+	posed_hand.rotation = Vector3(.018 if paper else .18,yaw,-outward*.22*grip)
 	for name: String in ["Little","Ring","Middle","Index"]:
 		(posed_hand.get_node(name) as Node3D).rotation.x = grip*(.78 if name == "Index" else 1.04)
-	posed_hand.get_node("Thumb").rotation = Vector3(grip*.42,grip*.18,-grip*.27)
+	posed_hand.get_node("Thumb").rotation = Vector3(grip*.42,grip*.18*outward,-grip*.27*outward)
 	var death: bool = $FerrymanMantle.visible
 	for prefix: String in ["Mortal","Ferryman"]:
 		posed_arm.get_node(prefix+"Sleeve").visible = false
@@ -271,7 +370,10 @@ func _pose_arm(side: String,target: Vector3,grip: float,yaw: float = 0.0) -> voi
 		wrist += displacement
 	var along := (UPPER_ARM_LENGTH*UPPER_ARM_LENGTH-FOREARM_LENGTH*FOREARM_LENGTH+limited*limited)/(2.0*limited)
 	var bend := sqrt(maxf(0.0,UPPER_ARM_LENGTH*UPPER_ARM_LENGTH-along*along))
-	var pole := Vector3(outward,-.35,-.20)
+	var pole := Vector3(outward*.71,-.65,-.74 if side == "RightArm" else -.49)
+	if _keeper:
+		pole = Vector3(.643,-.827,-.858) if side == "RightArm" else Vector3(-.37,-.949,-.308)
+	if death: pole = Vector3(outward*.48,-.82,-.72)
 	var sideways := (pole-direction*pole.dot(direction)).normalized()
 	var elbow := shoulder+direction*along+sideways*bend
 	for prefix: String in ["Mortal","Ferryman"]:
@@ -283,13 +385,31 @@ func _support_point(side: String) -> Vector3:
 	if board == null: return get_node(side).to_global(_hands_rest[side])
 	var sign_x := 1.0 if side == "RightArm" else -1.0
 	var edge := board.to_global(Vector3(0,.27,-2.34))
-	return Vector3(global_position.x+sign_x*.46,edge.y+.25,edge.z-.12)
+	var wrist_x := .596 if sign_x < 0.0 else .539
+	var wrist_z := .205 if sign_x < 0.0 else .192
+	var wrist_height := .067 if sign_x < 0.0 else .091
+	if _keeper:
+		wrist_x = .736 if sign_x > 0.0 else .676
+		wrist_z = .193 if sign_x > 0.0 else .21
+		wrist_height = .094 if sign_x > 0.0 else .083
+	# The free hand braces as the shoulders move forward. Never move the
+	# working hand's target or apply a paper pinch to the bracing wrist.
+	if performance == "move" and not _handoff and side != _active_side:
+		var brace := _smooth(progress/.25)*(1.0-_smooth((progress-.75)/.25))
+		wrist_z -= .082*brace
+		wrist_height += .189*brace
+		wrist_x = lerpf(wrist_x,.511,brace)
+	return Vector3(global_position.x+sign_x*wrist_x,edge.y+wrist_height,edge.z-wrist_z)
 
 func _shift_for_reach(side: String,target: Vector3,grip: float,yaw: float = 0.0) -> void:
 	if performance != "move" or ghost_hand: return
 	var sign_x := 1.0 if side == "RightArm" else -1.0
+	var paper := carry_offset.y < .04
+	if paper:
+		target += PAGE_GRIP
+		grip *= .135
 	var wrist := target+Vector3.RIGHT*sign_x*.085*grip \
-		+Basis.from_euler(Vector3(.18,yaw,-sign_x*.22*grip))*Vector3(0,.045,-.145)
+		+Basis.from_euler(Vector3(.018 if paper else .18,yaw,-sign_x*.22*grip))*Vector3(0,.045,-.145)
 	var shoulder: Vector3 = get_node(side).global_position
 	var difference := wrist-shoulder
 	var extra := maxf(0.0,difference.length()-1.37)
@@ -307,7 +427,8 @@ func _segment(mesh: MeshInstance3D, start: Vector3, end: Vector3) -> void:
 	var basis_x := Vector3.FORWARD.cross(basis_y).normalized()
 	if basis_x.length_squared() < .01: basis_x = Vector3.RIGHT
 	var basis_z := basis_x.cross(basis_y).normalized()
-	var width := .78 if str(mesh.name).ends_with("ReachUpper") else .66
+	var width := .864 if str(mesh.name).ends_with("ReachUpper") else .746
+	if $FerrymanMantle.visible: width *= .696
 	mesh.global_transform = Transform3D(Basis(basis_x*width,basis_y*direction.length(),basis_z*width),(start+end)*.5)
 
 func _pose_body() -> void:
@@ -360,7 +481,7 @@ func _idle_pose() -> void:
 			get_node(side).rotation = Vector3.ZERO
 			get_node(side+"/Hand").position = _hands_rest[side]
 			get_node(side+"/Hand").rotation = Vector3.ZERO
-		$Head.rotation = _head_rest
+		$Head.rotation = _head_rest+_gaze_offset+archive_nod
 	for side: String in ["LeftArm","RightArm"]:
 		for prefix: String in ["Mortal","Ferryman"]:
 			get_node(side+"/"+prefix+"Sleeve").visible = ((prefix == "Ferryman") == death) and not ghost_hand

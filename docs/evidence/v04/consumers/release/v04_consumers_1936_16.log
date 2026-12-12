@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+v04 consumers 16/16 last=1951 failures=0 elapsed_ms=6515
+{"checks":859,"elapsed_ms":6537,"failures":[],"processed":16,"summary":{"consumer_returns":3,"free_ai":13,"guided_ai":13,"hint_fallbacks":7,"hint_proven":0,"hint_terminal":3,"hint_timeout":7,"hint_unresolved":13,"king_losses":0,"malformed_return_shapes":0,"mutations":0,"preview_calls":38,"preview_returns":4,"proof_plies":0,"stall_actions":1,"ticket_signatures":16,"white_policy":6},"timing":{"free_ai":{"calls":16,"max_ms":44.26,"median_ms":17.913,"p95_ms":44.26},"guided_ai":{"calls":16,"max_ms":70.891,"median_ms":19.078,"p95_ms":70.891},"hint":{"calls":16,"max_ms":49.058,"median_ms":5.468,"p95_ms":49.058},"preview":{"calls":38,"max_ms":42.395,"median_ms":13.018,"p95_ms":22.742},"white_policy":{"calls":8,"max_ms":659.24,"median_ms":472.305,"p95_ms":659.24}}}

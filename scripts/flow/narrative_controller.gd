@@ -18,7 +18,9 @@ var recording_origin: Dictionary = {}
 var recording_offset := 0
 var skip_continue := false
 var mate_source := -1
+var seal_turn: Tween
 var replay_record: Dictionary = {}
+var _verified_record: Dictionary = {}
 var replay_state: BoardState
 var trial_state: BoardState
 var replay_ply := 0
@@ -122,6 +124,7 @@ func begin_match(repay: bool = false, variant: String = "first") -> Dictionary:
 	return _current().duplicate(true)
 
 func is_ordinary() -> bool:
+	if game.board and game.board.court: return game.board.white_box == 1
 	# Old imports may start with a plausible move but lack a trustworthy origin.
 	if recording_offset != 0 or recording_origin.is_empty() or not OpeningFreedom.is_plain(game.move_log): return false
 	return SaveStore.same_state(BoardState.from_dict(recording_origin),OpeningFreedom.plain_opening())
@@ -129,7 +132,7 @@ func is_ordinary() -> bool:
 func reset_recording() -> void:
 	# Explicit restoration to the canonical checkpoint has its own complete,
 	# verifiable opening prefix, even if this attempt began from an old import.
-	recording_origin = Prologue.opening().to_dict()
+	recording_origin = (ChessRules.court_opening() if game.board.court else Prologue.opening()).to_dict()
 	recording_offset = 0
 
 func settle(outcome: String, claimed: bool = false) -> Dictionary:
@@ -211,7 +214,7 @@ func verdict(fate: String) -> Dictionary:
 	var id := str(_current().id)
 	game.busy = true
 	game.profile = result.profile
-	game.phase = "other_continue"
+	game.phase = "departure" if game.get("audience") else "other_continue"
 	var saved := await _durable()
 	if not _owns_commit(epoch, id): return {"accepted": false, "reason": "superseded"}
 	game.busy = previous_busy
@@ -221,11 +224,35 @@ func verdict(fate: String) -> Dictionary:
 		return {"accepted": false, "reason": "save_failed"}
 	return result
 
+# Retain the captured prop on the rail. Under its base the first hint of
+# vermilion is visible before a sentence can explain it. Inspecting the mate
+# remains playable throughout. The hand actually takes it at the verdict.
+func rook_on_rail() -> void:
+	if (not game.board.court and not is_ordinary()) or game.move_log.is_empty() or game.move_log[0] != OpeningFreedom.ROOK_TAKEN: return
+	var prop: Node3D = game.get_node_or_null("World/CapturedRook")
+	if prop == null: return
+	if seal_turn and seal_turn.is_valid(): seal_turn.kill()
+	prop.show()
+	if game.phase == "battle":
+		prop.position = Vector3(1.32,.225,-.22)
+		prop.rotation = Vector3.ZERO
+		prop.scale = Vector3.ONE*.395
+		return
+	game.get_node("World/Relic").hide()
+	prop.position = Vector3(1.275,.29,.24)
+	var facing := Vector3(.78 if not game.profile.settings.overhead else .12,0,PI)
+	prop.scale = Vector3.ONE*.56
+	if _quick() or game.phase == "verdict":
+		prop.rotation = facing
+	else:
+		seal_turn = prop.create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+		seal_turn.tween_property(prop,"rotation",facing,1.1)
+
 func advance_mate() -> bool:
 	if game.phase != "mate_view" or ChessRules.evaluate_outcome(game.board) != "black_win": return false
 	game.view.clear_preview()
 	mate_source = -1
-	game.phase = "verdict"
+	game.phase = "inventory" if game.get("audience") else "verdict"
 	game.show_phase()
 	_persist()
 	return true
@@ -241,7 +268,7 @@ func before_death() -> bool:
 	if game.coach: anchor = game.coach.history.latest_anchor(game.board, _current().intent)
 	death_snapshot = {"match_id": id, "visit_id": "loss-" + id, "board": game.board.to_dict(),
 		"move_log": game.move_log.duplicate(true), "coach": coaching, "anchor": anchor,
-		"returned": false, "loan_confirmed": false, "ordinary": is_ordinary()}
+		"returned": false, "loan_confirmed": false, "court": game.board.court, "ordinary": is_ordinary()}
 	_clear_return_cache()
 	# latest_anchor has just verified this live history's actual proof. Reusing
 	# that result does not reparse thirteen long logs every time a receipt opens.
@@ -289,7 +316,7 @@ static func _verify_return_target(snapshot: Dictionary, intent: Dictionary) -> D
 	if ChessRules.evaluate_outcome(origin) != "white_win": return fallback
 	# A valid proof is not enough: the anchor must be an actual prefix of this
 	# recorded defeat, including rights, clocks, repetitions and last move.
-	var loss := CoachHistory._normalize({"state": raw_board, "move_log": snapshot.get("move_log", []), "intent": intent})
+	var loss := CoachHistory._normalize({"state": raw_board, "move_log": snapshot.get("move_log", []), "intent": intent, "meta":{"chapter":"court"} if origin.court else {}})
 	if loss.is_empty(): return fallback
 	var candidates := _return_candidates(snapshot)
 	candidates.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
@@ -358,16 +385,24 @@ func offer_debt() -> Dictionary:
 	var target := _return_target()
 	if target.destination == "pending":
 		_loan_offer_token += 1
-		game.show_modal("死神", "让我翻到那一页。", [["留在这里", cancel_debt]])
+		game.show_modal(CourtText.line("speakers.death"), CourtText.line("death.offer_debt_01"), [[CourtText.line("death.offer_debt_02"), cancel_debt]])
 		call_deferred("_offer_when_ready", _loan_offer_token, str(_current().id))
 		return {"pending": true}
 	var visit := str(death_snapshot.get("visit_id", "loss-" + str(_current().id)))
 	pending_loan = Memory.prepare_loan(game.profile, visit, target.destination)
-	if not pending_loan.is_empty() and target.destination == "checkpoint" and death_snapshot.get("ordinary",false):
-		pending_loan.text = "回到第一手 · 欠一盘"
+	if not pending_loan.is_empty() and target.destination == "checkpoint" and (death_snapshot.get("ordinary",false) or death_snapshot.get("court",false)):
+		pending_loan.text = CourtText.line("death.offer_debt_03")
 	if pending_loan.is_empty(): return {}
-	game.show_modal("死神", "这个字，一直是我借给你的。", [
-		[pending_loan.text, confirm_debt], ["留在这里", cancel_debt]])
+	var receipt := CourtText.line("death.offer_debt_04")
+	var lost: Array = death_snapshot.get("move_log",[])
+	var cut: int = target.entry.get("move_log",[]).size() if target.destination == "anchor" else (0 if death_snapshot.get("ordinary",false) or death_snapshot.get("court",false) else Prologue.COUNTER.size())
+	if cut + 1 < lost.size():
+		receipt += CourtText.line("death.offer_debt_05") % [lost[cut],lost[cut+1]]
+		if cut + 2 < lost.size(): receipt += CourtText.line("death.offer_debt_06") % (lost.size()-cut)
+		receipt += "。"
+	receipt += CourtText.line("death.offer_debt_07") % int(game.profile.ledger.debts)
+	game.show_modal(CourtText.line("speakers.death"), receipt, [
+		[pending_loan.text, confirm_debt], [CourtText.line("death.offer_debt_02"), cancel_debt]])
 	return pending_loan.duplicate(true)
 
 func cancel_debt() -> void:
@@ -457,8 +492,8 @@ func return_from_death() -> bool:
 		game.board = BoardState.from_dict(entry.state)
 		game.move_log = entry.move_log.duplicate()
 		game.campaign_evasions = int(entry.get("meta", {}).get("evasions", 0))
-	elif death_snapshot.get("ordinary",false):
-		game.board = Prologue.opening()
+	elif death_snapshot.get("ordinary",false) or death_snapshot.get("court",false):
+		game.board = ChessRules.court_opening() if death_snapshot.get("court",false) else Prologue.opening()
 		game.move_log = []
 		game.campaign_evasions = 0
 		if game.coach:
@@ -473,7 +508,10 @@ func return_from_death() -> bool:
 	game.phase = "opening" if game.move_log.is_empty() else "battle"
 	var plain: bool = bool(death_snapshot.get("ordinary",false)) and not game.move_log.is_empty()
 	game.theme_name = "hall" if plain or game.phase == "opening" else "ink"
-	if plain: recording_origin = OpeningFreedom.plain_opening().to_dict()
+	if game.board.court:
+		game.theme_name = "hall" if game.board.white_box == 1 else "ink"
+		recording_origin = ChessRules.court_opening().to_dict()
+	elif plain: recording_origin = OpeningFreedom.plain_opening().to_dict()
 	var saved := await _durable()
 	if not _owns_commit(epoch, id): return false
 	if not saved:
@@ -496,7 +534,7 @@ func return_from_death() -> bool:
 	game.set_theme(game.theme_name)
 	game.view.present(game.board)
 	game.show_phase()
-	game.say("司律者", "棋留在这里。这次你来换一手。")
+	game.say(CourtText.line("speakers.father"), CourtText.line("archive.return_from_death_01"))
 	return true
 
 func _fate() -> String:
@@ -540,13 +578,18 @@ func play_other_continue(fate: String = "") -> void:
 		actor.position = Vector3(0, -.05, -1.65)
 		actor.rotation.y = 0.0
 		actor.show_continue(true, fate == "execute")
-	game.say("司律者", "棋谱已经封好了。")
+	if actor and is_ordinary() and not game.move_log.is_empty() and game.move_log[0] == "e4b7":
+		await _show_captured_rook(actor,token,generation)
+		if _interrupted(token,generation):
+			_abort_continue(token,lift,motion,camera,camera_position)
+			return
+	game.say(CourtText.line("speakers.herald"), CourtText.line("archive.play_other_continue_01"))
 	_label("UI/Root/Header/Status", "")
 	_visible("UI/Root/Dialogue", true)
 	_visible("UI/Root/BottomActions", continue_started.size() >= 3)
 	var next_button := game.get_node_or_null("UI/Root/BottomActions/Next") as Button
 	if next_button and continue_started.size() >= 3:
-		next_button.text = "略过这一幕"
+		next_button.text = CourtText.line("archive.play_other_continue_02")
 		next_button.disabled = false
 	if camera and not _quick():
 		lift = game.get_node("World").create_tween()
@@ -564,7 +607,7 @@ func play_other_continue(fate: String = "") -> void:
 				return
 		if skip_continue: actor.cancel_performance()
 		actor.set_impression(true)
-	game.say("死神", "你欠的是一盘棋。陪他下，也算。" if int(game.profile.ledger.debts) > 0 else "别看我。这次读档的是他。")
+	game.say(CourtText.line("speakers.death"), CourtText.line("archive.play_other_continue_03") if int(game.profile.ledger.debts) > 0 else CourtText.line("archive.play_other_continue_04"))
 	var record: Dictionary = game.profile.campaign.get("last_record", {})
 	if _trusted_record(record):
 		var floor_ply := 2 if record.moves.slice(0, 2) == Prologue.COUNTER else 0
@@ -592,12 +635,54 @@ func play_other_continue(fate: String = "") -> void:
 	while continue_offered.size() > 32: continue_offered.pop_front()
 	offer_rematch()
 
+func _show_captured_rook(actor: OpponentActor, token: int, generation: int) -> void:
+	# The captured rook is a table prop, never a second board piece or a new right.
+	var prop: Node3D = game.get_node("World/CapturedRook")
+	game.get_node("World/Relic").hide()
+	prop.position = Vector3(1.32,.265,.24)
+	prop.scale = Vector3.ONE*.55
+	prop.rotation = Vector3.ZERO
+	prop.show()
+	var destination := Vector3(1.04,.76,.26)
+	var motion := actor.perform_move(prop.global_position,destination,1.5,Vector3.INF,.16)
+	# Pinch the side so the fingers do not hide the small seal on the base.
+	actor.carry_offset = Vector3(.17,.018,-.01)
+	actor.from_point = prop.global_position+actor.carry_offset
+	actor.to_point = destination+actor.carry_offset
+	motion.pause()
+	var elapsed := 0.0
+	var duration := .01 if _quick() else 1.5
+	while elapsed < duration:
+		await game.get_tree().process_frame
+		if _interrupted(token,generation): return
+		if game.paused: continue
+		elapsed += game.get_process_delta_time()
+		actor.progress = minf(.72,elapsed/duration*.72)
+		if actor.progress >= .34: prop.global_position = actor.carried_position()
+	prop.global_position = destination
+	actor.progress = .72
+	elapsed = 0.0
+	duration = .01 if _quick() else .75
+	while elapsed < duration:
+		await game.get_tree().process_frame
+		if _interrupted(token,generation): return
+		if game.paused: continue
+		elapsed += game.get_process_delta_time()
+		prop.rotation.z = smoothstep(0.0,1.0,minf(elapsed/duration,1.0))*PI
+		prop.rotation.x = smoothstep(0.0,1.0,minf(elapsed/duration,1.0))*(.16 if game.profile.settings.overhead else .90)
+	game.say(CourtText.line("speakers.guest"),CourtText.line("archive.show_captured_rook_01"))
+	await _beat(1.6,token,generation)
+	if _interrupted(token,generation): return
+	actor.cancel_performance()
+	prop.hide()
+
 func _abort_continue(token: int, lift: Tween, motion: Tween, camera: Camera3D, camera_position: Vector3) -> void:
 	if lift and lift.is_valid(): lift.kill()
 	if motion and motion.is_valid(): motion.kill()
 	# A new game may already own the shared actor and camera. Never clean up a
 	# later presentation or move from an obsolete coroutine.
 	if token != _animation_token or game.phase != "other_continue": return
+	game.get_node("World/CapturedRook").hide()
 	game.busy = false
 	var actor := game.get_node_or_null("World/Opponent")
 	if actor: actor.cancel_performance()
@@ -629,17 +714,23 @@ func offer_rematch() -> void:
 	game.phase = "rematch_offer"
 	game.busy = false
 	game.hide_modal()
-	var options: Array = [["再坐一盘", func() -> void: start_rematch(false)]]
-	if int(game.profile.ledger.debts) > 0: options.append(["还他一盘", func() -> void: start_rematch(true)])
-	options.append(["把上一盘摆回来", func() -> void: open_replay()])
-	options.append(["到这里就好", decline_rematch])
+	var options: Array = [[CourtText.line("archive.offer_rematch_01"), func() -> void: start_rematch(false)]]
+	if int(game.profile.ledger.debts) > 0: options.append([CourtText.line("archive.offer_rematch_02"), func() -> void: start_rematch(true)])
+	options.append([CourtText.line("archive.offer_rematch_03"), func() -> void: open_replay()])
+	options.append([CourtText.line("archive.offer_rematch_04"), decline_rematch])
+	var eligible: bool = game.get("counter") != null and game.counter.eligible()
+	if eligible: options.insert(0,[CourtText.line("archive.offer_rematch_05"),game.counter.collect_pawn])
 	var plain := is_ordinary()
 	if not plain:
-		options.insert(1,["从第一手重下", func() -> void: start_rematch(false,true)])
-	var line := "他把车摆回了原处。要看看它藏了什么吗？" if plain else "那枚印记还没干。他在等你点头。"
+		options.insert(1,[CourtText.line("archive.offer_rematch_06"), func() -> void: start_rematch(false,true)])
+	var line := CourtText.line("archive.offer_rematch_07") if plain else CourtText.line("archive.offer_rematch_08")
 	if bool(game.profile.get("settings",{}).get("reduced_motion",false)):
-		line = "死神说，这次读档的是他。"
-	game.show_modal("再来一盘？", line, options)
+		line = CourtText.line("archive.offer_rematch_09")
+	game.show_modal(CourtText.line("archive.offer_rematch_10"), CourtText.line("archive.offer_rematch_11") if eligible else line, options)
+	if eligible:
+		game.position_modal_side()
+		game.scrim.color = Color(.01,.018,.024,.16)
+		game.counter.offer_pawn()
 	_persist()
 	refresh()
 
@@ -674,6 +765,9 @@ func start_rematch(repay: bool = false, from_start: bool = false) -> bool:
 	_persist()
 	return true
 
+func old_rook_reply(change: Dictionary) -> bool:
+	return change.get("old_move","") == "g4f5" and change.get("new_move","") == "g4h4"
+
 func memory_for(action: Dictionary) -> Dictionary:
 	if game.phase != "battle" or game.board == null or game.board.turn != 1: return {}
 	if not action.has("from") or not action.has("to"): return {}
@@ -687,7 +781,11 @@ func memory_for(action: Dictionary) -> Dictionary:
 	while memory_seen.size() > 32: memory_seen.erase(memory_seen.keys()[0])
 	change["old_action"] = previous
 	change["old_target"] = previous.to
-	game.say("无名勇者", "……这次。")
+	game.say(CourtText.line("speakers.guest"), CourtText.line("archive.memory_for_01"))
+	if old_rook_reply(change):
+		game.view.marker(ChessRules.square("a2"),Color(.82,.65,.34),true)
+		game.view.dashed(ChessRules.square("a2"),ChessRules.square("f2"),Color(.74,.56,.29,.7))
+		game.get_node("World/Opponent").look_at_square(game.view.to_global(BoardView.point(ChessRules.square("a2"))),.84)
 	_persist()
 	return change
 
@@ -705,10 +803,10 @@ func inspect_mate(square: int) -> Dictionary:
 			game.view.show_preview(trial.state, action, {})
 			var king: int = trial.state.cells.find(ChessRules.KING)
 			for guard: int in trial.guards: game.view.danger(guard, king)
-			var reason := "这一手挪开了棋，王仍在将军线上。"
+			var reason := CourtText.line("death.inspect_mate_01")
 			if mate_source == int(report.king) and not trial.guards.is_empty():
-				reason = "这格被黑%s看住。" % GameContent.PIECE_NAMES[absi(trial.state.cells[int(trial.guards[0])])]
-			game.say("司律者", reason)
+				reason = CourtText.line("death.inspect_mate_02") % GameContent.PIECE_NAMES[absi(trial.state.cells[int(trial.guards[0])])]
+			game.say(CourtText.line("speakers.herald"), reason)
 			trial["report"] = report
 			trial["action"] = action
 			return trial
@@ -717,39 +815,45 @@ func inspect_mate(square: int) -> Dictionary:
 		game.view.marker(square, Color(.65, .45, .22), true)
 		for escape: Dictionary in report.escapes: game.view.marker(escape.square, Color(.66, .31, .18, .75), true, .65)
 		for source: int in report.attackers: game.view.danger(source, square)
-		game.say("司律者", "点王身边的格子，看看是谁守住了它。")
+		game.say(CourtText.line("speakers.herald"), CourtText.line("death.inspect_mate_03"))
 	elif square in report.attackers:
 		mate_source = -1
 		game.view.danger(square, report.king)
 		for guard: int in ChessRules.attackers(game.board, square, -1): game.view.line(guard, square, Color(.30, .51, .39))
-		game.say("司律者", "吃它、挡住它、挪王，都没有合法的解将着。")
+		game.say(CourtText.line("speakers.herald"), CourtText.line("death.inspect_mate_04"))
 	elif game.board.cells[square] > 0:
 		mate_source = square
 		game.view.highlight(square, ChessRules.pseudo_actions(game.board, square))
-		game.say("司律者", "试着挪开它。这里只摆棋影。")
+		game.say(CourtText.line("speakers.herald"), CourtText.line("death.inspect_mate_05"))
 	else:
 		for escape: Dictionary in report.escapes:
 			if int(escape.square) != square: continue
 			for guard: int in escape.guards: game.view.danger(guard, square)
-			game.say("司律者", escape.reason)
+			game.say(CourtText.line("speakers.herald"), escape.reason)
 			return escape.duplicate(true)
 	return report
 
 func _trusted_record(record: Dictionary) -> bool:
-	if record.is_empty() or record.get("hash", "") != Memory.record_hash(record): return false
+	# Reopening the same offer refreshes several panels in one frame.
+	# Reuse only an exact deep copy, never a hash supplied by a caller.
+	if record.is_empty(): return false
+	if record == _verified_record: return true
+	if record.get("hash", "") != Memory.record_hash(record): return false
 	if not record.get("moves", []) is Array or not record.get("states", []) is Array: return false
 	var start := BoardState.from_dict(record.get("start", {}))
 	var final := BoardState.from_dict(record.get("final", {}))
 	if start == null or final == null: return false
 	var verified := Memory.make_record(start, record.moves, final, record.get("intent", {}))
 	if verified.is_empty(): return false
-	return JSON.parse_string(JSON.stringify(verified.states)) == JSON.parse_string(JSON.stringify(record.states))
+	if JSON.parse_string(JSON.stringify(verified.states)) != JSON.parse_string(JSON.stringify(record.states)): return false
+	_verified_record = record.duplicate(true)
+	return true
 
 func open_replay(record: Dictionary = {}) -> bool:
 	if game.busy or game.phase == "replay": return false
 	if record.is_empty(): record = game.profile.campaign.get("last_record", {})
 	if not _trusted_record(record):
-		game.toast("这一份棋谱还不能完整重放。当前棋局保留着。")
+		game.toast(CourtText.line("death.open_replay_01"))
 		return false
 	replay_return = {"phase": game.phase, "theme": game.theme_name, "in_menu": game.in_menu, "paused": game.paused}
 	replay_record = record.duplicate(true)
@@ -782,9 +886,17 @@ func toggle_replay_trial() -> void:
 	elif ChessRules.evaluate_outcome(replay_state).is_empty():
 		trial_state = replay_state.copy()
 	else:
-		game.toast("终局已经落定。退一手，再试另一条路。")
+		game.toast(CourtText.line("death.toggle_replay_trial_01"))
 	replay_source = -1
 	_render_replay()
+
+func replay_return_pawn() -> void:
+	if game.phase != "replay" or trial_state == null: return
+	var choices := ChessRules.legal_actions(trial_state).filter(func(a:Dictionary)->bool: return a.get("kind","") == "return_pawn")
+	if choices.is_empty(): return
+	replay_source = -2
+	game.view.highlight(-1,choices)
+	game.say(CourtText.line("speakers.trial"),CourtText.line("cases.select_return_03"))
 
 func replay_click(square: int) -> Dictionary:
 	if game.phase != "replay" or square < 0 or square >= 64 or replay_state == null: return {}
@@ -793,25 +905,30 @@ func replay_click(square: int) -> Dictionary:
 		var info := Lessons.inspect_piece(shown, square)
 		if not info.is_empty(): game.say(info.name, info.rule)
 		return info
+	if replay_source == -2:
+		var drop := ChessRules.find_action(shown,"P@"+ChessRules.coord(square))
+		if not drop.is_empty(): return replay_apply(drop)
+		replay_source = -1
 	if replay_source >= 0:
-		var choices: Array = ChessRules.legal_actions(shown).filter(func(action: Dictionary) -> bool: return action.from == replay_source and action.to == square)
+		var choices: Array = ChessRules.legal_actions(shown).filter(func(action: Dictionary) -> bool: return int(action.get("from",-1)) == replay_source and action.to == square)
 		if choices.size() == 1: return replay_apply(choices[0])
 		if choices.size() > 1:
 			var options: Array = []
 			for action: Dictionary in choices:
 				var choice := action.duplicate(true)
-				var text := "借炮" if action.get("kind", "") == "cannon" else "按车的规则走"
-				if int(action.get("promotion", 0)) > 0: text = "升为" + str(GameContent.PIECE_NAMES[int(action.promotion)])
+				var text := CourtText.line("death.replay_click_01") if action.get("kind", "") == "cannon" else CourtText.line("death.replay_click_02")
+				if action.get("kind","") == "horse": text = CourtText.line("menu.update_piece_text_03")
+				if int(action.get("promotion", 0)) > 0: text = CourtText.line("death.replay_click_03") + str(GameContent.PIECE_NAMES[int(action.promotion)])
 				options.append([text, func() -> void: game.hide_modal(); replay_apply(choice)])
-			options.append(["拿回手里", func() -> void: game.hide_modal()])
-			game.show_modal("试摆", "原棋谱不会改变。", options)
+			options.append([CourtText.line("death.replay_click_04"), func() -> void: game.hide_modal()])
+			game.show_modal(CourtText.line("speakers.trial"), CourtText.line("death.replay_click_05"), options)
 			return {"choices": choices}
 	if shown.cells[square] * shown.turn > 0:
 		replay_source = square
-		var actions: Array = ChessRules.legal_actions(shown).filter(func(action: Dictionary) -> bool: return action.from == square)
+		var actions: Array = ChessRules.legal_actions(shown).filter(func(action: Dictionary) -> bool: return int(action.get("from",-1)) == square)
 		game.view.highlight(square, actions)
 		return {"selected": square, "moves": actions}
-	game.toast("这里只能走合法着。原局仍在另一页。")
+	game.toast(CourtText.line("death.replay_click_06"))
 	return {}
 
 func replay_apply(action: Dictionary) -> Dictionary:
@@ -822,7 +939,7 @@ func replay_apply(action: Dictionary) -> Dictionary:
 	replay_source = -1
 	_render_replay()
 	var terminal := ChessRules.evaluate_outcome(trial_state)
-	if not terminal.is_empty(): game.say("试摆", "这一页已经落定。原局和账本没有改变。")
+	if not terminal.is_empty(): game.say(CourtText.line("speakers.trial"), CourtText.line("death.replay_apply_01"))
 	return {"ok": true, "state": trial_state.copy(), "outcome": terminal, "readonly": true}
 
 func _render_replay() -> void:
@@ -830,8 +947,10 @@ func _render_replay() -> void:
 	if not frame.get("ok", false): return
 	replay_state = frame.state
 	game.view.present(trial_state if trial_state != null else replay_state)
-	_label("UI/Root/Header/Status", "上一盘 · %d / %d" % [replay_ply, frame.total])
-	game.say("试摆" if trial_state != null else "旧棋谱", "只在这一页试。随时回到原局。" if trial_state != null else "这一手已经写下了。可以从这里另摆一条路。")
+	if game.get("audience"):
+		game.rule_label.text = CourtText.line("death.try_return") if trial_state and ChessRules.ticket(trial_state,trial_state.turn) else CourtText.line("menu.update_piece_text_14")
+	_label("UI/Root/Header/Status", CourtText.line("death.render_replay_01") % [replay_ply, frame.total])
+	game.say(CourtText.line("speakers.trial") if trial_state != null else CourtText.line("speakers.replay"), CourtText.line("death.render_replay_02") if trial_state != null else CourtText.line("death.render_replay_03"))
 	refresh()
 
 func close_replay() -> void:
@@ -849,7 +968,8 @@ func close_replay() -> void:
 	game.show_phase()
 	game.paused = previous.paused
 	game.get_tree().paused = previous.paused
-	if previous.in_menu: game.show_main_menu()
+	if game.get("audience") and game.audience.study == "record": game.audience.leave_study()
+	elif previous.in_menu: game.show_main_menu()
 	elif previous.phase == "rematch_offer": offer_rematch()
 	elif game.phase == "battle" and game.board.turn == 1 and not game.paused: game.start_opponent()
 	refresh()
@@ -863,7 +983,7 @@ func _visible(path: String, show: bool) -> void:
 	if node: node.visible = show
 
 func refresh() -> void:
-	if game.phase in ["rematch_offer", "other_continue"] and not _fate().is_empty():
+	if not game.get("audience") and game.phase in ["rematch_offer", "other_continue"] and not _fate().is_empty():
 		var actor := game.get_node_or_null("World/Opponent")
 		if actor:
 			actor.visible = true
@@ -873,8 +993,7 @@ func refresh() -> void:
 			var record: Dictionary = game.profile.campaign.get("last_record", {})
 			if _trusted_record(record):
 				var floor_ply := 2 if record.moves.slice(0, 2) == Prologue.COUNTER else 0
-				var frame := Memory.replay(record, floor_ply)
-				if frame.get("ok", false): game.view.present(frame.state)
+				game.view.present(BoardState.from_dict(record.states[floor_ply]))
 	if panel:
 		var replaying: bool = game.phase == "replay" and not game.in_menu and not game.modal_open
 		panel.get_node("Replay").visible = replaying
@@ -883,14 +1002,14 @@ func refresh() -> void:
 			for path: String in ["Tools", "Recovery", "Preview", "Hint"]: panel.get_node(path).hide()
 			panel.get_node("Replay/Back").disabled = replay_ply <= 0
 			panel.get_node("Replay/Forward").disabled = replay_record.is_empty() or replay_ply >= replay_record.get("states", []).size() - 1
-			panel.get_node("Replay/Trial").text = "放回旧谱" if trial_state != null else "从这里试摆"
+			panel.get_node("Replay/Trial").text = CourtText.line("death.refresh_01") if trial_state != null else CourtText.line("death.refresh_02")
 	if game.phase == "mate_view":
-		_label("UI/Root/Header/Status", "将死")
+		_label("UI/Root/Header/Status", CourtText.line("interface.mate"))
 		_visible("UI/Root/Side", true)
 		_visible("UI/Root/Dialogue", true)
 		_visible("UI/Root/BottomActions", true)
 		var next := game.get_node_or_null("UI/Root/BottomActions/Next") as Button
-		if next: next.text = "裁决"
+		if next: next.text = CourtText.line("death.refresh_03") if game.get("audience") else CourtText.line("interface.verdict")
 
 func to_dict() -> Dictionary:
 	# Replay, trial boards and unconfirmed receipts never enter the save.

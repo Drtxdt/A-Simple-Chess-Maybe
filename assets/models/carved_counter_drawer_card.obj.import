@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bppbir5ef3q03"
+path="res://.godot/imported/carved_counter_drawer_card.obj-d0cee5c3998ebb640b08a53e671c1d66.mesh"
+
+[deps]
+
+files=["res://.godot/imported/carved_counter_drawer_card.obj-d0cee5c3998ebb640b08a53e671c1d66.mesh"]
+
+source_file="res://assets/models/carved_counter_drawer_card.obj"
+dest_files=["res://.godot/imported/carved_counter_drawer_card.obj-d0cee5c3998ebb640b08a53e671c1d66.mesh", "res://.godot/imported/carved_counter_drawer_card.obj-d0cee5c3998ebb640b08a53e671c1d66.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

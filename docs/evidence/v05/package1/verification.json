@@ -1,0 +1,89 @@
+[
+  {
+    "test": "v05_register",
+    "passed": true,
+    "exit": 0,
+    "checks": 45,
+    "seconds": 3.37,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v05_register.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "v05_north",
+    "passed": true,
+    "exit": 0,
+    "checks": 122,
+    "seconds": 11.4,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "E:\\my_code\\Creative\\chess",
+      "--script",
+      "tests/v05_north.gd",
+      "--",
+      "--qa"
+    ]
+  },
+  {
+    "test": "packaged_headless",
+    "passed": true,
+    "exit": 0,
+    "checks": 192,
+    "seconds": 37.8,
+    "command": [
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.5.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--headless",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa",
+      "--acceptance",
+      "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\package1\\packaged_headless.json"
+    ]
+  },
+  {
+    "test": "packaged_headless_payment",
+    "passed": true,
+    "exit": 0,
+    "checks": 39,
+    "seconds": 2.9,
+    "command": [
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.5.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--headless",
+      "--quit-after",
+      "1000000",
+      "--",
+      "--qa",
+      "--acceptance",
+      "--payment",
+      "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\package1\\packaged_headless_payment.json"
+    ]
+  },
+  {
+    "test": "package_audit",
+    "passed": true,
+    "exit": 0,
+    "checks": null,
+    "seconds": 0.31,
+    "command": [
+      "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+      "--headless",
+      "--main-pack",
+      "E:\\my_code\\Creative\\chess\\builds\\A-Simple-Chess-Maybe-0.5.0-Windows\\A-Simple-Chess-Maybe.exe",
+      "--script",
+      "res://scripts/qa/package_audit.gd",
+      "--",
+      "--qa",
+      "--report=E:\\my_code\\Creative\\chess\\docs\\evidence\\v05\\package1\\package_audit.json"
+    ]
+  }
+]

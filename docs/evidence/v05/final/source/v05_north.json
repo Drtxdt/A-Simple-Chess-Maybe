@@ -1,0 +1,122 @@
+{
+  "checks": 122,
+  "failures": [],
+  "outcomes": [
+    {
+      "box": true,
+      "duty": "clerk",
+      "moves": [
+        "h4h2"
+      ],
+      "outcome": "black_win"
+    },
+    {
+      "box": true,
+      "duty": "execute",
+      "moves": [
+        "h4h2"
+      ],
+      "outcome": "black_win"
+    },
+    {
+      "box": true,
+      "duty": "office",
+      "moves": [
+        "h4h2"
+      ],
+      "outcome": "black_win"
+    },
+    {
+      "box": true,
+      "duty": "both",
+      "moves": [
+        "a1a2",
+        "g2g3",
+        "a2a1",
+        "h1g2",
+        "a1a2",
+        "g2h1",
+        "a2a1",
+        "h1g2",
+        "a1a2",
+        "g2h1",
+        "a2a1",
+        "h1g2"
+      ],
+      "outcome": "claimed_draw"
+    },
+    {
+      "box": true,
+      "duty": "king",
+      "moves": [
+        "a1a8",
+        "f1g3",
+        "g8h8",
+        "g3f5",
+        "a8g8",
+        "f5h6",
+        "c5b6",
+        "h6f7"
+      ],
+      "outcome": "white_win"
+    },
+    {
+      "box": false,
+      "duty": "clerk",
+      "moves": [
+        "h4h2"
+      ],
+      "outcome": "black_win"
+    },
+    {
+      "box": false,
+      "duty": "execute",
+      "moves": [
+        "h4h2"
+      ],
+      "outcome": "black_win"
+    },
+    {
+      "box": false,
+      "duty": "office",
+      "moves": [
+        "h4h2"
+      ],
+      "outcome": "black_win"
+    },
+    {
+      "box": false,
+      "duty": "both",
+      "moves": [
+        "a1a2",
+        "g2g3",
+        "a2a1",
+        "h1g2",
+        "a1a2",
+        "g2h1",
+        "a2a1",
+        "h1g2",
+        "a1a2",
+        "g2h1",
+        "a2a1",
+        "h1g2"
+      ],
+      "outcome": "claimed_draw"
+    },
+    {
+      "box": false,
+      "duty": "king",
+      "moves": [
+        "a1a8",
+        "f1g3",
+        "g8h8",
+        "g3f5",
+        "a8g8",
+        "f5h6",
+        "c5b6",
+        "h6f7"
+      ],
+      "outcome": "white_win"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dd2a0pwx3t4hx"
+path="res://.godot/imported/carved_counter_receipt_rules.obj-fd3cbef54a989913d805faee2bef67b6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/carved_counter_receipt_rules.obj-fd3cbef54a989913d805faee2bef67b6.mesh"]
+
+source_file="res://assets/models/carved_counter_receipt_rules.obj"
+dest_files=["res://.godot/imported/carved_counter_receipt_rules.obj-fd3cbef54a989913d805faee2bef67b6.mesh", "res://.godot/imported/carved_counter_receipt_rules.obj-fd3cbef54a989913d805faee2bef67b6.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

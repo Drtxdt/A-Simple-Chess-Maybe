@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "scope": "headless actual scene numerical geometry and synthetic Viewport input",
+  "limitations": [
+    "No GPU or screenshot occlusion verification",
+    "No native mouse or keyboard events",
+    "No OS DPI changes or monitor-dependent scaling claim",
+    "Contact proximity uses actual mesh upper bounds, refined to exact triangle distances for failing upper bounds; not penetration tests",
+    "Background coach searches suppressed using an unstarted reserved worker"
+  ],
+  "script_sha256": "09068dde41b1eaa4d7195aae5b302d7f03ce9815f74f2ff1509bdd343ea691d0",
+  "runner_sha256": "df4f361c516d6f45dfa43b1d170392d93679aeccb6e04fc6ba5e04059db152d8",
+  "main_pack": null,
+  "main_pack_sha256": null,
+  "requested_sizes": [
+    "1280x720"
+  ],
+  "results": [
+    {
+      "size": "1280x720",
+      "command": [
+        "D:\\Godot_v4.7.2\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "E:\\my_code\\Creative\\chess",
+        "--script",
+        "E:\\my_code\\Creative\\chess\\tests\\v04_geometry_test.gd",
+        "--",
+        "--qa",
+        "--geometry-size=1280x720",
+        "--evidence=E:\\my_code\\Creative\\chess\\docs\\evidence\\v04\\geometry\\contact_fix1"
+      ],
+      "returncode": 0,
+      "timeout": false,
+      "script_error": false,
+      "elapsed_seconds": 7.82,
+      "checks": 5983,
+      "failures": [],
+      "report": "1280x720.json",
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 7.821,
+  "checks": 5983,
+  "passed": true
+}

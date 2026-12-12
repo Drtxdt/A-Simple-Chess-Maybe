@@ -1,0 +1,10 @@
+{
+  "branch": "feat/demo-04-lost-and-found",
+  "base": "801e215",
+  "source": "builds/_verification/pre05/source-sha256.json",
+  "manifest_sha256": "5399ebeb152cb5cc7bc2e2c3920bca52afb14d8549ae0e7a572523f18585a34c",
+  "files": 4353,
+  "bytes": 1093750170,
+  "version": "0.4.0",
+  "exe_sha256": "21c4aa9f93bbb09513ce2ecd64626f9366df1632ee0273d58840dafc750d62bd"
+}

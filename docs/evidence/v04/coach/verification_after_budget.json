@@ -1,0 +1,93 @@
+{
+  "started_epoch": 1797005313.7955387,
+  "completed_epoch": 1797005580.2685747,
+  "budget_ms": 500,
+  "jobs": 3,
+  "source_sha256": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/chess_ai.gd": "124c4caca6fc6a75ebcdb6717df724cc26befd6c17718af2cb8b44c184999b07",
+    "scripts/core/opponent_policy.gd": "3114efce1f325056c33d7f7ebc27b36c06ad1353aad72e93e59c35a1385c177a",
+    "scripts/core/coach_solver.gd": "05dec6fe8300302be6020808ba215e6fdbd80a2f590ea7aaccbb018d2c75741a",
+    "scripts/core/coach_session.gd": "f6a8a8ea86bdce38b32a1d14987cc515799960c76a6989051a6fb1580d245a05",
+    "scripts/core/coach_history.gd": "e68efa4cb453a318989cc064052f7cbfeddc45da214fc1b9705de43ed17202c3",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "assets/data/coach_proofs_v04.json": "1451d27e0dcb3526b527e6fe9a1df5fc0cc9c504773baf3d3fa1728b66ed9400",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc"
+  },
+  "source_unchanged": true,
+  "generation_source_sha256": {
+    "scripts/core/board_state.gd": "c5cbbb30a5012fa284637f2cb14fc85079e54dae6e763b1304454dcce4851ebe",
+    "scripts/core/rules.gd": "09d17afdbe72b15be70ede58b1c2f8c544afe44e9339b2214f347cc415b8519b",
+    "scripts/core/chess_ai.gd": "102697057179b9a96282f99e7d8c60d0391238fd1ee70d7a28a2f17475ebc53f",
+    "scripts/core/opponent_policy.gd": "e860dbfdab8d8c9c21d8d496d54acd163a3a18ab38da4bb0eec8060867121abb",
+    "scripts/core/coach_solver.gd": "bf88504f96ce88933baecf07776831311543c88725212ec086a25748d4e44baa",
+    "scripts/core/coach_session.gd": "246e5d98a34fbbc0327d5c23a2ca1e755c5f6bcc087c699290b1082fb00ae8b6",
+    "scripts/core/coach_history.gd": "4cb18d1aa81a8fd3bf8fbe740b118a0fe1f1a235bbc35c3391221320101438e6",
+    "scripts/core/opening_freedom.gd": "aee0504a9e3647bb8cf29b3e4be1f7931a144586106eaca1769e44421a0d59d8",
+    "scripts/core/endgame_guide.gd": "61ed9af20360034d1c1c6534932e3b16e2dd320ba847081eb86fadae9cc52f64",
+    "scripts/core/rook_guide.gd": "ec80469384fb435b91b5fd476dcc9db994ced087058c938be9cb811a0a387817",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "assets/data/coach_proofs_v04.json": "1451d27e0dcb3526b527e6fe9a1df5fc0cc9c504773baf3d3fa1728b66ed9400",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc"
+  },
+  "changed_since_freeze": [
+    "scripts/core/chess_ai.gd",
+    "scripts/core/opponent_policy.gd",
+    "scripts/core/coach_solver.gd",
+    "scripts/core/coach_session.gd",
+    "scripts/core/coach_history.gd"
+  ],
+  "training_resource_unchanged": true,
+  "results": [
+    {
+      "name": "evaluate_after_budget_fixed",
+      "passed": true,
+      "seconds": 112.278,
+      "returncode": 0,
+      "in_place": 96,
+      "cases": 256,
+      "failures": [],
+      "replay_passed": true
+    },
+    {
+      "name": "evaluate_after_budget_19283503",
+      "passed": false,
+      "seconds": 124.889,
+      "returncode": 1,
+      "in_place": 35,
+      "cases": 256,
+      "failures": [
+        "below 64/256 in-place target"
+      ],
+      "replay_passed": true
+    },
+    {
+      "name": "evaluate_after_budget_19283504",
+      "passed": false,
+      "seconds": 125.729,
+      "returncode": 1,
+      "in_place": 28,
+      "cases": 256,
+      "failures": [
+        "below 64/256 in-place target"
+      ],
+      "replay_passed": true
+    },
+    {
+      "name": "evaluate_after_budget_19283505",
+      "passed": false,
+      "seconds": 123.964,
+      "returncode": 1,
+      "in_place": 34,
+      "cases": 256,
+      "failures": [
+        "below 64/256 in-place target"
+      ],
+      "replay_passed": true
+    }
+  ]
+}

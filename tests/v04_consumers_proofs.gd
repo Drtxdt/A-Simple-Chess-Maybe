@@ -49,7 +49,7 @@ func run() -> void:
 	demand(not solver.verify_line(yours, your_intent, ["P@d2", "f2e3", "d2d1q"]), "promotion to queen cannot be relabelled as proven mate")
 	var report := {"checks": checks, "failures": failures, "cases": cases, "proofs": proof_rows, "summary": summary, "elapsed_ms": Time.get_ticks_msec() - begun,
 		"inputs": fingerprints(), "lesson_model_sha256": FileAccess.get_sha256("res://scripts/core/lesson_model.gd")}
-	var file := FileAccess.open("res://tests/output/v04_consumers_proofs.json", FileAccess.WRITE)
+	var file := FileAccess.open(output_directory.path_join("v04_consumers_proofs.json"), FileAccess.WRITE)
 	file.store_string(JSON.stringify(report, "  "))
 	file.close()
 	print(JSON.stringify({"checks": checks, "failures": failures, "proofs": proof_rows.size(), "proof_plies": summary.proof_plies, "preview_calls": summary.preview_calls, "preview_returns": summary.preview_returns, "elapsed_ms": report.elapsed_ms}))
