@@ -6,7 +6,7 @@ import sys
 
 root = Path(__file__).resolve().parents[2]
 version = sys.argv[1].lower()
-assert re.fullmatch(r"rc[0-9]+", version)
+assert re.fullmatch(r"(?:rc[0-9]+|stagecraft_base|v07_[a-z0-9_]+)", version)
 out = root / "tests/output" / (version + "_routes")
 runtime = root / "tests/runtime/review" / out.name
 dest = out / "trajectories.json"
@@ -17,7 +17,7 @@ def read(path):
 
 
 def score(record):
-    return {k: record[k] for k in ("node", "fixture", "match_id", "id", "kind", "choice",
+    return {k: record[k] for k in ("node", "revision", "fixture", "match_id", "id", "kind", "choice",
                                    "moves", "outcome", "hash", "record_hash") if k in record}
 
 

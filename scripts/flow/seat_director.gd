@@ -172,6 +172,7 @@ func start(number: int) -> void:
 	game.generation += 1
 	game.move_log = []
 	info = {"node":node,"kind":"final" if node>=18 else "audience","id":_id(),"choice":{},"revealed":false}
+	info.revision = EncounterRevision.current(node,info.kind)
 	if node in [14,15,17]: info.choice.evidence = paper.evidence()
 	if node in [17,18]: info.choice.reply_cards = History.reply_cards(game.profile,node)
 	if node in [13,18]:
@@ -182,7 +183,7 @@ func start(number: int) -> void:
 			if game.closing: return
 		info.history = History.collect(game.profile,mother)
 		if node==13: info.choice.trap = info.history.trap
-	game.board = SeatPositions.start(node,info.choice)
+	game.board = SeatPositions.start(node,info.choice,info.kind,info.revision)
 	_room()
 	_clear()
 	if node==20:
@@ -208,7 +209,7 @@ func study(proof: Dictionary,at: int=-1) -> void:
 	if node==13 and proof.kind!="witness":
 		history.predicted=History.PREDICTIONS.get(proof.choice.get("trap",""),"")
 	if node==18: history=History.collect(game.profile)
-	info={"node":node,"kind":proof.kind,"id":"study","choice":proof.choice.duplicate(true),
+	info={"node":node,"kind":proof.kind,"id":"study","revision":EncounterRevision.of(proof),"choice":proof.choice.duplicate(true),
 		"history":history,"origin":proof.origin.duplicate(true),"revealed":false,
 		"intent":{"node":node,"mode":"free" if game.profile.guide.mode=="free" else "guided","seed":1472,"traits":history.traits}}
 	game.move_log=[]
@@ -488,7 +489,7 @@ func begin() -> void:
 		if not SeatLedger.carry(game.profile,node,info.id,"witness"):
 			game.toast(text("fail"))
 			return
-	game.board = SeatPositions.start(node,info.choice,info.kind)
+	game.board = SeatPositions.start(node,info.choice,info.kind,EncounterRevision.of(info))
 	game.move_log = []
 	info.origin = game.board.to_dict()
 	info.intent = {"node":node,"mode":"free" if game.profile.guide.mode=="free" else "guided","seed":1472,"traits":info.get("history",{}).get("traits",{}) if node==18 else {}}

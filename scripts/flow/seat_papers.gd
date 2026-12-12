@@ -71,7 +71,7 @@ func show_history() -> void:
 	d._button(t("close_sheet"),close)
 
 func prelude() -> void:
-	read_score(t("prelude_title"),SeatPositions.illustration(d.node,d.info.choice,0),SeatPositions.prelude(d.node,d.info.choice))
+	read_score(t("prelude_title"),SeatPositions.illustration(d.node,d.info.choice,0,EncounterRevision.of(d.info)),SeatPositions.prelude(d.node,d.info.choice,EncounterRevision.of(d.info)))
 
 func evidence() -> Dictionary:
 	var facts: Dictionary = d.game.profile.seat.facts
@@ -79,7 +79,7 @@ func evidence() -> Dictionary:
 		"river":facts.get("map")=="river","names":facts.get("names") in ["name","both"]}
 
 func candidates() -> Array:
-	var extra := SeatPositions.expansion(d.node,d.info.choice)
+	var extra := SeatPositions.expansion(d.node,d.info.choice,EncounterRevision.of(d.info))
 	return ["bun","archive",extra if extra!="" else "swap"]
 
 func options() -> void:
@@ -125,7 +125,7 @@ func show_menu() -> void:
 			d._button(t("allow")%[t(deck[pair[0]]),t(deck[pair[1]])],pick.bind([deck[pair[0]],deck[pair[1]]]))
 		d._button(t("rights"),backs,true)
 		if d.node==14: d._button(t("ink_again"),start_ink,true)
-		if SeatPositions.prelude(d.node,d.info.choice).size()>0: d._button(t("prelude"),prelude,true)
+		if SeatPositions.prelude(d.node,d.info.choice,EncounterRevision.of(d.info)).size()>0: d._button(t("prelude"),prelude,true)
 		d._button(t("back"),close)
 		return
 	if menu=="sleeve":
@@ -149,7 +149,7 @@ func actions() -> void:
 	for card: String in SeatRules.hand(board,d.player):
 		d._button(t("card")%t(card),d.select_action.bind("card",card))
 	d._button(t("rights"),backs,true)
-	if not SeatPositions.prelude(d.node,d.info.choice).is_empty(): d._button(t("prelude"),prelude,true)
+	if not SeatPositions.prelude(d.node,d.info.choice,EncounterRevision.of(d.info)).is_empty(): d._button(t("prelude"),prelude,true)
 
 func start_ink() -> void:
 	reset()

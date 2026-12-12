@@ -63,8 +63,8 @@ static func receipt(profile: Dictionary, child: String) -> Dictionary:
 	return _stamp({"child":child,"book":profile.seat.book,"seal":profile.seat.ending.hash,
 		"map":_choice(profile.seat,7).get("map",""),"investigate":_choice(profile.seat,11).get("investigate","")})
 
-static func _proof(node: int, id: String, book: String, origin: Dictionary, moves: Array, final: Dictionary, outcome: String, choice: Dictionary, kind: String) -> Dictionary:
-	return _stamp({"node":node,"id":id,"book":book,"origin":origin.duplicate(true),
+static func _proof(node: int, id: String, book: String, origin: Dictionary, moves: Array, final: Dictionary, outcome: String, choice: Dictionary, kind: String, revision: String = EncounterRevision.LEGACY) -> Dictionary:
+	return _stamp({"node":node,"id":id,"book":book,"revision":revision,"origin":origin.duplicate(true),
 		"moves":moves.duplicate(),"final":final.duplicate(true),"outcome":outcome,
 		"choice":choice.duplicate(true),"kind":kind})
 
@@ -79,7 +79,8 @@ static func _replay(state: BoardState, moves: Array) -> BoardState:
 		state = step.state
 	return state
 
-static func _opening(node: int, origin: BoardState, choice: Dictionary, kind: String) -> bool:
+static func _opening(node: int, origin: BoardState, choice: Dictionary, kind: String, revision: String = EncounterRevision.LEGACY) -> bool:
+	if not EncounterRevision.supports(node,kind,revision) or choice.has("revision"): return false
 	if kind == "witness":
 		if node < 1 or node > 17: return false
 	elif node == 1:
@@ -91,7 +92,7 @@ static func _opening(node: int, origin: BoardState, choice: Dictionary, kind: St
 			if history == null or not SaveStore.same_state(origin,history): return false
 	elif kind not in ["audience","loss"] or node < 6 or node > 17 or (kind == "loss" and node == 15):
 		return false
-	return SeatPositions.verify_origin(node,origin,choice,"audience" if kind == "loss" else kind)
+	return SeatPositions.verify_origin(node,origin,choice,kind,revision)
 
 static func _score(proof: Dictionary) -> bool:
 	if not _id(proof.get("id")) or not proof.get("book") is String or not book_key(proof.book): return false
@@ -107,7 +108,7 @@ static func _score(proof: Dictionary) -> bool:
 	if cached: return true
 	if not SaveStore.valid_board(proof.origin) or not SaveStore.valid_board(proof.final): return false
 	var origin := BoardState.from_dict(proof.origin)
-	if not _opening(int(proof.node),origin,proof.choice,proof.kind): return false
+	if not _opening(int(proof.node),origin,proof.choice,proof.kind,EncounterRevision.of(proof)): return false
 	var last := _replay(origin,proof.moves)
 	if last == null or not SaveStore.same_state(last,BoardState.from_dict(proof.final)): return false
 	var result := ChessRules.evaluate_outcome(last)
@@ -235,6 +236,23 @@ static func _signed_choice(proof: Dictionary) -> bool:
 		17: return choice.get("petition") in ["king","retire","transfer","invite",""]
 	return true
 
+static func _session_revision(profile: Dictionary, node: int, id: String, origin: BoardState, moves: Array, outcome: String, kind: String) -> String:
+	# No caller-selected signing key. Earlier untagged sessions and standalone
+	# 0.6 transactions can attest only the published 0.6 start.
+	var session: Dictionary = profile.session
+	if not session.get("seat",{}) is Dictionary or session.has("revision"): return ""
+	var info: Dictionary = session.get("seat",{})
+	if not info.has("revision") and (session.get("chapter") != "last_seat" or session.get("phase") in AFTER):
+		return EncounterRevision.LEGACY
+	if session.get("chapter") != "last_seat" or info.get("node") != node or info.get("id") != id: return ""
+	if info.get("kind") != ("audience" if kind == "loss" else kind): return ""
+	if session.get("phase") not in ["seat_play","seat_result","seat_dispute"] or not valid_session(profile): return ""
+	if not SaveStore.same_state(BoardState.from_dict(info.origin),origin): return ""
+	# The fatal half-move can settle directly from the last saved turn.
+	if not _exact(session.move_log,moves.slice(0,session.move_log.size())): return ""
+	if session.phase != "seat_play" and (info.outcome != outcome or moves.size() != session.move_log.size()): return ""
+	return EncounterRevision.of(info)
+
 static func record(profile: Dictionary, node: int, id: String, origin: BoardState, moves: Array, final: BoardState, outcome: String, choice: Dictionary = {}, kind: String = "audience") -> bool:
 	var seat: Dictionary = profile.seat
 	if origin == null or final == null or not seat.ending.is_empty() or seat.records.has(id) or seat.losses.has(id): return false
@@ -242,7 +260,9 @@ static func record(profile: Dictionary, node: int, id: String, origin: BoardStat
 	if kind in ["loss","audience"] and (node == 1 or expected(seat) != node): return false
 	if kind == "witness" and seat.signed.has("17"): return false
 	if kind == "final" and not _final_entry(profile,node): return false
-	var score := _proof(node,id,seat.book,origin.to_dict(),moves,final.to_dict(),outcome,choice,kind)
+	var revision := _session_revision(profile,node,id,origin,moves,outcome,kind)
+	if revision.is_empty(): return false
+	var score := _proof(node,id,seat.book,origin.to_dict(),moves,final.to_dict(),outcome,choice,kind,revision)
 	if not _score(score) or not _matches(score,profile): return false
 	seat.records[id] = score
 	if kind == "audience":
@@ -287,6 +307,7 @@ static func _suspended(profile: Dictionary, prior: Dictionary) -> bool:
 
 static func _ferry(profile: Dictionary, info: Dictionary) -> bool:
 	var proof: Dictionary = profile.seat.losses.get(info.id,{})
+	if EncounterRevision.of(proof) != EncounterRevision.of(info): return false
 	if proof.get("node") != info.node or proof.get("outcome") != "white_win": return false
 	if proof.kind != ("witness" if info.get("kind") == "witness" else "loss"): return false
 	if not _exact(proof.origin,info.origin) or not _exact(proof.moves,profile.session.move_log): return false
@@ -302,9 +323,11 @@ static func _ferry(profile: Dictionary, info: Dictionary) -> bool:
 
 static func valid_session(profile: Dictionary) -> bool:
 	var s: Dictionary = profile.session
+	if s.has("revision"): return false
 	if not s.get("board") is Dictionary or not SaveStore.valid_board(s.board): return false
 	if not s.get("seat",{}) is Dictionary or not s.get("move_log",[]) is Array or not _id(s.get("phase")): return false
 	var info: Dictionary = s.get("seat",{})
+	if (info.has("revision") or s.phase not in BEFORE) and (not s.has("move_log") or not info.has("choice")): return false
 	if s.phase not in BEFORE and s.phase not in AFTER and s.phase not in FERRY and s.phase not in ["seat_play","seat_result","seat_dispute"]: return false
 	var node: Variant = info.get("node",0)
 	if not SaveStore._integer(node,1,20): return false
@@ -313,6 +336,8 @@ static func valid_session(profile: Dictionary) -> bool:
 	if s.phase == "seat_ending" and (node < 17 or profile.seat.ending.is_empty()): return false
 	var kind: Variant = info.get("kind","audience")
 	if kind not in ["audience","final","witness","loss"]: return false
+	var revision := EncounterRevision.of(info)
+	if not EncounterRevision.supports(int(node),kind,revision): return false
 	if kind != "witness" and not _first_five(profile): return false
 	if kind == "witness":
 		if node > 17 or profile.seat.signed.has("17"): return false
@@ -326,10 +351,10 @@ static func valid_session(profile: Dictionary) -> bool:
 	if not _id(info.get("id")): return false
 	if kind != "witness" and not _authorized(profile,int(node),info.get("choice",{})): return false
 	if info.get("origin",{}).is_empty():
-		return s.phase in BEFORE and s.get("move_log",[]).is_empty() and _opening(int(node),BoardState.from_dict(s.board),info.get("choice",{}),kind)
+		return s.phase in BEFORE and s.get("move_log",[]).is_empty() and _opening(int(node),BoardState.from_dict(s.board),info.get("choice",{}),kind,revision)
 	if not SaveStore.valid_board(info.origin) or (info.origin.get("black_box",0) == 1 and not profile.relic): return false
 	var start := BoardState.from_dict(info.origin)
-	if not _opening(int(node),start,info.get("choice",{}),kind): return false
+	if not _opening(int(node),start,info.get("choice",{}),kind,revision): return false
 	var played := _live_board(start,s.get("move_log",[]))
 	if played == null or not SaveStore.same_state(played,BoardState.from_dict(s.board)): return false
 	if s.phase in ["seat_result","seat_dispute"] or s.phase in AFTER or s.phase in FERRY:
@@ -339,6 +364,7 @@ static func valid_session(profile: Dictionary) -> bool:
 	if s.phase in FERRY: return _ferry(profile,info)
 	if s.phase in AFTER:
 		var score: Dictionary = profile.seat.records.get(info.id,{})
+		if revision != EncounterRevision.of(score): return false
 		if score.get("node") != node or score.get("kind") != kind or score.get("outcome") != info.outcome or not _exact(score.choice,info.choice): return false
 		if not _exact(score.moves,s.move_log) or not _exact(score.origin,info.origin): return false
 	return true

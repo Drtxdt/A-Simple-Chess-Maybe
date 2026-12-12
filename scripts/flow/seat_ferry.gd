@@ -60,7 +60,8 @@ func witness() -> void:
 	d.exchange.reset()
 	d.coda.reset()
 	d.info = {"node":n,"kind":"witness","id":"witness-"+d._id(),"choice":{},"suspended":keep,"revealed":false}
-	g.board = SeatPositions.start(n,{},"witness")
+	d.info.revision = EncounterRevision.current(n,"witness")
+	g.board = SeatPositions.start(n,{},"witness",d.info.revision)
 	g.move_log = []
 	d._room()
 	d._clear()

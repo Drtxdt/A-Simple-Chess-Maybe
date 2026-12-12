@@ -48,6 +48,8 @@ func run() -> void:
 		verify(desk.live.diagnostic=="","read QA volume")
 		# The ordinary route also opens an empty sequel after its first seal.
 		if p.seat.ending.is_empty(): continue
+		verify(SeatLedger.valid_seal(p),"reverify source seal")
+		var admission := [p.seat.ending.duplicate(true),p.seat.mother.duplicate(true),SeatLedger.invited(p),SeatLedger.complete(p)]
 		game.audience.reg=desk
 		game.store=desk.live
 		game.profile=p
@@ -79,6 +81,7 @@ func run() -> void:
 		book.leaf.get_node("Close").pressed.emit()
 		await idle()
 		verify(digest!="" and digest==FileAccess.get_sha256(file),"sealed book")
+		verify(SeatLedger.valid_seal(p) and admission==[p.seat.ending,p.seat.mother,SeatLedger.invited(p),SeatLedger.complete(p)],"qualifications")
 	verify(books==11 and endings.size()==5 and dealt.has("final18") and dealt.has("final19") and dealt.has("final20"),"sample set")
 	print(JSON.stringify({"books":books,"records":records,"plies":hands,"dealt":dealt.keys(),"seals":endings.keys(),"failures":failures}))
 	quit(int(not failures.is_empty()))
