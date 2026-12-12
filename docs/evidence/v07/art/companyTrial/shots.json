@@ -1,0 +1,45 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "table9": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 9 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "d37987be40fe6e9346e7b081f9963308b12a7c6665c210d2f059ba8b043d3d9f"
+    },
+    "table12": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 12 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "d1f6aaaef0fd6fbc4af24f9ffa0b977a74d4f61433d5943b8a6ff48b472cd008"
+    },
+    "table13": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 13 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "8644b1ddb85896cc0c946aa3cc1c27738b6459bc85e1c16e21ea52ac09566c0c"
+    },
+    "table19": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 19 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "0fd7a078115cf8b485692226977c1722aa1aee29eb4872619e5cae72e7631350"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "companyAfter"
+}

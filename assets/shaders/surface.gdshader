@@ -86,6 +86,30 @@ void fragment() {
     } else if (material_kind == 5) {
         surface = .68+.35*patina+.21*broad;
     }
+    // retouch.finish writes brush direction and contact in the old OBJ UVs.
+    // Zero and the 0..1 image range on other meshes are left untouched.
+    int zone = int(floor(UV.y));
+    float burnish = 0.;
+    float pore = 0.;
+    float ox = 0.;
+    if(zone>=2 && zone<=8){
+        burnish = clamp(UV.x*(.69+.48*patina+.31*broad),0.,1.);
+        vec2 cut = vec2(local_p.x+.39*local_p.z,fract(UV.y)*3.861);
+        if(zone==4 || zone==8) cut.x=local_p.x+.57*local_p.y;
+        float fade = 1.-smoothstep(.003,.016,length(fwidth(cut)));
+        float line = noise2(cut*vec2(66.,8.)+vec2(broad*1.09,0.))-.5;
+        pore = smoothstep(.23,.49,line)*fade;
+        if(zone==5 || zone==6){
+            float twill = filtered_wave((cut.x+cut.y)*352.);
+            surface *= .921+line*.32+twill*.119+burnish*.181;
+        } else if(zone==7 || zone==8){
+            ox = smoothstep(.48,.74,broad+.22*line)*(.93-.74*burnish);
+            surface *= .82+.31*burnish+.33*line-.26*pore;
+        } else {
+            float scratch = filtered_wave(cut.x*181.+line*4.);
+            surface *= .79+scratch*.179+.282*line+.311*burnish-.103*pore;
+        }
+    }
     vec2 wave_p = (p-wave_origin)/max(.01,wave_scale);
     float radius = length(wave_p) + (noise2(wave_p*8.)-.5)*.22;
     float t = ink_blend*5.25;
@@ -99,6 +123,15 @@ void fragment() {
     vec3 timber = base_color.rgb*surface;
     vec3 paper = ink_color.rgb*(.92+.055*fibers+.045*broad+.022*feather);
     vec3 bone = ferryman_color.rgb*(.89+.14*patina);
+    if(zone>=2 && zone<=8){
+        bone *= surface;
+        if(zone==7 || zone==8){
+            vec3 age = material_kind==2 ? vec3(.247,.186,.139) : vec3(.063,.149,.138);
+            bone = mix(bone,age,.44*ox);
+        }
+        if(zone==2 && material_kind==4)
+            timber = mix(timber,vec3(.093,.104,.049),.45*(1.-burnish)*patina);
+    }
     // Only the last guest animates this uniform. At either endpoint all
     // materials (including the ferry and the old audience) are unchanged.
     float tide = death_blend;
@@ -139,5 +172,11 @@ void fragment() {
     }
     METALLIC = metallic_amount*(1.-.9*reveal);
     ROUGHNESS = clamp(mix(roughness_amount-carved*worn*.31,.96,reveal)+.124*(patina-.5),.39,1.);
+    if(zone>=2 && zone<=8){
+        // Highlights on carved faces and cloth belong to the light source.
+        // Preserve lamps, the ink pass and the inspection counter's paper edge.
+        if(material_kind!=5) EMISSION = hue*reveal*.103 + vec3(.13,.267,.287)*press;
+        ROUGHNESS = clamp(ROUGHNESS + .129*ox + .071*pore - .132*burnish,.33,.969);
+    }
     SPECULAR = material_kind == 4 ? .43 : .19+.128*carved;
 }

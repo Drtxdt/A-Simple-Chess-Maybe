@@ -66,9 +66,20 @@ void fragment() {
 	if (vermilion) {
 		pigment = mix(vec3(.202, .013, .005), vec3(.927, .132, .028), tone);
 	}
-	// Retain contact shadows without letting point lights bleach the ink.
-	ALBEDO = pigment * 0.36;
-	EMISSION = pigment * 0.68;
+	// A vertical dry stroke lifts at the upper cut. Wet ink accumulates
+	// against the plinth. The red seal keeps its separate painting.
+	if (!vermilion && floor(UV.y) == 2.) {
+		vec2 drag = vec2(paper.x + paper.z * .47 + paper.y * .083, fract(UV.y) * 3.861);
+		float streak = pulp(drag*vec2(53., 7.) + point.y*.247);
+		float dry = smoothstep(.27,.55,paper.y+.142*pool) * smoothstep(.41,.76,streak);
+		float wick = smoothstep(.54,.81,stroke) * smoothstep(.43,.79,tide);
+		pigment *= 1.-.36*wick + .112*UV.x;
+		vec3 reserve = light_piece ? vec3(.981,.896,.724) : vec3(.158,.237,.206);
+		if(!inlay) pigment = mix(pigment,reserve,.32*dry*(.21+.79*facing));
+	}
+	// Small paper fill preserves the ink reserve on unlit faces.
+	ALBEDO = pigment * (vermilion ? .36 : .693);
+	EMISSION = pigment * (vermilion ? .68 : .246);
 	SPECULAR = 0.0;
 	ROUGHNESS = 1.0;
 }

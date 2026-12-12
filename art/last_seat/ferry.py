@@ -1,5 +1,8 @@
 """The ferryman's tide-polished stone pieces and lamp-lit shoal."""
 from carve import *
+palette(dict(whalebone='ebddbb'),.709,.021,8)
+palette(dict(deepVerdigris='385358',fogSilver='a8b6b2',oldKey='c49455'),.481,.428,2)
+palette(dict(pitchstone='222334'),.612,.063,7)
 def hull(kind,m,edge,scale):
     # All six have a common broken-dodecagon waterline. Each gets its own
     # stem and sign, silhouette verified at the gameplay camera distance.
@@ -33,13 +36,15 @@ def bishop(m,e,glint):
             row=[]
             for i in range(14):
                 a=-pi/2+pi*i/13
-                x=sign*(.011+r*cos(a))+(h-.503)*.342
+                x=sign*(.017+r*cos(a))+(h-.503)*.342
                 row.append((x,h,r*sin(a)))
             rows.append(row)
         grid(m,rows,flip=sign<0,caps=True)
-        wire(e,[(sign*.017+(h-.503)*.342,h,r*.997) for h,r in
+        wire(e,[(sign*.024+(h-.503)*.342,h,r*.997) for h,r in
             [(.372,.075),(.418,.114),(.483,.158),(.536,.137),(.623,.084),(.688,.029)]],.008)
     orb(glint,(.067,.703,0),.034,n=16,l=7)
+    wire(e,[(.001,.547,.137),(.011,.618,.091),(.041,.683,.041),(.063,.719,.012),
+            (.073,.687,-.034),(.041,.624,-.088),(.004,.543,-.141)],.017,n=6)
 def horse(m,e,g):
     # Knuckled sea-horse carved across the grain.
     profile(m,(0,0,0),[(.143,.135,.141),(.16,.204,.126,-.027),(.136,.274,.106,-.055),
@@ -56,7 +61,7 @@ def horse(m,e,g):
         orb(g,(.061,.482,s*.098),.012,n=10,l=6)
         orb(e,(.194,.39,s*.062),.013,n=10,l=6)
         wire(e,[(.147,.374,s*.055),(.119,.441,s*.08),(.142,.49,s*.049)],.009)
-    ring(e,(.147,.431,0),.091,.009,turn(z=1.16),aspect=.87,n=22)
+    ring(e,(.147,.431,0),.091,.012,turn(z=1.16),aspect=.87,n=22)
 def tower(m,e,g):
     # Twin light wells between the crenels of a crossing tower.
     profile(m,(0,0,0),[(.143,.121),(.157,.166),(.124,.213),(.128,.267),(.168,.302),
@@ -70,7 +75,8 @@ def tower(m,e,g):
     ring(e,(0,.47,0),.179,.009,n=8)
     for j in range(4):
         a=j*pi*.5+.785
-        block(m,(.112*cos(a),.525,.112*sin(a)),(.082,.083,.09),.011,turn(y=-a))
+        block(m,(.112*cos(a),.525,.112*sin(a)),(.092,.104,.098),.011,turn(y=-a))
+        block(e,(.112*cos(a),.574,.112*sin(a)),(.088,.017,.091),.006,turn(y=-a))
 def queen(m,e,g):
     # A corolla cut from a single translucent shell.
     profile(m,(0,0,0),[(.053,.451),(.116,.468),(.149,.501),(.097,.544),(.139,.605)],24,whirl=.037)
@@ -96,9 +102,10 @@ def king(m,e,g):
         orb(e,(x,.538,z),.018,n=10,l=6)
         wire(e,[(x*.87,.596,z*.87),(x*.692,.683,z*.692)],.008)
     rod(e,(0,.702,0),(0,.812,0),.032,n=9)
-    block(e,(0,.822,0),(.213,.055,.068),.009)
-    block(e,(0,.823,0),(.058,.197,.071),.01)
-    block(g,(0,.822,.037),(.042,.042,.014),.01,turn(z=pi/4))
+    block(e,(0,.822,0),(.297,.074,.091),.009)
+    block(e,(0,.822,0),(.072,.04,.242),.007)
+    block(e,(0,.823,0),(.074,.197,.091),.01)
+    block(g,(0,.822,.037),(.058,.058,.031),.01,turn(z=pi/4))
 def pawn(m,e,g):
     profile(m,(0,0,0),[(.052,.174),(.092,.215),(.112,.251),(.089,.286)],20)
     ring(e,(0,.221,0),.101,.011,n=18)
@@ -120,7 +127,7 @@ def beacon(name,core):
 def build():
     for side in ('Bone','Onyx'):
         for k,model in enumerate([pawn,horse,bishop,tower,queen,king],1):
-            m,e,g=('slip','sea','brass') if side=='Bone' else ('obsidian','silver','day')
+            m,e,g=('whalebone','deepVerdigris','oldKey') if side=='Bone' else ('pitchstone','fogSilver','oldKey')
             part('Ferry'+side+str(k),((k-3.5)*.58,0,.5 if side=='Bone' else -.5),'Ferry')
             hull(k,m,e,[.164,.201,.194,.202,.209,.215][k-1])
             model(m,e,g)

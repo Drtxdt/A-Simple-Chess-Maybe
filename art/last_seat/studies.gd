@@ -63,6 +63,7 @@ func bench() -> void:
 func run() -> void:
     if take.begins_with("bench"): await bench()
     elif take.begins_with("cuts"): await cuts()
+    elif take.begins_with("lineup") or take.begins_with("north") or take.begins_with("company") or take.begins_with("values"): await history()
     else: await actor()
     var report: Dictionary = {"scope":"Offline Godot source fixture, HUD disabled. No input or package assertions.",
         "base":"9fb320c + stagecraft study","take":take,"engine":Engine.get_version_info().string,
@@ -229,3 +230,142 @@ func cuts() -> void:
                 stock[j].mesh=load("res://assets/seat_art/mesh/Draft"+person+"ABC"[j]+".res") as ArrayMesh
                 stock[j].material_override=black() if style=="solid" else clay
             await shot(person+"_"+style,"A, B, C. Rough volume study. Constant stance within each cast.")
+
+func history() -> void:
+    var game: Node=(load("res://scenes/main.tscn") as PackedScene).instantiate()
+    root.add_child(game)
+    while game.booting: await process_frame
+    if not game.qa_mode:
+        quit(2)
+        return
+    var world: Node3D=game.get_node("World")
+    lens=game.camera
+    game.set_process(false)
+    game.profile.settings.overhead=false
+    game.hide_modal()
+    game.ui.hide()
+    game.audience.clear_table()
+    game.seats._prepare()
+    game.seats.panel.hide()
+    var stage: Node3D=world.get_node("SeatStage")
+    stage.set_process(false)
+    stage.hide()
+    if take.begins_with("values"):
+        await values(game,world,stage)
+    elif take.begins_with("company"):
+        for num in [7,8,9,10,11,12,13,15,16,17,18,19,21]:
+            var board:=SeatPositions.start(19 if num==21 else num)
+            game.board=board
+            game.apply_camera(false)
+            game.view.present(board)
+            stage.show_seat(num)
+            stage.set_obstacles(board)
+            stage.reveal(.0,-1)
+            await shot("table"+str(num),"Seat "+str(num)+" at rest")
+            if num!=17 and num!=19:
+                stage.look_at_square(19)
+                await shot("study"+str(num),"Reading a landing on square 19")
+    elif take.begins_with("north"):
+        for theme in ["hall","counter","death"]:
+            game.set_theme(theme)
+            game.board=ChessRules.from_fen("8/8/8/1K2B1P2/8/2qr1n2/8/8 b - - 0 1")
+            game.view.present(game.board)
+            var actor: Node3D=world.get_node("Caretaker" if theme=="counter" else "Opponent")
+            world.get_node("Opponent").visible=theme!="counter"
+            actor.show()
+            actor.set_process(false)
+            game.apply_camera(false)
+            await shot(theme,"Older room, standard lens")
+            var head:=actor.get_node("Head") as Node3D
+            lens.position=head.global_position+Vector3(.31,.291,1.861)
+            lens.look_at(head.global_position)
+            lens.fov=38.5
+            await shot(theme+"_face","Older room, face and shoulders")
+    else:
+        for theme in ["hall","ink","death"]:
+            game.set_theme(theme)
+            world.get_node("Opponent").hide()
+            world.get_node("Caretaker").hide()
+            game.board=ChessRules.from_fen("8/8/1KQRBNP1/8/8/1kqrbnp1/8/8 b - - 0 1")
+            game.view.present(game.board)
+            game.profile.settings.overhead=false
+            game.apply_camera(false)
+            await shot(theme,"Both sides, normal seated view")
+            var env: Environment=world.get_node("Environment").environment
+            lens.environment=env.duplicate()
+            lens.environment.adjustment_enabled=true
+            lens.environment.adjustment_saturation=0.
+            await shot(theme+"_gray","Same lens and light, no saturation")
+            lens.environment=env.duplicate()
+            lens.environment.tonemap_exposure=env.tonemap_exposure*.56
+            await shot(theme+"_dark","Same lens and light, 56% exposure")
+            lens.environment=null
+            game.profile.settings.overhead=true
+            game.apply_camera(false)
+            await shot(theme+"_over","Player overhead camera")
+            game.view.present(ChessRules.from_fen("8/8/8/8/1PNBRQK1/8/8/8 b - - 0 1"))
+            lens.position=Vector3(.0,.779,1.673)
+            lens.fov=40.
+            lens.look_at(Vector3(0,.242,.0))
+            await shot(theme+"_side","King to pawn at inspection size")
+            var isolated:=Node3D.new()
+            root.add_child(isolated)
+            var ink:=black()
+            var metrics: Dictionary={}
+            for square in game.view.pieces:
+                var p: Node3D=game.view.pieces[square]
+                var copy:=p.duplicate() as Node3D
+                isolated.add_child(copy)
+                copy.global_transform=p.global_transform
+                var bounds:=AABB()
+                var faces:=0
+                for mesh in copy.find_children("*","MeshInstance3D",true,false):
+                    mesh.material_override=ink
+                    faces+=mesh.mesh.get_faces().size()/3
+                    bounds=bounds.merge(mesh.transform*mesh.get_aabb())
+                metrics[absi(game.view.state.cells[square])]={
+                    "width":bounds.size.x*.79,"height":bounds.size.y*.79,"depth":bounds.size.z*.79,"triangles":faces}
+            world.hide()
+            lens.environment=neutral(Color.WHITE)
+            await shot(theme+"_cut","Silhouette only. Dimensions in board space, square side .54.")
+            shots[theme+"_cut"]["geometry_by_kind"]=metrics
+            lens.environment=null
+            isolated.free()
+            world.show()
+    game.seats.shutdown()
+    game.audience.shutdown()
+    game.counter.shutdown()
+
+## Squint study. Quarter linear 3D resolution removes grain while keeping
+## the primary shapes, practical sources, depth and plate exposure.
+func values(game: Node, world: Node3D, stage: Node3D) -> void:
+    var before := root.scaling_3d_scale
+    var alg := root.scaling_3d_mode
+    root.scaling_3d_mode=Viewport.SCALING_3D_MODE_BILINEAR
+    for num in [1,6,14,20,0]:
+        stage.clear_stage()
+        if num==1 or num==0:
+            game.set_theme("hall" if num==1 else "death")
+            world.get_node("Opponent").show()
+            world.get_node("Opponent").set_process(false)
+        else:
+            game.seats._prepare()
+            game.seats.panel.hide()
+            stage.show_seat(num)
+        game.board=ChessRules.from_fen("8/8/8/1K2B1P2/8/2qr1n2/8/8 b - - 0 1")
+        game.view.present(game.board)
+        game.apply_camera(false)
+        if num>1:
+            stage.set_obstacles(game.board)
+            stage.reveal(.0,-1)
+        var key: String={0:"death",1:"hall",6:"kitchen",14:"press",20:"guest"}[num]
+        lens.environment=world.get_node("Environment").environment.duplicate()
+        lens.environment.adjustment_enabled=true
+        lens.environment.adjustment_saturation=.0
+        root.scaling_3d_scale=.25
+        await shot(key+"_small","Gray study at one quarter of each 3D dimension")
+        root.scaling_3d_scale=before
+        await shot(key+"_gray","Gray study at the full 3D resolution")
+        lens.environment=null
+        await shot(key,"Production materials. Six pieces in the same positions.")
+    root.scaling_3d_mode=alg

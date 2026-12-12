@@ -1,0 +1,63 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "counter": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Older room, standard lens",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "dbd93f425e585576e433b55ff2c935ebb70d2459eed28da24adc28ab5cc940c2"
+    },
+    "counter_face": {
+      "camera": "[X: (0.986408, 0.0, -0.164313), Y: (-0.025048, 0.988313, -0.150368), Z: (0.162393, 0.15244, 0.97488), O: (0.31, 2.061, 0.225)]",
+      "description": "Older room, face and shoulders",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "32b69d6ad01130b76d4f9d08d68a7501cebb45740748af2315820397ef97a4ad"
+    },
+    "death": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Older room, standard lens",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "6021560b5b053325f1c606c711d8ae49988ded81f5454332a9f744aafa328c7b"
+    },
+    "death_face": {
+      "camera": "[X: (0.986408, 0.0, -0.164313), Y: (-0.025048, 0.988313, -0.150368), Z: (0.162393, 0.15244, 0.97488), O: (0.31, 2.061, 0.225)]",
+      "description": "Older room, face and shoulders",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "f4936a74da8b7006c67bdd17f79b57151ddd280243e0cef5c7b4aa68a2a59ef9"
+    },
+    "hall": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Older room, standard lens",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "5b364646cca06cf6dcb7c832ca7ae6a24723f1d90c7daa9c2d08c6aa7249172c"
+    },
+    "hall_face": {
+      "camera": "[X: (0.986408, 0.0, -0.164313), Y: (-0.025048, 0.988313, -0.150368), Z: (0.162393, 0.15244, 0.97488), O: (0.31, 2.061, 0.225)]",
+      "description": "Older room, face and shoulders",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "c927a42fbfe0b7166d1b340154407914d3cea752417810d47cd1c52b7453b5d6"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "northAfter2"
+}

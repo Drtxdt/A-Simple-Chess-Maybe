@@ -147,6 +147,9 @@ def face(key,r,h,skin,hair):
     if key=='Broker':
         for s in (-1,1):
             arc('char',(s*.098,-.109,z+.011),.086,.055,pi+.008,tau,.016)
+    headwear(key,r,h,hair,z)
+
+def headwear(key,r,h,hair,z):
     if key in ('Reader','Clock','Surveyor'):
         for sign in (-1,1):
             if key=='Surveyor' and sign<0: continue

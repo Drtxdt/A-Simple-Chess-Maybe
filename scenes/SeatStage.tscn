@@ -20,102 +20,109 @@
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CookTip.res" id="CookTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Parcel.res" id="Parcel"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Wrap.res" id="Wrap"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Soup.res" id="Soup"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSoup.res" id="TroupeSoup"]
 [ext_resource type="QuadMesh" path="res://assets/seat_art/mist.tres" id="mist"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cup.res" id="Cup"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCup.res" id="TroupeCup"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Steamer.res" id="Steamer"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Loaf.res" id="Loaf"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Lid.res" id="Lid"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Bite.res" id="Bite"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Crumb.res" id="Crumb"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyWall.res" id="SurveyWall"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorCoat.res" id="SurveyorCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorHead.res" id="SurveyorHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorJoint.res" id="SurveyorJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorUpper.res" id="SurveyorUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorFore.res" id="SurveyorFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorPalm.res" id="SurveyorPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorPhalanx.res" id="SurveyorPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SurveyorTip.res" id="SurveyorTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorCoat.res" id="TroupeSurveyorCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorHead.res" id="TroupeSurveyorHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorGlance.res" id="TroupeSurveyorGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorJoint.res" id="TroupeSurveyorJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorUpper.res" id="TroupeSurveyorUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorFore.res" id="TroupeSurveyorFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorPalm.res" id="TroupeSurveyorPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorPhalanx.res" id="TroupeSurveyorPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSurveyorTip.res" id="TroupeSurveyorTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FieldChart.res" id="FieldChart"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/MapLamp.res" id="MapLamp"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Crease.res" id="Crease"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Inlet.res" id="Inlet"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Outlet.res" id="Outlet"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Quay.res" id="Quay"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotCoat.res" id="PilotCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotHead.res" id="PilotHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotJoint.res" id="PilotJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotUpper.res" id="PilotUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotFore.res" id="PilotFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotPalm.res" id="PilotPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotPhalanx.res" id="PilotPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PilotTip.res" id="PilotTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotCoat.res" id="TroupePilotCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotHead.res" id="TroupePilotHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotGlance.res" id="TroupePilotGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotJoint.res" id="TroupePilotJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotUpper.res" id="TroupePilotUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotFore.res" id="TroupePilotFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotPalm.res" id="TroupePilotPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotPhalanx.res" id="TroupePilotPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePilotTip.res" id="TroupePilotTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BasketStone.res" id="BasketStone"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/DeepStone.res" id="DeepStone"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/MoonStone.res" id="MoonStone"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReedMark.res" id="ReedMark"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Foundry.res" id="Foundry"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderCoat.res" id="FounderCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderHead.res" id="FounderHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderJoint.res" id="FounderJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderUpper.res" id="FounderUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderFore.res" id="FounderFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderPalm.res" id="FounderPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderPhalanx.res" id="FounderPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FounderTip.res" id="FounderTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderCoat.res" id="TroupeFounderCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderHead.res" id="TroupeFounderHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderGlance.res" id="TroupeFounderGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderJoint.res" id="TroupeFounderJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderUpper.res" id="TroupeFounderUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderFore.res" id="TroupeFounderFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderPalm.res" id="TroupeFounderPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderPhalanx.res" id="TroupeFounderPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFounderTip.res" id="TroupeFounderTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WallWax.res" id="WallWax"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Metal.res" id="Metal"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Tongs.res" id="Tongs"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Regiment.res" id="Regiment"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitCoat.res" id="RecruitCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitHead.res" id="RecruitHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitJoint.res" id="RecruitJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitUpper.res" id="RecruitUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitFore.res" id="RecruitFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitPalm.res" id="RecruitPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitPhalanx.res" id="RecruitPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/RecruitTip.res" id="RecruitTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitCoat.res" id="TroupeRecruitCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitHead.res" id="TroupeRecruitHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitGlance.res" id="TroupeRecruitGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitJoint.res" id="TroupeRecruitJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitUpper.res" id="TroupeRecruitUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitFore.res" id="TroupeRecruitFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitPalm.res" id="TroupeRecruitPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitPhalanx.res" id="TroupeRecruitPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRecruitTip.res" id="TroupeRecruitTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Token.res" id="Token"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/InkMark.res" id="InkMark"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Rivet.res" id="Rivet"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Wall.res" id="Wall"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PromiseBackdrop.res" id="PromiseBackdrop"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerCoat.res" id="BrokerCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerHead.res" id="BrokerHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerJoint.res" id="BrokerJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerUpper.res" id="BrokerUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerFore.res" id="BrokerFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerPalm.res" id="BrokerPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerPhalanx.res" id="BrokerPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BrokerTip.res" id="BrokerTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerCoat.res" id="TroupeBrokerCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerHead.res" id="TroupeBrokerHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerGlance.res" id="TroupeBrokerGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerJoint.res" id="TroupeBrokerJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerUpper.res" id="TroupeBrokerUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerFore.res" id="TroupeBrokerFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerPalm.res" id="TroupeBrokerPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerPhalanx.res" id="TroupeBrokerPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeBrokerTip.res" id="TroupeBrokerTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WagerCup.res" id="WagerCup"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Coin.res" id="Coin"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SealNotice.res" id="SealNotice"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSealNotice.res" id="TroupeSealNotice"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Tower.res" id="Tower"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockCoat.res" id="ClockCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockHead.res" id="ClockHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockJoint.res" id="ClockJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockUpper.res" id="ClockUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockFore.res" id="ClockFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockPalm.res" id="ClockPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockPhalanx.res" id="ClockPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ClockTip.res" id="ClockTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockCoat.res" id="TroupeClockCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockHead.res" id="TroupeClockHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockGlance.res" id="TroupeClockGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockJoint.res" id="TroupeClockJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockUpper.res" id="TroupeClockUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockFore.res" id="TroupeClockFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockPalm.res" id="TroupeClockPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockPhalanx.res" id="TroupeClockPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeClockTip.res" id="TroupeClockTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Hand.res" id="Hand"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Bob.res" id="Bob"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Gear.res" id="Gear"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Stopper.res" id="Stopper"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Runner.res" id="Runner"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Library.res" id="Library"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderCoat.res" id="ReaderCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderHead.res" id="ReaderHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderJoint.res" id="ReaderJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderUpper.res" id="ReaderUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderFore.res" id="ReaderFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderPalm.res" id="ReaderPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderPhalanx.res" id="ReaderPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReaderTip.res" id="ReaderTip"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ManualPage.res" id="ManualPage"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderCoat.res" id="TroupeReaderCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderHead.res" id="TroupeReaderHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderGlance.res" id="TroupeReaderGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderJoint.res" id="TroupeReaderJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderUpper.res" id="TroupeReaderUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderFore.res" id="TroupeReaderFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderPalm.res" id="TroupeReaderPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderPhalanx.res" id="TroupeReaderPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReaderTip.res" id="TroupeReaderTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeManualPage.res" id="TroupeManualPage"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Graphite.res" id="Graphite"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Impression.res" id="Impression"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/BinderCoat.res" id="BinderCoat"]
@@ -144,75 +151,78 @@
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignRemove.res" id="SignRemove"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SignHome.res" id="SignHome"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CarbonBlue.res" id="CarbonBlue"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Keeper.res" id="Keeper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KeeperSleeve.res" id="KeeperSleeve"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKeeper.res" id="TroupeKeeper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKeeperSleeve.res" id="TroupeKeeperSleeve"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Fibre.res" id="Fibre"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/School.res" id="School"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildCoat.res" id="ChildCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildHead.res" id="ChildHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildJoint.res" id="ChildJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildUpper.res" id="ChildUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildFore.res" id="ChildFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildPalm.res" id="ChildPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildPhalanx.res" id="ChildPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ChildTip.res" id="ChildTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildCoat.res" id="TroupeChildCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildHead.res" id="TroupeChildHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildGlance.res" id="TroupeChildGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildJoint.res" id="TroupeChildJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildUpper.res" id="TroupeChildUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildFore.res" id="TroupeChildFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildPalm.res" id="TroupeChildPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildPhalanx.res" id="TroupeChildPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeChildTip.res" id="TroupeChildTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GuardBoot.res" id="GuardBoot"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrimerBoard.res" id="PrimerBoard"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PrimerLeaf.res" id="PrimerLeaf"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupePrimerLeaf.res" id="TroupePrimerLeaf"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Indent.res" id="Indent"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Gate.res" id="Gate"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Door.res" id="Door"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderCoat.res" id="ElderCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderHead.res" id="ElderHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderJoint.res" id="ElderJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderUpper.res" id="ElderUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderFore.res" id="ElderFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderPalm.res" id="ElderPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderPhalanx.res" id="ElderPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ElderTip.res" id="ElderTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderCoat.res" id="TroupeElderCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderHead.res" id="TroupeElderHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderGlance.res" id="TroupeElderGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderJoint.res" id="TroupeElderJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderUpper.res" id="TroupeElderUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderFore.res" id="TroupeElderFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderPalm.res" id="TroupeElderPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderPhalanx.res" id="TroupeElderPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeElderTip.res" id="TroupeElderTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WatchFlag.res" id="WatchFlag"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Warrant.res" id="Warrant"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWarrant.res" id="TroupeWarrant"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Chamber.res" id="Chamber"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Ledger.res" id="Ledger"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Stamp.res" id="Stamp"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Wax.res" id="Wax"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeLedger.res" id="TroupeLedger"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeStamp.res" id="TroupeStamp"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWax.res" id="TroupeWax"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Throne.res" id="Throne"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/GiltLinen.res" id="GiltLinen"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/ReservedCup.res" id="ReservedCup"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/OwnerCup.res" id="OwnerCup"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeReservedCup.res" id="TroupeReservedCup"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeOwnerCup.res" id="TroupeOwnerCup"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Meal.res" id="Meal"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/NameTag.res" id="NameTag"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeNameTag.res" id="TroupeNameTag"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/DampSeal.res" id="DampSeal"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/SaltDish.res" id="SaltDish"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FlipPage.res" id="FlipPage"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/LeafPress.res" id="LeafPress"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeFlipPage.res" id="TroupeFlipPage"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeLeafPress.res" id="TroupeLeafPress"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Fanfare.res" id="Fanfare"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingCoat.res" id="KingCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingHead.res" id="KingHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingJoint.res" id="KingJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingUpper.res" id="KingUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingFore.res" id="KingFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingPalm.res" id="KingPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingPhalanx.res" id="KingPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingTip.res" id="KingTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingCoat.res" id="TroupeKingCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingHead.res" id="TroupeKingHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingGlance.res" id="TroupeKingGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingJoint.res" id="TroupeKingJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingUpper.res" id="TroupeKingUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingFore.res" id="TroupeKingFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingPalm.res" id="TroupeKingPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingPhalanx.res" id="TroupeKingPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeKingTip.res" id="TroupeKingTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Coronet.res" id="Coronet"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Garrison.res" id="Garrison"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff0.res" id="Cuff0"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer0.res" id="Signer0"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff1.res" id="Cuff1"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer1.res" id="Signer1"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff2.res" id="Cuff2"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer2.res" id="Signer2"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff3.res" id="Cuff3"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer3.res" id="Signer3"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff4.res" id="Cuff4"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer4.res" id="Signer4"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff5.res" id="Cuff5"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer5.res" id="Signer5"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff6.res" id="Cuff6"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer6.res" id="Signer6"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff7.res" id="Cuff7"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer7.res" id="Signer7"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff0.res" id="TroupeCuff0"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner0.res" id="TroupeSigner0"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff1.res" id="TroupeCuff1"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner1.res" id="TroupeSigner1"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff2.res" id="TroupeCuff2"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner2.res" id="TroupeSigner2"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff3.res" id="TroupeCuff3"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner3.res" id="TroupeSigner3"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff4.res" id="TroupeCuff4"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner4.res" id="TroupeSigner4"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff5.res" id="TroupeCuff5"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner5.res" id="TroupeSigner5"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff6.res" id="TroupeCuff6"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner6.res" id="TroupeSigner6"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff7.res" id="TroupeCuff7"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner7.res" id="TroupeSigner7"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Mooring.res" id="Mooring"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerCoat.res" id="CallerCoat"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerHead.res" id="CallerHead"]
@@ -225,22 +235,23 @@
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/CallerTip.res" id="CallerTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TossedGlove.res" id="TossedGlove"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/KingIndent.res" id="KingIndent"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Ticket.res" id="Ticket"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessCoat.res" id="WitnessCoat"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessHead.res" id="WitnessHead"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessJoint.res" id="WitnessJoint"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessUpper.res" id="WitnessUpper"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessFore.res" id="WitnessFore"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessPalm.res" id="WitnessPalm"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessPhalanx.res" id="WitnessPhalanx"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/WitnessTip.res" id="WitnessTip"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeTicket.res" id="TroupeTicket"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessCoat.res" id="TroupeWitnessCoat"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessHead.res" id="TroupeWitnessHead"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessGlance.res" id="TroupeWitnessGlance"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessJoint.res" id="TroupeWitnessJoint"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessUpper.res" id="TroupeWitnessUpper"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessFore.res" id="TroupeWitnessFore"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessPalm.res" id="TroupeWitnessPalm"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessPhalanx.res" id="TroupeWitnessPhalanx"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeWitnessTip.res" id="TroupeWitnessTip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/InviteSlip.res" id="InviteSlip"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signature.res" id="Signature"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Drip.res" id="Drip"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Rota.res" id="Rota"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeRota.res" id="TroupeRota"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Rest.res" id="Rest"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Cuff8.res" id="Cuff8"]
-[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/Signer8.res" id="Signer8"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeCuff8.res" id="TroupeCuff8"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/TroupeSigner8.res" id="TroupeSigner8"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PalmInk.res" id="PalmInk"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/PaleHall.res" id="PaleHall"]
 [ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FirstPawn.res" id="FirstPawn"]
@@ -518,8 +529,8 @@ material_override = ExtResource("surface")
 
 [node name="Soup" type="MeshInstance3D" parent="Kitchen"]
 position = Vector3(1.319000, 0.093000, 0.115000)
-mesh = ExtResource("Soup")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSoup")
+material_override = ExtResource("workwear")
 
 [node name="Steam" type="Node3D" parent="Kitchen/Soup"]
 position = Vector3(0.000000, 0.135000, 0.000000)
@@ -554,8 +565,8 @@ instance_shader_parameters/phase = 8.16
 
 [node name="Cup" type="MeshInstance3D" parent="Kitchen"]
 position = Vector3(1.323000, 0.094000, -0.431000)
-mesh = ExtResource("Cup")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCup")
+material_override = ExtResource("workwear")
 
 [node name="Basket" type="MeshInstance3D" parent="Kitchen"]
 mesh = ExtResource("Steamer")
@@ -729,180 +740,188 @@ mesh = ExtResource("SurveyWall")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.593,0.542,0.486,0.025)
+instance_shader_parameters/flame = 0.535
+
 [node name="Visitor" type="Node3D" parent="Room7"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Surveyor"
 
 [node name="Body" type="MeshInstance3D" parent="Room7/Visitor"]
-mesh = ExtResource("SurveyorCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room7/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("SurveyorHead")
-material_override = ExtResource("surface")
+position = Vector3(0.036000, 1.669000, 0.111000)
+mesh = ExtResource("TroupeSurveyorHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room7/Visitor/Head"]
+mesh = ExtResource("TroupeSurveyorGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room7/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room7/Visitor/West"]
-mesh = ExtResource("SurveyorJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room7/Visitor/West"]
-mesh = ExtResource("SurveyorUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room7/Visitor/West"]
-mesh = ExtResource("SurveyorFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room7/Visitor/West"]
-mesh = ExtResource("SurveyorPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room7/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room7/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room7/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room7/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room7/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room7/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room7/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room7/Visitor/East"]
-mesh = ExtResource("SurveyorJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room7/Visitor/East"]
-mesh = ExtResource("SurveyorUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room7/Visitor/East"]
-mesh = ExtResource("SurveyorFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room7/Visitor/East"]
-mesh = ExtResource("SurveyorPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room7/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room7/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room7/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room7/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room7/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room7/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("SurveyorPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room7/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("SurveyorTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSurveyorTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Map-1" type="MeshInstance3D" parent="Room7"]
@@ -975,174 +994,179 @@ scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Pilot"
 
 [node name="Body" type="MeshInstance3D" parent="Room8/Visitor"]
-mesh = ExtResource("PilotCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room8/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("PilotHead")
-material_override = ExtResource("surface")
+position = Vector3(-0.038000, 1.638000, 0.082000)
+mesh = ExtResource("TroupePilotHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room8/Visitor/Head"]
+mesh = ExtResource("TroupePilotGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room8/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room8/Visitor/West"]
-mesh = ExtResource("PilotJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room8/Visitor/West"]
-mesh = ExtResource("PilotUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room8/Visitor/West"]
-mesh = ExtResource("PilotFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room8/Visitor/West"]
-mesh = ExtResource("PilotPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room8/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room8/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room8/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room8/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room8/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room8/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room8/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room8/Visitor/East"]
-mesh = ExtResource("PilotJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room8/Visitor/East"]
-mesh = ExtResource("PilotUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room8/Visitor/East"]
-mesh = ExtResource("PilotFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room8/Visitor/East"]
-mesh = ExtResource("PilotPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room8/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room8/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room8/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room8/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room8/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room8/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("PilotPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room8/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("PilotTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePilotTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Bowl-1" type="MeshInstance3D" parent="Room8"]
@@ -1300,180 +1324,188 @@ mesh = ExtResource("Foundry")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.639,0.427,0.34,0.036)
+instance_shader_parameters/flame = 0.532
+
 [node name="Visitor" type="Node3D" parent="Room9"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Founder"
 
 [node name="Body" type="MeshInstance3D" parent="Room9/Visitor"]
-mesh = ExtResource("FounderCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room9/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("FounderHead")
-material_override = ExtResource("surface")
+position = Vector3(0.019000, 1.585000, 0.156000)
+mesh = ExtResource("TroupeFounderHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room9/Visitor/Head"]
+mesh = ExtResource("TroupeFounderGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room9/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room9/Visitor/West"]
-mesh = ExtResource("FounderJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room9/Visitor/West"]
-mesh = ExtResource("FounderUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room9/Visitor/West"]
-mesh = ExtResource("FounderFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room9/Visitor/West"]
-mesh = ExtResource("FounderPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room9/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room9/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room9/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room9/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room9/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room9/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room9/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room9/Visitor/East"]
-mesh = ExtResource("FounderJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room9/Visitor/East"]
-mesh = ExtResource("FounderUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room9/Visitor/East"]
-mesh = ExtResource("FounderFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room9/Visitor/East"]
-mesh = ExtResource("FounderPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room9/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room9/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room9/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room9/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room9/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room9/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("FounderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room9/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("FounderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFounderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Mould0" type="MeshInstance3D" parent="Room9"]
@@ -1567,180 +1599,188 @@ mesh = ExtResource("Regiment")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.593,0.542,0.486,0.025)
+instance_shader_parameters/flame = 0.535
+
 [node name="Visitor" type="Node3D" parent="Room10"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Recruit"
 
 [node name="Body" type="MeshInstance3D" parent="Room10/Visitor"]
-mesh = ExtResource("RecruitCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room10/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("RecruitHead")
-material_override = ExtResource("surface")
+position = Vector3(-0.052000, 1.657000, 0.069000)
+mesh = ExtResource("TroupeRecruitHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room10/Visitor/Head"]
+mesh = ExtResource("TroupeRecruitGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room10/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room10/Visitor/West"]
-mesh = ExtResource("RecruitJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room10/Visitor/West"]
-mesh = ExtResource("RecruitUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room10/Visitor/West"]
-mesh = ExtResource("RecruitFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room10/Visitor/West"]
-mesh = ExtResource("RecruitPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room10/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room10/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room10/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room10/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room10/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room10/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room10/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room10/Visitor/East"]
-mesh = ExtResource("RecruitJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room10/Visitor/East"]
-mesh = ExtResource("RecruitUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room10/Visitor/East"]
-mesh = ExtResource("RecruitFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room10/Visitor/East"]
-mesh = ExtResource("RecruitPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room10/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room10/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room10/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room10/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room10/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room10/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("RecruitPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room10/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("RecruitTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRecruitTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Name0" type="MeshInstance3D" parent="Room10"]
@@ -2082,180 +2122,188 @@ mesh = ExtResource("PromiseBackdrop")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.593,0.542,0.486,0.025)
+instance_shader_parameters/flame = 0.535
+
 [node name="Visitor" type="Node3D" parent="Room11"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Broker"
 
 [node name="Body" type="MeshInstance3D" parent="Room11/Visitor"]
-mesh = ExtResource("BrokerCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room11/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("BrokerHead")
-material_override = ExtResource("surface")
+position = Vector3(0.049000, 1.614000, 0.059000)
+mesh = ExtResource("TroupeBrokerHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room11/Visitor/Head"]
+mesh = ExtResource("TroupeBrokerGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room11/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room11/Visitor/West"]
-mesh = ExtResource("BrokerJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room11/Visitor/West"]
-mesh = ExtResource("BrokerUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room11/Visitor/West"]
-mesh = ExtResource("BrokerFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room11/Visitor/West"]
-mesh = ExtResource("BrokerPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room11/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room11/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room11/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room11/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room11/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room11/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room11/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room11/Visitor/East"]
-mesh = ExtResource("BrokerJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room11/Visitor/East"]
-mesh = ExtResource("BrokerUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room11/Visitor/East"]
-mesh = ExtResource("BrokerFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room11/Visitor/East"]
-mesh = ExtResource("BrokerPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room11/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room11/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room11/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room11/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room11/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room11/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("BrokerPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room11/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("BrokerTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeBrokerTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Cup-1" type="MeshInstance3D" parent="Room11"]
@@ -2268,8 +2316,8 @@ material_override = ExtResource("surface")
 
 [node name="Note-1" type="MeshInstance3D" parent="Room11"]
 position = Vector3(-1.310000, 0.099000, 0.118000)
-mesh = ExtResource("SealNotice")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSealNotice")
+material_override = ExtResource("workwear")
 
 [node name="Lustre-1" type="OmniLight3D" parent="Room11"]
 position = Vector3(-2.124000, 0.923000, -2.514000)
@@ -2287,8 +2335,8 @@ material_override = ExtResource("surface")
 
 [node name="Note1" type="MeshInstance3D" parent="Room11"]
 position = Vector3(1.310000, 0.099000, 0.118000)
-mesh = ExtResource("SealNotice")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSealNotice")
+material_override = ExtResource("workwear")
 
 [node name="Lustre1" type="OmniLight3D" parent="Room11"]
 position = Vector3(2.124000, 0.923000, -2.514000)
@@ -2304,180 +2352,188 @@ mesh = ExtResource("Tower")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.451,0.593,0.637,0.021)
+instance_shader_parameters/flame = 0.493
+
 [node name="Visitor" type="Node3D" parent="Room12"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Clock"
 
 [node name="Body" type="MeshInstance3D" parent="Room12/Visitor"]
-mesh = ExtResource("ClockCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room12/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("ClockHead")
-material_override = ExtResource("surface")
+position = Vector3(-0.009000, 1.699000, 0.057000)
+mesh = ExtResource("TroupeClockHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room12/Visitor/Head"]
+mesh = ExtResource("TroupeClockGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room12/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room12/Visitor/West"]
-mesh = ExtResource("ClockJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room12/Visitor/West"]
-mesh = ExtResource("ClockUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room12/Visitor/West"]
-mesh = ExtResource("ClockFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room12/Visitor/West"]
-mesh = ExtResource("ClockPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room12/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room12/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room12/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room12/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room12/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room12/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room12/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room12/Visitor/East"]
-mesh = ExtResource("ClockJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room12/Visitor/East"]
-mesh = ExtResource("ClockUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room12/Visitor/East"]
-mesh = ExtResource("ClockFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room12/Visitor/East"]
-mesh = ExtResource("ClockPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room12/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room12/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room12/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room12/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room12/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room12/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ClockPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room12/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ClockTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeClockTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Hand-1" type="MeshInstance3D" parent="Room12"]
@@ -2544,193 +2600,201 @@ mesh = ExtResource("Library")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.594,0.468,0.386,0.042)
+instance_shader_parameters/flame = 0.411
+
 [node name="Visitor" type="Node3D" parent="Room13"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Reader"
 
 [node name="Body" type="MeshInstance3D" parent="Room13/Visitor"]
-mesh = ExtResource("ReaderCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room13/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("ReaderHead")
-material_override = ExtResource("surface")
+position = Vector3(0.065000, 1.628000, 0.197000)
+mesh = ExtResource("TroupeReaderHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room13/Visitor/Head"]
+mesh = ExtResource("TroupeReaderGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room13/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room13/Visitor/West"]
-mesh = ExtResource("ReaderJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room13/Visitor/West"]
-mesh = ExtResource("ReaderUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room13/Visitor/West"]
-mesh = ExtResource("ReaderFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room13/Visitor/West"]
-mesh = ExtResource("ReaderPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room13/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room13/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room13/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room13/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room13/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room13/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room13/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room13/Visitor/East"]
-mesh = ExtResource("ReaderJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room13/Visitor/East"]
-mesh = ExtResource("ReaderUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room13/Visitor/East"]
-mesh = ExtResource("ReaderFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room13/Visitor/East"]
-mesh = ExtResource("ReaderPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room13/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room13/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room13/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room13/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room13/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room13/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ReaderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room13/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ReaderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReaderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="PageA" type="MeshInstance3D" parent="Room13"]
-mesh = ExtResource("ManualPage")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeManualPage")
+material_override = ExtResource("workwear")
 
 [node name="PageB" type="MeshInstance3D" parent="Room13"]
-mesh = ExtResource("ManualPage")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeManualPage")
+material_override = ExtResource("workwear")
 
 [node name="PageC" type="MeshInstance3D" parent="Room13"]
-mesh = ExtResource("ManualPage")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeManualPage")
+material_override = ExtResource("workwear")
 
 [node name="Pencil" type="MeshInstance3D" parent="Room13"]
 mesh = ExtResource("Graphite")
@@ -3236,18 +3300,18 @@ cast_shadow = 0
 visible = false
 
 [node name="Writ" type="MeshInstance3D" parent="Room14/Contract"]
-mesh = ExtResource("Keeper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeper")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Upper" type="MeshInstance3D" parent="Room14/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Sleeve" type="MeshInstance3D" parent="Room14/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Fibre" type="Node3D" parent="Room14/Contract"]
@@ -3341,180 +3405,188 @@ mesh = ExtResource("School")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.593,0.542,0.486,0.025)
+instance_shader_parameters/flame = 0.535
+
 [node name="Visitor" type="Node3D" parent="Room15"]
 position = Vector3(0.000000, 0.069000, -1.623000)
 scale = Vector3(0.756000, 0.756000, 0.756000)
 metadata/portrait = &"Child"
 
 [node name="Body" type="MeshInstance3D" parent="Room15/Visitor"]
-mesh = ExtResource("ChildCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room15/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("ChildHead")
-material_override = ExtResource("surface")
+position = Vector3(-0.037000, 1.591000, 0.148000)
+mesh = ExtResource("TroupeChildHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room15/Visitor/Head"]
+mesh = ExtResource("TroupeChildGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room15/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room15/Visitor/West"]
-mesh = ExtResource("ChildJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room15/Visitor/West"]
-mesh = ExtResource("ChildUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room15/Visitor/West"]
-mesh = ExtResource("ChildFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room15/Visitor/West"]
-mesh = ExtResource("ChildPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room15/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room15/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room15/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room15/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room15/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room15/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room15/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room15/Visitor/East"]
-mesh = ExtResource("ChildJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room15/Visitor/East"]
-mesh = ExtResource("ChildUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room15/Visitor/East"]
-mesh = ExtResource("ChildFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room15/Visitor/East"]
-mesh = ExtResource("ChildPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room15/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room15/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room15/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room15/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room15/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room15/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ChildPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room15/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ChildTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeChildTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Boot-1" type="MeshInstance3D" parent="Room15"]
@@ -3550,8 +3622,8 @@ mesh = ExtResource("PrimerBoard")
 material_override = ExtResource("surface")
 
 [node name="Leaf" type="MeshInstance3D" parent="Room15/Primer"]
-mesh = ExtResource("PrimerLeaf")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePrimerLeaf")
+material_override = ExtResource("workwear")
 
 [node name="Indent" type="MeshInstance3D" parent="Room15/Primer/Leaf"]
 mesh = ExtResource("Indent")
@@ -3668,18 +3740,18 @@ cast_shadow = 0
 visible = false
 
 [node name="Writ" type="MeshInstance3D" parent="Room15/Contract"]
-mesh = ExtResource("Keeper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeper")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Upper" type="MeshInstance3D" parent="Room15/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Sleeve" type="MeshInstance3D" parent="Room15/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Fibre" type="Node3D" parent="Room15/Contract"]
@@ -3807,174 +3879,179 @@ scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Elder"
 
 [node name="Body" type="MeshInstance3D" parent="Room16/Visitor"]
-mesh = ExtResource("ElderCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room16/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("ElderHead")
-material_override = ExtResource("surface")
+position = Vector3(0.081000, 1.577000, 0.219000)
+mesh = ExtResource("TroupeElderHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room16/Visitor/Head"]
+mesh = ExtResource("TroupeElderGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room16/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room16/Visitor/West"]
-mesh = ExtResource("ElderJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room16/Visitor/West"]
-mesh = ExtResource("ElderUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room16/Visitor/West"]
-mesh = ExtResource("ElderFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room16/Visitor/West"]
-mesh = ExtResource("ElderPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room16/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room16/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room16/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room16/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room16/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room16/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room16/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room16/Visitor/East"]
-mesh = ExtResource("ElderJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room16/Visitor/East"]
-mesh = ExtResource("ElderUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room16/Visitor/East"]
-mesh = ExtResource("ElderFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room16/Visitor/East"]
-mesh = ExtResource("ElderPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room16/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room16/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room16/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room16/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room16/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room16/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("ElderPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room16/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("ElderTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeElderTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Banner" type="MeshInstance3D" parent="Room16"]
@@ -3983,8 +4060,8 @@ material_override = ExtResource("surface")
 
 [node name="Paper" type="MeshInstance3D" parent="Room16"]
 position = Vector3(-1.302000, 0.096000, -0.244000)
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Contract" type="Node3D" parent="Room16"]
 
@@ -4096,18 +4173,18 @@ cast_shadow = 0
 visible = false
 
 [node name="Writ" type="MeshInstance3D" parent="Room16/Contract"]
-mesh = ExtResource("Keeper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeper")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Upper" type="MeshInstance3D" parent="Room16/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Sleeve" type="MeshInstance3D" parent="Room16/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Fibre" type="Node3D" parent="Room16/Contract"]
@@ -4201,9 +4278,12 @@ mesh = ExtResource("Chamber")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.593,0.542,0.486,0.025)
+instance_shader_parameters/flame = 0.535
+
 [node name="Tome-1" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Ledger")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeLedger")
+material_override = ExtResource("workwear")
 
 [node name="Lamp-1" type="OmniLight3D" parent="Room17"]
 position = Vector3(-2.147000, 1.612000, -1.972000)
@@ -4212,8 +4292,8 @@ light_energy = 1.228
 omni_range = 3.913
 
 [node name="Tome1" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Ledger")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeLedger")
+material_override = ExtResource("workwear")
 
 [node name="Lamp1" type="OmniLight3D" parent="Room17"]
 position = Vector3(2.147000, 1.612000, -1.972000)
@@ -4222,77 +4302,77 @@ light_energy = 1.228
 omni_range = 3.913
 
 [node name="Seal" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Stamp")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeStamp")
+material_override = ExtResource("workwear")
 
 [node name="Addendum" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Wax" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Wax")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWax")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Slip0" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip1" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip2" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip3" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip4" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip5" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip6" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip7" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip8" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip9" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip10" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip11" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip12" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip13" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Slip14" type="MeshInstance3D" parent="Room17"]
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Contract" type="Node3D" parent="Room17"]
 
@@ -4404,18 +4484,18 @@ cast_shadow = 0
 visible = false
 
 [node name="Writ" type="MeshInstance3D" parent="Room17/Contract"]
-mesh = ExtResource("Keeper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeper")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Upper" type="MeshInstance3D" parent="Room17/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Sleeve" type="MeshInstance3D" parent="Room17/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Fibre" type="Node3D" parent="Room17/Contract"]
@@ -4548,13 +4628,13 @@ material_override = ExtResource("surface")
 
 [node name="Reserve" type="MeshInstance3D" parent="Dinner"]
 position = Vector3(-0.572000, 0.114000, -0.339000)
-mesh = ExtResource("ReservedCup")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReservedCup")
+material_override = ExtResource("workwear")
 
 [node name="Cup" type="MeshInstance3D" parent="Dinner"]
 position = Vector3(0.572000, 0.114000, 0.339000)
-mesh = ExtResource("OwnerCup")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeOwnerCup")
+material_override = ExtResource("workwear")
 
 [node name="Dinner" type="MeshInstance3D" parent="Dinner"]
 mesh = ExtResource("Meal")
@@ -4562,8 +4642,8 @@ material_override = ExtResource("surface")
 
 [node name="Invitation" type="MeshInstance3D" parent="Dinner"]
 position = Vector3(0.000000, 0.121000, -0.122000)
-mesh = ExtResource("NameTag")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeNameTag")
+material_override = ExtResource("workwear")
 
 [node name="Seal" type="MeshInstance3D" parent="Dinner"]
 position = Vector3(-0.572000, 0.120000, -0.339000)
@@ -4577,8 +4657,8 @@ material_override = ExtResource("surface")
 
 [node name="Soup" type="MeshInstance3D" parent="Dinner"]
 position = Vector3(0.000000, 0.144000, -0.794000)
-mesh = ExtResource("Soup")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSoup")
+material_override = ExtResource("workwear")
 
 [node name="Steam" type="Node3D" parent="Dinner/Soup"]
 position = Vector3(0.000000, 0.135000, 0.000000)
@@ -4629,27 +4709,27 @@ scale = Vector3(0.803, 1.0, 0.92)
 
 [node name="Last" type="MeshInstance3D" parent="Dinner/Book"]
 position = Vector3(0.000000, 0.086000, 0.000000)
-mesh = ExtResource("FlipPage")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeFlipPage")
+material_override = ExtResource("workwear")
 
 [node name="Today" type="MeshInstance3D" parent="Dinner/Book"]
 position = Vector3(-0.246000, 0.006000, 0.000000)
-mesh = ExtResource("LeafPress")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeLeafPress")
+material_override = ExtResource("workwear")
 
 [node name="Tomorrow" type="MeshInstance3D" parent="Dinner/Book"]
 position = Vector3(0.247000, 0.006000, 0.000000)
-mesh = ExtResource("LeafPress")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeLeafPress")
+material_override = ExtResource("workwear")
 
 [node name="Ink" type="MeshInstance3D" parent="Dinner/Book"]
 position = Vector3(0.363000, 0.076000, 0.107000)
-mesh = ExtResource("Wax")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWax")
+material_override = ExtResource("workwear")
 
 [node name="Stamp" type="MeshInstance3D" parent="Dinner/Book"]
-mesh = ExtResource("Stamp")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeStamp")
+material_override = ExtResource("workwear")
 
 [node name="Watermark" type="MeshInstance3D" parent="Dinner/Book"]
 position = Vector3(0.096000, 0.071000, -0.091000)
@@ -4769,18 +4849,18 @@ cast_shadow = 0
 visible = false
 
 [node name="Writ" type="MeshInstance3D" parent="Room18/Contract"]
-mesh = ExtResource("Keeper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeper")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Upper" type="MeshInstance3D" parent="Room18/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Sleeve" type="MeshInstance3D" parent="Room18/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Fibre" type="Node3D" parent="Room18/Contract"]
@@ -4871,180 +4951,188 @@ mesh = ExtResource("Fanfare")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.44,0.379,0.327,0.061)
+instance_shader_parameters/flame = 0.52
+
 [node name="Visitor" type="Node3D" parent="Room18"]
 position = Vector3(0.000000, 0.000000, -1.690000)
 scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"King"
 
 [node name="Body" type="MeshInstance3D" parent="Room18/Visitor"]
-mesh = ExtResource("KingCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room18/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("KingHead")
-material_override = ExtResource("surface")
+position = Vector3(-0.022000, 1.652000, 0.058000)
+mesh = ExtResource("TroupeKingHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room18/Visitor/Head"]
+mesh = ExtResource("TroupeKingGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room18/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room18/Visitor/West"]
-mesh = ExtResource("KingJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room18/Visitor/West"]
-mesh = ExtResource("KingUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room18/Visitor/West"]
-mesh = ExtResource("KingFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room18/Visitor/West"]
-mesh = ExtResource("KingPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room18/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room18/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room18/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room18/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room18/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room18/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room18/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room18/Visitor/East"]
-mesh = ExtResource("KingJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room18/Visitor/East"]
-mesh = ExtResource("KingUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room18/Visitor/East"]
-mesh = ExtResource("KingFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room18/Visitor/East"]
-mesh = ExtResource("KingPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room18/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room18/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room18/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room18/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room18/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room18/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("KingPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room18/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("KingTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKingTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Throne" type="MeshInstance3D" parent="Room18"]
@@ -5060,8 +5148,8 @@ material_override = ExtResource("surface")
 
 [node name="Stamp" type="MeshInstance3D" parent="Room18"]
 position = Vector3(1.310000, 0.093000, -0.341000)
-mesh = ExtResource("Stamp")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeStamp")
+material_override = ExtResource("workwear")
 
 [node name="Star-1" type="OmniLight3D" parent="Room18"]
 position = Vector3(-1.572000, 1.618000, -2.178000)
@@ -5188,18 +5276,18 @@ cast_shadow = 0
 visible = false
 
 [node name="Writ" type="MeshInstance3D" parent="Room19/Contract"]
-mesh = ExtResource("Keeper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeper")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Upper" type="MeshInstance3D" parent="Room19/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Sleeve" type="MeshInstance3D" parent="Room19/Contract"]
-mesh = ExtResource("KeeperSleeve")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeKeeperSleeve")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Fibre" type="Node3D" parent="Room19/Contract"]
@@ -5290,71 +5378,74 @@ mesh = ExtResource("Garrison")
 material_override = ExtResource("surface")
 cast_shadow = 0
 
+instance_shader_parameters/finish_tint = Vector4(0.718,0.697,0.719,0.069)
+instance_shader_parameters/flame = 0.412
+
 [node name="Hands" type="Node3D" parent="Room19"]
 
 [node name="Arm0" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff0")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff0")
+material_override = ExtResource("workwear")
 
 [node name="Tip0" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer0")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner0")
+material_override = ExtResource("workwear")
 
 [node name="Arm1" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff1")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff1")
+material_override = ExtResource("workwear")
 
 [node name="Tip1" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer1")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner1")
+material_override = ExtResource("workwear")
 
 [node name="Arm2" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff2")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff2")
+material_override = ExtResource("workwear")
 
 [node name="Tip2" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer2")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner2")
+material_override = ExtResource("workwear")
 
 [node name="Arm3" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff3")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff3")
+material_override = ExtResource("workwear")
 
 [node name="Tip3" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer3")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner3")
+material_override = ExtResource("workwear")
 
 [node name="Arm4" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff4")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff4")
+material_override = ExtResource("workwear")
 
 [node name="Tip4" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer4")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner4")
+material_override = ExtResource("workwear")
 
 [node name="Arm5" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff5")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff5")
+material_override = ExtResource("workwear")
 
 [node name="Tip5" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer5")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner5")
+material_override = ExtResource("workwear")
 
 [node name="Arm6" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff6")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff6")
+material_override = ExtResource("workwear")
 
 [node name="Tip6" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer6")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner6")
+material_override = ExtResource("workwear")
 
 [node name="Arm7" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Cuff7")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff7")
+material_override = ExtResource("workwear")
 
 [node name="Tip7" type="MeshInstance3D" parent="Room19/Hands"]
-mesh = ExtResource("Signer7")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner7")
+material_override = ExtResource("workwear")
 
 [node name="Notice0" type="MeshInstance3D" parent="Room19"]
 mesh = ExtResource("Token")
@@ -5603,13 +5694,13 @@ cast_shadow = 0
 
 [node name="Cup" type="MeshInstance3D" parent="Room20"]
 position = Vector3(-1.308000, 0.092000, -0.612000)
-mesh = ExtResource("ReservedCup")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeReservedCup")
+material_override = ExtResource("workwear")
 
 [node name="Bowl" type="MeshInstance3D" parent="Room20"]
 position = Vector3(1.313000, 0.093000, -0.498000)
-mesh = ExtResource("Soup")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSoup")
+material_override = ExtResource("workwear")
 
 [node name="Steam" type="Node3D" parent="Room20/Bowl"]
 position = Vector3(0.000000, 0.154000, 0.000000)
@@ -5665,8 +5756,8 @@ light_energy = 0.713
 omni_range = 2.806
 
 [node name="Page" type="MeshInstance3D" parent="Room20"]
-mesh = ExtResource("PrimerLeaf")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupePrimerLeaf")
+material_override = ExtResource("workwear")
 
 [node name="Mark" type="MeshInstance3D" parent="Room20"]
 mesh = ExtResource("KingIndent")
@@ -5675,8 +5766,8 @@ cast_shadow = 0
 visible = false
 
 [node name="Stub" type="MeshInstance3D" parent="Room20"]
-mesh = ExtResource("Ticket")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeTicket")
+material_override = ExtResource("workwear")
 visible = false
 
 [node name="Room21" type="Node3D" parent="."]
@@ -5721,174 +5812,179 @@ scale = Vector3(1.000000, 1.000000, 1.000000)
 metadata/portrait = &"Witness"
 
 [node name="Body" type="MeshInstance3D" parent="Room21/Visitor"]
-mesh = ExtResource("WitnessCoat")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessCoat")
+material_override = ExtResource("workwear")
 
 [node name="Head" type="MeshInstance3D" parent="Room21/Visitor"]
-position = Vector3(0.000000, 1.655000, 0.015000)
-mesh = ExtResource("WitnessHead")
-material_override = ExtResource("surface")
+position = Vector3(0.008000, 1.653000, 0.069000)
+mesh = ExtResource("TroupeWitnessHead")
+material_override = ExtResource("workwear")
+
+[node name="Glance" type="MeshInstance3D" parent="Room21/Visitor/Head"]
+mesh = ExtResource("TroupeWitnessGlance")
+material_override = ExtResource("workwear")
+cast_shadow = 0
 
 [node name="West" type="Node3D" parent="Room21/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room21/Visitor/West"]
-mesh = ExtResource("WitnessJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room21/Visitor/West"]
-mesh = ExtResource("WitnessUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room21/Visitor/West"]
-mesh = ExtResource("WitnessFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room21/Visitor/West"]
-mesh = ExtResource("WitnessPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room21/Visitor/West/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room21/Visitor/West/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/West/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room21/Visitor/West/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/West/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room21/Visitor/West/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/West/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room21/Visitor/West/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/West/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room21/Visitor/West/Palm"]
 position = Vector3(0.066740, -0.011000, 0.066000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/West/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="East" type="Node3D" parent="Room21/Visitor"]
 
 [node name="Joint" type="MeshInstance3D" parent="Room21/Visitor/East"]
-mesh = ExtResource("WitnessJoint")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessJoint")
+material_override = ExtResource("workwear")
 
 [node name="Upper" type="MeshInstance3D" parent="Room21/Visitor/East"]
-mesh = ExtResource("WitnessUpper")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessUpper")
+material_override = ExtResource("workwear")
 
 [node name="Fore" type="MeshInstance3D" parent="Room21/Visitor/East"]
-mesh = ExtResource("WitnessFore")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessFore")
+material_override = ExtResource("workwear")
 
 [node name="Palm" type="MeshInstance3D" parent="Room21/Visitor/East"]
-mesh = ExtResource("WitnessPalm")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPalm")
+material_override = ExtResource("workwear")
 
 [node name="Grip" type="Node3D" parent="Room21/Visitor/East/Palm"]
 position = Vector3(0.000000, -0.046000, 0.197000)
 
 [node name="Finger0" type="MeshInstance3D" parent="Room21/Visitor/East/Palm"]
 position = Vector3(-0.070500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/East/Palm/Finger0"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger1" type="MeshInstance3D" parent="Room21/Visitor/East/Palm"]
 position = Vector3(-0.023500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/East/Palm/Finger1"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger2" type="MeshInstance3D" parent="Room21/Visitor/East/Palm"]
 position = Vector3(0.023500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/East/Palm/Finger2"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger3" type="MeshInstance3D" parent="Room21/Visitor/East/Palm"]
 position = Vector3(0.070500, 0.002000, 0.135000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/East/Palm/Finger3"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Finger4" type="MeshInstance3D" parent="Room21/Visitor/East/Palm"]
 position = Vector3(-0.066740, -0.011000, 0.066000)
-mesh = ExtResource("WitnessPhalanx")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessPhalanx")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Tip" type="MeshInstance3D" parent="Room21/Visitor/East/Palm/Finger4"]
 position = Vector3(0.000000, 0.001000, 0.065000)
-mesh = ExtResource("WitnessTip")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWitnessTip")
+material_override = ExtResource("workwear")
 cast_shadow = 0
 
 [node name="Guard" type="MeshInstance3D" parent="Room21"]
@@ -5898,13 +5994,13 @@ material_override = ExtResource("surface")
 
 [node name="Seal" type="MeshInstance3D" parent="Room21"]
 position = Vector3(1.311000, 0.120000, -0.121000)
-mesh = ExtResource("Stamp")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeStamp")
+material_override = ExtResource("workwear")
 
 [node name="Oath" type="MeshInstance3D" parent="Room21"]
 position = Vector3(1.311000, 0.093000, -0.114000)
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="HeldInvitation" type="MeshInstance3D" parent="."]
 mesh = ExtResource("InviteSlip")
@@ -6149,8 +6245,8 @@ visible = false
 
 [node name="Rota" type="MeshInstance3D" parent="Dinner/Signing"]
 position = Vector3(0.000000, 0.142000, -0.032000)
-mesh = ExtResource("Rota")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeRota")
+material_override = ExtResource("workwear")
 scale = Vector3(0.76,1.0,0.76)
 
 [node name="Bed" type="MeshInstance3D" parent="Dinner/Signing"]
@@ -6161,134 +6257,134 @@ material_override = ExtResource("surface")
 [node name="Hands" type="Node3D" parent="Dinner/Signing"]
 
 [node name="Arm0" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff0")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff0")
+material_override = ExtResource("workwear")
 
 [node name="Tip0" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer0")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner0")
+material_override = ExtResource("workwear")
 
 [node name="Arm1" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff1")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff1")
+material_override = ExtResource("workwear")
 
 [node name="Tip1" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer1")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner1")
+material_override = ExtResource("workwear")
 
 [node name="Arm2" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff2")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff2")
+material_override = ExtResource("workwear")
 
 [node name="Tip2" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer2")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner2")
+material_override = ExtResource("workwear")
 
 [node name="Arm3" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff3")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff3")
+material_override = ExtResource("workwear")
 
 [node name="Tip3" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer3")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner3")
+material_override = ExtResource("workwear")
 
 [node name="Arm4" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff4")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff4")
+material_override = ExtResource("workwear")
 
 [node name="Tip4" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer4")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner4")
+material_override = ExtResource("workwear")
 
 [node name="Arm5" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff5")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff5")
+material_override = ExtResource("workwear")
 
 [node name="Tip5" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer5")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner5")
+material_override = ExtResource("workwear")
 
 [node name="Arm6" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff6")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff6")
+material_override = ExtResource("workwear")
 
 [node name="Tip6" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer6")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner6")
+material_override = ExtResource("workwear")
 
 [node name="Arm7" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Cuff7")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff7")
+material_override = ExtResource("workwear")
 
 [node name="Tip7" type="MeshInstance3D" parent="Dinner/Signing/Hands"]
-mesh = ExtResource("Signer7")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner7")
+material_override = ExtResource("workwear")
 
 [node name="Identical" type="Node3D" parent="Dinner/Signing"]
 
 [node name="Arm0" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip0" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Arm1" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip1" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Arm2" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip2" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Arm3" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip3" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Arm4" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip4" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Arm5" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip5" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Arm6" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip6" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Arm7" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Cuff8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeCuff8")
+material_override = ExtResource("workwear")
 
 [node name="Tip7" type="MeshInstance3D" parent="Dinner/Signing/Identical"]
-mesh = ExtResource("Signer8")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeSigner8")
+material_override = ExtResource("workwear")
 
 [node name="Print0" type="MeshInstance3D" parent="Dinner/Signing"]
 mesh = ExtResource("PalmInk")
@@ -6573,8 +6669,8 @@ rotation = Vector3(0,3.141593,0)
 
 [node name="Writ" type="MeshInstance3D" parent="Dinner/Successor"]
 position = Vector3(0.000000, 0.139000, -0.132000)
-mesh = ExtResource("Warrant")
-material_override = ExtResource("surface")
+mesh = ExtResource("TroupeWarrant")
+material_override = ExtResource("workwear")
 
 [node name="Coronet" type="MeshInstance3D" parent="Dinner/Successor"]
 position = Vector3(0.000000, 0.129000, -0.074000)

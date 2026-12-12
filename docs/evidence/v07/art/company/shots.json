@@ -1,0 +1,225 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "study10": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "7ee7fe5b74e2e877d7e68e6c71045c82b9c321b5e73b0cf5e4cdfc88cf03bbdd"
+    },
+    "study11": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "201cea9d42a82a3e19b359edfaa23de4b6b16a4fa3213df7f1f76a54ede0ef8f"
+    },
+    "study12": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "651903499b750fe327577a3535eb484038d0394b764a597e92e85cda03665751"
+    },
+    "study13": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "180fdc4ebd01cb043fed8aee5d09ac572faa08a2906f3b9010aae80ec99e349e"
+    },
+    "study15": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "3566098f2b90edaf151427525f309c010c6f27b4b3dcbe22d369f2f1683a57d4"
+    },
+    "study16": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "755fb85503cf6e637eb98fef576d5a61930ba0770ae90b364a2e6e786f5bc7a8"
+    },
+    "study18": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "aa0af7d383438210452b47d7ebf078255898f2a0d0556499886057eeee62bf7c"
+    },
+    "study21": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "37c9431b55d1015ba60cd6d1a816ab6b7e18428de19b1570e68df3e1b855fe49"
+    },
+    "study7": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "71fec5f91a233e94bafd188cee1ab9d17004c996c2d4c81d772f56c4dfe96df2"
+    },
+    "study8": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "893ea9a1a3feea816f2924d9116759e594fb408beb5e07731360d426d24eda38"
+    },
+    "study9": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reading a landing on square 19",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "c1fa7dd7efb565d5f328f66f178475a1449aa4138a4760388311dad98c7e8029"
+    },
+    "table10": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 10 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "dbcb00648f2ae5c3200f7a8bdfb85b2944158274c752aabfd996ac589b8c6792"
+    },
+    "table11": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 11 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "c5def36f9fb71f1c6c2af7b392771aa0bb96265c5dae5802e854b1d3a47ced32"
+    },
+    "table12": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 12 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "cfb84d0e7f8e17d6f4dccb7c6e8cf50bbede2aa9c7309d9320af85b6d6f53956"
+    },
+    "table13": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 13 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "502cbff702fa47d51ca0dba34be21962a2b758459181636101b1dddaf414b914"
+    },
+    "table15": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 15 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "cc8f8da6d238233ff124cd95774b3d40a200e0ece1755244e5e7e8b272daa803"
+    },
+    "table16": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 16 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "9c669b2450a4af877b2cd68a69f15a4c791c05f60eec7a372e1b2d4cccf38a63"
+    },
+    "table17": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 17 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "dbae0030e0cb541f25652f0fceea18f2e263337de2e0af56457b1e484db9b3b0"
+    },
+    "table18": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 18 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "1de1f901ab8b284267c7aa386437f3b4aa0554ba9f5e3956e07c1f84cd005d13"
+    },
+    "table19": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 19 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "10ec1fb2941cd91e8eb8fd6156baea4611a097128f1e996c369af27f11e597d9"
+    },
+    "table21": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 21 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "1ead18ca4d2c3de53a2b4cb3072e0d8755b815c5685364deeb48ab3a7a11ab66"
+    },
+    "table7": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 7 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "5ff832394fb249883dd692f114efede47b836a2dbd864b23ff9c2dda45ed57e9"
+    },
+    "table8": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 8 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "769e9600333b0adab01245cf7011c05244b63a371768243f03dba0bd05a8410d"
+    },
+    "table9": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Seat 9 at rest",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "0cba59c8019199884248840c0eabca3115ed95aa390fdcc1a8122ce4a4fea758"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "companyFinal"
+}

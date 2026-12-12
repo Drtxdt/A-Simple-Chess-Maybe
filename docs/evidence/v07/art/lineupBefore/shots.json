@@ -1,0 +1,90 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "hall": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Both sides, normal seated view",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "8e0224ac47f1069ef0b45de2c6dbdca361f73f88f05ae299838784b6faea9739"
+    },
+    "hall_side": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "King to pawn at inspection size",
+      "fov": 40.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "fb93c82889ae6c678b46ce928c1b540a780956efeb2402655023f861320070d0"
+    },
+    "hall_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "15bd0dabfeffc2a3511f461bd1780b777c83f29fa06c9aeee402f6ac7dac9bf6"
+    },
+    "ink": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Both sides, normal seated view",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "cec03ac528c535b5142c82171f036a14f8f48f971efcec6f1aee4a3a4781e182"
+    },
+    "ink_side": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "King to pawn at inspection size",
+      "fov": 40.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "764f9f64c5ad3b2214c7aeb344ca03cf5a6c5a3354149b89500ac09666839876"
+    },
+    "ink_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "b351ec21c0161f34703fab8057af7bb7948bf327f8a03372379d69eaac5e7c64"
+    },
+    "death": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Both sides, normal seated view",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "27170822878949c3c9d87e69ebe36959da8ec3ec8b931faf8c35e2128c920ab4"
+    },
+    "death_side": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "King to pawn at inspection size",
+      "fov": 40.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "59356842eaeb5199b21f616eeee5f22a330f8b9a42eb864b095666d4b3819ba6"
+    },
+    "death_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "9354cf365800e914aace8d1d8fa3a8c2b185927699ce211ab9eec14f599922e3"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "lineupBefore"
+}

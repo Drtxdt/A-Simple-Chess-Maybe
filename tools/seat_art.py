@@ -32,6 +32,7 @@ class Scene:
     def __init__(self):
         self.ext={}
         self.cast={}
+        self.rubbed=set()
         self.lines=[]
     def extref(self,t,path,key):
         self.ext[key]=f'[ext_resource type="{t}" path="res://{path}" id="{key}"]'
@@ -46,11 +47,22 @@ class Scene:
         if 'Binder' in self.cast.values():
             key={'Original':'Deckle','Carbon':'CarbonBlue','Glove':'TossedGlove'}.get(key,key)
             if key=='PaleHall' and parent=='Room20': key='Mooring'
+        if key in self.rubbed: key='Troupe'+key
         asset=self.extref('ArrayMesh','assets/seat_art/mesh/'+key+'.res',key)
-        painted = key.startswith(('Cook','Binder','Caller')) or key in ('Loaf','Steamer','Deckle','CarbonBlue','TossedGlove')
+        painted = key.startswith(('Cook','Binder','Caller','FerryBone','FerryOnyx','Troupe')) or key in ('Loaf','Steamer','Deckle','CarbonBlue','TossedGlove')
         style = 'workwear' if painted else 'surface'
         mat=self.extref('Material','assets/seat_art/'+style+'.tres',style)
-        if key=='Impression':
+        if key in ('SurveyWall','Foundry','Regiment','PromiseBackdrop','Library','School','Fanfare','Tower','Garrison','Chamber'):
+            dyes={
+                'Foundry':(.639,.427,.34,.036,.532),
+                'Fanfare':(.44,.379,.327,.061,.52),
+                'Tower':(.451,.593,.637,.021,.493),
+                'Library':(.594,.468,.386,.042,.411),
+                'Garrison':(.718,.697,.719,.069,.412),
+            }
+            red,green,blue,rough,lit=dyes.get(key,(.593,.542,.486,.025,.535))
+            extras+=f'\ninstance_shader_parameters/finish_tint = Vector4({red},{green},{blue},{rough})\ninstance_shader_parameters/flame = {lit}'
+        elif key=='Impression':
             extras+='\ninstance_shader_parameters/finish_tint = Vector4(0.289,0.243,0.231,0.046)\ninstance_shader_parameters/flame = 0.354'
         elif key=='Mooring':
             extras+='\ninstance_shader_parameters/finish_tint = Vector4(0.338,0.471,0.573,0.075)\ninstance_shader_parameters/flame = 0.411'
@@ -73,6 +85,9 @@ class Scene:
         }
         head,span,knuckle,tip=armature.get(model,(head,.047,.135,.065))
         if model in armature: torso='Coat'
+        if model+'Head' in self.rubbed:
+            from fitting import NECKS
+            head=NECKS[model]
         extra='scale = '+v((scale,)*3)+'\nmetadata/portrait = &"'+model+'"'
         anchor=self.node(parent,name,pos=pos,extras=extra)
         self.mesh(anchor,'Body',model+torso)
@@ -80,6 +95,8 @@ class Scene:
         if model in ('Cook','Binder'):
             for k in ('Smile','Hush','Glance','Half','BrowL','BrowR'):
                 self.mesh(skull,k,model+k,extras='visible = false' if k in ('Hush','Half') else '',shadow=False)
+        if model+'Glance' in self.rubbed:
+            self.mesh(skull,'Glance',model+'Glance',shadow=False)
         if model=='Caller':
             self.mesh(skull,'Mask',model+'Mask')
         for sign in (-1,1):
@@ -101,6 +118,7 @@ class Scene:
 def scene(output,jobs):
     t=Scene()
     folder=output/'assets/seat_art/mesh'
+    t.rubbed={p.stem[6:] for p in folder.glob('Troupe*.res')}
     for old,new in (('Chen','Cook'),('Printer','Binder'),('Guest','Caller')):
         if (folder/(new+'Head.res')).exists(): t.cast[old]=new
     script=t.extref('Script','scripts/view/seat_stage.gd','controller')
@@ -169,7 +187,7 @@ def run():
     mode.add_argument('--stage-only',action='store_true',help='Only regenerate scene and materials')
     cli.add_argument('--private',action='store_true',help='Author under builds/_studio/project for visual iteration')
     mode.add_argument('--encode-only',action='store_true',help='Use the working vertex streams')
-    cli.add_argument('--section',choices=['all','kitchen','ferry','estuary','printing','portico','banquet','workshop'],default='all')
+    cli.add_argument('--section',choices=['all','kitchen','ferry','estuary','printing','portico','banquet','workshop','company'],default='all')
     cli.add_argument('--study', help='Offline study in a scratch project only, e.g. bench or cook-A')
     args=cli.parse_args()
     if args.study and (args.section!='workshop' or args.stage_only or args.from_blend or args.encode_only or not (ROOT/'builds/allow-studies').exists()):
@@ -180,7 +198,7 @@ def run():
     PRIVATE.mkdir(exist_ok=True,parents=True)
     ignore=ROOT/'builds/.gdignore'
     if not ignore.exists(): ignore.touch()
-    jobs=['kitchen','ferry','estuary','printing','portico','banquet','workshop'] if args.section=='all' else [args.section]
+    jobs=['kitchen','ferry','estuary','printing','portico','banquet','workshop','company'] if args.section=='all' else [args.section]
     sys.path.insert(0,str(AUTHOR))
     for name in jobs:
         if args.stage_only: break

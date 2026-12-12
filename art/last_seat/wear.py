@@ -28,6 +28,29 @@ def paint(name,mesh):
                 u,v=x+.31*z,y+.07*z
                 wear=max(wear,ramp(y,.197,.317)*ramp(y,.427,.367))
                 edge=max(ramp(abs(x),.126,.151),ramp(y,.459,.486),ramp(y,.054,.033))
+            elif name.startswith('TroupeSigner') or name=='TroupeKeeper':
+                u,v=x+.23*y,z+.33*y
+                wear=max(wear,ramp(z,.113,.218)*ramp(y,-.019,-.047))
+                if name in ('TroupeSigner1','TroupeSigner5','TroupeKeeper'):
+                    ink=ramp(z,.139,.241)*ramp(x,.077,.021)
+            elif name.startswith('TroupeCuff') or name=='TroupeKeeperSleeve':
+                u,v=x+.44*z,4.617*y+.21*x
+                edge=ramp(y,.448,.593)
+                wear=edge*.61
+            elif name in ('TroupeCup','TroupeOwnerCup','TroupeReservedCup','TroupeSoup'):
+                u,v=x+.622*z,y
+                wear=ramp(y,.018,.091)*ramp(y,.241,.161)
+                edge=max(ramp(y,.034,.011),.68*ramp(abs(ny),.671,.956))
+            elif name.startswith('Troupe') and kind==9:
+                u,v=x+.07*z,z-.07*x
+                edge=.77*max(ramp(abs(x-.41),.302,.411),ramp(abs(z),.492,.624)) if name=='TroupeLedger' else .54*max(ramp(abs(x),.104,.124),ramp(abs(z),.179,.208))
+                wear=edge*.69
+            elif name.startswith(('FerryBone','FerryOnyx')):
+                u,v=x+.31*z+.014*cos(31*y),y+.09*z
+                wear=max(.29*ramp(y,.076,.082),.96*ramp(y,.231,.381)*ramp(y,.82,.661))
+                edge=.36*ramp(y,.131,.038)+.11*ramp(abs(ny),.541,.789)
+                if material=='pitchstone':
+                    ink=max(.11,.4*ramp(y,.143,.082))
             elif name.endswith(('Palm','Tip','Phalanx','Proof','InkTip')):
                 # The wood and scrape pattern follow the length of the finger.
                 u,v=x+y*.66,z
@@ -55,6 +78,11 @@ def paint(name,mesh):
             elif name.endswith('Upper'):
                 u,v=x+.73*z,y+.17*x
                 edge=ramp(y,.374,.551)
+            elif name.startswith('Troupe') and name.endswith('Coat'):
+                u,v=x+.09*y+.391*z,y+.062*sin(7.*x)
+                edge=ramp(abs(x),.291,.441)
+                wear=edge*.39
+                if name=='TroupeFounderCoat': ink=.29*ramp(y,.781,1.181)
             elif name=='CookCoat':
                 u,v=x+.34*z,y+.054*cos(12*x-.6*y)
                 edge=ramp(abs(x),.35,.49)

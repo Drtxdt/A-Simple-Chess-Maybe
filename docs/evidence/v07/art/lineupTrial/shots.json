@@ -1,0 +1,36 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "hall_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "81217954d4cdf4e1623a19b6baff03e50af54d93b13cffa6760731172b83ed00"
+    },
+    "ink_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "39d1e592c2dc129aadf197722f4cedcf8d563d4fec571bd92ca7d57b55a08d1b"
+    },
+    "death_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "223524a3a48d184d99aef9148355e87df461e4a56f865dad458fdec75f6c0dc0"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "lineupAfter"
+}

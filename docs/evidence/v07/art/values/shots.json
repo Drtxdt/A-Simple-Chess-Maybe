@@ -1,0 +1,144 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "death": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production materials. Six pieces in the same positions.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "d47484d3da1482d9a132f1cdec7fa42a744ef2ac571c05e191daba0e42b98781"
+    },
+    "death_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at the full 3D resolution",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "9fe0d0a840a5b03d847f2ad04943ba1f5c39f559e7d0f5729ff0783a979d4ae8"
+    },
+    "death_small": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at one quarter of each 3D dimension",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "621aee907cb271dd29ecd08c37531ad08b239d0e025872ab4cdb4447025f87f2"
+    },
+    "guest": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production materials. Six pieces in the same positions.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "e5466faf44329370a9b9309def15ab58aa9bdd7fec9099a7f5986b9326faedc9"
+    },
+    "guest_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at the full 3D resolution",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "2e4cb622e82ccc930194e2ac3746fb2c54f7c24756b6c26c542c2f991ce5e1d4"
+    },
+    "guest_small": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at one quarter of each 3D dimension",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "3f7f323060e35f7556c94144a9b3d5f3f5bffb1ee7f71b47fa6cf63578bbe0b6"
+    },
+    "hall": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production materials. Six pieces in the same positions.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "2407ec7b933fb09dd778507c8abc4954b5af4c19dd67d17b9341a33e31f9deb6"
+    },
+    "hall_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at the full 3D resolution",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "fb7857b33340f943e70b2ba15e833c4a993a83cc48b81de67f02da8ebfebefb6"
+    },
+    "hall_small": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at one quarter of each 3D dimension",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "0c191e1527dd79e8fc2e1035fb0f3d8dc6ca162485321f8ad2803158945be09c"
+    },
+    "kitchen": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production materials. Six pieces in the same positions.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "42f953a5859d68e999ff246006740dc133f88d613aef07fbd1af392fb54f2f8f"
+    },
+    "kitchen_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at the full 3D resolution",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "d1ee71d18e0eefabac01042d98dc5a99e1dd0039f75a9ed6a74ab24c7974b707"
+    },
+    "kitchen_small": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at one quarter of each 3D dimension",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "fba22cbbd087df37566ae7b0c4a46d38a0b6294367e91c69c3ad287a4069a808"
+    },
+    "press": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production materials. Six pieces in the same positions.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "6644dda732248aa1e67f0df4c190bb4688d99eb1263592cba09188df5a56cd05"
+    },
+    "press_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at the full 3D resolution",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "9e335a02493bfecffdf3680303c8eef416c1b70ec8a72a5e0a6821c23e492dff"
+    },
+    "press_small": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Gray study at one quarter of each 3D dimension",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "6774df33d9dda1eda3c092da77caf114778f8f2b4462a967427a11b469d4a84a"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "valuesFinal"
+}

@@ -5,9 +5,12 @@ or use blender_workshop.py to build and export from scratch.
 """
 import bpy
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT/'art'/'last_seat'))
+from retouch import finish
 
 
 def export(scene):
@@ -20,6 +23,7 @@ def export(scene):
             continue
         obj = source.evaluated_get(deps)
         local = obj.to_mesh()
+        contact = finish(source['game_slot'],local)
         local.calc_loop_triangles()
         # Only the geometry in edit mode is exported. Object transforms
         # arrange the contact sheet, Godot supplies local animated pivots.
@@ -30,6 +34,8 @@ def export(scene):
         for v in local.vertices:
             x, y, z = v.co
             lines.append(f'v {x:.6f} {z:.6f} {-y:.6f}')
+        for u,v in contact:
+            lines.append(f'vt {u:.5f} {v:.5f}')
         indices = {}
         for f in local.loop_triangles:
             # Explicit normals preserve sculpt facets and the bevel profiles.
@@ -40,7 +46,8 @@ def export(scene):
                 if normal not in indices:
                     indices[normal] = len(indices)+1
                     lines.append(normal)
-                corners.append(f'{i+1}//{indices[normal]}')
+                uv = i+1 if contact else ''
+                corners.append(f'{i+1}/{uv}/{indices[normal]}')
             lines.append('f ' + ' '.join(corners))
         path = (ROOT/'art'/'hands'/f'{mesh}.obj' if mesh.startswith('gauntlet_')
                 else ROOT/'assets'/'models'/f'v05_{mesh}.obj')

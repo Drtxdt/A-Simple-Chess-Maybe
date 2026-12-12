@@ -1,0 +1,285 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "death": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Both sides, normal seated view",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "7183a8590099c7c060fef7353be3b2cbd552290bfb68b0fff2c978003dd30001"
+    },
+    "death_cut": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "Silhouette only. Dimensions in board space, square side .54.",
+      "fov": 40.0,
+      "geometry_by_kind": {
+        "1": {
+          "depth": 0.268675837516785,
+          "height": 0.379200015068054,
+          "triangles": 1936,
+          "width": 0.268675837516785
+        },
+        "2": {
+          "depth": 0.326083570122719,
+          "height": 0.485060017704964,
+          "triangles": 2740,
+          "width": 0.382871676087379
+        },
+        "3": {
+          "depth": 0.315222634375095,
+          "height": 0.582229990959168,
+          "triangles": 2110,
+          "width": 0.315222634375095
+        },
+        "4": {
+          "depth": 0.327635108828545,
+          "height": 0.460174984931946,
+          "triangles": 2140,
+          "width": 0.327635108828545
+        },
+        "5": {
+          "depth": 0.358562101721764,
+          "height": 0.628050013184547,
+          "triangles": 4444,
+          "width": 0.358194182217121
+        },
+        "6": {
+          "depth": 0.347805394530296,
+          "height": 0.727985021471977,
+          "triangles": 4192,
+          "width": 0.347805394530296
+        }
+      },
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "cabb13ea8f2ff480751641c121681f60c63582baae776f5b64d42b8880fec864"
+    },
+    "death_dark": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Same lens and light, 56% exposure",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "b14cf6a79a0fcace73ed25d8dac3c28f13745755c6d016d927a4a50c4be30087"
+    },
+    "death_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Same lens and light, no saturation",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "bf9f2968947384de66a6c67f9b47a9586c06458cb86ddb17b4307f46ba08dc7d"
+    },
+    "death_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "4b328ed5d851cc5ea252dff42847fd319bad270a7227408f302ebad1d0d6b703"
+    },
+    "death_side": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "King to pawn at inspection size",
+      "fov": 40.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "4b2bb4275ad823179817890ce8bdf095c9f089e6bad6244562cd46b1a219e198"
+    },
+    "hall": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Both sides, normal seated view",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "2e758e6be95cb94bd621b7485be304729f7fa1c7cb629f34e9b2f04fa92d54df"
+    },
+    "hall_cut": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "Silhouette only. Dimensions in board space, square side .54.",
+      "fov": 40.0,
+      "geometry_by_kind": {
+        "1": {
+          "depth": 0.285979990959167,
+          "height": 0.377545731067657,
+          "triangles": 4708,
+          "width": 0.285979990959167
+        },
+        "2": {
+          "depth": 0.342859988510609,
+          "height": 0.487902417778969,
+          "triangles": 6186,
+          "width": 0.401222070455551
+        },
+        "3": {
+          "depth": 0.342859988510609,
+          "height": 0.5925,
+          "triangles": 4980,
+          "width": 0.342859988510609
+        },
+        "4": {
+          "depth": 0.342859988510609,
+          "height": 0.451880021095276,
+          "triangles": 4896,
+          "width": 0.342859988510609
+        },
+        "5": {
+          "depth": 0.40542327940464,
+          "height": 0.611440261602402,
+          "triangles": 7868,
+          "width": 0.40542327940464
+        },
+        "6": {
+          "depth": 0.382359997928143,
+          "height": 0.728379992842674,
+          "triangles": 5840,
+          "width": 0.382359997928143
+        }
+      },
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "cc60d97f7d39124001050412bc89286f49a59f7b3db073ca20cb6a355db60f6c"
+    },
+    "hall_dark": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Same lens and light, 56% exposure",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "b017c5cf4ae6927b845d36de3805e620d625020e6d4bda0fb09319c5e37e821e"
+    },
+    "hall_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Same lens and light, no saturation",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "db58cf03e15880761f80187c509f62eb08a700d1ae8527b5fbcb2b8580148cd7"
+    },
+    "hall_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "d11b05c26eaf8e57d9c8dc6ab4ca09e58941758f4fd0f24511b289c768c92e26"
+    },
+    "hall_side": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "King to pawn at inspection size",
+      "fov": 40.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "bccfd39eee3b5e29efab4fc4961141265fe9eb18b7f2723af8c6a25b94c79d26"
+    },
+    "ink": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Both sides, normal seated view",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "7bd10648f59b1e6fa4f14f931dc0a774ede72fbccef30e40d4f0c06fe822860f"
+    },
+    "ink_cut": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "Silhouette only. Dimensions in board space, square side .54.",
+      "fov": 40.0,
+      "geometry_by_kind": {
+        "1": {
+          "depth": 0.287247167229652,
+          "height": 0.377545731067657,
+          "triangles": 3400,
+          "width": 0.285669541954994
+        },
+        "2": {
+          "depth": 0.344274101853371,
+          "height": 0.487902417778969,
+          "triangles": 5120,
+          "width": 0.396501814126968
+        },
+        "3": {
+          "depth": 0.344248815774918,
+          "height": 0.5925,
+          "triangles": 3846,
+          "width": 0.342487124800682
+        },
+        "4": {
+          "depth": 0.344248815774918,
+          "height": 0.451880021095276,
+          "triangles": 3730,
+          "width": 0.342487124800682
+        },
+        "5": {
+          "depth": 0.40542327940464,
+          "height": 0.611440261602402,
+          "triangles": 6414,
+          "width": 0.40542327940464
+        },
+        "6": {
+          "depth": 0.383908405303955,
+          "height": 0.728379992842674,
+          "triangles": 4358,
+          "width": 0.381944472789764
+        }
+      },
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "6855f185f9c38eb993a65e6a088da3462ddc976049236d4e02b383d39fa5f16f"
+    },
+    "ink_dark": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Same lens and light, 56% exposure",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "204f29ccca36c83bf1c6f70b447ab11ee390c4bb8d3fb6734e8818c459a05da3"
+    },
+    "ink_gray": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Same lens and light, no saturation",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "de3e5d6736577245504d8b639eb063249e20c13b03e9807e6f73e796cfa49b72"
+    },
+    "ink_over": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, -0.0, -1.0), Z: (0.0, 1.0, -0.0), O: (0.0, 4.4, 0.1)]",
+      "description": "Player overhead camera",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "aa04a97cd5576c508b107059c0c8a41a280c736dca8fc87094e410883b87dede"
+    },
+    "ink_side": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.952153, -0.305622), Z: (0.0, 0.305622, 0.952153), O: (0.0, 0.779, 1.673)]",
+      "description": "King to pawn at inspection size",
+      "fov": 40.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "c4ee297a2172fa67a3c4114377eaeec87a705658a56cf91042466b58aecdc25d"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "lineupCaps"
+}

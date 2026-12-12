@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>木偶试演 · 末席</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#161716;--paper:#efe1c6;--red:#b7573e;--dim:#aa9b86;--brass:#dead69;--edge:#4d443a;--at:44%}
+body{margin:0 auto;min-height:100vh;max-width:1320px;padding:20px 38px 40px;background:var(--ink);color:var(--paper);font:15px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 15px}
+h1{margin:0;letter-spacing:.14em;font:600 30px/1.1 "STSong","SimSun",serif}
+h1 b{font:600 12px/1.2 serif;letter-spacing:.25em;border:1px solid #cc7761;color:#ed9077;padding:6px 9px;margin-right:18px;vertical-align:6px}
+a{color:var(--brass);text-decoration:none}a:hover{text-decoration:underline}
+nav,section,footer,.buttons{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--edge);padding-bottom:10px}
+button,select{appearance:none;font:inherit;border:1px solid transparent;background:transparent;color:inherit;cursor:pointer;border-radius:4px;padding:5px 13px}
+button:hover,select:hover{background:#312e29}
+button[aria-pressed=true]{background:#743a2f;border-color:#a85842;color:#fff1dd}
+input,button,select{accent-color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+select{border-color:#625848;background:#252523 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M1 2l5 5 5-5' stroke='%23d6b478' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:34px}
+section{justify-content:space-between;padding:14px 0 10px}
+label{color:var(--dim);font-size:13px}select{font-size:14px;color:var(--paper);margin-left:8px}
+.buttons button{padding:3px 10px;color:#cfc4b3;border-color:var(--edge);font-size:13px}
+.buttons button[aria-pressed=true]{color:var(--paper)}
+figure{display:grid;margin:0;position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden;background:#0c0c0c;border:1px solid #615347}
+figure img,figure span{grid-area:1/1}
+figure img{width:100%;height:100%;display:block;object-fit:contain}
+figure img:first-of-type{z-index:1;clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+figure span{z-index:2;place-self:start;font-size:13px;border-radius:2px;padding:4px 10px;margin:11px;background:#15120ed9;color:#ffedce}
+figure span:last-of-type{justify-self:end}
+figure:after{content:"";position:absolute;top:0;bottom:0;left:var(--at);width:1.5px;background:#ede4c0d4;box-shadow:0 0 0 1px #0b080553;z-index:2;pointer-events:none}
+figure input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3;margin:0}
+figure:focus-within{outline:2px solid var(--brass);outline-offset:2px}
+figure[data-edge="0"] span:first-of-type,figure[data-edge="100"] span:last-of-type,figure[data-edge]:not([data-edge=""])::after{visibility:hidden}
+footer{justify-content:space-between;color:var(--dim);font-size:13px;padding-top:8px}
+p{margin:13px 0 0;border-left:2px solid var(--red);padding-left:13px;max-width:80ch}
+aside{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:13px}
+small{color:var(--dim);display:block;margin-top:20px}
+@media(min-width:930px){figure{max-height:calc(100vh - 265px);max-width:100%;margin-inline:auto}}
+@media(max-width:810px){body{padding:15px 12px 27px}h1{font-size:24px}header{padding-top:0}button{padding:4px 8px}section,footer{gap:10px}nav{font-size:14px}figure span{font-size:10px;margin:4px;padding:2px 5px}}
+</style>
+<header><h1><b>末席</b>木偶试演</h1><aside>第七版 · 造型档案<a href="README.md">看选择记录</a></aside></header>
+<nav id="chapters" aria-label="试演类别"></nav>
+<section>
+  <label>选一组<select id="picker"></select></label>
+  <div class="buttons">
+    <button id="prev" title="上一组">上一组</button>
+    <button id="pair" aria-pressed="true">并看</button>
+    <button id="first">只看左图</button>
+    <button id="last">只看右图</button>
+    <button id="next" title="下一组">下一组</button>
+  </div>
+</section>
+<figure id="stage">
+  <img id="a" alt=""><img id="b" alt="">
+  <span id="aLabel"></span><span id="bLabel"></span>
+  <input id="slider" type="range" min="0" max="100" value="44" aria-label="调节左右图的分界">
+</figure>
+<footer><a target="_blank" rel="noopener" id="aLink">查看左侧原图</a><span>拖动分界，或选中图片后按左右键</span><a target="_blank" rel="noopener" id="bLink">查看右侧原图</a></footer>
+<p id="note" aria-live="polite"></p>
+<small>Windows 实机原图 · Godot 4.7.2 · 1280 × 720 · 造型副本关闭了 HUD。棋子陈列和姿态取样用于复查造型，剧情、棋规与正式关卡另行验收。</small>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const sets={};
+function row(group,title,a,b,note,left="前",right="后"){
+  (sets[group]??=[]).push({title,a:a+".png",b:b+".png",note,left,right})
+}
+const cast=[
+  ["cook","陈嫂","Cook","A","B","横巾把眼睛留在圆窗下，右臂略往外撤，让开第一排。"],
+  ["binder","桂生","Binder","A","B","把镜片架在高眉下，压低后墙的抽屉。先看到他的眼睛，再看他护住的纸。"],
+  ["caller","末客","Caller","C","B","取掉宽檐，旧环留下。面甲内没有发光眼珠。"]
+];
+for(const [key,name,stem,other,win,note] of cast){
+  row("选角",name+" · 旧桌与定稿",key+"/before",key+"/table",note,"旧桌","定稿");
+  row("选角",name+" · 两个候选",key+other+"/table",key+win+"/table","同桌筛选。道具、细节与灯光在定稿前还有改动。",other,win);
+  row("选角",name+" · 三张坯", "cuts/"+stem+"_clay","cuts/"+stem+"_solid","三张轮廓草案从左向右排列。用整图模式看肩线和腕口。","体块","剪影");
+  row("选角",name+" · 两侧",key+"/front",key+"/side","正交镜头仅用于检查形体和关节。","正面","侧面");
+  row("选角",name+" · 轮廓",key+"/front",key+"/silhouette","右图略微转过角度看轮廓。","正面","剪影");
+  row("神态",name+" · 收住表情",key+"/face",key+"/reaction",note,"等待","局势转折");
+  for(const [tag,text] of [["look","察看落点"],["understand","理解意图"],["shift","转折"],["prop","用物件"],["withdraw","收手"]])
+    row("神态",name+" · "+text,key+"/table",key+"/"+tag,"桌面镜头固定。右图独立取样一组动作。","等待",text);
+  row("神态",name+" · 手部",key+"/table",key+"/hand","左边显示实际大小，右边移近到关节。","桌面","指节")
+}
+for(const [l,r,desc] of [["tear0","tear33","上沿打开"],["tear33","tear63","撕过半张"],["tear63","tear88","剩下末端"]])
+ row("器物","副联 · "+desc,"binder/"+l,"binder/"+r,"观察正副联之间的纤维、边角和印记。这里只取样纸张变形。");
+for(const [l,r,desc] of [["gloved","peel","腕口先松"],["peel","hand","指尖露出"],["gloved","empty","空手套"]])
+ row("器物","手套 · "+desc,"caller/"+l,"caller/"+r,"同一只手的关节依次脱离手套。空手套有单独原点。");
+for(const scale of ["","_far"]){
+ const hint=scale?" · 桌面尺寸":" · 近看";
+ for(const mode of ["old","no_emit"])
+   row("表面",(mode==="old"?"原表面":"关掉补光")+hint,"bench/"+mode+scale,"bench/cut"+scale,"从左到右为木、纸、布、骨、金属、釉面。试件和主灯完全相同。",mode==="old"?"原表面":"关闭发光","作者数据")
+}
+for(const [key,name] of [["hall","北关"],["kitchen","厨房"],["press","印坊"],["guest","末客"],["death","无岸"]]){
+ row("光线",name+" · 先看明暗","values/"+key+"_small","values/"+key+"_gray","同一组主光，先用低分辨率看亮暗大块，再看细节。","低细节","全细节");
+ row("光线",name+" · 还原颜色","values/"+key+"_gray","values/"+key,"同镜头、同一桌棋盘取样。","灰度","全色")
+}
+for(const [key,name] of [["hall","常态"],["ink","水墨"],["death","无岸"]]){
+ const shot="lineup/"+key;
+ for(const [tag,desc] of [["","双方"],["_side","单排"],["_over","俯视"]])
+   row("六子",name+" · "+desc,"lineupBefore/"+key+tag,shot+tag,"区分王冠和后冠，也看车垛、象的斜切、马嘴与兵。","旧套","定稿");
+ row("六子",name+" · 补顶","lineupTrial/"+key+"_over",shot+"_over","王顶上多一根短榫。象的斜切延伸到顶端，无岸车的四个垛口都有镶片。","试作","定稿");
+ row("六子",name+" · 去色",shot,shot+"_gray","看深格上的黑子和浅格上的白子。","原色","灰度");
+ row("六子",name+" · 减光",shot,shot+"_dark","同一镜头，右边把曝光降到原来 56%。","原色","暗场");
+ row("六子",name+" · 剪影",shot+"_side",shot+"_cut","逐个看轮廓。黑白图只显示棋子。","近看","剪影")
+}
+for(const [key,name] of [["hall","北关来客"],["counter","保管员"],["death","渡客"]])
+ for(const scale of ["","_face"]) row("旧席",name+(scale?" · 近看":" · 桌面"),"northBefore/"+key+scale,"north/"+key+scale,"保留原来的动作轴，修整面板、衣领和双肩。","旧样","新样");
+for(const [n,name,note] of [[7,"测绘师","单片镜和长尺分置两侧，视线从图缝扫回尺头。"],[8,"船主","平下颌配绳圈，收起左腕，右手给石碗留路。"],[9,"铸城师","外侧肩罩和叠腕环挡在炉前，视线向铸模压低。"],[10,"迟七","肩线斜得最明显，胸前拴名牌，左手悬着。"],[11,"九文","一只手托在胸前，另一只手摊向赌盅。"],[12,"夏至","窄肩、长指和垂坠的怀表，先低头后收眼。"],[13,"叶裁","铅笔塞在耳后。头向一侧探过衣袋，沿页边移眼。"],[15,"小满","发髻、短指和大围巾缩在大人留下的桌边，时不时抬眼。"],[16,"白榆","斜肩上一道旧补缝。左手闲放，右手悬着等旗。"],[17,"司律者","桌对面只留册子。书脊朝下，纸边加分层，印章保留独立把手。"],[18,"王座","厚下巴和窄眼压住胸口一串金扣。右手平放，左手先探向冠。"],[19,"联署","八组袖口和指节各用各的磨损痕，压纸的指腹带墨。"],[21,"见证官","见证附局使用的演员样片。左手护纸，右手等印。"]]){
+ if(n!==21)row("同班来客",name+" · 待机","companyBefore/table"+n,"company/table"+n,note,"原样","定稿");
+ if(![17,19].includes(n))row("同班来客",name+" · 读棋","company/table"+n,"company/study"+n,note,"等候","看格");
+ if([9,12,13,19].includes(n))row("同班来客",name+" · 修整","companyTrial/table"+n,"company/table"+n,"这一轮重修了帽檐、胡须和袖管。","试作","定稿")
+}
+let group=Object.keys(sets)[0], index=0;
+const menu=byId("chapters"),pick=byId("picker"),slider=byId("slider");
+function position(x){
+ const stage=byId("stage");
+ stage.style.setProperty("--at",x+"%");
+ stage.dataset.edge=(x===0||x===100)?String(x):"";
+ slider.value=String(x);
+ for(const [name,pressed] of [["first",x===100],["last",x===0],["pair",x>0&&x<100]])
+   byId(name).setAttribute("aria-pressed",String(pressed))
+}
+function choose(n){
+ const options=sets[group];
+ index=(n+options.length)%options.length;
+ pick.value=String(index);
+ const item=options[index];
+ for(const id of ["a","b"]){
+   const label=id==="a"?item.left:item.right;
+   byId(id).src=item[id];
+   byId(id).alt=item.title+" "+label;
+   byId(id+"Label").textContent=label;
+   byId(id+"Link").href=item[id]
+ }
+ byId("note").textContent=item.note;
+ position(44)
+}
+function select(name){
+ group=name;
+ for(const button of menu.querySelectorAll("button"))button.setAttribute("aria-pressed",String(name===button.textContent));
+ pick.replaceChildren(...sets[name].map((v,i)=>new Option(v.title,String(i))));
+ choose(0)
+}
+for(const name of Object.keys(sets)){
+ const button=document.createElement("button");
+ button.textContent=name;
+ button.onclick=()=>select(name);
+ menu.appendChild(button)
+}
+pick.onchange=()=>choose(Number(pick.value));
+slider.oninput=()=>position(Number(slider.value));
+byId("prev").onclick=()=>choose(index-1);
+byId("next").onclick=()=>choose(index+1);
+byId("pair").onclick=()=>position(50);
+byId("first").onclick=()=>position(100);
+byId("last").onclick=()=>position(0);
+select(group)
+</script>
+</html>

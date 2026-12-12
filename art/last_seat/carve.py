@@ -13,7 +13,7 @@ SOURCES = {
     'kitchen':'Guesthouse.blend', 'ferry':'Ferry.blend',
     'estuary':'Estuary.blend', 'printing':'Imposition.blend',
     'portico':'SchoolAndSupper.blend', 'banquet':'Threshold.blend',
-    'workshop':'Wardrobe.blend'
+    'workshop':'Wardrobe.blend', 'company':'Company.blend'
 }
 here = Path(__file__).resolve().parent
 root = here.parents[1]
@@ -191,7 +191,7 @@ def snapshot(source):
             f.material_index=slots[key]
             f.use_smooth=s
         dst.update()
-        if 'workshop' in jobs:
+        if 'workshop' in jobs or 'company' in jobs or ('ferry' in jobs and name.startswith(('FerryBone','FerryOnyx'))):
             from wear import paint
             paint(name,dst)
         obj=bpy.data.objects.new(name,dst)
@@ -270,6 +270,9 @@ if __name__ == '__main__':
         jobs=['kitchen']
     if '--from-blend' in jobs:
         from_blend(SOURCES[jobs[0]])
+    elif 'company' in jobs:
+        import company
+        company.build()
     elif 'workshop' in jobs:
         import tableau
         tableau.build(jobs[jobs.index('--study')+1] if '--study' in jobs else '')

@@ -118,7 +118,7 @@ func _process(delta: float) -> void:
 	_time += delta
 	if seat == COOK: _steam($Kitchen/Soup/Steam,_time*.32,.74)
 	if seat == 20: _steam($Room20/Bowl/Steam,_time*.31,.67)
-	if _visitor and (_progress <= 0. or _progress >= 1.): _rest()
+	if _visitor and (_progress <= 0. or _progress >= 1.) and not options.get("carrying",false): _rest()
 
 func _steam(mist: Node3D, age: float, intensity: float) -> void:
 	mist.visible = intensity>.01
@@ -138,11 +138,11 @@ func _rest() -> void:
 	if Performer.pose(self,_visitor,seat,cue,gaze,_time,reduced): return
 	head.rotation = Vector3(-.146+nod,clampf(gaze.x*.34,-.44,.44),-.033+.47*nod)
 	if seat==15:
-		_pose_arm(_visitor,-1,Vector3(-.598,.199,-1.236),.14)
-		_pose_arm(_visitor,1,Vector3(.584,.201,-1.237),.193)
+		_pose_arm(_visitor,-1,Performer.park(_visitor,-1),.14)
+		_pose_arm(_visitor,1,Performer.park(_visitor,1),.193)
 		return
-	_pose_arm(_visitor,-1,Vector3(-.754,.219,-1.234),.15)
-	_pose_arm(_visitor,1,Vector3(.753,.209,-1.239),.21)
+	_pose_arm(_visitor,-1,Performer.park(_visitor,-1),.15)
+	_pose_arm(_visitor,1,Performer.park(_visitor,1),.21)
 
 func _shaft(mesh: Node3D, a: Vector3, b: Vector3, length: float) -> void:
 	var axis := b-a
@@ -313,8 +313,8 @@ func _surveyor(t: float) -> void:
 	paper_right.scale = paper_left.scale
 	lamp.position = Vector3(1.317,.092,.342).lerp(Vector3(.791,.842,-.781),opened)
 	if opened>.0:
-		_pose_arm(_visitor,-1,Vector3(-.754,.219,-1.234).lerp(Vector3(-.498,.716,-.678),opened),.82*opened)
-		_pose_arm(_visitor,1,Vector3(.753,.209,-1.239).lerp(lamp.position+Vector3(.109,.068,-.132),opened),.7*opened)
+		_pose_arm(_visitor,-1,Performer.park(_visitor,-1).lerp(Vector3(-.498,.716,-.678),opened),.82*opened)
+		_pose_arm(_visitor,1,Performer.park(_visitor,1).lerp(lamp.position+Vector3(.109,.068,-.132),opened),.7*opened)
 
 func _quay(t: float, cell: int) -> void:
 	var zone: Array = _terrain.get("zone",[])
@@ -334,7 +334,7 @@ func _quay(t: float, cell: int) -> void:
 		var raised := (smoothstep(.09,.411,t)-smoothstep(.674,.926,t)) if not reduced else 0.
 		gesture.mesh = $Counters/MoonStone0.mesh
 		gesture.rotation = Vector3(raised*PI,0.,0.)
-		var hand := _pose_arm(_visitor,1,Vector3(.753,.209,-1.239).lerp(Vector3(.478,.971,-.907),raised),raised*.9)
+		var hand := _pose_arm(_visitor,1,Performer.park(_visitor,1).lerp(Vector3(.478,.971,-.907),raised),raised*.9)
 		gesture.position = hand.origin+Vector3(0.,.147*raised,0.)
 		gesture.scale = Vector3.ONE*maxf(.001,raised)
 		return
@@ -351,7 +351,7 @@ func _quay(t: float, cell: int) -> void:
 	target.y += sin(drop*PI)*.303
 	var grip := smoothstep(.0,.14,t)-smoothstep(.525,.728,t)
 	if not reduced:
-		_pose_arm(_visitor,s,Vector3(s*.755,.209,-1.24).lerp(target+Vector3(.1*s,.156,-.171),grip),grip)
+		_pose_arm(_visitor,s,Performer.park(_visitor,s).lerp(target+Vector3(.1*s,.156,-.171),grip),grip)
 	gesture.position = (start if t<.5 else destination) if reduced else target
 	gesture.rotation = Vector3(0.,0.,0. if reduced else pick*(1.-drop)*PI*2)
 	var lost := not _obstacles.has(str(cell))
@@ -379,7 +379,7 @@ func _founder(t: float, cell: int) -> void:
 			_shaft(stream,mould.position,apex,.957)
 			stream.scale *= Vector3(maxf(.02,pour),1.,maxf(.02,pour))
 	if pour>0.:
-		_pose_arm(_visitor,-1,Vector3(-.754,.218,-1.233).lerp(Vector3(-.94,.193,-1.273),pour),.068)
+		_pose_arm(_visitor,-1,Performer.park(_visitor,-1).lerp(Vector3(-.94,.193,-1.273),pour),.068)
 
 func _token(t: float) -> void:
 	var marked: Dictionary = _terrain.get("origins",{})
@@ -414,7 +414,7 @@ func _wager(t: float) -> void:
 		note.position = pad+Vector3.UP*.002
 		if lift>.0:
 			var grip := smoothstep(.008,.262,n)-smoothstep(.825,.985,n)
-			var wrist := Vector3(side*.753,.211,-1.238).lerp(cup.position+Vector3(side*.077,.306,-.178),grip)
+			var wrist := Performer.park(_visitor,side).lerp(cup.position+Vector3(side*.077,.306,-.178),grip)
 			_pose_arm(_visitor,side,wrist,grip*.86)
 
 func _clockwork(t: float) -> void:
@@ -432,7 +432,7 @@ func _clockwork(t: float) -> void:
 		var pos := Vector3(.408,1.351,-.691)
 		catch.position = pos
 		var grip := pos+catch.basis*Vector3(.0,-.598,.0)
-		var wrist := Vector3(.753,.209,-1.239).lerp(grip+Vector3(.048,.112,-.163),height)
+		var wrist := Performer.park(_visitor,1).lerp(grip+Vector3(.048,.112,-.163),height)
 		_pose_arm(_visitor,1,wrist,.47+.481*still)
 	for s in [-1,1]:
 		var step := smoothstep(.104,.412,t) if s>0 else smoothstep(.571,.869,t)
@@ -468,10 +468,10 @@ func _reading(t: float) -> void:
 			page.visible = open>.1
 			page.position.y += .035
 	if open>.0:
-		_pose_arm(_visitor,-1,Vector3(-.754,.219,-1.234).lerp(Vector3(-.501,.749,-.736),open),.684*open)
+		_pose_arm(_visitor,-1,Performer.park(_visitor,-1).lerp(Vector3(-.501,.749,-.736),open),.684*open)
 		var nib := Vector3(.147+.162*absf(sin(t*27.71)),.811,-.535+t*.142)
 		var wrist := nib+Vector3(.116,.171,-.119) if writing else Vector3(.521-.908*turn_page,.812+.418*sin(PI*turn_page),-.777)
-		_pose_arm(_visitor,1,Vector3(.753,.209,-1.239).lerp(wrist,open),.673*open)
+		_pose_arm(_visitor,1,Performer.park(_visitor,1).lerp(wrist,open),.673*open)
 		pencil.position = Vector3(1.226,.112,.452).lerp(nib,open)
 	else:
 		pencil.position = Vector3(1.226,.112,.452)
@@ -595,7 +595,7 @@ func _counterpart(t: float, cell: int) -> void:
 		if s>0 and _visitor:
 			var catch := smoothstep(.243,.399,t)-smoothstep(.745,.852,t)
 			var grip := paper.position+paper.basis*Vector3(.083,0.,-.134)
-			var hold := Vector3(.753,.209,-1.239).lerp(grip+Vector3(.065,.139,-.14),catch)
+			var hold := Performer.park(_visitor,1).lerp(grip+Vector3(.065,.139,-.14),catch)
 			_pose_arm(_visitor,1,hold,catch*.848)
 			_visitor.get_node("Head").rotation.y = .16*catch
 	var fibre_at := Vector3(.0,.961,-.759)
@@ -644,8 +644,8 @@ func _primer(t: float) -> void:
 	if movement>.0:
 		var angle := PI*flip
 		var target := book.transform*Vector3(.364*cos(angle),.119+.416*sin(angle),-.136)
-		_pose_arm(_visitor,-1,Vector3(-.598,.199,-1.236).lerp(Vector3(-.553,.684,-.796),movement),.47*movement)
-		_pose_arm(_visitor,1,Vector3(.584,.201,-1.237).lerp(target+Vector3(.023,.101,-.175),movement),.54*movement)
+		_pose_arm(_visitor,-1,Performer.park(_visitor,-1).lerp(Vector3(-.553,.684,-.796),movement),.47*movement)
+		_pose_arm(_visitor,1,Performer.park(_visitor,1).lerp(target+Vector3(.023,.101,-.175),movement),.54*movement)
 
 func _doors(opening: float) -> void:
 	for side in [-1,1]:
@@ -665,7 +665,7 @@ func _watch(t: float) -> void:
 	flag.position = Vector3(1.307,.102,-.571).lerp(Vector3(.661,.474,-.677),lift)
 	flag.rotation = Vector3(.0,-.056-.517*lift,.188*lift)
 	if lift>.0:
-		_pose_arm(_visitor,1,Vector3(.754,.219,-1.235).lerp(flag.position+Vector3(.021,.151,-.185),lift),.814*lift)
+		_pose_arm(_visitor,1,Performer.park(_visitor,1).lerp(flag.position+Vector3(.021,.151,-.185),lift),.814*lift)
 		_visitor.get_node("Head").rotation.y = lift*.24
 
 func _folio(t: float) -> void:
@@ -872,7 +872,7 @@ func _heir(t: float) -> void:
 	if lift>0.:
 		var reach := smoothstep(.023,.274,t)-smoothstep(.804,.96,t)
 		var target := crown.position+Vector3(-.144,.111,-.134)
-		_pose_arm(_visitor,-1,Vector3(-.754,.219,-1.234).lerp(target,reach),.674*reach)
+		_pose_arm(_visitor,-1,Performer.park(_visitor,-1).lerp(target,reach),.674*reach)
 		_visitor.get_node("Head").rotation.x = -.146-.203*reach
 
 func _signer(group: Node3D, index: int, wrist: Vector3, elbow: Vector3, angle: float, press: float) -> void:
@@ -913,7 +913,7 @@ func _guest(t: float) -> void:
 	$Room20/Stub.rotation.y = PI
 	if lift>.0:
 		var target := page.position+page.basis*Vector3(.042,.017,-.188)
-		_pose_arm(_visitor,-1,Vector3(-.754,.219,-1.234).lerp(target+Vector3(-.066,.134,-.13),lift),lift*.794)
+		_pose_arm(_visitor,-1,Performer.park(_visitor,-1).lerp(target+Vector3(-.066,.134,-.13),lift),lift*.794)
 		_visitor.get_node("Head").rotation.y = -.19*lift
 
 func _witness(t: float) -> void:
@@ -924,7 +924,7 @@ func _witness(t: float) -> void:
 	stamp.rotation = Vector3(.49*press,.193*press,.081*press)
 	if press>.0:
 		var target := stamp.position+Vector3(.015,.339,-.161)
-		_pose_arm(_visitor,1,Vector3(.753,.209,-1.239).lerp(target,press),press*.934)
+		_pose_arm(_visitor,1,Performer.park(_visitor,1).lerp(target,press),press*.934)
 
 func _welcome(t: float) -> void:
 	_doors(.064+.779*smoothstep(.23,.84,t))
