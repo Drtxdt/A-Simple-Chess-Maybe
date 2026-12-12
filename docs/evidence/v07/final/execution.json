@@ -1,0 +1,468 @@
+{
+  "source": {
+    "exe_sha256": "8a1873c2ae33fedd03f16745b667cb5f08d72860979d691b496fe93ba28550f8",
+    "milestone": "RC1",
+    "probe": "tests/probes/stage_alone.gd",
+    "probe_sha256": "0f757fdb8540d7cabcf706ae6f89bf9dbb38f749add095a0e1aec9c599231e38",
+    "resolution": "1280x720",
+    "engine": true,
+    "headless": true,
+    "flags": [
+      "courtesy"
+    ]
+  },
+  "checks": 567,
+  "completed": true,
+  "failures": [],
+  "shortened": true,
+  "threshold": {
+    "boot": true,
+    "ending": "c533bcf36664f66bdad67b7b733c2bb260d274dccb49843b29a9bb56c1903d08",
+    "fate": "execute",
+    "guardian": false
+  },
+  "first_seal": "bbeb9b6628d0b2e7e34e4590ebd3807174a9ff93a03c0ecbf9f599eab1fafa6a",
+  "mother": {
+    "book": "book-000001",
+    "child": "book-000002",
+    "hash": "fe9e642465bb66cc4793762b95b458497f1b1d0b72ed50444241b0a0f16cc418",
+    "investigate": "clock",
+    "map": "river",
+    "seal": "bbeb9b6628d0b2e7e34e4590ebd3807174a9ff93a03c0ecbf9f599eab1fafa6a"
+  },
+  "relic": true,
+  "invitation": {
+    "deferred": false,
+    "hash": "0a5ff1afeb5474624d39eb923cd2e883ed09db0cfddb1cf99932ce42ff58db5c",
+    "paper": {
+      "book": "book-000002",
+      "hash": "2771eeeb8bbac3652e5c4b368bc595906ceaad3b9def1412b8b1f4d86593087d",
+      "id": "table-000001",
+      "kind": "audience",
+      "loss": "2e304dc42153bafdd71a7bc2e781b852cdafb3c787f5f076430f48660290303a",
+      "mother": "fe9e642465bb66cc4793762b95b458497f1b1d0b72ed50444241b0a0f16cc418",
+      "node": 1.0
+    },
+    "returned": true
+  },
+  "losses": [
+    {
+      "id": "table-000001",
+      "revision": "v06",
+      "node": 1.0,
+      "kind": "loss",
+      "choice": {
+        "source": "cb7b93fce5e914954be9399700d41d3219996030f7934f3314eed7814d20c667"
+      },
+      "moves": [
+        "e4b1",
+        "b7b1",
+        "a2e2",
+        "e6f7",
+        "d6c7",
+        "f7d5",
+        "e2e5",
+        "h5g4",
+        "c7b8",
+        "b1h1"
+      ],
+      "outcome": "white_win",
+      "hash": "2e304dc42153bafdd71a7bc2e781b852cdafb3c787f5f076430f48660290303a"
+    }
+  ],
+  "campaign": [
+    {
+      "moves": [
+        "e4b1",
+        "b7b1",
+        "a2e2",
+        "e6f7",
+        "d6c7",
+        "f7d5",
+        "e2e5",
+        "h5g4",
+        "c7b8",
+        "b1h1"
+      ],
+      "outcome": "white_win",
+      "hash": "cb7b93fce5e914954be9399700d41d3219996030f7934f3314eed7814d20c667"
+    },
+    {
+      "moves": [
+        "a2g2",
+        "b7f7",
+        "e4g6",
+        "h5h4",
+        "d6g3"
+      ],
+      "outcome": "black_win",
+      "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+    }
+  ],
+  "counter": [
+    {
+      "fixture": "yours",
+      "moves": [
+        "P@d2",
+        "f2e3",
+        "d2d1n"
+      ],
+      "outcome": "black_win",
+      "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+    },
+    {
+      "fixture": "theirs",
+      "moves": [
+        "a6h6",
+        "P@h7",
+        "f4g6"
+      ],
+      "outcome": "black_win",
+      "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+    },
+    {
+      "fixture": "both",
+      "moves": [
+        "P@h6",
+        "P@h7",
+        "e4e8"
+      ],
+      "outcome": "black_win",
+      "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+    },
+    {
+      "fixture": "free",
+      "moves": [
+        "h4h2"
+      ],
+      "outcome": "black_win",
+      "record_hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251"
+    }
+  ],
+  "audience": [
+    {
+      "id": "book-000002-06-000001",
+      "revision": "v07-kitchen",
+      "node": 6.0,
+      "kind": "audience",
+      "choice": {
+        "food": "stew"
+      },
+      "moves": [
+        "B@g5",
+        "B@d4",
+        "e5f4",
+        "e1d2",
+        "b6b4",
+        "d2d3",
+        "e8e3",
+        "d3c2",
+        "e3e2",
+        "c2d3",
+        "e2d2"
+      ],
+      "outcome": "black_win",
+      "hash": "ec8f98042df541c27f338d11a9552b02b9d963ac4b4eb29138e09f44aa0399cb"
+    },
+    {
+      "id": "book-000002-07-000002",
+      "revision": "v06",
+      "node": 7.0,
+      "kind": "audience",
+      "choice": {
+        "holder_7": "held",
+        "map": "river"
+      },
+      "moves": [
+        "a3g6"
+      ],
+      "outcome": "black_win",
+      "hash": "45990a6642026129fa72209791e4cce0363de076b24f5ff15de62317cee8da25"
+    },
+    {
+      "id": "book-000002-08-000003",
+      "revision": "v06",
+      "node": 8.0,
+      "kind": "audience",
+      "choice": {
+        "holder_8": "held"
+      },
+      "moves": [
+        "a5a6",
+        "S@b6",
+        "S@b5"
+      ],
+      "outcome": "black_win",
+      "hash": "cf7ad18ed215317b507690f27783146e6f2f6b58f02347bce9d468c0156d736f"
+    },
+    {
+      "id": "book-000002-10-000004",
+      "revision": "v06",
+      "node": 10.0,
+      "kind": "audience",
+      "choice": {
+        "first_promotion": 9.0,
+        "names": "name"
+      },
+      "moves": [
+        "f6f7",
+        "b7b8q",
+        "g2g7"
+      ],
+      "outcome": "black_win",
+      "hash": "ec656e504f725b4fa160e5810c9b0c124cdcbedae09d79ca4b53bdef07dd360e"
+    },
+    {
+      "id": "book-000002-11-000005",
+      "revision": "v06",
+      "node": 11.0,
+      "kind": "audience",
+      "choice": {
+        "holder_11": "held",
+        "investigate": "clock"
+      },
+      "moves": [
+        "e4e1!e1d1!d1e1",
+        "d1e1",
+        "e8e1"
+      ],
+      "outcome": "black_win",
+      "hash": "f231e29e7e5b9daa6e5897066acc2082a0f228500e845c443f25d5a744b3e439"
+    },
+    {
+      "id": "book-000002-12-000006",
+      "revision": "v06",
+      "node": 12.0,
+      "kind": "audience",
+      "choice": {
+        "holder_12": "held"
+      },
+      "moves": [
+        "d4e3"
+      ],
+      "outcome": "black_win",
+      "hash": "99d6c9bbf2f42b95502ef3e9e18f9475c231134c5828540adc45eac012ee6940"
+    },
+    {
+      "id": "book-000002-14-000007",
+      "revision": "v07-stage",
+      "node": 14,
+      "kind": "audience",
+      "choice": {
+        "cards": [
+          "bun",
+          "archive"
+        ],
+        "evidence": {
+          "names": true,
+          "receipt": false,
+          "river": true
+        },
+        "holder_14": "held",
+        "print": "regular"
+      },
+      "moves": [
+        "+bun@e5",
+        "-bun@d5",
+        "h2g3",
+        "+bun@g4",
+        "-bun@f5",
+        "e1e4",
+        "c7e6",
+        "g5f6",
+        "g3h4",
+        "f6e6",
+        "h4h6"
+      ],
+      "outcome": "black_win",
+      "hash": "cde355261a779b40209e571086ace9a9e1485ed4568d79993c81ef1988bc9dd4"
+    },
+    {
+      "id": "book-000002-15-000008",
+      "revision": "v06",
+      "node": 15,
+      "kind": "audience",
+      "choice": {
+        "cards": [
+          "bun",
+          "archive"
+        ],
+        "child": "name",
+        "evidence": {
+          "names": true,
+          "receipt": false,
+          "river": true
+        }
+      },
+      "moves": [
+        "a6h6",
+        "+bun@h7",
+        "f4g6"
+      ],
+      "outcome": "black_win",
+      "hash": "6a5acffa26c6b9623deb622fff9f554442fec4ca3d523d537f6f2c3535676284"
+    },
+    {
+      "id": "book-000002-16-000009",
+      "revision": "v06",
+      "node": 16,
+      "kind": "audience",
+      "choice": {
+        "cards": [
+          "bun",
+          "archive"
+        ],
+        "holder_16": "held",
+        "transfer": true
+      },
+      "moves": [
+        "e8g8"
+      ],
+      "outcome": "black_win",
+      "hash": "3fc53404de64708080b785a277611f1340dec2f4ad6fcf262dd5c53e046684b9"
+    },
+    {
+      "id": "book-000002-17-000010",
+      "revision": "v07-stage",
+      "node": 17,
+      "kind": "audience",
+      "choice": {
+        "cards": [
+          "bun",
+          "archive"
+        ],
+        "evidence": {
+          "names": true,
+          "receipt": false,
+          "river": true
+        },
+        "petition": "invite",
+        "reply_cards": [
+          "bun",
+          "home"
+        ]
+      },
+      "moves": [
+        "c5e3",
+        "+bun@f3",
+        "e5c6",
+        "f1h1",
+        "d8d1",
+        "h1d1",
+        "e3f4",
+        "h4h5",
+        "a2e2",
+        "d1h1",
+        "f7f5",
+        "h5h6",
+        "f4g4"
+      ],
+      "outcome": "black_win",
+      "hash": "ca7d3503f6a8a60f3b2a07cb0e441c27c5e08e02e75c18451dd1fe8755a0cd00"
+    },
+    {
+      "id": "book-000002-20-000011",
+      "revision": "v06",
+      "node": 20,
+      "kind": "final",
+      "choice": {},
+      "moves": [
+        "e8c8"
+      ],
+      "outcome": "black_win",
+      "hash": "4377efd7058044dc7157a69a0e290c9a8b35ea758cfb0cda35b00f6fff8c02d7"
+    }
+  ],
+  "ending": {
+    "book": "book-000002",
+    "final_hash": "4377efd7058044dc7157a69a0e290c9a8b35ea758cfb0cda35b00f6fff8c02d7",
+    "final_id": "book-000002-20-000011",
+    "hash": "c533bcf36664f66bdad67b7b733c2bb260d274dccb49843b29a9bb56c1903d08",
+    "invitation": "0a5ff1afeb5474624d39eb923cd2e883ed09db0cfddb1cf99932ce42ff58db5c",
+    "name": "courtesy",
+    "receipt": "fe9e642465bb66cc4793762b95b458497f1b1d0b72ed50444241b0a0f16cc418",
+    "roster": {
+      "1": {
+        "fate": "execute",
+        "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd",
+        "id": "table-000002"
+      },
+      "10": {
+        "hash": "ec656e504f725b4fa160e5810c9b0c124cdcbedae09d79ca4b53bdef07dd360e",
+        "id": "book-000002-10-000004",
+        "outcome": "black_win"
+      },
+      "11": {
+        "hash": "f231e29e7e5b9daa6e5897066acc2082a0f228500e845c443f25d5a744b3e439",
+        "id": "book-000002-11-000005",
+        "outcome": "black_win"
+      },
+      "12": {
+        "hash": "99d6c9bbf2f42b95502ef3e9e18f9475c231134c5828540adc45eac012ee6940",
+        "id": "book-000002-12-000006",
+        "outcome": "black_win"
+      },
+      "14": {
+        "hash": "cde355261a779b40209e571086ace9a9e1485ed4568d79993c81ef1988bc9dd4",
+        "id": "book-000002-14-000007",
+        "outcome": "black_win"
+      },
+      "15": {
+        "hash": "6a5acffa26c6b9623deb622fff9f554442fec4ca3d523d537f6f2c3535676284",
+        "id": "book-000002-15-000008",
+        "outcome": "black_win"
+      },
+      "16": {
+        "hash": "3fc53404de64708080b785a277611f1340dec2f4ad6fcf262dd5c53e046684b9",
+        "id": "book-000002-16-000009",
+        "outcome": "black_win"
+      },
+      "17": {
+        "hash": "ca7d3503f6a8a60f3b2a07cb0e441c27c5e08e02e75c18451dd1fe8755a0cd00",
+        "id": "book-000002-17-000010",
+        "outcome": "black_win"
+      },
+      "2": {
+        "hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7",
+        "id": "counter-000002",
+        "outcome": "black_win"
+      },
+      "3": {
+        "hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253",
+        "id": "counter-000001",
+        "outcome": "black_win"
+      },
+      "4": {
+        "hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099",
+        "id": "counter-000003",
+        "outcome": "black_win"
+      },
+      "5": {
+        "duty": "clerk",
+        "hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251",
+        "id": "counter-000004",
+        "outcome": "black_win"
+      },
+      "6": {
+        "hash": "ec8f98042df541c27f338d11a9552b02b9d963ac4b4eb29138e09f44aa0399cb",
+        "id": "book-000002-06-000001",
+        "outcome": "black_win"
+      },
+      "7": {
+        "hash": "45990a6642026129fa72209791e4cce0363de076b24f5ff15de62317cee8da25",
+        "id": "book-000002-07-000002",
+        "outcome": "black_win"
+      },
+      "8": {
+        "hash": "cf7ad18ed215317b507690f27783146e6f2f6b58f02347bce9d468c0156d736f",
+        "id": "book-000002-08-000003",
+        "outcome": "black_win"
+      }
+    },
+    "token": {
+      "hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099",
+      "kind": "ticket",
+      "match_id": "counter-000003"
+    }
+  }
+}
