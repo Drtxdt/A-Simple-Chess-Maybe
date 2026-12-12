@@ -1,0 +1,473 @@
+{
+  "engines": "4.7.2-stable",
+  "release_sha256": "864b255cd57f67cc568219de7b205ab6794b9b2b04c3d2c8ac2deef1719a2601",
+  "clean_sha256": "8b79c00a68a581ca79c15ef95783169dc1f76a96d9cc045f0f3c0f88345b9385",
+  "source_input_count": 1016,
+  "same_input_bytes": true,
+  "same_package_paths_and_lengths": true,
+  "package_file_count": 1749,
+  "same_resource_bytes": 1658,
+  "different_node_id_tables": 91,
+  "equal_gameplay_checks": {
+    "packaged_headless": 209,
+    "packaged_headless_payment": 50,
+    "packaged_headless_seat": 245
+  },
+  "compiled_differences": {
+    "res://.godot/exported/133200997/export-00c9c0974dec1e26cbe60297a3b30762-black_5.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-04d970db8987979709236aaf074b720c-SeatStage.scn": {
+      "start": 96377,
+      "stop": 101329,
+      "entries": 1238
+    },
+    "res://.godot/exported/133200997/export-06319c5386358555ef0ecb729eb86fb4-black_4.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-099a9915dcfbb94ce155026791065f7a-black_4.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-0be8b6a954a5c681290f4d15cb17707d-black_8.scn": {
+      "start": 1370,
+      "stop": 1386,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-0e80b4c4c5bba60e51334ef8c57600cf-black_5.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-10a7312f21e647a6cab76649ad002a83-black_6.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-1115336321964212d70d2450315769e8-listener.scn": {
+      "start": 29462,
+      "stop": 30046,
+      "entries": 146
+    },
+    "res://.godot/exported/133200997/export-15f42a614b9ab6926a423dc60de33280-white_1.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-1993f3382b8372e6ab5587b9b03db53c-black_4.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-1b549fc607f479720d1b468267a716a6-black_2.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-2250c7ccba5ea5b78d120b604860a2b3-slip.scn": {
+      "start": 1411,
+      "stop": 1415,
+      "entries": 1
+    },
+    "res://.godot/exported/133200997/export-26730dcbb2b2917e6abcac5907744bd3-captured_rook.scn": {
+      "start": 1080,
+      "stop": 1092,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-279216d2d03fe37954b519d03dfaa34f-white_return_1.scn": {
+      "start": 1115,
+      "stop": 1131,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-27c5dfab1847040fba89e9e4c6a403bd-white_1.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-280f83f9382cb8267ea6a0afa9ada702-black_5.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-28247d7ee889d04c1ddd2dc47df22971-rook_choice.scn": {
+      "start": 1267,
+      "stop": 1295,
+      "entries": 7
+    },
+    "res://.godot/exported/133200997/export-29bbdea9e01fd8e1f835f6c802662d35-burst.scn": {
+      "start": 1240,
+      "stop": 1248,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-2c3b902a3bf33eb8058639b3c3261beb-black_2.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-2cab147abfc8b0b9039fd47b71145140-white_1.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-3633236b2487a2b50a9630578a0d83ae-white_2.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-38c0054afe950844661f4c2eee6c3f20-black_6.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn": {
+      "start": 47855,
+      "stop": 48723,
+      "entries": 217
+    },
+    "res://.godot/exported/133200997/export-3dbd02238adaed0eca59ddfa867b2be5-shoal.scn": {
+      "start": 3617,
+      "stop": 3697,
+      "entries": 20
+    },
+    "res://.godot/exported/133200997/export-3e0c74445f07ca9660e4478d74904462-white_5.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-44f641478ca90ff4549591c55f4d67bc-black_return_1.scn": {
+      "start": 1115,
+      "stop": 1131,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-453d2732abd65eaabb911da19580fc98-case_drawer.scn": {
+      "start": 1375,
+      "stop": 1395,
+      "entries": 5
+    },
+    "res://.godot/exported/133200997/export-46a98770350ef8bf0cacdb1326c209dc-marker.scn": {
+      "start": 1081,
+      "stop": 1089,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-47851cee8ec733f9f4d5fb33a98cca54-seat_desk.scn": {
+      "start": 5285,
+      "stop": 5381,
+      "entries": 24
+    },
+    "res://.godot/exported/133200997/export-4aa2bccc6a60bb538fed8fb1fac663f9-white_6.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-4caf90ada17ffe9fffb30be4c6e3d364-v05_break_4.scn": {
+      "start": 4943,
+      "stop": 5075,
+      "entries": 33
+    },
+    "res://.godot/exported/133200997/export-589268fb5e8c127039d384145ad0b2ca-white_7.scn": {
+      "start": 1365,
+      "stop": 1381,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-5bbc195674225b7d508bcd4234b9de80-black_2.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-60de75cfdf93a8922cdc380e8381a366-keepsake.scn": {
+      "start": 2014,
+      "stop": 2046,
+      "entries": 8
+    },
+    "res://.godot/exported/133200997/export-61e36f8fe8ccdfa1e9bd6b74e253cd64-white_6.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-6359a2a24c54acc907204f32c629d81c-white_8.scn": {
+      "start": 1370,
+      "stop": 1386,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-670742d92dbdeebc066c41174061f26d-white_4.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-67f1bbdcde63203320f7f9e5960be1f4-lost_found_tools.scn": {
+      "start": 2246,
+      "stop": 2314,
+      "entries": 17
+    },
+    "res://.godot/exported/133200997/export-6b647d97229b299b29a74f254d6c9de4-white_2.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-6e003181cd0becc02dd925bcc2bf1870-black_3.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-71e335fc0599df99bc1eb82a07502849-black_1.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-726ffded7db68ea5e19a2de8c3b9f10e-white_4.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-73bf7ba8befe809755e8ed754d3898d1-white_5.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-742408ec95900e9b6731ca9b68d3b05c-first_shoes.scn": {
+      "start": 961,
+      "stop": 973,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-747f0649edc4432ca42fedd577960dc5-caretaker.scn": {
+      "start": 28869,
+      "stop": 29421,
+      "entries": 138
+    },
+    "res://.godot/exported/133200997/export-77fe116eca23704281acf728a4c4fa60-black_1.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-7e442902a89385a728fd721d0a338ba7-white_4.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-812923e8547f4762b6ccc1c03e008b08-black_1.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-838844904660ee7ad38e99af1bbf5e5d-coverage.scn": {
+      "start": 2263,
+      "stop": 2267,
+      "entries": 1
+    },
+    "res://.godot/exported/133200997/export-841e571d1be12fd3b0e8c1b7d8a42e57-white_6.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-84e81d02c213322cd6ed7aee0e8ce602-white_4.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-87ac1f0ae57861c9111fc327912f76ba-white_3.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-87bf3a2c96c12ed863ecdf815b1208c3-white_3.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-8ba5bfd9d6aae9aa45738f2d6e310ce5-black_7.scn": {
+      "start": 1370,
+      "stop": 1386,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-8cd1835387b13364dc3ca9a3dbda37d0-black_7.scn": {
+      "start": 1357,
+      "stop": 1373,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-90acfa474e272c752da11853e8bb678f-white_7.scn": {
+      "start": 1357,
+      "stop": 1373,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-9165a41bef8946fe0dd0563715a4a218-black_1.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-9391b15161812c5a128adc08f85b43e9-board.scn": {
+      "start": 26301,
+      "stop": 26885,
+      "entries": 146
+    },
+    "res://.godot/exported/133200997/export-9c6f55a263d59c0993e081be13540ef0-black_6.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-9da80cd5738769526fa27e8d67fe5807-black_3.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-9eb9385a0de9b5d007d8821ebd1f7c06-white_3.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-9f7a1f0ac8292f9073296ec227bd62b4-black_4.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-9fa27932c776ee927d2899046286e195-black_3.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-a14ce7344a7e8feb515a59cf3bce0a5c-black_8.scn": {
+      "start": 1357,
+      "stop": 1373,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-a222cac6c55a90f93a62b40e6eac2eca-white_7.scn": {
+      "start": 1370,
+      "stop": 1386,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-a232f2caf6deb6a7458af92be815c365-volume.scn": {
+      "start": 5370,
+      "stop": 5414,
+      "entries": 11
+    },
+    "res://.godot/exported/133200997/export-a9da0a58224f077aee69df28ede6ab22-black_6.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-b242a48714f075bc5abe9cc0b9a9723f-scorebook.scn": {
+      "start": 8664,
+      "stop": 8800,
+      "entries": 34
+    },
+    "res://.godot/exported/133200997/export-b9d9843ea7b4911635c3dc27ad314152-white_5.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-bb122552784eb442daf5ebbb391e072e-white_6.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-bbb310355fe6785b3be2d3cbf37401f8-black_3.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-be0c8847f27aa3d1160d5d4631793234-field_box.scn": {
+      "start": 2556,
+      "stop": 2608,
+      "entries": 13
+    },
+    "res://.godot/exported/133200997/export-bee7ef2530914d05fd7897349b22f611-black_7.scn": {
+      "start": 1365,
+      "stop": 1381,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-c16be0c5ec663c2889054f4a5e992a30-black_2.scn": {
+      "start": 884,
+      "stop": 896,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-c601a4bd3c36c1ee93ff04d7aa2f09da-supper.scn": {
+      "start": 10354,
+      "stop": 10522,
+      "entries": 42
+    },
+    "res://.godot/exported/133200997/export-c9667b46a420b42510cfb6e2bbf870eb-white_2.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-c9913df34781245918d143e258db30af-black_8.scn": {
+      "start": 1365,
+      "stop": 1381,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-c9bf74cfe7f63893e6db1d32ed069c28-white_8.scn": {
+      "start": 1357,
+      "stop": 1373,
+      "entries": 4
+    },
+    "res://.godot/exported/133200997/export-ca9ffff15e29a3d55d2feddd3f219ca7-lost_found.scn": {
+      "start": 28137,
+      "stop": 28905,
+      "entries": 192
+    },
+    "res://.godot/exported/133200997/export-cad12619d883fd14213c737de3d5a040-coach_table.scn": {
+      "start": 4241,
+      "stop": 4361,
+      "entries": 30
+    },
+    "res://.godot/exported/133200997/export-cd5bdfc9a07183ea1045e603310794d3-white_5.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-cd670a4152663eedf7d17b6143f43c4d-tactics.scn": {
+      "start": 1553,
+      "stop": 1573,
+      "entries": 5
+    },
+    "res://.godot/exported/133200997/export-cd98c68a37b784ef669ee1c253d564ff-brush.scn": {
+      "start": 1069,
+      "stop": 1077,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-cdd661ffc770b6b7d095f498e8cf471c-white_3.scn": {
+      "start": 898,
+      "stop": 910,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-d4c30f3185dbd24d70ceee6a89dfa3e4-black_5.scn": {
+      "start": 684,
+      "stop": 692,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-dba82cca67646e904d60fc89f3a233ab-v05_break_3.scn": {
+      "start": 4943,
+      "stop": 5075,
+      "entries": 33
+    },
+    "res://.godot/exported/133200997/export-de7fa6da7dec0d96a36ab484b62bd1cb-white_1.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-e22ad46a99efbb283d4766c2f8148b73-line.scn": {
+      "start": 2617,
+      "stop": 2625,
+      "entries": 2
+    },
+    "res://.godot/exported/133200997/export-f23be7656cd10c2d5f02a392e454a800-white_2.scn": {
+      "start": 903,
+      "stop": 915,
+      "entries": 3
+    },
+    "res://.godot/exported/133200997/export-f2f87817e7d2968d89dc9d08919001d2-north_pass.scn": {
+      "start": 2072,
+      "stop": 2100,
+      "entries": 7
+    },
+    "res://.godot/exported/133200997/export-f9f7d0d21790ed1677bbcf42b1a868cc-white_8.scn": {
+      "start": 1365,
+      "stop": 1381,
+      "entries": 4
+    }
+  }
+}

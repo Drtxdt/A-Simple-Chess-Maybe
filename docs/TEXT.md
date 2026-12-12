@@ -10,7 +10,7 @@
 | 北关、旧令、棋盒、空椅、晚餐 | [court.json](../assets/data/text/zh_CN/court.json) | meeting_01 至 11 为开场，present_17 和 18 为两种清单，serve 为晚餐 |
 | 名册、票、还兵、升变、结案 | [cases.json](../assets/data/text/zh_CN/cases.json) | 标题和案卷说明都在这里 |
 | 死神、借据与归来 | [death.json](../assets/data/text/zh_CN/death.json) | 三道残局及正册遭遇 |
-| 翻谱、重摆和各卷短句 | [scorebook.json](../assets/data/text/zh_CN/scorebook.json) | entries 与 first 为目录和局面提醒 |
+| 时间线、重摆与翻谱 | [scorebook.json](../assets/data/text/zh_CN/scorebook.json) | 分岔与落款短注用 choice 系列，席名与人名沿用 seat.json |
 | 老师、随堂练习 | [lessons.json](../assets/data/text/zh_CN/lessons.json) | tutorial_name、tutorial_line 等按关排列 |
 | 提示、回看、恢复、试摆 | [guide.json](../assets/data/text/zh_CN/guide.json) | 只描述程序能证明的棋 |
 | 棋名、走法、终局 | [rules.json](../assets/data/text/zh_CN/rules.json) | 马能跳，馬会蹩腿 |

@@ -1,6 +1,6 @@
 # 0.6.0 · 末席
 
-[开发进度](ROAD_TO_LAST_SEAT.md) · [构建复核](REBUILD.md) · [验收证据](evidence/v06/README.md) · [分支与谱面，含剧透](LAST_SEAT_SPOILERS.md)
+[开发进度](ROAD_TO_LAST_SEAT.md) · [构建复核](REBUILD.md) · [时间线复验](evidence/v06/rc5/README.md) · [RC3 验收](evidence/v06/README.md) · [分支与谱面，含剧透](LAST_SEAT_SPOILERS.md)
 
 ## 从哪儿看实现
 
@@ -9,6 +9,7 @@
 | 全军攻域 | scripts/core/control_map.gd、scripts/view/tactics.gd、scenes/effects/coverage.tscn | 每次只铺一个阵营，格上显示来源。不能拿攻域并集代替合法应手，炮架、蹩腿、钉住、将军与王离开原格都要单算。 |
 | 自主试摆 | scripts/core/defence_report.gd、scripts/flow/seat_director.gd | 玩家选定一手后才枚举逃、挡、吃和特例。保留真局、牌、谱、债、局号、易位权。隐藏变招先给一句话，已知变招列明。 |
 | 局面 | scripts/core/seat_positions.gd、seat_history.gd、seat_rules*.gd、seat_opponent.gd | 新地形、牌、承诺、放置物和历史进入局面校验。卡牌和普通棋能同时参与应手搜索。见 tests/seat_rules_cards.gd、seat_counterplay.gd、seat_matrix.gd。 |
+| 重摆旧局 | scripts/core/scorebook_timeline.gd、scripts/flow/scorebook.gd、scripts/view/scorebook_ink.gd | 从正册读实谱，按到访次序排左页。右页独立重放，晚餐后的重摆也走私藏副本。测试见 tests/scorebook_timeline.gd 和 tests/probes/scorebook_archive.gd。 |
 | 桌面 | scripts/flow/seat_director.gd、seat_exchange.gd、seat_papers.gd、seat_coda.gd | 从读回的 supper 进入 06，地图及调查各选其一，17 清点本册。标题与重摆仍有单独入口。 |
 | 存档 | scripts/core/save_store.gd、royal_register.gd、seat_ledger.gd | schema 6。复制旧根可恢复的册，母册封印、五席首判和每一局的落款分开验证。分岔只继承之前真实发生的记录和代价。封卷还债另页登记。 |
 | 亲邀 | scripts/flow/seat_ferry.gd、scripts/core/seat_ledger.gd | 对应本册实际败局，递签并返程。见证官另立局号，结束恢复原盘。亲邀、附状和赴席分别过账。 |
@@ -16,6 +17,10 @@
 | 复验 | scripts/qa/seat_acceptance.gd、seat_art_review.gd、tools/seat_review.py、tests/probes | 包内实谱、隔离压力测试和纯画面回放分别记账。验收驱动和场景预览不能给玩家档发回执。 |
 
 首册封印只发普通卷资格，已存在的更早册不回填。封过续册才可从其已到过的正案另抄。旧版的五种值夜和 0.6 的五种结局是两层独立结果。右键取消试摆、重看旧谱或用私藏重下都不改变正册。新文案索引见 [TEXT.md](TEXT.md)。
+
+## 接待时间线
+
+`scripts/core/scorebook_timeline.gd` 按本册实谱投影接待顺序、变招、落款与分岔。柜台按到访顺序排，席号保持不变。未走的岔路只显示当时的选项。课业、无岸和亲笔谱分别成页。`tools/author_scorebook.py` 写入固定场景，`scripts/view/scorebook_ink.gd` 绘制纸上时间线和棋图，`scripts/flow/scorebook.gd` 管选册、逐手翻动及重摆。查阅他册不切换登记簿的活动册。06 席以后的旧局从已核验的开局重摆，只提供再摆和收棋，不进入签收。普通重摆在隔离副本上走生产棋规和流程，离开时还原正册。临终一手从前八个半回合实际重放，落子后由白方选棋。还一盘棋先确认，完成后只向原册提交幂等的欠账结算。校验从未开正册、借据撤销、中途离席和还棋后重开四种情况。
 
 ## 0.5.0 · 至王崩止 · 历史记录
 

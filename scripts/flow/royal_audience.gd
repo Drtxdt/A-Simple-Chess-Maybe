@@ -309,7 +309,7 @@ func leave_study() -> void:
 	game.paused = false
 	game.get_tree().paused = false
 	game.show_main_menu()
-	book.open(book.tab)
+	book.return_to_leaf()
 
 func to_dict() -> Dictionary:
 	return {"step":chapter_step, "receipt":receipt_step}

@@ -281,7 +281,45 @@ func ending(kind: String) -> bool:
 	await shot(kind+"_end")
 	if not await tap(0) or not await tap(0): return false
 	await shot(kind+"_title")
-	return demand(game.in_menu and game.choices.size()==5,"return to five title actions")
+	if not demand(game.in_menu and game.choices.size()==5,"return to five title actions"): return false
+	if performance_only: return true
+	return await review_timeline(kind)
+
+func review_timeline(kind: String) -> bool:
+	stage = "timeline_"+kind
+	var current := desk.reg.active
+	var path := desk.reg.live.root.path_join("profile.json")
+	var digest := FileAccess.get_sha256(path)
+	if not await click(2): return false
+	var book = desk.book
+	if not book_fits(): return false
+	if not demand(book.root.visible and book.rows.back().kind=="ending","sealed timeline"): return false
+	await shot(kind+"_journal")
+	# Both routes must have exactly one live chair and one muted branch.
+	var route_at: int = book.rows.find_custom(func(row):return row.node in [8,9] and row.score.get("kind")=="audience")
+	if not demand(route_at>=0 and book.rows[route_at+1].kind=="unvisited","only visited route shown"): return false
+	book._move(route_at)
+	book._step(1)
+	await shot(kind+"_route")
+	book.leaf.get_node("Read").pressed.emit()
+	if not await wait_idle(false): return false
+	if not demand(table.running and table.paper.reading.get("at")==1,"read from current move"): return false
+	table.cancel()
+	if not await wait_idle(false): return false
+	if not demand(book.root.visible and book.chosen==route_at and book.ply==1,"reopen current move"): return false
+	var guard: int = book.rows.find_custom(func(row):return row.node==16 and row.score.get("kind")=="audience")
+	if not demand(guard>=0,"lesson on the timeline"): return false
+	book._move(guard)
+	book.leaf.get_node("Play").pressed.emit()
+	if not await wait_idle(false): return false
+	if not demand(table.page=="play" and game.audience.study=="seat" and table.node==16,"re-deal the signed position"): return false
+	if not await seat_move("e8g8"): return false
+	if not demand(table.page=="result" and table.keys.size()==2,"only private actions offered"): return false
+	if not await tap(1): return false
+	if not demand(book.root.visible and book.chosen==guard,"return from rematch"): return false
+	book.leaf.get_node("Close").pressed.emit()
+	if not await wait_idle(false): return false
+	return demand(game.in_menu and game.choices.size()==5 and current==desk.reg.active and digest!="" and digest==FileAccess.get_sha256(path),"title and original book intact")
 
 func route_index(key: String) -> int:
 	for i in table.keys.size():

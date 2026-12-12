@@ -971,7 +971,9 @@ func close_replay() -> void:
 	game.show_phase()
 	game.paused = previous.paused
 	game.get_tree().paused = previous.paused
-	if game.get("audience") and game.audience.study == "record": game.audience.leave_study()
+	if game.get("audience") and game.audience.study == "record":
+		game.audience.book.ply = replay_ply
+		game.audience.leave_study()
 	elif previous.in_menu: game.show_main_menu()
 	elif previous.phase == "rematch_offer": offer_rematch()
 	elif game.phase == "battle" and game.board.turn == 1 and not game.paused: game.start_opponent()

@@ -12,6 +12,7 @@
 - 先从 [末席进度](docs/ROAD_TO_LAST_SEAT.md) 恢复。首章到换防沿用 0.5 的路径，签完值夜接到陈嫂。20 个编号节点分支收束，每册十五项正案。续册从封好的普通卷取得资格。旧册不能事后补资格。
 - 独立根 %APPDATA%/TheLastCourtesy/demo_06，schema 6。RoyalRegister 管册与设置，SeatLedger 按谱核验正案、亲邀、派生册和结局。旧 05 只向新根复制。封好的续册可以另抄，源册原件和备份只读。跑测试时使用独立 APPDATA 和 LOCALAPPDATA。
 - V 看一方的攻域，Shift 临时换边。试摆不能扣牌、算债、发邀请或落印。初见藏招由玩家决定是否打开。白榆只在求助时点破换岗。末席无荐招。
+- 「重摆旧局」按册展示接待时间线。改页面后运行 python -X utf8 tools/author_scorebook.py 生成静态场景，核对 tests/scorebook_timeline.gd。浏览他册不可切换正册，普通重摆不能签收。
 - 重新创作主场景时接着运行 tools/author_seat.py。Blender 和动作源在 art/last_seat。当前复建、测试和白名单以 docs/REBUILD.md 顶部为准。保留各版本的 EXE、存档与证据。勿并发测帧时。
 - 玩家说明在 README.md，五结局及实谱单独见 docs/LAST_SEAT_SPOILERS.md，运行记录在 docs/evidence/v06/。工具与游戏不需要网络和密钥。
 

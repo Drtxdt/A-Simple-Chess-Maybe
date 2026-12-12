@@ -192,6 +192,45 @@ func start(number: int) -> void:
 	SeatLedger.checkpoint(game.profile,node)
 	game.queue_game_save()
 
+# Enter an already validated opening through the same controls and opponent
+# as the signed game. The private copy has no invitation, signature or sequel.
+func study(proof: Dictionary,at: int=-1) -> void:
+	if game.audience.study!="seat" or game.closing: return
+	if not running: _prepare()
+	epoch+=1
+	game.generation+=1
+	paper.reset()
+	exchange.reset()
+	coda.reset()
+	job.clear()
+	node=int(proof.node)
+	var history := {"predicted":"","games":0,"piece":0,"square":-1,"traits":{}}
+	if node==13 and proof.kind!="witness":
+		history.predicted=History.PREDICTIONS.get(proof.choice.get("trap",""),"")
+	if node==18: history=History.collect(game.profile)
+	info={"node":node,"kind":proof.kind,"id":"study","choice":proof.choice.duplicate(true),
+		"history":history,"origin":proof.origin.duplicate(true),"revealed":false,
+		"intent":{"node":node,"mode":"free" if game.profile.guide.mode=="free" else "guided","seed":1472,"traits":history.traits}}
+	game.move_log=[]
+	game.board=BoardState.from_dict(proof.origin)
+	game.profile.seat.pending={}
+	_room()
+	_clear()
+	if node==15: stage.options.new_page=true
+	stage.reveal(1.,-1)
+	_page("play",false)
+	if at>=0:
+		paper.read_score(line("name"),game.board,proof.moves,at)
+		paper.reading.private_book=true
+	else: _settled_turn()
+
+func _study_result() -> void:
+	var label := "won" if info.outcome=="black_win" else ("lost" if info.outcome=="white_win" else "drawn")
+	_story(CourtText.line("scorebook.end_note"))
+	_turn(CourtText.line("scorebook."+label))
+	_button(CourtText.line("scorebook.rematch"),game.audience.book.restart_seat)
+	_button(CourtText.line("scorebook.return"),game.audience.leave_study)
+
 func _id() -> String:
 	var ledger: Dictionary = game.profile.seat
 	return "%s-%02d-%06d" % [ledger.book,node,ledger.records.size()+1]
@@ -297,6 +336,7 @@ func refresh() -> void:
 		_story(line("rule"),text("pause"))
 		_button(text("continue" if halt else "paused"),_pause_animation)
 		_button(text("next"),_skip)
+	elif page=="result" and game.audience.study=="seat": _study_result()
 	elif page in Ferry.PAGES: ferry.menu()
 	elif ferry.is_witness():
 		match page:
@@ -402,6 +442,7 @@ func _print(kind: String) -> void:
 func _prediction() -> String:
 	if info.history.predicted=="": return text("unsure")
 	if game.move_log.is_empty():
+		if game.audience.study=="seat": return CourtText.line("scorebook.prediction")%info.history.predicted
 		var prediction := text("predict")%[int(info.history.games),info.history.predicted]
 		if info.history.get("mother",false): prediction += "\n"+text("mother")%[info.history.book,info.history.id,info.history.observed]
 		if info.history.get("mother_move","")!="": prediction += "\n"+text("mother_loss")%[info.history.mother_book,info.history.mother_move]
@@ -750,7 +791,7 @@ func _finish(outcome: String) -> void:
 	_page("result")
 
 func sign_page(choice: Dictionary) -> void:
-	if page!="result" or transacting or game.closing: return
+	if page!="result" or transacting or game.closing or not game.audience.progress(): return
 	var prior: Dictionary = game.profile.duplicate(true)
 	var previous := info.duplicate(true)
 	info.choice.merge(choice,true)

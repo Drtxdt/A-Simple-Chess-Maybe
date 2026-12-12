@@ -43,6 +43,10 @@ func step(delta: int) -> void:
 	d.refresh()
 
 func close() -> void:
+	if reading.get("private_book",false):
+		d.game.audience.book.ply = int(reading.at)
+		d.game.audience.leave_study()
+		return
 	if not reading.is_empty() and menu in ["lesson","deal"]:
 		reading.clear()
 		if menu=="lesson": d.coda.begin_lesson()

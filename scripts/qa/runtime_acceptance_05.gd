@@ -184,11 +184,21 @@ func reopen(phase: String) -> bool:
 		operations.append({"stage":stage,"resume":phase,"book":key,"load_ms":(Time.get_ticks_usec()-opening)/1000.})
 	return demand(game.phase == phase and not game.in_menu and game.store.diagnostic.is_empty(),"reopen "+phase+" / "+str([game.phase,game.store.diagnostic]))
 
+func book_fits() -> bool:
+	var book = desk.book
+	var canvas: Vector2 = game.ui.size
+	var scale := minf(canvas.x/1600.,canvas.y/900.)
+	if not demand(scale>0. and book.root.size.is_equal_approx(canvas),"book covers UI after export"): return false
+	var paper: Rect2 = book.leaf.get_global_rect()
+	return demand(paper.get_center().is_equal_approx(canvas*.5) and paper.size.is_equal_approx(Vector2(1600,900)*scale)
+		and is_equal_approx(game.camera.size,2.079*canvas.y/(900.*scale)),"orthographic camera fits the printed binding")
+
 func exercise() -> bool:
 	var current := game.profile.duplicate(true) as Dictionary
 	if not demand(game.choices.size() == 5 and game.ui.get_node("Modal/Stack/Choice0").disabled,"five items, blank new reader"): return false
 	await shot("01_title")
 	if not await click(2): return false
+	if not book_fits(): return false
 	await shot("02_book")
 	desk.book.turn(2,0,false)
 	await shot("03_classes")

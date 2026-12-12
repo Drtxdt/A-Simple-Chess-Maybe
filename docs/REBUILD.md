@@ -1,20 +1,20 @@
 # 离线重建 0.6.0 · 末席
 
-在 chess 根目录新开的 PowerShell 会话里执行。完成后关闭该会话，避免给正常游戏沿用测试目录。已交付版本为 LastSeatRC3。以下示例采用下一个空编号 RC4，正式包、干净副本和测试输出都须一起换名。不要覆盖历史目录。锁定 Windows x64、Godot 4.7.2 及模板摘要见 [build-lock.json](../tools/build-lock.json)。Python 脚本使用本机解释器。只在编码无声短片时需要 PyAV。
+在 chess 根目录新开的 PowerShell 会话里执行。完成后关闭该会话，避免给正常游戏沿用测试目录。已交付版本为 LastSeatRC5。以下示例采用下一个空编号 RC6，正式包、干净副本和测试输出都须一起换名。不要覆盖历史目录。锁定 Windows x64、Godot 4.7.2 及模板摘要见 [build-lock.json](../tools/build-lock.json)。Python 脚本使用本机解释器。只在编码无声短片时需要 PyAV。
 
 ## 冻结和双份导出
 
 ~~~powershell
 Remove-Item Env:OPENAI_API_KEY -ErrorAction SilentlyContinue
-python -X utf8 tests/probes/rebuild_source.py seat_rc4
-$Clean = 'builds/_verification/seat_rc4/project'
-python -X utf8 "$Clean/tools/verify.py" --import --runtime --seat --watch --jobs 5 --output tests/output/rc4_full --timeout 600
-python -X utf8 tools/build.py --milestone LastSeatRC4 --no-zip
-python -X utf8 "$Clean/tools/build.py" --milestone LastSeatRC4 --no-zip
-$Exe = 'builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC4-Windows/A-Simple-Chess-Maybe.exe'
-python -X utf8 "$Clean/tools/verify.py" --only v05_register v05_north --jobs 2 --packaged "$Exe" --seat --watch --timeout 650 --output tests/output/rc4_exe
-python -X utf8 "$Clean/tools/verify.py" --only v05_register v05_north --jobs 2 --packaged "$Clean/$Exe" --seat --timeout 650 --output tests/output/rc4_clean
-python -X utf8 tests/probes/compare_seat.py RC4
+python -X utf8 tests/probes/rebuild_source.py seat_rc6
+$Clean = 'builds/_verification/seat_rc6/project'
+python -X utf8 "$Clean/tools/verify.py" --import --runtime --seat --watch --jobs 5 --output tests/output/rc6_full --timeout 600
+python -X utf8 tools/build.py --milestone LastSeatRC6 --no-zip
+python -X utf8 "$Clean/tools/build.py" --milestone LastSeatRC6 --no-zip
+$Exe = 'builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC6-Windows/A-Simple-Chess-Maybe.exe'
+python -X utf8 "$Clean/tools/verify.py" --only v05_register v05_north scorebook_timeline --jobs 2 --packaged "$Exe" --seat --watch --timeout 650 --output tests/output/rc6_exe
+python -X utf8 "$Clean/tools/verify.py" --only v05_register v05_north scorebook_timeline --jobs 2 --packaged "$Clean/$Exe" --seat --timeout 650 --output tests/output/rc6_clean
+python -X utf8 tests/probes/compare_seat.py RC6
 Get-FileHash -Algorithm SHA256 -LiteralPath $Exe
 ~~~
 
@@ -22,23 +22,25 @@ Get-FileHash -Algorithm SHA256 -LiteralPath $Exe
 
 ~~~powershell
 python -X utf8 "$Clean/tools/coach_verify.py" --full --jobs 4
-python -X utf8 "$Clean/tools/v05_coach_verify.py" --mode court --label rc4_eval
+python -X utf8 "$Clean/tools/v05_coach_verify.py" --mode court --label rc6_eval
 ~~~
 
 ## 实谱、渲染与性能
 
 ~~~powershell
-python -X utf8 tools/seat_review.py --mode routes --exe "$Exe" --out tests/output/rc4_routes --jobs 3
-python -X utf8 tests/probes/seat_traces.py RC4
-$env:APPDATA="$PWD/tests/runtime/rc4_all_seats/appdata"
-$env:LOCALAPPDATA="$PWD/tests/runtime/rc4_all_seats/local"
+python -X utf8 tools/seat_review.py --mode routes --exe "$Exe" --out tests/output/rc6_routes --jobs 3
+python -X utf8 tests/probes/seat_traces.py RC6
+$env:APPDATA="$PWD/tests/runtime/rc6_all_seats/appdata"
+$env:LOCALAPPDATA="$PWD/tests/runtime/rc6_all_seats/local"
 $Godot=(Get-Content tools/build-lock.json -Raw | ConvertFrom-Json).engine
-& $Godot --headless --path $Clean --script tests/seat_witness.gd -- --qa --all-seats | Tee-Object -FilePath tests/output/rc4_all_seats.log
-python -X utf8 tools/capture.py --offscreen --exe "$Exe" --out tests/output/rc4_old --resolution 1280x720
-python -X utf8 tools/capture.py --offscreen --route seat --exe "$Exe" --out tests/output/rc4_courtesy --resolution 1280x720 --line courtesy reduced
-python -X utf8 tools/capture.py --offscreen --route seat --exe "$Exe" --out tests/output/rc4_play --resolution 1920x1080 --line successor book city reduced
-python -X utf8 tools/seat_review.py --mode art --exe "$Exe" --out tests/output/rc4_art
-python -X utf8 tools/seat_review.py --mode film --exe "$Exe" --out tests/output/rc4_film
+$Books = Get-ChildItem tests/runtime/review/rc6_routes -Recurse -File -Filter profile.json | Where-Object { $_.Directory.Name -match '^book-[0-9]{6}$' } | ForEach-Object { "--book=" + $_.DirectoryName }
+& $Godot --headless --main-pack "$Exe" --script "$PWD/tests/probes/scorebook_archive.gd" -- --qa @Books | Tee-Object -FilePath tests/output/rc6_books.log
+& $Godot --headless --path $Clean --script tests/seat_witness.gd -- --qa --all-seats | Tee-Object -FilePath tests/output/rc6_all_seats.log
+python -X utf8 tools/capture.py --offscreen --exe "$Exe" --out tests/output/rc6_old --resolution 1280x720
+python -X utf8 tools/capture.py --offscreen --route seat --exe "$Exe" --out tests/output/rc6_courtesy --resolution 1280x720 --line courtesy reduced
+python -X utf8 tools/capture.py --offscreen --route seat --exe "$Exe" --out tests/output/rc6_play --resolution 1920x1080 --line successor book city reduced
+python -X utf8 tools/seat_review.py --mode art --exe "$Exe" --out tests/output/rc6_art
+python -X utf8 tools/seat_review.py --mode film --exe "$Exe" --out tests/output/rc6_film
 ~~~
 
 routes 直接运行导出程序，无窗口。seat_traces 从该次 QA 目录校验每本母册、封印、邀约与真实败谱。capture 也是直接运行导出程序，窗口移到屏幕以外，用引擎截图。art 和 film 用锁定的 Godot 加载 EXE 内嵌资源，按镜头表走，不作为通关证明。所有测试与正常玩家存档分开。
@@ -46,11 +48,11 @@ routes 直接运行导出程序，无窗口。seat_traces 从该次 QA 目录校
 独占 GPU 的几次试验逐条运行。同一组使用同一私有缓存名，记录第一遍和后续是否已有渲染缓存。每次新测整组另换名字。评估早期柜台读档用 counter 路径，到读完旧谱为止。
 
 ~~~powershell
-python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc4_perf1080 --cache-session seat_rc4_measure --resolution 1920x1080
-python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc4_perf720 --cache-session seat_rc4_measure --resolution 1280x720 --reduced
-python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc4_perf1440 --cache-session seat_rc4_measure --resolution 2560x1440 --reduced
-python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc4_perf1080hot --cache-session seat_rc4_measure --resolution 1920x1080
-python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc4_counter --cache-session seat_rc4_measure --resolution 1280x720 --line counter
+python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc6_perf1080 --cache-session seat_rc6_measure --resolution 1920x1080
+python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc6_perf720 --cache-session seat_rc6_measure --resolution 1280x720 --reduced
+python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc6_perf1440 --cache-session seat_rc6_measure --resolution 2560x1440 --reduced
+python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc6_perf1080hot --cache-session seat_rc6_measure --resolution 1920x1080
+python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc6_counter --cache-session seat_rc6_measure --resolution 1280x720 --line counter
 ~~~
 
 ## 重新创作
@@ -67,7 +69,7 @@ python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/outpu
 Remove-Item Env:OPENAI_API_KEY -ErrorAction SilentlyContinue
 python -X utf8 tools/verify.py --import --runtime --jobs 5
 python -X utf8 tools/build.py --milestone Final --no-zip
-python -X utf8 tools/verify.py --only v05_register v05_north --packaged builds/A-Simple-Chess-Maybe-0.5.0-Final-Windows/A-Simple-Chess-Maybe.exe
+python -X utf8 tools/verify.py --only v05_register v05_north scorebook_timeline --packaged builds/A-Simple-Chess-Maybe-0.5.0-Final-Windows/A-Simple-Chess-Maybe.exe
 ~~~
 
 另选一个未使用的目录名。白名单副本去除编辑器插件、导入缓存、用户档、开发环境、历史构建和 EXE。包含离线创作源、验收使用的冻结样本及隔离旧档。副本工程上一级的 source-files.sha256.json 保留原始输入摘要。构建后比较两个 build.json 的 source_files 映射和实际包清单。引擎编译场景可能重排实例 ID，分别记录可执行文件摘要。

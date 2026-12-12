@@ -1,0 +1,84 @@
+extends SceneTree
+## Run externally with the exported pack and the sealed QA route files.
+## Copies are made in a throwaway user directory before opening any register.
+var game: Node
+var books := 0
+var records := 0
+var hands := 0
+var dealt := {}
+var endings := {}
+var failures := []
+func _initialize() -> void:
+	run.call_deferred()
+
+func verify(ok: bool, what: String) -> void:
+	if not ok:
+		printerr(what)
+		failures.append(what)
+
+func idle() -> void:
+	await process_frame
+	while game.busy or game.has_pending_save(): await process_frame
+
+func run() -> void:
+	var args := OS.get_cmdline_user_args()
+	if "--qa" not in args:
+		quit(1)
+		return
+	var scratch := "user://qa_06/scorebook-%d"%Time.get_ticks_usec()
+	game = load("res://scenes/main.tscn").instantiate()
+	root.add_child(game)
+	while game.booting: await process_frame
+	var book = game.audience.book
+	var copied := 0
+	for arg in args:
+		if not arg.begins_with("--book="): continue
+		var source := arg.trim_prefix("--book=").replace("\\","/")
+		if not SeatLedger.book_key(source.get_file()): continue
+		copied += 1
+		var dest := scratch.path_join(str(copied)).path_join(source.get_file())
+		var file := dest.path_join("profile.json")
+		if DirAccess.make_dir_recursive_absolute(dest)!=OK or DirAccess.copy_absolute(source.path_join("profile.json"),file)!=OK:
+			verify(false,"copy QA volume")
+			continue
+		var digest := FileAccess.get_sha256(file)
+		var desk := RoyalRegister.new(dest.get_base_dir())
+		desk.active=dest.get_file()
+		var p := desk.initial()
+		verify(desk.live.diagnostic=="","read QA volume")
+		# The ordinary route also opens an empty sequel after its first seal.
+		if p.seat.ending.is_empty(): continue
+		game.audience.reg=desk
+		game.store=desk.live
+		game.profile=p
+		game.show_main_menu()
+		game.ui.get_node("Modal/Stack/Choice2").pressed.emit()
+		await idle()
+		books+=1
+		endings[str(p.seat.ending.name)]=true
+		for row in book.rows:
+			if row.kind!="seat": continue
+			var key: String = str(row.score.kind)+str(row.node)
+			if dealt.has(key): continue
+			dealt[key]=true
+			book._move(book.rows.find(row))
+			verify(book.leaf.white==(row.node==18),"colour "+key)
+			book.leaf.get_node("Play").pressed.emit()
+			await idle()
+			verify(game.seats.running and game.audience.study=="seat" and game.seats.page=="play" and SaveStore.same_state(game.board,BoardState.from_dict(row.score.origin)),"deal "+key)
+			game.audience.leave_study()
+			await idle()
+		book.turn(4)
+		for i in book.rows.size():
+			book._move(i)
+			var row: Dictionary = book.rows[i]
+			records+=1
+			hands+=row.score.moves.size()
+			book._seek(row.score.moves.size())
+			verify(book.ply==row.score.moves.size() and SaveStore.same_state(book.leaf.board,BoardState.from_dict(row.score.final)),"score "+str(i))
+		book.leaf.get_node("Close").pressed.emit()
+		await idle()
+		verify(digest!="" and digest==FileAccess.get_sha256(file),"sealed book")
+	verify(books==11 and endings.size()==5 and dealt.has("final18") and dealt.has("final19") and dealt.has("final20"),"sample set")
+	print(JSON.stringify({"books":books,"records":records,"plies":hands,"dealt":dealt.keys(),"seals":endings.keys(),"failures":failures}))
+	quit(int(not failures.is_empty()))

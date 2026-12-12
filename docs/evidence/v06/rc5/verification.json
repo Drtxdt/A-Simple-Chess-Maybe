@@ -1,0 +1,541 @@
+{
+  "version": "LastSeatRC5",
+  "exe_sha256": "864b255cd57f67cc568219de7b205ab6794b9b2b04c3d2c8ac2deef1719a2601",
+  "suites": {
+    "rc5_full": [
+      {
+        "test": "first_import",
+        "passed": true,
+        "checks": null
+      },
+      {
+        "test": "v04_returns_test",
+        "passed": true,
+        "checks": 249613
+      },
+      {
+        "test": "rules_test",
+        "passed": true,
+        "checks": 7280
+      },
+      {
+        "test": "content_test",
+        "passed": true,
+        "checks": null
+      },
+      {
+        "test": "endgame_test",
+        "passed": true,
+        "checks": 320
+      },
+      {
+        "test": "campaign_test",
+        "passed": true,
+        "checks": null
+      },
+      {
+        "test": "ordinary_input_test",
+        "passed": true,
+        "checks": 822
+      },
+      {
+        "test": "ai_loop_test",
+        "passed": true,
+        "checks": 16
+      },
+      {
+        "test": "ink_reversal_proof",
+        "passed": true,
+        "checks": null
+      },
+      {
+        "test": "v04_geometry_test",
+        "passed": true,
+        "checks": 6343
+      },
+      {
+        "test": "v03_coach_smoke",
+        "passed": true,
+        "checks": 25
+      },
+      {
+        "test": "v03_coach_contracts",
+        "passed": true,
+        "checks": 16
+      },
+      {
+        "test": "v03_coach_history",
+        "passed": true,
+        "checks": 49
+      },
+      {
+        "test": "v03_coach_rematch",
+        "passed": true,
+        "checks": 60
+      },
+      {
+        "test": "flow_test",
+        "passed": true,
+        "checks": 182
+      },
+      {
+        "test": "v03_coach_actual_memory",
+        "passed": true,
+        "checks": 120
+      },
+      {
+        "test": "v03_coach_variety",
+        "passed": true,
+        "checks": null
+      },
+      {
+        "test": "v03_coach_roots",
+        "passed": true,
+        "checks": 13
+      },
+      {
+        "test": "v03_memory_test",
+        "passed": true,
+        "checks": 272
+      },
+      {
+        "test": "v03_memory_native_variant",
+        "passed": true,
+        "checks": 216
+      },
+      {
+        "test": "v03_persistence_test",
+        "passed": true,
+        "checks": 149
+      },
+      {
+        "test": "v03_save_transaction_test",
+        "passed": true,
+        "checks": 43
+      },
+      {
+        "test": "demo_test",
+        "passed": true,
+        "checks": 132
+      },
+      {
+        "test": "v03_narrative_preparation_test",
+        "passed": true,
+        "checks": 33
+      },
+      {
+        "test": "v03_save_queue_test",
+        "passed": true,
+        "checks": 47
+      },
+      {
+        "test": "v03_preview_test",
+        "passed": true,
+        "checks": 20
+      },
+      {
+        "test": "v03_lessons_test",
+        "passed": true,
+        "checks": 183
+      },
+      {
+        "test": "v03_controller_contracts",
+        "passed": true,
+        "checks": 56
+      },
+      {
+        "test": "v03_coach_session",
+        "passed": true,
+        "checks": 410
+      },
+      {
+        "test": "v03_lesson_flow",
+        "passed": true,
+        "checks": 61
+      },
+      {
+        "test": "v03_save_lifecycle_test",
+        "passed": true,
+        "checks": 40
+      },
+      {
+        "test": "ink_set_test",
+        "passed": true,
+        "checks": 218
+      },
+      {
+        "test": "routes_input_test",
+        "passed": true,
+        "checks": 106
+      },
+      {
+        "test": "v03_narrative_test",
+        "passed": true,
+        "checks": 195
+      },
+      {
+        "test": "rook_test",
+        "passed": true,
+        "checks": 7844
+      },
+      {
+        "test": "rook_branches",
+        "passed": true,
+        "checks": null
+      },
+      {
+        "test": "camera_test",
+        "passed": true,
+        "checks": 529
+      },
+      {
+        "test": "v04_returns_fourth_probe",
+        "passed": true,
+        "checks": 276
+      },
+      {
+        "test": "rook_coach_test",
+        "passed": true,
+        "checks": 892
+      },
+      {
+        "test": "opening_freedom_test",
+        "passed": true,
+        "checks": 5622
+      },
+      {
+        "test": "v03_slice_test",
+        "passed": true,
+        "checks": 27
+      },
+      {
+        "test": "rook_input",
+        "passed": true,
+        "checks": 156
+      },
+      {
+        "test": "v04_coach_returns",
+        "passed": true,
+        "checks": 61
+      },
+      {
+        "test": "v04_save_migration",
+        "passed": true,
+        "checks": 91
+      },
+      {
+        "test": "v04_flow_recovery_async",
+        "passed": true,
+        "checks": 16
+      },
+      {
+        "test": "v04_save_campaign",
+        "passed": true,
+        "checks": 328
+      },
+      {
+        "test": "v05_register",
+        "passed": true,
+        "checks": 64
+      },
+      {
+        "test": "v05_rule_boxes",
+        "passed": true,
+        "checks": 362
+      },
+      {
+        "test": "v04_flow_recovery",
+        "passed": true,
+        "checks": 43
+      },
+      {
+        "test": "last_seat_history",
+        "passed": true,
+        "checks": 129
+      },
+      {
+        "test": "v04_flow_test",
+        "passed": true,
+        "checks": 103
+      },
+      {
+        "test": "seat_control",
+        "passed": true,
+        "checks": 11867
+      },
+      {
+        "test": "seat_rules",
+        "passed": true,
+        "checks": 146
+      },
+      {
+        "test": "seat_rules_cards",
+        "passed": true,
+        "checks": 683
+      },
+      {
+        "test": "seat_safety",
+        "passed": true,
+        "checks": 23
+      },
+      {
+        "test": "v05_pressure_replay",
+        "passed": true,
+        "checks": 537
+      },
+      {
+        "test": "seat_opponent",
+        "passed": true,
+        "checks": 252
+      },
+      {
+        "test": "seat_ledger_migration",
+        "passed": true,
+        "checks": 34
+      },
+      {
+        "test": "seat_defence",
+        "passed": true,
+        "checks": 9
+      },
+      {
+        "test": "v05_north",
+        "passed": true,
+        "checks": 135
+      },
+      {
+        "test": "seat_counterplay",
+        "passed": true,
+        "checks": 59
+      },
+      {
+        "test": "seat_positions",
+        "passed": true,
+        "checks": 621
+      },
+      {
+        "test": "seat_history",
+        "passed": true,
+        "checks": 236
+      },
+      {
+        "test": "seat_ledger_routes",
+        "passed": true,
+        "checks": 371
+      },
+      {
+        "test": "seat_ledger_ui",
+        "passed": true,
+        "checks": 235
+      },
+      {
+        "test": "scorebook_timeline",
+        "passed": true,
+        "checks": 301
+      },
+      {
+        "test": "v05_rule_mixed",
+        "passed": true,
+        "checks": 1543200
+      },
+      {
+        "test": "seat_witness",
+        "passed": true,
+        "checks": 358
+      },
+      {
+        "test": "seat_matrix",
+        "passed": true,
+        "checks": 3008
+      },
+      {
+        "test": "v03_narrative_flow",
+        "passed": true,
+        "checks": 879
+      },
+      {
+        "test": "v03_narrative_interruption",
+        "passed": true,
+        "checks": 17
+      },
+      {
+        "test": "presentation_test",
+        "passed": true,
+        "checks": 34
+      },
+      {
+        "test": "v03_reveal_test",
+        "passed": true,
+        "checks": 265
+      },
+      {
+        "test": "v04_flow_stages",
+        "passed": true,
+        "checks": 64
+      },
+      {
+        "test": "v04_flow_stage_additions",
+        "passed": true,
+        "checks": 78
+      },
+      {
+        "test": "v05_coach_async",
+        "passed": true,
+        "checks": 695
+      },
+      {
+        "test": "runtime_script_check",
+        "passed": true,
+        "checks": null
+      },
+      {
+        "test": "runtime_headless",
+        "passed": true,
+        "checks": 209
+      },
+      {
+        "test": "runtime_headless_seat",
+        "passed": true,
+        "checks": 245
+      },
+      {
+        "test": "runtime_headless_watch",
+        "passed": true,
+        "checks": 420
+      },
+      {
+        "test": "runtime_headless_payment",
+        "passed": true,
+        "checks": 50
+      }
+    ],
+    "rc5_exe": [
+      {
+        "test": "scorebook_timeline",
+        "passed": true,
+        "checks": 301
+      },
+      {
+        "test": "seat_ledger_ui",
+        "passed": true,
+        "checks": 235
+      },
+      {
+        "test": "packaged_headless",
+        "passed": true,
+        "checks": 209
+      },
+      {
+        "test": "packaged_headless_seat",
+        "passed": true,
+        "checks": 245
+      },
+      {
+        "test": "packaged_headless_watch",
+        "passed": true,
+        "checks": 420
+      },
+      {
+        "test": "packaged_headless_payment",
+        "passed": true,
+        "checks": 50
+      },
+      {
+        "test": "package_audit",
+        "passed": true,
+        "checks": null
+      }
+    ],
+    "rc5_clean": [
+      {
+        "test": "scorebook_timeline",
+        "passed": true,
+        "checks": 301
+      },
+      {
+        "test": "seat_ledger_ui",
+        "passed": true,
+        "checks": 235
+      },
+      {
+        "test": "packaged_headless",
+        "passed": true,
+        "checks": 209
+      },
+      {
+        "test": "packaged_headless_seat",
+        "passed": true,
+        "checks": 245
+      },
+      {
+        "test": "packaged_headless_payment",
+        "passed": true,
+        "checks": 50
+      },
+      {
+        "test": "package_audit",
+        "passed": true,
+        "checks": null
+      }
+    ]
+  },
+  "captures": {
+    "1280x720": {
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "checks": 37,
+      "completed": true,
+      "failures": []
+    },
+    "1600x900": {
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "checks": 307,
+      "completed": true,
+      "failures": []
+    },
+    "1920x1080": {
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "checks": 535,
+      "completed": true,
+      "failures": []
+    }
+  },
+  "archive": {
+    "books": 11,
+    "dealt": [
+      "audience6",
+      "audience7",
+      "audience8",
+      "audience10",
+      "audience11",
+      "audience12",
+      "audience14",
+      "audience15",
+      "audience16",
+      "audience17",
+      "final20",
+      "audience9",
+      "audience13",
+      "final19",
+      "final18",
+      "witness5"
+    ],
+    "failures": [],
+    "plies": 474,
+    "records": 173,
+    "seals": [
+      "ordinary",
+      "courtesy",
+      "forever",
+      "joint",
+      "successor"
+    ],
+    "trajectories_sha256": "585903670da9a22c4a79b0b3bcefb15db157b0cab97e21609a2bdadad72420cc"
+  },
+  "screenshots": {
+    "closed.png": "dc3b106ece6547dd5f3569de81f5fc2ec3bd83125745f392753ef4f0e0a7edf3",
+    "first.png": "f7cc7df9db7a1c0f355ebd04c379d23f21ee3db9237a9f1302183babc0510c1a",
+    "rc4-crop.png": "cb387fc5e7026b43d1af7478480fc85286791c19b9b9afa1d105fca0e89cd4ca",
+    "route.png": "62fe950f83c8cdf3c46eedfb6e6f846e02713c1366c2e6c45fcc673780fe82c9",
+    "white.png": "2a6182f8683715651b46760e365715843cdf1f538fe829ba07e3c1d33f6d3337"
+  }
+}

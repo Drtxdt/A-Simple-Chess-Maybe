@@ -5,11 +5,11 @@
 
 ## 当前入口
 
-**0.6.0 LastSeatRC3**　[启动游戏](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC3-Windows/A-Simple-Chess-Maybe.exe)　[试玩顺序](../README.md)　[30 秒无声预告](../builds/LastSeatRC3-30s.mp4)
+**0.6.0 LastSeatRC5**　[启动游戏](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC5-Windows/A-Simple-Chess-Maybe.exe)　[试玩顺序](../README.md)　[时间线实机与复验](evidence/v06/rc5/README.md)　[RC3 无声预告](../builds/LastSeatRC3-30s.mp4)
 
 20 个编号、每册十五项正案、两个周目、五种真实落印已打通。存档根为 %APPDATA%/TheLastCourtesy/demo_06。首册合卷后「开始接待」另开续册。已封续册可从「继续接待」里另抄，选择本册确实来过的 02–17 任一席。详细条件只放在 [剧透与可复现棋谱](LAST_SEAT_SPOILERS.md)。
 
-[按版本查看 EXE 和摘要](evidence/v06/rc3/builds.json) · [总验收](evidence/v06/README.md) · [逐帧报告](evidence/v06/PERFORMANCE.md) · [本地图片索引](evidence/v06/rc3/gallery.html)
+[截至 RC3 的 EXE 和摘要](evidence/v06/rc3/builds.json) · [RC3 验收](evidence/v06/README.md) · [逐帧报告](evidence/v06/PERFORMANCE.md) · [本地图片索引](evidence/v06/rc3/gallery.html)
 
 ## M0–M6 已交付
 
@@ -25,7 +25,9 @@
 |0.6.0 LastSeatM6|动作、剪影、预告和帧时采样|tests/output/m6_art、m6_film、m6_check720|
 |0.6.0 LastSeatRC1|名签失败复现，保留诊断用|tests/output/rc1_full、rc1_routes、rc1_courtesy|
 |0.6.0 LastSeatRC2|修正名签，首次全量打通，柜台读回有停顿|tests/output/rc2_routes、rc2_old、rc2_counter|
-|0.6.0 LastSeatRC3|当前可玩版，后台准备票根，重验前五席与六条长线|tests/output/rc3_full、rc3_exe、rc3_clean、rc3_routes、rc3_all_seats.log、rc3_art、rc3_film、rc3_counter|
+|0.6.0 LastSeatRC3|后台准备票根，重验前五席与六条长线|tests/output/rc3_full、rc3_exe、rc3_clean、rc3_routes、rc3_all_seats.log、rc3_art、rc3_film、rc3_counter|
+|0.6.0 LastSeatRC4|时间线初版。导出后书页根节点尺寸为零，实机书边裁切|tests/output/rc4_new、rc4_timeline、rc4_full|
+|0.6.0 LastSeatRC5|重新锚定书页。新档与封册均检查镜头，六线实谱另验|tests/output/rc5_full、rc5_exe、rc5_clean、rc5_routes、rc5_new、rc5_timeline、rc5_books.log|
 
 每个包在 builds/A-Simple-Chess-Maybe-版本-里程碑-Windows 下，SHA-256 与文件清单写在随包的 build.json。保存旧包，重打一份必须换里程碑名。原版隔离测试通过，补丁 SHA-256 0fa169b80879665c7a8c14d893f330e77dde0eae60424274e5faf61aa563bc30。锁定引擎与模板见 tools/build-lock.json。0.5 的存档保留原字节。十四册迁移复核含八册晚餐，见 builds/_ledger/tests/output/retained.json。
 
@@ -49,8 +51,8 @@
 
 ~~~powershell
 Remove-Item Env:OPENAI_API_KEY -ErrorAction SilentlyContinue
-$Exe = "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC3-Windows/A-Simple-Chess-Maybe.exe"
-python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc3_counter_followup --cache-session seat_rc3_measure --resolution 1280x720 --line counter
+$Exe = "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC5-Windows/A-Simple-Chess-Maybe.exe"
+python -X utf8 tools/seat_review.py --mode frames --exe "$Exe" --out tests/output/rc5_counter_followup --cache-session seat_rc5_measure --resolution 1280x720 --line counter
 ~~~
 
-下一份正式候选可用 RC4。先看 [源码入口](IMPLEMENTATION.md) 和 [带命令的重建步骤](REBUILD.md)。需要还原本次交付环境时，使用 builds/_verification/seat_rc3/project 和它上一级的 source-files.sha256.json。不要清理旧包、旧测试或覆盖历史证据。
+下一份正式候选可用 RC6。先看 [源码入口](IMPLEMENTATION.md) 和 [带命令的重建步骤](REBUILD.md)。需要还原本次交付环境时，使用 builds/_verification/seat_rc5/project 和它上一级的 source-files.sha256.json。不要清理旧包、旧测试或覆盖历史证据。

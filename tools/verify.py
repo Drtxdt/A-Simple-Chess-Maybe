@@ -25,7 +25,7 @@ STABLE_V03 = [
     "v03_narrative_flow", "v03_reveal_test", "camera_test", "ink_set_test",
     "rook_test", "rook_input", "rook_branches", "rook_coach_test", "opening_freedom_test", "ordinary_input_test", "v04_returns_test", "v04_returns_fourth_probe", "v04_flow_test", "v04_save_campaign", "v04_save_migration", "v04_coach_returns", "v04_flow_recovery", "v04_flow_recovery_async", "v04_flow_stages", "v04_flow_stage_additions", "v04_geometry_test",
 ]
-CURRENT = ["v05_register","v05_north","v05_pressure_replay","v05_rule_boxes","v05_rule_mixed","v05_coach_async","last_seat_history","seat_control","seat_safety","seat_rules","seat_rules_cards","seat_ledger_migration","seat_opponent","seat_defence","seat_positions","seat_ledger_routes","seat_counterplay","seat_history","seat_ledger_ui","seat_matrix","seat_witness"]
+CURRENT = ["v05_register","v05_north","v05_pressure_replay","v05_rule_boxes","v05_rule_mixed","v05_coach_async","last_seat_history","seat_control","seat_safety","seat_rules","seat_rules_cards","seat_ledger_migration","seat_opponent","seat_defence","seat_positions","seat_ledger_routes","seat_counterplay","seat_history","seat_ledger_ui","scorebook_timeline","seat_matrix","seat_witness"]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--packaged", type=Path, help="Run real ordinary flow in the exported executable")
 parser.add_argument("--gpu", action="store_true", help="Also capture an offscreen GPU viewport without activating a desktop window")

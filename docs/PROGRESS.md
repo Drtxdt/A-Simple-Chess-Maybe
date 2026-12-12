@@ -1,10 +1,18 @@
+# 0.6.0 · 重摆旧局 · Windows x64 RC5
+
+2026-12-12 · [运行 RC5](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC5-Windows/A-Simple-Chess-Maybe.exe) · [试玩](../README.md) · [实机与验收记录](evidence/v06/rc5/README.md) · [复建](REBUILD.md)
+
+「重摆旧局」左页按册显示来客、落款和分岔。点一局，右页先摆棋，再选逐手看谱或从头重下。课业、无岸、亲笔谱仍然独立。另抄续册沿用「继续接待」，翻阅别册不会换掉正在玩的正册。
+
+RC4 导出后书页锚点丢失，实机上书边被裁掉。RC5 在实例化后重新对齐，空档及封册均加了取景检查。冻结源码 81 项验证均通过。六条路线复跑后，11 册的实谱摘录与 RC3 逐字节相同。另用包内场景还原了 173 盘、474 手棋。未安排真人首玩或重新测帧时。
+
 # 0.6.0 · 末席 · Windows x64 RC3
 
-2026-12-12 · [运行最新候选](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC3-Windows/A-Simple-Chess-Maybe.exe) · [试玩](../README.md) · [进度与失败记录](ROAD_TO_LAST_SEAT.md) · [实测](evidence/v06/README.md) · [五个结局，含剧透](LAST_SEAT_SPOILERS.md)
+2026-12-12 · [运行 RC3](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC3-Windows/A-Simple-Chess-Maybe.exe) · [试玩](../README.md) · [进度与失败记录](ROAD_TO_LAST_SEAT.md) · [实测](evidence/v06/README.md) · [五个结局，含剧透](LAST_SEAT_SPOILERS.md)
 
 从 0.5 的晚餐直接续到厨房。全军攻域、试摆、两张地图、两条调查、正副联、白榆的换岗题、两周目与另抄一册已随包。五种落印各自通过条件和实谱校验。RC3 通过 80 项冻结验证、Windows 主包和独立重建包复验、六条从空档起步的自动对局。正常游玩不使用测试存档。无在线依赖，无声音。
 
-本轮修了损坏存档的接管、旧温和模式进柜台、首章名签遮挡、攻域键盘刷新、普通棋盘的威胁线和柜台读回时重复阻塞画面等问题。尚待真人首玩。帧时和已知限制见 [性能页](evidence/v06/PERFORMANCE.md)。以后从 [RC4 复建](REBUILD.md) 开始。下面仅保留历史记录。
+本轮修了损坏存档的接管、旧温和模式进柜台、首章名签遮挡、攻域键盘刷新、普通棋盘的威胁线和柜台读回时重复阻塞画面等问题。尚待真人首玩。帧时和已知限制见 [性能页](evidence/v06/PERFORMANCE.md)。以下保留历史记录。
 
 # 0.5.0 · 至王崩止
 
