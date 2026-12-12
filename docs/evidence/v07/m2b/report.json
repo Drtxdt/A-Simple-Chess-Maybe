@@ -1,0 +1,86 @@
+{
+  "checks": 65,
+  "events": [
+    {
+      "event": "bread",
+      "item": "study/2",
+      "largest_step": 0.0130221992731094,
+      "move": "B@d4",
+      "route": [
+        41,
+        34,
+        27,
+        20
+      ],
+      "side": 1,
+      "socket_error": 0.0
+    },
+    {
+      "effect": "issue",
+      "event": "print",
+      "item": "study/1",
+      "move": "+bun@e5",
+      "side": -1
+    },
+    {
+      "effect": "use",
+      "event": "print",
+      "item": "study/1",
+      "move": "-bun@d5",
+      "side": 1
+    },
+    {
+      "board": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -6, 0, 0, 0]:-1:8:-1:0:0",
+      "event": "guest",
+      "rack_counts": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "failures": [],
+  "qa_mode": false,
+  "shots": [
+    "help1",
+    "help2",
+    "help3",
+    "bread_1",
+    "bread_2",
+    "bread_3",
+    "bread_4",
+    "bread_5",
+    "bread_6",
+    "bread_7",
+    "bread_return",
+    "press_before",
+    "press_1",
+    "press_2",
+    "press_3",
+    "press_4",
+    "press_5",
+    "press_6",
+    "press_7",
+    "copy_1",
+    "copy_2",
+    "copy_3",
+    "copy_4",
+    "copy_5",
+    "copy_return",
+    "guest_0",
+    "guest_2",
+    "guest_4",
+    "guest_6",
+    "guest_7",
+    "guest_8",
+    "guest_9",
+    "guest_return"
+  ]
+}

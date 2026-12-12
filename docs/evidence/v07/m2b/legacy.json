@@ -1,0 +1,31 @@
+{
+  "books": 11,
+  "dealt": [
+    "audience6",
+    "audience7",
+    "audience8",
+    "audience10",
+    "audience11",
+    "audience12",
+    "audience14",
+    "audience15",
+    "audience16",
+    "audience17",
+    "final20",
+    "audience9",
+    "audience13",
+    "final19",
+    "final18",
+    "witness5"
+  ],
+  "failures": [],
+  "plies": 474,
+  "records": 173,
+  "seals": [
+    "ordinary",
+    "courtesy",
+    "forever",
+    "joint",
+    "successor"
+  ]
+}
