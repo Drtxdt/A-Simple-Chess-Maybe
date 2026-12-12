@@ -59,6 +59,8 @@ func _init(target: Node, director: RefCounted) -> void:
 	leaf.get_node("Keys").text = t("travel")
 	leaf.get_node("Keys").tooltip_text = t("timeline_keys")
 	leaf.get_node("Read").text = t("read")
+	leaf.get_node("Draft").text = t("draft")
+	leaf.get_node("Draft").pressed.connect(_draft)
 	leaf.get_node("Begin").text = t("jump_first")
 	leaf.get_node("End").text = t("jump_last")
 	leaf.get_node("Close").pressed.connect(game.show_main_menu)
@@ -207,6 +209,7 @@ func consume(event: InputEvent) -> bool:
 		KEY_BRACKETLEFT,KEY_BRACKETRIGHT: _volume(-1 if event.keycode==KEY_BRACKETLEFT else 1)
 		KEY_ENTER,KEY_KP_ENTER,KEY_SPACE: _activate()
 		KEY_R: _read()
+		KEY_G: _draft()
 		_: return false
 	return true
 
@@ -314,8 +317,18 @@ func _show(row: Dictionary) -> void:
 	play.text = t(caption)
 	play.disabled = states.is_empty() and row.kind!="empty"
 	var both: bool = scored and row.kind!="record"
-	play.position.x = 900 if both else 1015
-	leaf.get_node("Read").visible = both
+	var draft: bool = row.kind in ["seat","record"] and row.score.get("kind") in ["audience","loss","final"] and int(row.score.get("node",0)) in EncounterRevision.Stagecraft.NODES
+	var read_button := leaf.get_node("Read") as Button
+	var alternate := leaf.get_node("Draft") as Button
+	alternate.visible = draft
+	if draft: alternate.tooltip_text = t("draft_hint")%t("draft_"+str(int(row.score.node)))
+	play.position.x = 889 if draft else (900 if both else 1015)
+	play.size.x = 145 if draft else 205
+	play.add_theme_font_size_override("font_size",22 if draft else 25)
+	read_button.position.x = 1202 if draft else 1131
+	read_button.size.x = 145 if draft else 205
+	read_button.visible = both or draft
+	if draft and not both: play.text = t("play")
 	var message := "private_note" if volume==owner.get_ref().reg.active else "other_note"
 	leaf.get_node("Note").text = t("repay_warning" if row.kind=="repay" else message)
 	leaf.get_node("Move").text = ""
@@ -356,6 +369,10 @@ func _seek(target: int) -> void:
 func _activate() -> void:
 	select(chosen-top)
 
+func _draft() -> void:
+	if not root.visible or game.busy or not leaf.get_node("Draft").visible: return
+	_seat(rows[chosen].score,false,true)
+
 func _read() -> void:
 	if not root.visible or game.busy: return
 	var row: Dictionary = rows[chosen]
@@ -378,20 +395,25 @@ func select(index: int) -> void:
 	if chosen!=top+index: _move(top+index)
 	match row.kind:
 		"repay": confirm_repay()
-		"record": _read()
+		"record":
+			if leaf.get_node("Draft").visible: _seat(row.score,false)
+			else: _read()
 		"seat": _seat(row.score,false)
 		"file" when row.file=="free" and states[0].black_box==1: start("box",0,row.file)
 		_: start(row.kind,row.index,row.file)
 
-func _seat(proof: Dictionary,reading: bool) -> void:
+func _seat(proof: Dictionary,reading: bool,draft: bool=false) -> void:
 	if not SeatLedger._score(proof):
 		game.toast(t("first_01"))
 		return
+	if draft and (proof.kind=="witness" or not EncounterRevision.Stagecraft.study(int(proof.node),proof.choice)):
+		game.toast(t("first_01"))
+		return
 	if not await _begin("seat"): return
-	game.seats.study(proof,ply if reading else -1)
+	game.seats.study(proof,ply if reading else -1,draft)
 
 func restart_seat() -> void:
-	if game.audience.study=="seat": game.seats.study(rows[chosen].score)
+	if game.audience.study=="seat": game.seats.study(rows[chosen].score,-1,game.seats.info.get("draft",false))
 
 func _begin(kind: String) -> bool:
 	var audience=owner.get_ref()

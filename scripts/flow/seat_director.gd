@@ -115,7 +115,7 @@ func _room() -> void:
 	stage.set_obstacles(game.board)
 	stage.hold_invitation(game.board,game.profile.seat.pending.get("id")==info.id)
 	game.ui.get_node("Header/Chapter").text = act()
-	game.status.text = line("name")
+	game.status.text = (CourtText.line("scorebook.draft_mark") if info.get("draft",false) else "")+line("name")
 	game.view.show()
 
 func clear_title() -> void:
@@ -208,8 +208,13 @@ func start(number: int) -> void:
 
 # Enter an already validated opening through the same controls and opponent
 # as the signed game. The private copy has no invitation, signature or sequel.
-func study(proof: Dictionary,at: int=-1) -> void:
+func study(proof: Dictionary,at: int=-1,draft: bool=false) -> void:
 	if game.audience.study!="seat" or game.closing: return
+	var board := BoardState.from_dict(proof.origin)
+	if draft:
+		if at>=0 or proof.kind=="witness": return
+		board = EncounterRevision.Stagecraft.study(int(proof.node),proof.choice)
+		if not board: return
 	if not running: _prepare()
 	epoch+=1
 	game.generation+=1
@@ -228,7 +233,11 @@ func study(proof: Dictionary,at: int=-1) -> void:
 		"history":history,"origin":proof.origin.duplicate(true),"revealed":false,
 		"intent":{"node":node,"mode":"free" if game.profile.guide.mode=="free" else "guided","seed":1472,"traits":history.traits}}
 	game.move_log=[]
-	game.board=BoardState.from_dict(proof.origin)
+	game.board=board
+	if draft:
+		info.draft = true
+		info.origin = board.to_dict()
+		info.revision = EncounterRevision.current(node,info.kind)
 	game.profile.seat.pending={}
 	_room()
 	_clear()
@@ -540,7 +549,11 @@ func _play_controls() -> void:
 	if board.seat.has("carbon"): note = paper.names(board)
 	if node==18 and int(info.history.piece)>0 and int(info.history.square)>=0:
 		note += "\n"+text("18_prefer")%[GameContent.PIECE_NAMES[int(info.history.piece)],ChessRules.coord(info.history.square)]
-	_story(line("rule"),note)
+	var rule := line("rule")
+	if info.get("draft",false):
+		if game.move_log.is_empty(): rule = CourtText.line("scorebook.draft_"+str(node))
+		note = CourtText.line("scorebook.draft_note")+("\n"+note if note!="" else "")
+	_story(rule,note)
 	if board.turn != player or game.busy:
 		_turn(text("thinking"))
 		return
@@ -901,6 +914,10 @@ func consume(event: InputEvent) -> bool:
 			return event.keycode in [KEY_ESCAPE,KEY_H,KEY_SPACE,KEY_ENTER,KEY_KP_ENTER,KEY_LEFT,KEY_RIGHT,KEY_UP,KEY_DOWN]
 		if event.keycode==KEY_ESCAPE and (paper.menu!="" or not paper.reading.is_empty() or not exchange.sheet.is_empty()):
 			cancel()
+			return true
+		if event.keycode==KEY_T and page=="play" and not game.busy and paper.menu=="" and paper.reading.is_empty() and exchange.sheet.is_empty():
+			if preview.is_empty(): _toggle_trial()
+			else: cancel()
 			return true
 		if event.keycode==KEY_H:
 			if not paper.reading.is_empty() or paper.menu!="": return true

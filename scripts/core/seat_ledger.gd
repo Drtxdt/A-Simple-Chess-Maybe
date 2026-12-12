@@ -327,6 +327,7 @@ static func valid_session(profile: Dictionary) -> bool:
 	if not s.get("board") is Dictionary or not SaveStore.valid_board(s.board): return false
 	if not s.get("seat",{}) is Dictionary or not s.get("move_log",[]) is Array or not _id(s.get("phase")): return false
 	var info: Dictionary = s.get("seat",{})
+	if info.has("draft"): return false
 	if (info.has("revision") or s.phase not in BEFORE) and (not s.has("move_log") or not info.has("choice")): return false
 	if s.phase not in BEFORE and s.phase not in AFTER and s.phase not in FERRY and s.phase not in ["seat_play","seat_result","seat_dispute"]: return false
 	var node: Variant = info.get("node",0)

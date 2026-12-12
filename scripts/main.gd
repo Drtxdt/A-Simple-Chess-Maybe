@@ -23,6 +23,7 @@ var death_index: int = 0
 var death_attempts: int = 0
 var puzzle_moves: int = 0
 var selected: int = -1
+var board_cursor := -1
 var selected_moves: Array = []
 var use_relic: bool = false
 var busy: bool = false
@@ -282,6 +283,9 @@ func _input(event: InputEvent) -> void:
 		else: return
 		get_viewport().set_input_as_handled()
 		return
+	if event is InputEventKey and event.pressed and _board_key(event.keycode):
+		get_viewport().set_input_as_handled()
+		return
 	if event.is_action_pressed("overhead"):
 		if phase != "supper": toggle_camera()
 		get_viewport().set_input_as_handled()
@@ -291,6 +295,29 @@ func _input(event: InputEvent) -> void:
 	elif event.is_action_pressed("advance") and not modal_open:
 		advance()
 		get_viewport().set_input_as_handled()
+
+func _board_key(code: Key) -> bool:
+	if modal_open or busy or board==null or seats.running or phase not in ["opening","battle","death","practice","tutorial"]: return false
+	if board.turn!=-1 or not counter.inspection.is_empty() or not counter.promotion_choices.is_empty(): return false
+	if code==KEY_T and coach.trial_available():
+		coach.toggle_trial()
+		return true
+	if not coach.preview.is_empty():
+		if code==KEY_D: coach.next_detail()
+		elif code in [KEY_ENTER,KEY_KP_ENTER]: coach.commit_preview()
+		else: return false
+		return true
+	if code in [KEY_ENTER,KEY_KP_ENTER] and board_cursor>=0:
+		select_square(board_cursor)
+		return true
+	if code not in [KEY_LEFT,KEY_RIGHT,KEY_UP,KEY_DOWN]: return false
+	if board_cursor<0: board_cursor = selected if selected>=0 else board.cells.find(-ChessRules.KING)
+	var file := clampi(board_cursor%8+int(code==KEY_LEFT)-int(code==KEY_RIGHT),0,7)
+	var rank := clampi(board_cursor/8+int(code==KEY_DOWN)-int(code==KEY_UP),0,7)
+	board_cursor = 8*rank+file
+	view.highlight(selected,selected_moves,board_cursor)
+	update_piece_text(board_cursor)
+	return true
 
 func _unhandled_input(event: InputEvent) -> void:
 	if closing or booting or paused or in_menu:
@@ -881,6 +908,7 @@ func _moves_from(index: int) -> Array:
 	return result
 
 func clear_selection() -> void:
+	board_cursor = -1
 	selected = -1
 	use_relic = false
 	if is_node_ready(): _refresh_controls()

@@ -71,7 +71,9 @@ func show_history() -> void:
 	d._button(t("close_sheet"),close)
 
 func prelude() -> void:
-	read_score(t("prelude_title"),SeatPositions.illustration(d.node,d.info.choice,0,EncounterRevision.of(d.info)),SeatPositions.prelude(d.node,d.info.choice,EncounterRevision.of(d.info)))
+	var revision := EncounterRevision.of(d.info)
+	var initial := EncounterRevision.Stagecraft.illustration(d.node,d.info.choice,0,true) if d.info.get("draft",false) else SeatPositions.illustration(d.node,d.info.choice,0,revision)
+	read_score(t("prelude_title"),initial,SeatPositions.prelude(d.node,d.info.choice,revision))
 
 func evidence() -> Dictionary:
 	var facts: Dictionary = d.game.profile.seat.facts

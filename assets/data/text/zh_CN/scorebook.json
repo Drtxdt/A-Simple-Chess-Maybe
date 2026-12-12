@@ -114,5 +114,15 @@
   "choice_petition_blank": "留白",
   "choice_fate_spare": "免死",
   "choice_fate_execute": "处决",
-  "choice_fate_release": "放行"
+  "choice_fate_release": "放行",
+  "draft": "另摆私稿",
+  "draft_hint": "%s\nG　另摆一局，不改原谱。",
+  "draft_mark": "私稿　·　",
+  "draft_note": "私稿 · 不入正册",
+  "draft_6": "白王两旁添了两个兵。再拿馍挡一次，看看还有哪条路。",
+  "draft_9": "后在 b8。城里还剩两辆车，城墙立起来以后，谁得给谁留路？",
+  "draft_13": "旧谱还压在桌上。对面挪了几枚棋，等陛下先动。",
+  "draft_14": "a6 多来了一辆车，后搁在 h3。还是那两张纸。",
+  "draft_17": "谁签了名，仍旧作数。司律者换了一手明牌。",
+  "draft_18": "这次坐在对面的旧王，把黑后摆在 c5。陛下仍执白。"
 }

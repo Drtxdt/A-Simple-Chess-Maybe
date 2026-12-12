@@ -167,8 +167,8 @@ func recover() -> void:
 	if not isolated:
 		if not SeatPositions.verify_origin(d.node,origin,d.info.choice,d.info.kind,EncounterRevision.of(d.info)): return
 		if attempt=="": attempt = str(d.info.id).get_slice("-retry-",0)
-		var serial := (int(str(d.info.id).get_slice("-retry-",1)) if "-retry-" in str(d.info.id) else 0)+1
-		d.info.id = attempt+"-retry-"+str(serial)
+		var serial := (int(str(d.info.id).get_slice("-retry-",1).get_slice("-",0)) if "-retry-" in str(d.info.id) else 0)+1
+		d.info.id = attempt+"-retry-"+str(serial)+"-"+attempt.right(6)
 	d.performance.reset()
 	d.epoch += 1
 	d.job.clear()

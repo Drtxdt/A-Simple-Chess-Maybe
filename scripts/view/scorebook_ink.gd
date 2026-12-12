@@ -65,6 +65,7 @@ func _draw() -> void:
 		draw_rect(r.grow(2),Color("722415") if active else RED)
 		draw_rect(r.grow(-3),Color(PAPER,.74),false,1.)
 		for x in [r.position.x+16,r.end.x-16]: _diamond(Vector2(x,r.get_center().y),3,Color(PAPER,.83))
+	if $Draft.visible: draw_rect($Draft.get_rect().grow(1),Color(HAIR,.78),false,1.5)
 	if $Read.visible: draw_rect($Read.get_rect().grow(1),Color(RED,.78),false,1.5)
 	if is_visible_in_tree():
 		for id in Model.SECTIONS:
