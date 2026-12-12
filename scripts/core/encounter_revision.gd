@@ -7,7 +7,7 @@ const Stagecraft = preload("res://scripts/core/stagecraft_positions.gd")
 const LEGACY := "v06"
 const KITCHEN := "v07-kitchen"
 const STAGE := "v07-stage"
-const RELEASE := 1
+const RELEASE := 3
 const RULES := "last-seat-06"
 const CATALOG := {
 	LEGACY: {"positions":Baseline,"choices":"court-06","rules":RULES},

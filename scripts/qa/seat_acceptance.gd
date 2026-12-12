@@ -166,7 +166,7 @@ func ordinary_line() -> bool:
 		if not await seat_move("g3d6"): return false
 		await shot("09_wall")
 		if not await reopen("seat_play"): return false
-		for code in ["d6b4","e8e2","b4d2"]:
+		for code in ["c8e8","d6b4","e8e5","e5e2","b4d2"]:
 			if not await seat_move(code): return false
 		if not await release_seat(9): return false
 	else:
@@ -211,7 +211,8 @@ func school() -> bool:
 	await shot("17_petition")
 	if not await tap({"forever":1,"joint":2,"successor":1}.get(route,0)) or not await tap(0): return false
 	await shot("17_table")
-	if not await seat_move("h4h2"): return false
+	for code in ["c5e3","e5c6","d8d1","e3f4","a2e2","f7f5","f4g4"]:
+		if not await seat_move(code): return false
 	if not await tap(0) or not await tap(0,true): return false
 	await shot("17_roll")
 	if not await tap(1) or not await tap(0) or not await tap(0): return false
@@ -221,7 +222,8 @@ func school() -> bool:
 				if not await tap(0): return false
 			if not demand(table.node==18 and game.board.turn==1 and table.player==1,"playing white"): return false
 			await shot("18_white")
-			if not await seat_move("e5e8") or not await seat_move("e1e8"): return false
+			for code in ["f1e1","h5h8","c3a4","h8h7","h7h6","e1d1","b1b4"]:
+				if not await seat_move(code): return false
 			if not await tap(0) or not await tap(0): return false
 		"joint":
 			if not await enter_seat(19): return false
@@ -387,7 +389,8 @@ func pressroom() -> bool:
 	if not await seat_move("e8e1") or not await release_seat(11,int(book)): return false
 	if book:
 		if not await enter_seat(13): return false
-		var line: Array = {"":["e4e5","a2g2","e5e2"],"rook":["e4e5","f7h6","e5e2"],"queen":["a6h6"],"cannon":["b3h3"]}[table.info.choice.trap]
+		var line: Array = {"":["d7b7","e4f5","f5g5"],"rook":["e4b7","d7b7","b6e3","h2g3","b7b5","b5d5"],
+			"queen":["a2a1q","b4c5","c5d6","d6e6","e6f7","g5g8"],"cannon":["g1h1","e6f5","f5g6","b3b5","b5b8"]}[table.info.choice.trap]
 		for code in line:
 			if not await seat_move(code): return false
 		if not await release_seat(13): return false
@@ -415,5 +418,6 @@ func pressroom() -> bool:
 	if not await seat_move("+bun@e5","14_tear"): return false
 	if not await reopen("seat_play"): return false
 	if not demand(game.move_log[1] in ["-bun@d5","-bun@f5"],"real one-use reaction"): return false
-	if not await seat_move("h3g4"): return false
+	for code in ["h2g3","-bun@f5","c7e6","g3h4","h4h6"]:
+		if not await seat_move(code): return false
 	return await release_seat(14,{"forever":1,"joint":2}.get(route,0))

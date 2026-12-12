@@ -13,7 +13,8 @@ static func _cancelled(stop: Callable) -> bool:
 	return stop.is_valid() and stop.call()
 
 static func _danger(kind: String, s: BoardState, a: int, b: int) -> Dictionary:
-	var route: Array[int] = R.attack_path(s,a,b) if a != b else []
+	var route: Array[int] = []
+	if a >= 0 and b >= 0 and a != b: route = R.attack_path(s,a,b)
 	var fold := false
 	if s.seat.has("fold") and route.size()>1 and a/8!=b/8 and a%8!=b%8 and absi(s.cells[a]) in [R.ROOK,R.QUEEN,R.CANNON]:
 		fold = route == SeatRulesMap._ray(s,a,b,true,absi(s.cells[a]) == R.CANNON)

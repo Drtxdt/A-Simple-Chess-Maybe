@@ -1,0 +1,2963 @@
+{
+  "candidates": [
+    {
+      "design": "two-rooks",
+      "fen": "1qr1r2k/8/8/8/8/7B/PP4PP/N2K4 b - - 0 1",
+      "first": "b8d6",
+      "instant": {},
+      "legal": 35,
+      "node": 9,
+      "response": "M@a4",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "design": "side-gate",
+      "fen": "4r1rk/3q4/8/8/8/B7/PP5P/N4K2 b - - 0 1",
+      "first": "d7f7",
+      "instant": {},
+      "legal": 44,
+      "node": 9,
+      "response": "M@a4",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "design": "published-city",
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "first": "g3d6",
+      "instant": {},
+      "legal": 38,
+      "node": 9,
+      "response": "M@a4",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "design": "weak-bishop",
+      "fen": "3N4/1R1r1n2/3bB3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "first": "e4b7",
+      "instant": {},
+      "legal": 47,
+      "node": 13,
+      "response": "d8b7",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "design": "second-rook",
+      "fen": "3N4/1R1r1n2/3bB3/7K/4q3/6P1/r6k/8 b - - 0 1",
+      "first": "e4b7",
+      "instant": {},
+      "legal": 60,
+      "node": 13,
+      "response": "d8b7",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "design": "published-",
+      "fen": "8/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "first": "d7b7",
+      "instant": {},
+      "legal": 53,
+      "node": 13,
+      "response": "e6b3",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "design": "published-rook",
+      "fen": "3N4/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "first": "e4b7",
+      "instant": {},
+      "legal": 53,
+      "node": 13,
+      "response": "d8b7",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "design": "published-queen",
+      "fen": "7K/8/8/5brb/1k6/N7/pP6/8 b - - 0 1",
+      "first": "a2a1q",
+      "instant": {},
+      "legal": 33,
+      "node": 13,
+      "response": "a3c2",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "design": "published-cannon",
+      "fen": "7K/8/4k3/1r6/8/1q6/8/R5c1 b - - 0 1",
+      "first": "g1h1",
+      "instant": {},
+      "legal": 48,
+      "node": 13,
+      "response": "a1h1",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "design": "high-queen",
+      "fen": "4k3/1pn4q/r7/2c3K1/r7/1b6/1P6/1N2R3 b - - 0 1",
+      "first": "+bun@e5",
+      "instant": {},
+      "legal": 17,
+      "node": 14,
+      "response": "-bun@d5",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "design": "reserve-rook",
+      "fen": "4k3/1pn5/r7/2c3K1/8/1b5q/1P6/1N2R3 b - - 0 1",
+      "first": "+bun@e5",
+      "instant": {},
+      "legal": 16,
+      "node": 14,
+      "response": "-bun@d5",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "design": "published-copies",
+      "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+      "first": "+bun@e5",
+      "instant": {},
+      "legal": 15,
+      "node": 14,
+      "response": "-bun@d5",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "design": "pawn-block",
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r5PP/3R4 b - - 0 1",
+      "first": "c5e3",
+      "instant": {},
+      "legal": 97,
+      "node": 17,
+      "response": "g2g3",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "14": 14,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "archive",
+          "home"
+        ]
+      }
+    },
+    {
+      "design": "missing-rook",
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R3b b - - 0 1",
+      "first": "c5e3",
+      "instant": {
+        "c5e3": "black_win"
+      },
+      "legal": 100,
+      "node": 17,
+      "response": "",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "swap",
+          "home"
+        ]
+      }
+    },
+    {
+      "design": "published-bun",
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "first": "c5e3",
+      "instant": {},
+      "legal": 100,
+      "node": 17,
+      "response": "+bun@f3",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "home"
+        ]
+      }
+    },
+    {
+      "design": "published-archive",
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "first": "c5e3",
+      "instant": {},
+      "legal": 100,
+      "node": 17,
+      "response": "+archive@f4f3",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "archive",
+          "home"
+        ]
+      }
+    },
+    {
+      "design": "published-swap",
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "first": "c5e3",
+      "instant": {},
+      "legal": 100,
+      "node": 17,
+      "response": "f1f3",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "swap",
+          "home"
+        ]
+      }
+    },
+    {
+      "design": "published-no-register",
+      "fen": "3r2k1/5pp1/8/2q1n3/5N1P/7K/4P2P/3R1R1b b - - 0 1",
+      "first": "c5e3",
+      "instant": {},
+      "legal": 95,
+      "node": 17,
+      "response": "+bun@g3",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "53": 53,
+          "54": 54
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "design": "queen-defends-e5",
+      "fen": "4k3/2pn1p2/8/2q4Q/8/2N5/5PPP/5RK1 w - - 0 1",
+      "first": "f1e1",
+      "instant": {},
+      "legal": 75,
+      "node": 18,
+      "response": "d7e5",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "design": "one-rook",
+      "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/5RK1 w - - 0 1",
+      "first": "f1e1",
+      "instant": {},
+      "legal": 79,
+      "node": 18,
+      "response": "+bun@e5",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "design": "published-bun",
+      "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/1R3RK1 w - - 0 1",
+      "first": "f1e1",
+      "instant": {},
+      "legal": 87,
+      "node": 18,
+      "response": "+bun@e5",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "design": "published-archive",
+      "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/1R3RK1 w - - 0 1",
+      "first": "f1e1",
+      "instant": {},
+      "legal": 87,
+      "node": 18,
+      "response": "e8d8",
+      "rights": {
+        "black": [
+          "archive",
+          "bun"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    }
+  ],
+  "checks": 424,
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "history": {
+    "archive": {
+      "book": "book-000003",
+      "games": 15,
+      "hand": [
+        "archive",
+        "bun"
+      ],
+      "traits": {
+        "+archive@h2h3": 1,
+        "B@g5": 1,
+        "P@d2": 1,
+        "P@h6": 1,
+        "a2e2": 1,
+        "a2g2": 1,
+        "a4g5": 1,
+        "a6h6": 2,
+        "b3d5": 1,
+        "b4d2": 1,
+        "b5d5": 1,
+        "b6b4": 1,
+        "b6e3": 1,
+        "b7b5": 1,
+        "c5e3": 1,
+        "c7e6": 1,
+        "c8e8": 1,
+        "card:archive": 1,
+        "d2d1n": 1,
+        "d6b4": 1,
+        "d6g3": 1,
+        "d7b7": 1,
+        "d8d1": 1,
+        "e2d2": 1,
+        "e3e2": 1,
+        "e4b7": 1,
+        "e4e1!e1d1!d1e1": 1,
+        "e4e8": 1,
+        "e4g6": 1,
+        "e5e2": 1,
+        "e5f3": 1,
+        "e5f4": 1,
+        "e8e1": 1,
+        "e8e3": 1,
+        "e8e5": 1,
+        "e8g8": 1,
+        "f3h2": 1,
+        "f4g6": 2,
+        "f6f7": 1,
+        "g2g7": 1,
+        "g3d6": 1,
+        "g3g5": 1,
+        "h2g3": 1,
+        "h3g3": 1,
+        "h4h2": 1,
+        "kind:bun": 1,
+        "kind:card": 1,
+        "kind:move": 42,
+        "kind:return_pawn": 2,
+        "piece:1": 1,
+        "piece:2": 5,
+        "piece:3": 3,
+        "piece:4": 17,
+        "piece:5": 13,
+        "piece:6": 4
+      }
+    },
+    "archive-13": {
+      "book": "book-000001",
+      "node": 11,
+      "observed": "e8e1",
+      "predicted": "e4b7",
+      "source": "book-000001/11",
+      "trap": "rook",
+      "votes": 2
+    },
+    "bun": {
+      "book": "book-000002",
+      "games": 15,
+      "hand": [
+        "bun",
+        "archive"
+      ],
+      "traits": {
+        "+bun@e5": 1,
+        "-bun@f5": 1,
+        "B@g5": 1,
+        "P@d2": 1,
+        "P@h6": 1,
+        "a2e2": 1,
+        "a2g2": 1,
+        "a4g5": 1,
+        "a6h6": 2,
+        "b4d2": 1,
+        "b5d5": 1,
+        "b6b4": 1,
+        "b6e3": 1,
+        "b7b5": 1,
+        "c5e3": 1,
+        "c7e6": 1,
+        "c8e8": 1,
+        "card:bun": 2,
+        "d2d1n": 1,
+        "d6b4": 1,
+        "d6g3": 1,
+        "d7b7": 1,
+        "d8d1": 1,
+        "e2d2": 1,
+        "e3e2": 1,
+        "e3f4": 1,
+        "e4b7": 1,
+        "e4e1!e1d1!d1e1": 1,
+        "e4e8": 1,
+        "e4g6": 1,
+        "e5c6": 1,
+        "e5e2": 1,
+        "e5f4": 1,
+        "e8e1": 1,
+        "e8e3": 1,
+        "e8e5": 1,
+        "e8g8": 1,
+        "f4g4": 1,
+        "f4g6": 2,
+        "f6f7": 1,
+        "f7f5": 1,
+        "g2g7": 1,
+        "g3d6": 1,
+        "g3h4": 1,
+        "h2g3": 2,
+        "h4h2": 1,
+        "h4h6": 1,
+        "kind:bun": 1,
+        "kind:card": 2,
+        "kind:move": 44,
+        "kind:return_pawn": 2,
+        "piece:1": 2,
+        "piece:2": 4,
+        "piece:3": 2,
+        "piece:4": 17,
+        "piece:5": 15,
+        "piece:6": 4
+      }
+    },
+    "bun-13": {
+      "book": "book-000001",
+      "node": 11,
+      "observed": "e8e1",
+      "predicted": "e4b7",
+      "source": "book-000001/11",
+      "trap": "rook",
+      "votes": 2
+    },
+    "cannon-13": {
+      "book": "book-000001",
+      "node": 5,
+      "observed": "a1b1c",
+      "predicted": "g1h1",
+      "source": "free",
+      "trap": "cannon",
+      "votes": 1
+    },
+    "queen-13": {
+      "book": "book-000001",
+      "node": 3,
+      "observed": "d2d1q",
+      "predicted": "a2a1q",
+      "source": "yours",
+      "trap": "queen",
+      "votes": 1
+    }
+  },
+  "mode": "guided",
+  "routes": [
+    {
+      "fen": "4r3/8/1q6/4k2R/8/8/8/4K3 b - - 0 1",
+      "final": "8/8/8/7R/1q3k2/3K4/3r4/8 w - - 9 7",
+      "input": "B@g5 e5f4 b6b4 e8e3 e3e2 e2d2",
+      "label": "bun-6",
+      "moves": [
+        "B@g5",
+        "B@d4",
+        "e5f4",
+        "e1d2",
+        "b6b4",
+        "d2d3",
+        "e8e3",
+        "d3c2",
+        "e3e2",
+        "c2d3",
+        "e2d2"
+      ],
+      "node": 6,
+      "outcome": "black_win",
+      "rights": {
+        "id": 6,
+        "obstacles": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "8/8/6k1/6P1/r5K1/3q4/6n1/2R5 b - - 0 1",
+      "final": "8/8/6k1/6r1/6K1/3q4/6n1/2R5 w - - 0 2",
+      "input": "a4g5",
+      "label": "bun-7",
+      "moves": [
+        "a4g5"
+      ],
+      "node": 7,
+      "outcome": "black_win",
+      "rights": {
+        "fold": "city",
+        "id": 7,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "7k/8/8/8/8/3K4/3qr3/8 w - - 9 7",
+      "input": "g3d6 c8e8 d6b4 e8e5 e5e2 b4d2",
+      "label": "bun-9",
+      "moves": [
+        "g3d6",
+        "M@a4",
+        "c8e8",
+        "d1d2",
+        "d6b4",
+        "d2d3",
+        "e8e5",
+        "d3c2",
+        "e5e2",
+        "c2d3",
+        "b4d2"
+      ],
+      "node": 9,
+      "outcome": "black_win",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "7K/1P4P1/5k2/3P4/P1P1PP1P/8/6q1/r7 b - - 0 1",
+      "final": "1Q5K/5kq1/8/3P4/P1P1PP1P/8/8/r7 w - - 0 3",
+      "input": "f6f7 g2g7",
+      "label": "bun-10",
+      "moves": [
+        "f6f7",
+        "b7b8q",
+        "g2g7"
+      ],
+      "node": 10,
+      "outcome": "black_win",
+      "rights": {
+        "id": 10,
+        "obstacles": {},
+        "origins": {
+          "24": 8,
+          "26": 10,
+          "28": 12,
+          "29": 13,
+          "31": 15,
+          "35": 11,
+          "49": 9,
+          "54": 14
+        },
+        "pool": [],
+        "slow": []
+      }
+    },
+    {
+      "fen": "4r1k1/5ppp/8/8/4q3/8/5PPP/3RQ1K1 b - - 0 1",
+      "final": "6k1/5ppp/8/8/8/8/5PPP/4r1K1 w - - 0 3",
+      "input": "e4e1!e1d1!d1e1 e8e1",
+      "label": "bun-11",
+      "moves": [
+        "e4e1!e1d1!d1e1",
+        "d1e1",
+        "e8e1"
+      ],
+      "node": 11,
+      "outcome": "black_win",
+      "rights": {
+        "id": 11,
+        "obstacles": {},
+        "promises": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "3N4/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "final": "8/5n2/6P1/3r3K/8/4b1k1/8/8 w - - 0 7",
+      "input": "e4b7 d7b7 b6e3 h2g3 b7b5 b5d5",
+      "label": "bun-13",
+      "moves": [
+        "e4b7",
+        "d8b7",
+        "d7b7",
+        "g3g4",
+        "b6e3",
+        "g4g5",
+        "h2g3",
+        "g5g6",
+        "b7b5",
+        "e6d5",
+        "b5d5"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+      "final": "4k3/1p6/4K2q/2c5/4R3/1b6/1P6/1N6 w - - 1 7",
+      "input": "+bun@e5 h2g3 -bun@f5 c7e6 g3h4 h4h6",
+      "label": "bun-14",
+      "moves": [
+        "+bun@e5",
+        "-bun@d5",
+        "h2g3",
+        "+bun@g4",
+        "-bun@f5",
+        "e1e4",
+        "c7e6",
+        "g5f6",
+        "g3h4",
+        "f6e6",
+        "h4h6"
+      ],
+      "node": 14,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [
+          10,
+          51
+        ],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "7K/5k2/r7/7b/5n2/8/1P6/1N6 b - - 0 1",
+      "final": "7K/5k2/6nr/7b/8/8/1P6/1N6 w - - 1 3",
+      "input": "a6h6 f4g6",
+      "label": "bun-15",
+      "moves": [
+        "a6h6",
+        "+bun@h7",
+        "f4g6"
+      ],
+      "node": 15,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 15,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "r3k2r/7b/5K1p/8/8/4q3/1P6/1N2R3 b kq - 0 1",
+      "final": "r4rk1/7b/5K1p/8/8/4q3/1P6/1N2R3 w - - 1 2",
+      "input": "e8g8",
+      "label": "bun-16",
+      "moves": [
+        "e8g8"
+      ],
+      "node": 16,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 16,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "swap",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "final": "6k1/6p1/2n4P/5p2/6q1/7K/4r2P/7R w - - 1 8",
+      "input": "c5e3 e5c6 d8d1 e3f4 a2e2 f7f5 f4g4",
+      "label": "bun-17",
+      "moves": [
+        "c5e3",
+        "+bun@f3",
+        "e5c6",
+        "f1h1",
+        "d8d1",
+        "h1d1",
+        "e3f4",
+        "h4h5",
+        "a2e2",
+        "d1h1",
+        "f7f5",
+        "h5h6",
+        "f4g4"
+      ],
+      "node": 17,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "home"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/1R3RK1 w - - 0 1",
+      "final": "8/2pn4/7Q/5p2/NR2k3/8/5PPP/3R2K1 b - - 7 7",
+      "input": "f1e1 h5h8 c3a4 h8h7 h7h6 e1d1 b1b4",
+      "label": "bun-18",
+      "moves": [
+        "f1e1",
+        "+bun@e5",
+        "h5h8",
+        "e8e7",
+        "c3a4",
+        "f7f5",
+        "h8h7",
+        "e7e6",
+        "h7h6",
+        "e6d5",
+        "e1d1",
+        "d5e4",
+        "b1b4"
+      ],
+      "node": 18,
+      "outcome": "white_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "4r3/8/1q6/4k2R/8/8/8/4K3 b - - 0 1",
+      "final": "8/8/8/7R/1q3k2/3K4/3r4/8 w - - 9 7",
+      "input": "B@g5 e5f4 b6b4 e8e3 e3e2 e2d2",
+      "label": "archive-6",
+      "moves": [
+        "B@g5",
+        "B@d4",
+        "e5f4",
+        "e1d2",
+        "b6b4",
+        "d2d3",
+        "e8e3",
+        "d3c2",
+        "e3e2",
+        "c2d3",
+        "e2d2"
+      ],
+      "node": 6,
+      "outcome": "black_win",
+      "rights": {
+        "id": 6,
+        "obstacles": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "8/8/6k1/6P1/r5K1/3q4/6n1/2R5 b - - 0 1",
+      "final": "8/8/6k1/6r1/6K1/3q4/6n1/2R5 w - - 0 2",
+      "input": "a4g5",
+      "label": "archive-7",
+      "moves": [
+        "a4g5"
+      ],
+      "node": 7,
+      "outcome": "black_win",
+      "rights": {
+        "fold": "city",
+        "id": 7,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "7k/8/8/8/8/3K4/3qr3/8 w - - 9 7",
+      "input": "g3d6 c8e8 d6b4 e8e5 e5e2 b4d2",
+      "label": "archive-9",
+      "moves": [
+        "g3d6",
+        "M@a4",
+        "c8e8",
+        "d1d2",
+        "d6b4",
+        "d2d3",
+        "e8e5",
+        "d3c2",
+        "e5e2",
+        "c2d3",
+        "b4d2"
+      ],
+      "node": 9,
+      "outcome": "black_win",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "7K/1P4P1/5k2/3P4/P1P1PP1P/8/6q1/r7 b - - 0 1",
+      "final": "1Q5K/5kq1/8/3P4/P1P1PP1P/8/8/r7 w - - 0 3",
+      "input": "f6f7 g2g7",
+      "label": "archive-10",
+      "moves": [
+        "f6f7",
+        "b7b8q",
+        "g2g7"
+      ],
+      "node": 10,
+      "outcome": "black_win",
+      "rights": {
+        "id": 10,
+        "obstacles": {},
+        "origins": {
+          "24": 8,
+          "26": 10,
+          "28": 12,
+          "29": 13,
+          "31": 15,
+          "35": 11,
+          "49": 9,
+          "54": 14
+        },
+        "pool": [],
+        "slow": []
+      }
+    },
+    {
+      "fen": "4r1k1/5ppp/8/8/4q3/8/5PPP/3RQ1K1 b - - 0 1",
+      "final": "6k1/5ppp/8/8/8/8/5PPP/4r1K1 w - - 0 3",
+      "input": "e4e1!e1d1!d1e1 e8e1",
+      "label": "archive-11",
+      "moves": [
+        "e4e1!e1d1!d1e1",
+        "d1e1",
+        "e8e1"
+      ],
+      "node": 11,
+      "outcome": "black_win",
+      "rights": {
+        "id": 11,
+        "obstacles": {},
+        "promises": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "3N4/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "final": "8/5n2/6P1/3r3K/8/4b1k1/8/8 w - - 0 7",
+      "input": "e4b7 d7b7 b6e3 h2g3 b7b5 b5d5",
+      "label": "archive-13",
+      "moves": [
+        "e4b7",
+        "d8b7",
+        "d7b7",
+        "g3g4",
+        "b6e3",
+        "g4g5",
+        "h2g3",
+        "g5g6",
+        "b7b5",
+        "e6d5",
+        "b5d5"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+      "final": "4k3/1p6/4n3/2cb1Kq1/8/8/1P6/1N2R3 w - - 1 6",
+      "input": "c7e6 +archive@h2h3 h3g3 b3d5 g3g5",
+      "label": "archive-14",
+      "moves": [
+        "c7e6",
+        "g5f5",
+        "+archive@h2h3",
+        "f5e5",
+        "h3g3",
+        "e5f5",
+        "b3d5",
+        "+bun@e5",
+        "g3g5"
+      ],
+      "node": 14,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [
+          10,
+          51
+        ],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "7K/5k2/r7/7b/5n2/8/1P6/1N6 b - - 0 1",
+      "final": "7K/5k2/6nr/7b/8/8/1P6/1N6 w - - 1 3",
+      "input": "a6h6 f4g6",
+      "label": "archive-15",
+      "moves": [
+        "a6h6",
+        "+bun@h7",
+        "f4g6"
+      ],
+      "node": 15,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 15,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "r3k2r/7b/5K1p/8/8/4q3/1P6/1N2R3 b kq - 0 1",
+      "final": "r4rk1/7b/5K1p/8/8/4q3/1P6/1N2R3 w - - 1 2",
+      "input": "e8g8",
+      "label": "archive-16",
+      "moves": [
+        "e8g8"
+      ],
+      "node": 16,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 16,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "swap",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "final": "6k1/5pp1/2N5/8/7P/4q3/4r2K/7R w - - 0 6",
+      "input": "c5e3 d8d1 e5f3 f3h2 a2e2",
+      "label": "archive-17",
+      "moves": [
+        "c5e3",
+        "+archive@f4f3",
+        "d8d1",
+        "f1d1",
+        "e5f3",
+        "d1h1",
+        "f3h2",
+        "h3h2",
+        "a2e2"
+      ],
+      "node": 17,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "archive",
+          "home"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/1R3RK1 w - - 0 1",
+      "final": "2kQR3/2p2p2/8/8/r7/2N5/5PPP/1R4K1 b - - 0 4",
+      "input": "f1e1 h5g5 e1e8 g5d8",
+      "label": "archive-18",
+      "moves": [
+        "f1e1",
+        "e8d8",
+        "h5g5",
+        "d8c8",
+        "e1e8",
+        "+archive@d7d8",
+        "g5d8"
+      ],
+      "node": 18,
+      "outcome": "white_win",
+      "rights": {
+        "black": [
+          "archive",
+          "bun"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "4r3/8/1q6/4k2R/8/8/8/4K3 b - - 0 1",
+      "final": "8/8/8/7R/1q3k2/3K4/3r4/8 w - - 9 7",
+      "input": "B@g5 e5f4 b6b4 e8e3 e3e2 e2d2",
+      "label": "queen-6",
+      "moves": [
+        "B@g5",
+        "B@d4",
+        "e5f4",
+        "e1d2",
+        "b6b4",
+        "d2d3",
+        "e8e3",
+        "d3c2",
+        "e3e2",
+        "c2d3",
+        "e2d2"
+      ],
+      "node": 6,
+      "outcome": "black_win",
+      "rights": {
+        "id": 6,
+        "obstacles": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "8/8/6k1/6P1/r5K1/3q4/6n1/2R5 b - - 0 1",
+      "final": "8/8/6k1/6r1/6K1/3q4/6n1/2R5 w - - 0 2",
+      "input": "a4g5",
+      "label": "queen-7",
+      "moves": [
+        "a4g5"
+      ],
+      "node": 7,
+      "outcome": "black_win",
+      "rights": {
+        "fold": "city",
+        "id": 7,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "7k/8/8/8/8/3K4/3qr3/8 w - - 9 7",
+      "input": "g3d6 c8e8 d6b4 e8e5 e5e2 b4d2",
+      "label": "queen-9",
+      "moves": [
+        "g3d6",
+        "M@a4",
+        "c8e8",
+        "d1d2",
+        "d6b4",
+        "d2d3",
+        "e8e5",
+        "d3c2",
+        "e5e2",
+        "c2d3",
+        "b4d2"
+      ],
+      "node": 9,
+      "outcome": "black_win",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "7K/1P4P1/5k2/3P4/P1P1PP1P/8/6q1/r7 b - - 0 1",
+      "final": "1Q5K/5kq1/8/3P4/P1P1PP1P/8/8/r7 w - - 0 3",
+      "input": "f6f7 g2g7",
+      "label": "queen-10",
+      "moves": [
+        "f6f7",
+        "b7b8q",
+        "g2g7"
+      ],
+      "node": 10,
+      "outcome": "black_win",
+      "rights": {
+        "id": 10,
+        "obstacles": {},
+        "origins": {
+          "24": 8,
+          "26": 10,
+          "28": 12,
+          "29": 13,
+          "31": 15,
+          "35": 11,
+          "49": 9,
+          "54": 14
+        },
+        "pool": [],
+        "slow": []
+      }
+    },
+    {
+      "fen": "4r1k1/5ppp/8/8/4q3/8/5PPP/3RQ1K1 b - - 0 1",
+      "final": "6k1/5ppp/8/8/8/8/5PPP/4r1K1 w - - 0 3",
+      "input": "e4e1!e1d1!d1e1 e8e1",
+      "label": "queen-11",
+      "moves": [
+        "e4e1!e1d1!d1e1",
+        "d1e1",
+        "e8e1"
+      ],
+      "node": 11,
+      "outcome": "black_win",
+      "rights": {
+        "id": 11,
+        "obstacles": {},
+        "promises": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "7K/8/8/5brb/1k6/N7/pP6/8 b - - 0 1",
+      "final": "6rK/5k2/1P6/5b1b/8/8/8/N7 w - - 1 7",
+      "input": "a2a1q b4c5 c5d6 d6e6 e6f7 g5g8",
+      "label": "queen-13",
+      "moves": [
+        "a2a1q",
+        "a3c2",
+        "b4c5",
+        "c2a1",
+        "c5d6",
+        "b2b4",
+        "d6e6",
+        "b4b5",
+        "e6f7",
+        "b5b6",
+        "g5g8"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "4r3/8/1q6/4k2R/8/8/8/4K3 b - - 0 1",
+      "final": "8/8/8/7R/1q3k2/3K4/3r4/8 w - - 9 7",
+      "input": "B@g5 e5f4 b6b4 e8e3 e3e2 e2d2",
+      "label": "cannon-6",
+      "moves": [
+        "B@g5",
+        "B@d4",
+        "e5f4",
+        "e1d2",
+        "b6b4",
+        "d2d3",
+        "e8e3",
+        "d3c2",
+        "e3e2",
+        "c2d3",
+        "e2d2"
+      ],
+      "node": 6,
+      "outcome": "black_win",
+      "rights": {
+        "id": 6,
+        "obstacles": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "8/8/6k1/6P1/r5K1/3q4/6n1/2R5 b - - 0 1",
+      "final": "8/8/6k1/6r1/6K1/3q4/6n1/2R5 w - - 0 2",
+      "input": "a4g5",
+      "label": "cannon-7",
+      "moves": [
+        "a4g5"
+      ],
+      "node": 7,
+      "outcome": "black_win",
+      "rights": {
+        "fold": "city",
+        "id": 7,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "7k/8/8/8/8/3K4/3qr3/8 w - - 9 7",
+      "input": "g3d6 c8e8 d6b4 e8e5 e5e2 b4d2",
+      "label": "cannon-9",
+      "moves": [
+        "g3d6",
+        "M@a4",
+        "c8e8",
+        "d1d2",
+        "d6b4",
+        "d2d3",
+        "e8e5",
+        "d3c2",
+        "e5e2",
+        "c2d3",
+        "b4d2"
+      ],
+      "node": 9,
+      "outcome": "black_win",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "7K/1P4P1/5k2/3P4/P1P1PP1P/8/6q1/r7 b - - 0 1",
+      "final": "1Q5K/5kq1/8/3P4/P1P1PP1P/8/8/r7 w - - 0 3",
+      "input": "f6f7 g2g7",
+      "label": "cannon-10",
+      "moves": [
+        "f6f7",
+        "b7b8q",
+        "g2g7"
+      ],
+      "node": 10,
+      "outcome": "black_win",
+      "rights": {
+        "id": 10,
+        "obstacles": {},
+        "origins": {
+          "24": 8,
+          "26": 10,
+          "28": 12,
+          "29": 13,
+          "31": 15,
+          "35": 11,
+          "49": 9,
+          "54": 14
+        },
+        "pool": [],
+        "slow": []
+      }
+    },
+    {
+      "fen": "4r1k1/5ppp/8/8/4q3/8/5PPP/3RQ1K1 b - - 0 1",
+      "final": "6k1/5ppp/8/8/8/8/5PPP/4r1K1 w - - 0 3",
+      "input": "e4e1!e1d1!d1e1 e8e1",
+      "label": "cannon-11",
+      "moves": [
+        "e4e1!e1d1!d1e1",
+        "d1e1",
+        "e8e1"
+      ],
+      "node": 11,
+      "outcome": "black_win",
+      "rights": {
+        "id": 11,
+        "obstacles": {},
+        "promises": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "7K/8/4k3/1r6/8/1q6/8/R5c1 b - - 0 1",
+      "final": "1q4K1/8/6k1/8/8/8/8/8 w - - 2 6",
+      "input": "g1h1 e6f5 f5g6 b3b5 b5b8",
+      "label": "cannon-13",
+      "moves": [
+        "g1h1",
+        "a1h1",
+        "e6f5",
+        "h1h5",
+        "f5g6",
+        "h5b5",
+        "b3b5",
+        "h8g8",
+        "b5b8"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "8/6k1/6P1/6K1/3q4/r5n1/2R5/8 b - - 0 1",
+      "final": "8/6k1/6r1/6K1/3q4/6n1/2R5/8 w - - 0 2",
+      "input": "a3g6",
+      "label": "river-fast",
+      "moves": [
+        "a3g6"
+      ],
+      "node": 7,
+      "outcome": "black_win",
+      "rights": {
+        "fold": "river",
+        "id": 7,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "8/6k1/6P1/6K1/3q4/r5n1/2R5/8 b - - 0 1",
+      "final": "8/6k1/6P1/2r3K1/3q4/6n1/8/8 w - - 0 5",
+      "input": "g3e4 e4g3 a3a5 a5c5",
+      "label": "river-detour",
+      "moves": [
+        "g3e4",
+        "g5f5",
+        "e4g3",
+        "f5g5",
+        "a3a5",
+        "c2c5",
+        "a5c5"
+      ],
+      "node": 7,
+      "outcome": "black_win",
+      "rights": {
+        "fold": "river",
+        "id": 7,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "8/8/6k1/6P1/r5K1/3q4/6n1/2R5 b - - 0 1",
+      "final": "8/8/6k1/6P1/5n2/r7/6q1/2R3K1 w - - 7 5",
+      "input": "d3e2 a4a3 g2f4 e2g2",
+      "label": "city-detour",
+      "moves": [
+        "d3e2",
+        "g4h3",
+        "a4a3",
+        "h3h2",
+        "g2f4",
+        "h2g1",
+        "e2g2"
+      ],
+      "node": 7,
+      "outcome": "black_win",
+      "rights": {
+        "fold": "city",
+        "id": 7,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "2k5/1n6/2K5/r7/2b5/8/7N/7R b - - 0 1",
+      "final": "2k5/1n6/r1K5/8/2b5/8/7N/7R w - - 0 3",
+      "input": "a5a6 S@b5",
+      "label": "stone-sweep",
+      "moves": [
+        "a5a6",
+        "S@b6",
+        "S@b5"
+      ],
+      "node": 8,
+      "outcome": "black_win",
+      "rights": {
+        "id": 8,
+        "obstacles": {},
+        "uses": {
+          "black": 2,
+          "white": 2
+        },
+        "zone": [
+          17,
+          18,
+          25,
+          26,
+          33,
+          34,
+          41,
+          42,
+          21,
+          22,
+          29,
+          30,
+          37,
+          38,
+          45,
+          46
+        ]
+      }
+    },
+    {
+      "fen": "2k5/1n6/2K5/r7/2b5/8/7N/7R b - - 0 1",
+      "final": "rK1k4/8/8/3b4/8/5N2/8/7R w - - 3 7",
+      "input": "S@b6 S@b5 c4e6 c8d8 e6d5 a5a8",
+      "label": "stone-first",
+      "moves": [
+        "S@b6",
+        "S@c5",
+        "S@b5",
+        "S@f4",
+        "c4e6",
+        "h2f3",
+        "c8d8",
+        "c6b7",
+        "e6d5",
+        "b7b8",
+        "a5a8"
+      ],
+      "node": 8,
+      "outcome": "black_win",
+      "rights": {
+        "id": 8,
+        "obstacles": {},
+        "uses": {
+          "black": 2,
+          "white": 2
+        },
+        "zone": [
+          17,
+          18,
+          25,
+          26,
+          33,
+          34,
+          41,
+          42,
+          21,
+          22,
+          29,
+          30,
+          37,
+          38,
+          45,
+          46
+        ]
+      }
+    },
+    {
+      "fen": "7K/1P4P1/5k2/3P4/P1P1PP1P/8/6q1/r7 b - - 0 1",
+      "final": "7K/1P4q1/5k2/3P4/P1P1PP1P/8/8/r7 w - - 0 2",
+      "input": "g2g7",
+      "label": "names-fast",
+      "moves": [
+        "g2g7"
+      ],
+      "node": 10,
+      "outcome": "black_win",
+      "rights": {
+        "id": 10,
+        "obstacles": {},
+        "origins": {
+          "24": 8,
+          "26": 10,
+          "28": 12,
+          "29": 13,
+          "31": 15,
+          "35": 11,
+          "49": 9,
+          "54": 14
+        },
+        "pool": [],
+        "slow": []
+      }
+    },
+    {
+      "fen": "7K/1P4P1/5k2/3P4/P1P1PP1P/8/6q1/r7 b - - 0 1",
+      "final": "1Q5K/5kq1/8/3P4/P1P1PP1P/8/8/r7 w - - 0 3",
+      "input": "f6f7 g2g7",
+      "label": "names-long",
+      "moves": [
+        "f6f7",
+        "b7b8q",
+        "g2g7"
+      ],
+      "node": 10,
+      "outcome": "black_win",
+      "rights": {
+        "id": 10,
+        "obstacles": {},
+        "origins": {
+          "24": 8,
+          "26": 10,
+          "28": 12,
+          "29": 13,
+          "31": 15,
+          "35": 11,
+          "49": 9,
+          "54": 14
+        },
+        "pool": [],
+        "slow": []
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "7k/8/8/6P1/3r4/2Kq4/PP5P/N7 w - - 2 7",
+      "input": "c8d8 d8d7 g3e1 d7d4 e1e2 e2d3",
+      "label": "exchange-before-melt",
+      "moves": [
+        "c8d8",
+        "h3d7",
+        "d8d7",
+        "d1c2",
+        "g3e1",
+        "g2g4",
+        "d7d4",
+        "g4g5",
+        "e1e2",
+        "c2c3",
+        "e2d3"
+      ],
+      "node": 9,
+      "outcome": "black_win",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "r6k/8/8/K7/8/8/8/1q6 w - - 11 8",
+      "input": "g3d6 d6e5 e5e4 e4e3 e3e1 e1b1 c8a8",
+      "label": "queen-invasion",
+      "moves": [
+        "g3d6",
+        "M@a4",
+        "d6e5",
+        "d1d2",
+        "e5e4",
+        "d2c3",
+        "e4e3",
+        "c3b4",
+        "e3e1",
+        "b4b5",
+        "e1b1",
+        "b5a5",
+        "c8a8"
+      ],
+      "node": 9,
+      "outcome": "black_win",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "7k/8/8/8/8/8/3K4/8 b - - 0 6",
+      "input": "g3d6 c8e8 d6b4 e8e2 b4d2",
+      "label": "rook-too-early",
+      "moves": [
+        "g3d6",
+        "M@a4",
+        "c8e8",
+        "d1d2",
+        "d6b4",
+        "d2d3",
+        "e8e2",
+        "d3e2",
+        "b4d2",
+        "e2d2"
+      ],
+      "node": 9,
+      "outcome": "dead_position",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "2r4k/8/8/8/8/6qB/PP2P1PP/N2KR3 b - - 0 1",
+      "final": "7k/8/8/8/8/3K4/3qr3/8 w - - 9 7",
+      "input": "g3d6 d6b4 c8e8 e8e5 e5e2 b4d2",
+      "label": "wrong-turn-through-b4",
+      "moves": [
+        "g3d6",
+        "M@a4",
+        "d6b4",
+        "d1e2",
+        "c8e8",
+        "e2d3",
+        "e8e5",
+        "d3c2",
+        "e5e2",
+        "c2d3",
+        "b4d2"
+      ],
+      "node": 9,
+      "outcome": "black_win",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "3N4/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "final": "8/4b3/8/4q3/3r2BK/6P1/7k/8 w - - 0 6",
+      "input": "d7d8 e4e5 d8d4 b6d8 d8e7",
+      "label": "take-knight",
+      "moves": [
+        "d7d8",
+        "b7f7",
+        "e4e5",
+        "h5h4",
+        "d8d4",
+        "e6g4",
+        "b6d8",
+        "f7e7",
+        "d8e7"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "3N4/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "final": "8/5q2/8/6K1/8/4b1k1/8/8 w - - 2 6",
+      "input": "d7b7 e4e6 h2g3 e6f7 b6e3",
+      "label": "trade-rooks",
+      "moves": [
+        "d7b7",
+        "d8b7",
+        "e4e6",
+        "b7d6",
+        "h2g3",
+        "d6f7",
+        "e6f7",
+        "h5g5",
+        "b6e3"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "8/1R1r1n2/1b2B3/7K/4q3/6P1/7k/8 b - - 0 1",
+      "final": "7n/8/6K1/6P1/3b4/7q/7k/8 w - - 3 6",
+      "input": "e4b7 b7d7 b6d4 d7h3 f7h8",
+      "label": "no-sample",
+      "moves": [
+        "e4b7",
+        "e6d7",
+        "b7d7",
+        "g3g4",
+        "b6d4",
+        "g4g5",
+        "d7h3",
+        "h5g6",
+        "f7h8"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "7K/8/8/5brb/1k6/N7/pP6/8 b - - 0 1",
+      "final": "r6K/8/8/1N3brb/8/1k6/8/8 w - - 2 4",
+      "input": "a2a1r b4b3 a1a8",
+      "label": "underpromotion",
+      "moves": [
+        "a2a1r",
+        "b2b3",
+        "b4b3",
+        "a3b5",
+        "a1a8"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "7K/8/4k3/1r6/8/1q6/8/R5c1 b - - 0 1",
+      "final": "5K1r/8/4k3/8/8/6q1/8/R5c1 w - - 5 4",
+      "input": "b5h5 b3g3 h5h8",
+      "label": "cannon-stays",
+      "moves": [
+        "b5h5",
+        "h8g7",
+        "b3g3",
+        "g7f8",
+        "h5h8"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+      "final": "4k3/1p6/2c1n3/5K2/8/5b1q/1P6/1N2R3 w - - 5 6",
+      "input": "c7e6 b3d5 d5f3 c5c6 h2h3",
+      "label": "quiet-pieces",
+      "moves": [
+        "c7e6",
+        "g5f5",
+        "b3d5",
+        "+bun@e5",
+        "d5f3",
+        "f5g6",
+        "c5c6",
+        "g6f5",
+        "h2h3"
+      ],
+      "node": 14,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "swap",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+      "final": "4k3/1p6/2c1K1q1/8/8/1b6/1P6/8 w - - 1 9",
+      "input": "+bun@e5 h2g3 -bun@g2 g3e1 c7e6 e1b1 c5c6 b1g6",
+      "label": "copy-wrong-square",
+      "moves": [
+        "+bun@e5",
+        "-bun@d5",
+        "h2g3",
+        "+bun@g4",
+        "-bun@g2",
+        "g5f5",
+        "g3e1",
+        "f5f4",
+        "c7e6",
+        "f4f5",
+        "e1b1",
+        "f5f6",
+        "c5c6",
+        "f6e6",
+        "b1g6"
+      ],
+      "node": 14,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+      "final": "4k3/1p6/2c1K1q1/8/8/1b6/1P6/1N2R3 w - - 1 7",
+      "input": "+bun@e5 h2g3 c7e6 g3d3 c5c6 d3g6",
+      "label": "let-copy-expire",
+      "moves": [
+        "+bun@e5",
+        "-bun@d5",
+        "h2g3",
+        "+bun@g4",
+        "c7e6",
+        "g5f5",
+        "g3d3",
+        "f5f6",
+        "c5c6",
+        "f6e6",
+        "d3g6"
+      ],
+      "node": 14,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/1pn5/8/2c3K1/8/1b6/1P5q/1N2R3 b - - 0 1",
+      "final": "4k3/1p1p4/4nK2/2cb1q2/1P6/2P5/8/8 w - - 1 8",
+      "input": "c7e6 +claim@d7 b3d5 h2f2 f2e1 e1b1 b1f5",
+      "label": "pawn-copy",
+      "moves": [
+        "c7e6",
+        "g5f5",
+        "+claim@d7",
+        "-claim@c2",
+        "b3d5",
+        "f5f6",
+        "h2f2",
+        "+bun@f4",
+        "f2e1",
+        "c2c3",
+        "e1b1",
+        "b2b4",
+        "b1f5"
+      ],
+      "node": 14,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "archive",
+          "claim"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [
+          10,
+          51
+        ],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "final": "3r2k1/5pp1/2n5/8/4P2P/8/5r1q/3RRK2 w - - 2 9",
+      "input": "e5c6 a2a3 -bun@g4 c5e3 e3f4 a3a2 f4h2 a2f2",
+      "label": "take-promoted-knight",
+      "moves": [
+        "e5c6",
+        "f1h1",
+        "a2a3",
+        "+bun@d3",
+        "-bun@g4",
+        "e2e4",
+        "c5e3",
+        "h3g2",
+        "e3f4",
+        "h1e1",
+        "a3a2",
+        "g2g1",
+        "f4h2",
+        "g1f1",
+        "a2f2"
+      ],
+      "node": 17,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "home"
+        ]
+      }
+    },
+    {
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "final": "8/6pk/5p2/4n3/5NqP/7K/r6P/3R3R w - - 1 7",
+      "input": "f7f6 g8h7 c5c6 c6e4 e4f3 f3g4",
+      "label": "rook-lost",
+      "moves": [
+        "f7f6",
+        "d1d8",
+        "g8h7",
+        "f1h1",
+        "c5c6",
+        "e2e4",
+        "c6e4",
+        "d8d1",
+        "e4f3",
+        "+bun@g3",
+        "f3g4"
+      ],
+      "node": 17,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "home"
+        ]
+      }
+    },
+    {
+      "fen": "3r2k1/5pp1/8/2q1n3/5N1P/7K/4P2P/3R1R1b b - - 0 1",
+      "final": "8/5kp1/3R4/4np2/7P/7K/6qP/7b w - - 0 10",
+      "input": "c5e3 d8d1 f7f6 g8f7 f6f5 +bun@g4 e3e2 e2f1 f1g2",
+      "label": "without-names",
+      "moves": [
+        "c5e3",
+        "+bun@g3",
+        "d8d1",
+        "f1d1",
+        "f7f6",
+        "d1d8",
+        "g8f7",
+        "f4h5",
+        "f6f5",
+        "d8d6",
+        "+bun@g4",
+        "-bun@e6",
+        "e3e2",
+        "h5f4",
+        "e2f1",
+        "f4g2",
+        "f1g2"
+      ],
+      "node": 17,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "53": 53,
+          "54": 54
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "final": "3R4/5ppk/8/4n2P/5NqK/4P3/7P/q7 w - - 3 8",
+      "input": "+home@a2 g8h7 c5c6 c6h1 a2a1q h1f3 f3g4",
+      "label": "home-and-promote",
+      "moves": [
+        "+home@a2",
+        "d1d8",
+        "g8h7",
+        "f1h1",
+        "c5c6",
+        "h4h5",
+        "c6h1",
+        "e2e3",
+        "a2a1q",
+        "+bun@g6",
+        "h1f3",
+        "h3h4",
+        "f3g4"
+      ],
+      "node": 17,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "home",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "home"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/1R3RK1 w - - 0 1",
+      "final": "6R1/5kQ1/8/2N2p2/8/8/5PPP/5RK1 b - - 4 8",
+      "input": "c3a4 -bun@e7 h5h8 a4c5 b1b8 b8f8 f8g8 h8g7",
+      "label": "capture-before-check",
+      "moves": [
+        "c3a4",
+        "+bun@e5",
+        "-bun@e7",
+        "c7c5",
+        "h5h8",
+        "d7f8",
+        "a4c5",
+        "f7f5",
+        "b1b8",
+        "e8f7",
+        "b8f8",
+        "f7g6",
+        "f8g8",
+        "g6f7",
+        "h8g7"
+      ],
+      "node": 18,
+      "outcome": "white_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/2pn1p2/8/7Q/r7/2N5/5PPP/1R3RK1 w - - 0 1",
+      "final": "8/3n1p2/2p2k2/2N3Q1/5P2/8/6PP/5RK1 b - - 6 8",
+      "input": "b1b8 c3a4 -bun@e7 h5f5 f2f4 f5g4 a4c5 g4g5",
+      "label": "lose-b-rook",
+      "moves": [
+        "b1b8",
+        "d7b8",
+        "c3a4",
+        "+bun@e5",
+        "-bun@e7",
+        "c7c6",
+        "h5f5",
+        "e8f8",
+        "f2f4",
+        "f8g7",
+        "f5g4",
+        "g7f6",
+        "a4c5",
+        "b8d7",
+        "g4g5"
+      ],
+      "node": 18,
+      "outcome": "white_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "4r3/8/1q6/4k2R/8/8/3P1P2/4K3 b - - 0 1",
+      "final": "8/8/8/3k3R/8/5q2/3P1P2/2r1K3 w - - 11 8",
+      "input": "e5d6 b6b1 b1e4 d6d5 e8c8 e4f3 c8c1",
+      "label": "draft-back-rank",
+      "moves": [
+        "e5d6",
+        "B@e5",
+        "b6b1",
+        "e1e2",
+        "b1e4",
+        "e2d1",
+        "d6d5",
+        "d1c1",
+        "e8c8",
+        "c1d1",
+        "e4f3",
+        "d1e1",
+        "c8c1"
+      ],
+      "node": 6,
+      "outcome": "black_win",
+      "rights": {
+        "id": 6,
+        "obstacles": {},
+        "uses": {
+          "black": 1,
+          "white": 1
+        }
+      }
+    },
+    {
+      "fen": "1qr1r2k/8/8/8/8/7B/PP4PP/N2K4 b - - 0 1",
+      "final": "7k/8/8/2r5/4K3/2q5/8/8 w - - 7 7",
+      "input": "b8d6 e8e1 d6e5 e5a5 a5c3 c8c5",
+      "label": "draft-stalemate",
+      "moves": [
+        "b8d6",
+        "M@a4",
+        "e8e1",
+        "d1e1",
+        "d6e5",
+        "e1d2",
+        "e5a5",
+        "d2e3",
+        "a5c3",
+        "e3e4",
+        "c8c5"
+      ],
+      "node": 9,
+      "outcome": "stalemate",
+      "rights": {
+        "id": 9,
+        "obstacles": {},
+        "uses": {
+          "black": 0,
+          "white": 1
+        },
+        "walls": [
+          24,
+          26,
+          27,
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "fen": "3N4/1R1r1n2/3bB3/7K/4q3/6P1/r6k/8 b - - 0 1",
+      "final": "8/5n2/6P1/3r3K/3b4/6k1/8/8 w - - 0 8",
+      "input": "e4b7 d7b7 d6e5 h2g3 e5d4 b7b5 b5d5",
+      "label": "draft-rook",
+      "moves": [
+        "e4b7",
+        "d8b7",
+        "d7b7",
+        "e6a2",
+        "d6e5",
+        "g3g4",
+        "h2g3",
+        "g4g5",
+        "e5d4",
+        "g5g6",
+        "b7b5",
+        "a2d5",
+        "b5d5"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "7K/8/7P/6rb/1k2b3/N7/pP6/8 b - - 0 1",
+      "final": "q6K/7P/8/6rb/1k6/8/1Pb5/8 w - - 1 4",
+      "input": "a2a1q e4c2 a1a8",
+      "label": "draft-queen",
+      "moves": [
+        "a2a1q",
+        "a3c2",
+        "e4c2",
+        "h6h7",
+        "a1a8"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "7K/8/3k4/1r6/8/1q6/8/R5c1 b - - 0 1",
+      "final": "8/4k3/6K1/6r1/7q/8/8/6c1 w - - 8 7",
+      "input": "b3c3 c3a1 d6e7 a1f6 f6h4 b5g5",
+      "label": "draft-cannon",
+      "moves": [
+        "b3c3",
+        "h8h7",
+        "c3a1",
+        "h7g6",
+        "d6e7",
+        "g6h6",
+        "a1f6",
+        "h6h7",
+        "f6h4",
+        "h7g6",
+        "b5g5"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "8/1R1r1n2/3bB3/7K/4q3/6P1/r6k/8 b - - 0 1",
+      "final": "8/3r1n2/8/5q1K/8/6b1/B6k/8 w - - 4 5",
+      "input": "e4b7 d6g3 b7e4 e4f5",
+      "label": "draft-no-sample",
+      "moves": [
+        "e4b7",
+        "e6a2",
+        "d6g3",
+        "h5g4",
+        "b7e4",
+        "g4h5",
+        "e4f5"
+      ],
+      "node": 13,
+      "outcome": "black_win",
+      "rights": {
+        "id": 13,
+        "obstacles": {}
+      }
+    },
+    {
+      "fen": "4k3/1pn5/r7/2c3K1/8/1b5q/1P6/1N2R3 b - - 0 1",
+      "final": "4k3/1pn5/r7/2c2K2/4b3/4q3/1P6/8 w - - 0 7",
+      "input": "+bun@e5 h3g3 g3e1 e1e3 b3c2 c2e4",
+      "label": "draft-trade",
+      "moves": [
+        "+bun@e5",
+        "-bun@d5",
+        "h3g3",
+        "+bun@g4",
+        "g3e1",
+        "b1c3",
+        "e1e3",
+        "g5f5",
+        "b3c2",
+        "c3e4",
+        "c2e4"
+      ],
+      "node": 14,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 14,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "49": 49,
+          "9": 9
+        },
+        "pool": [
+          10,
+          51
+        ],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    },
+    {
+      "fen": "3r2k1/5pp1/2N5/2q1n3/5N1P/7K/r3P2P/3R1R1b b - - 0 1",
+      "final": "3R4/5p1k/2N3p1/3N1K2/7q/5n2/r7/7b w - - 0 8",
+      "input": "c5e3 e5f3 g8h7 e3e2 e2h2 h2h4 g7g6",
+      "label": "draft-rook-block",
+      "moves": [
+        "c5e3",
+        "f1f3",
+        "e5f3",
+        "d1d8",
+        "g8h7",
+        "f4d5",
+        "e3e2",
+        "h3g3",
+        "e2h2",
+        "g3g4",
+        "h2h4",
+        "g4f5",
+        "g7g6"
+      ],
+      "node": 17,
+      "outcome": "black_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 17,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "12": 12,
+          "15": 15,
+          "42": 9,
+          "53": 53,
+          "54": 54,
+          "8": 48
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "swap",
+          "home"
+        ]
+      }
+    },
+    {
+      "fen": "4k3/2pn1p2/8/2q4Q/8/2N5/5PPP/1R3RK1 w - - 0 1",
+      "final": "1R3k2/2pQ4/8/2q2p2/6P1/2N5/5P1P/3R2K1 b - - 2 7",
+      "input": "h5h8 g2g4 f1e1 e1d1 h8g7 g7d7 b1b8",
+      "label": "draft-threaten-queen",
+      "moves": [
+        "h5h8",
+        "e8e7",
+        "g2g4",
+        "f7f5",
+        "f1e1",
+        "e7d6",
+        "e1d1",
+        "d6e7",
+        "h8g7",
+        "e7e8",
+        "g7d7",
+        "e8f8",
+        "b1b8"
+      ],
+      "node": 18,
+      "outcome": "white_win",
+      "rights": {
+        "black": [
+          "bun",
+          "archive"
+        ],
+        "carbon": "",
+        "id": 18,
+        "movable": [],
+        "obstacles": {},
+        "origins": {
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "50": 50,
+          "53": 53
+        },
+        "pool": [],
+        "slow": [],
+        "white": [
+          "bun",
+          "archive"
+        ]
+      }
+    }
+  ],
+  "seed": 1472
+}
