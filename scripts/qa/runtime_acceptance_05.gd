@@ -36,7 +36,8 @@ func run(target: Node) -> void:
 	game.get_tree().process_frame.connect(frame)
 	run_started = Time.get_ticks_usec()
 	collecting = capture
-	if "--payment" in OS.get_cmdline_user_args(): completed = await payment()
+	if "--watch" in OS.get_cmdline_user_args(): completed = await watch_matrix()
+	elif "--payment" in OS.get_cmdline_user_args(): completed = await payment()
 	else: completed = await exercise()
 	await game.flush_saves()
 	report()
@@ -90,7 +91,9 @@ func trace(expected: String, label: String = "") -> bool:
 		if i+1 < line.size() and line[i+1].length() == 5 and line[i+1][-1] in "hc": mark = label
 		if not await play(line[i],mark): return false
 		if not demand(game.move_log == line.slice(0,mini(line.size(),i+2)),"production white "+str(game.move_log)): return false
-		if mark: await shot(mark+"_end")
+		if mark:
+			if capture: await game.get_tree().create_timer(.76).timeout
+			await shot(mark+"_end")
 	return true
 
 func new_court() -> bool:
@@ -107,6 +110,47 @@ func new_court() -> bool:
 	if not await click(1): return false
 	if not demand(game.phase == "opening" and game.board.court and game.board.black_box == 0 and game.board.white_box == 1 and ChessRules.legal_actions(game.board).size() == 56,"56 independent openers"): return false
 	await shot("12_open")
+	if route_tag.is_empty():
+		game.lessons.stop_forecast()
+		var original: String = MovePreview.signature(game.board)
+		var tools: Control = game.ui.get_node("CoachTable")
+		if not demand(tools.get_node("Tools/Trial").is_visible_in_tree(),"can try the very first move"): return false
+		tools.get_node("Tools/Trial").pressed.emit()
+		game.select_square(ChessRules.square("e4"))
+		game.select_square(ChessRules.square("h7"))
+		if not demand(not game.coach.preview.is_empty() and game.move_log.is_empty(),"first move trial with unopened box"): return false
+		if desk.reg.active=="book-000001":
+			if not demand(game.coach.preview.text.contains(CourtText.line("tactics.secret")) and not game.coach.preview.text.contains("b7h7c"),"first look keeps the choice secret"): return false
+		await shot("12_trial")
+		game.coach.next_detail()
+		if not demand(tools.get_node("Preview/Reason").text.contains("b7h7c"),"voluntary look discloses the substitution"): return false
+		game.coach.preview_action(ChessRules.find_action(game.board,"e4h7"))
+		if not demand(game.coach.preview.text.contains("b7h7c"),"a disclosed reply is named next time"): return false
+		tools.get_node("Tools/Trial").pressed.emit()
+		if not demand(original==MovePreview.signature(game.board) and game.coach.preview.is_empty(),"opening remains unchanged"): return false
+		game.clear_selection()
+		var key := InputEventKey.new()
+		key.keycode = KEY_V
+		key.pressed = true
+		game.tactics.consume(key)
+		if not demand(game.tactics.surface.visible and game.tactics.cached.side==-1,"show own map"): return false
+		game.tactics.keyboard = true
+		game.tactics.cursor = ChessRules.square("b7")
+		game.tactics.surface.hide()
+		game.tactics.tick()
+		if not demand(game.tactics.global_position.x > 1050,"map tools anchored on right"): return false
+		await shot("12_control")
+		var arrow := InputEventKey.new()
+		arrow.keycode = KEY_RIGHT
+		arrow.pressed = true
+		if not demand(game.tactics.consume(arrow) and game.tactics.cursor==ChessRules.square("a7") and game.tactics.readout.text.contains("a7"),"keyboard coverage follows cursor"): return false
+		game.tactics.pin.button_pressed = true
+		key.pressed = false
+		game.tactics.consume(key)
+		game.tactics._switch(true)
+		if not demand(game.tactics.surface.visible and game.tactics.cached.side==1,"lock and switch"): return false
+		game.tactics.reset()
+		if not demand(not game.tactics.surface.visible and original==MovePreview.signature(game.board),"read-only and focus reset"): return false
 	return true
 
 func seal(which: int) -> bool:
@@ -132,8 +176,12 @@ func reopen(phase: String) -> bool:
 	game.return_to_menu()
 	if not await game.flush_saves(): return demand(false,"save "+phase)
 	desk.reg.volumes = desk.reg.list_volumes()
+	var opening := Time.get_ticks_usec()
 	desk.resume(key)
 	if not await wait_idle(false): return false
+	if performance_only:
+		await RenderingServer.frame_post_draw
+		operations.append({"stage":stage,"resume":phase,"book":key,"load_ms":(Time.get_ticks_usec()-opening)/1000.})
 	return demand(game.phase == phase and not game.in_menu and game.store.diagnostic.is_empty(),"reopen "+phase+" / "+str([game.phase,game.store.diagnostic]))
 
 func exercise() -> bool:
@@ -258,7 +306,8 @@ func exercise() -> bool:
 	if not await reopen("supper"): return false
 	if not demand(desk.receipt_step==3,"last page persisted"): return false
 	chapter_report = {"matches":game.profile.chapter2.settled.size(),"ruling":game.profile.north,"visitors":game.profile.fate}
-	game.advance()
+	game.return_to_menu()
+	if not await game.flush_saves(): return false
 	var sealed := desk.reg.active
 	if not await click(2): return false
 	desk.book.turn(4,0,false)
@@ -320,3 +369,34 @@ func payment() -> bool:
 	game.show_main_menu()
 	if not await click(0): return false
 	return demand(game.profile.ledger.repaid == 1 and game.profile.ledger.debts == 0 and game.phase == saved.phase and SaveStore.same_state(game.board,BoardState.from_dict(saved.board)),"durable original restored")
+
+func through_files(mode: String, owner: bool) -> bool:
+	if not await new_court() or not await trace(QUICK): return false
+	if not await seal(1 if owner else 2): return false
+	game.profile.guide.mode = mode
+	if not await click(0) or not await click(1): return false
+	game.advance()
+	for line in ["P@d2 f2e3 d2d1n","a6h6 P@h7 f4g6","P@h6 P@h7 e4e8"]:
+		if not await trace(line): return false
+		game.advance()
+		if not await wait_idle(false): return false
+	if not await click(0): return false
+	game.advance()
+	return demand(game.counter.context.get("fixture","")=="free" and game.board.black_box==int(owner),"watch setup")
+
+func watch_matrix() -> bool:
+	var proof := []
+	for mode in ["guided","gentle","free"]:
+		for owner in [true,false]:
+			stage = "watch_"+mode+str(owner)
+			if not await through_files(mode,owner): return false
+			for move in ["h4h3","a1a8","c5e3","P@b7" if mode=="free" else "P@a2","g8f8","f8g8"]:
+				if not await play(move): return false
+			if not demand(ChessRules.evaluate_outcome(game.board)=="white_win" and game.phase=="lost_found","legal white victory"): return false
+			proof.append({"mode":mode,"box":owner,"score":game.move_log.duplicate()})
+			game.advance()
+			if not await wait_idle(false) or not await click(0): return false
+			if not await reopen("supper"): return false
+			if not demand(game.profile.north.duty=="king" and game.profile.guide.mode==mode,"saved king duty and original preference"): return false
+	chapter_report = {"watch":proof}
+	return true

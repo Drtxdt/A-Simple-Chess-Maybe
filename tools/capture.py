@@ -7,8 +7,11 @@ version=json.loads((root/'tools/build-lock.json').read_text())['version']
 parser=argparse.ArgumentParser()
 parser.add_argument('--exe',type=Path,default=root/f'builds/A-Simple-Chess-Maybe-{version}-Windows/A-Simple-Chess-Maybe.exe')
 parser.add_argument('--out',type=Path,default=root/'docs/evidence/v03/final_gpu')
+parser.add_argument('--offscreen',action='store_true')
+parser.add_argument('--route',choices=['watch','seat','final','profiles','story',''],default='')
 parser.add_argument('--resolution',default='1920x1080')
 parser.add_argument('--timeout',type=int,default=1200)
+parser.add_argument('--line',nargs='*',default=[],choices=['city','book','reduced','forever','successor','joint','courtesy','ordinary','witness'])
 args=parser.parse_args()
 exe=args.exe.resolve()
 destination=args.out.resolve()
@@ -19,9 +22,17 @@ env=os.environ.copy()
 env.pop('OPENAI_API_KEY',None)
 env['APPDATA']=str(root/'tests/runtime/capture/appdata')
 env['LOCALAPPDATA']=str(root/'tests/runtime/capture/local')
-process=subprocess.Popen([str(exe),'--windowed','--resolution',args.resolution,'--','--qa','--capture',
+startup=None
+if args.offscreen and os.name=='nt':
+    startup=subprocess.STARTUPINFO()
+    startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    startup.wShowWindow=subprocess.SW_HIDE
+position = ['--position','-32000,-32000'] if args.offscreen else []
+route = ['--'+args.route] if args.route else []
+route.extend('--'+s for s in args.line)
+process=subprocess.Popen([str(exe),'--windowed',*position,'--resolution',args.resolution,'--','--qa','--capture',*route,
                         '--evidence='+str(destination),'--report='+str(destination/'release_acceptance.json')],
-                       cwd=str(exe.parent),env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8',errors='replace',
+                       cwd=str(exe.parent),startupinfo=startup,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8',errors='replace',
                        creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
 window_metadata=[]
 if os.name=='nt':
@@ -61,5 +72,5 @@ report['window_metadata']=window_metadata
 report['requested_resolution']=args.resolution
 report['driver']='Production scene through the exported acceptance script; native mouse/keyboard evidence is separate.'
 (destination/'release_acceptance.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-print(json.dumps(report,ensure_ascii=False))
+print(json.dumps({k: report.get(k) for k in ['completed','checks','failures','exe_sha256','requested_resolution','window_metadata']},ensure_ascii=False))
 raise SystemExit(process.returncode or bool(report['failures']) or ('ERROR:' in log))

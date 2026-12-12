@@ -25,10 +25,12 @@ STABLE_V03 = [
     "v03_narrative_flow", "v03_reveal_test", "camera_test", "ink_set_test",
     "rook_test", "rook_input", "rook_branches", "rook_coach_test", "opening_freedom_test", "ordinary_input_test", "v04_returns_test", "v04_returns_fourth_probe", "v04_flow_test", "v04_save_campaign", "v04_save_migration", "v04_coach_returns", "v04_flow_recovery", "v04_flow_recovery_async", "v04_flow_stages", "v04_flow_stage_additions", "v04_geometry_test",
 ]
-CURRENT = ["v05_register","v05_north","v05_pressure_replay","v05_rule_boxes","v05_rule_mixed","v05_coach_async"]
+CURRENT = ["v05_register","v05_north","v05_pressure_replay","v05_rule_boxes","v05_rule_mixed","v05_coach_async","last_seat_history","seat_control","seat_safety","seat_rules","seat_rules_cards","seat_ledger_migration","seat_opponent","seat_defence","seat_positions","seat_ledger_routes","seat_counterplay","seat_history","seat_ledger_ui","seat_matrix","seat_witness"]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--packaged", type=Path, help="Run real ordinary flow in the exported executable")
 parser.add_argument("--gpu", action="store_true", help="Also capture an offscreen GPU viewport without activating a desktop window")
+parser.add_argument("--seat", action="store_true", help="Last Seat production trajectory")
+parser.add_argument("--watch", action="store_true", help="Six complete production king-on-watch paths")
 parser.add_argument("--runtime", action="store_true", help="Exercise the same runtime driver from project source")
 parser.add_argument("--only", nargs="+", choices=OLD_SUITES + STABLE_V03 + CURRENT, help="Run the named independently requested suites")
 parser.add_argument("--output", type=Path, default=ROOT / "tests/output")
@@ -44,6 +46,8 @@ lock = json.loads((ROOT / "tools/build-lock.json").read_text())
 engine = Path(os.environ.get("GODOT_EXE", lock["engine"]))
 output = args.output.resolve()
 output.mkdir(parents=True, exist_ok=True)
+# Some retained tests also write local diagnostics under res://tests/output.
+(ROOT / "tests/output").mkdir(parents=True, exist_ok=True)
 env = os.environ.copy()
 env.pop("OPENAI_API_KEY", None)
 env["APPDATA"] = str(ROOT / "tests/runtime/verify/appdata")
@@ -98,7 +102,7 @@ def run(name, command, *, timeout=None, cwd=ROOT, report=None):
     fatal = threading.Event()
     child = None
     code = "launch_error"
-    background_gpu = name.endswith("_gpu") and os.name == "nt"
+    background_gpu = "_gpu" in name and os.name == "nt"
     startup = None
     flags = 0
     if background_gpu:
@@ -221,7 +225,16 @@ if args.packaged or args.runtime:
         if gpu:
             command += ["--capture", "--evidence=" + str(evidence)]
         run(name, command, timeout=max(args.timeout, 600), cwd=executable.parent if args.packaged else ROOT, report=report)
+        if args.seat:
+            proof = output / (name+"_seat.json")
+            proof.unlink(missing_ok=True)
+            subcommand = [arg for arg in command if not arg.startswith(("--report=","--evidence="))]
+            run(name+"_seat",subcommand+["--seat","--report="+str(proof),"--evidence="+str(output / (name+"_seat_screens"))],timeout=max(args.timeout,600),cwd=executable.parent if args.packaged else ROOT, report=proof)
         if not gpu:
+            if args.watch:
+                proof = output / (name+"_watch.json")
+                proof.unlink(missing_ok=True)
+                run(name+"_watch",command[:-1]+["--watch","--report="+str(proof)],timeout=max(args.timeout,600),cwd=executable.parent if args.packaged else ROOT, report=proof)
             loan_report = output / (name+"_payment.json")
             loan_report.unlink(missing_ok=True)
             run(name+"_payment", command[:-1]+["--payment","--report="+str(loan_report)], timeout=max(args.timeout,120), cwd=executable.parent if args.packaged else ROOT, report=loan_report)

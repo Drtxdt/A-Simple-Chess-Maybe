@@ -17,6 +17,7 @@ func _initialize() -> void:
 	files.sort()
 	var bytes := 0
 	var manifest: Dictionary = {}
+	var hashes: Dictionary = {}
 	for path: String in files:
 		var lower := path.to_lower()
 		var disallowed := false
@@ -32,17 +33,18 @@ func _initialize() -> void:
 		var length := file.get_length()
 		bytes += length
 		manifest[path] = length
+		hashes[path] = FileAccess.get_sha256(path)
 		file.close()
 	if files.size() < 100: failures.append("Resource inventory is unexpectedly incomplete")
 	if not str(ProjectSettings.get_setting("autoload/ForgeRuntime","")).is_empty(): failures.append("Editor debug bridge autoload is enabled")
 	if FileAccess.file_exists("res://addons/godot_forge/plugin.cfg"): failures.append("Editor plugin was exported")
-	for path: String in ["res://scenes/main.tscn","res://scenes/scorebook.tscn","res://assets/data/coach_proofs_v05.json","res://scenes/world/field_box.tscn","res://scenes/world/north_pass.tscn","res://scenes/world/supper.tscn","res://assets/data/coach_graph.json","res://assets/data/krk.bin","res://assets/data/coach_proofs_v04.json","res://scenes/world/lost_found.tscn","res://assets/shaders/ink_carving.gdshader"]:
+	for path: String in ["res://scenes/SeatStage.tscn","res://scenes/effects/coverage.tscn","res://scenes/ui/seat_desk.tscn","res://scenes/ui/tactics.tscn","res://assets/seat_art/mesh/Carbon.res","res://assets/seat_art/mesh/ReservedCup.res","res://scenes/main.tscn","res://scenes/scorebook.tscn","res://assets/data/coach_proofs_v05.json","res://scenes/world/field_box.tscn","res://scenes/world/north_pass.tscn","res://scenes/world/supper.tscn","res://assets/data/coach_graph.json","res://assets/data/krk.bin","res://assets/data/coach_proofs_v04.json","res://scenes/world/lost_found.tscn","res://assets/shaders/ink_carving.gdshader"]:
 		if not ResourceLoader.exists(path) and not FileAccess.file_exists(path): failures.append("Missing production resource: "+path)
 	for book: String in CourtText.BOOKS:
 		if not FileAccess.file_exists(CourtText.FOLDER+book+".json"): failures.append("Missing court text "+book)
 	var report := {"completed":true,"failures":failures,"file_count":files.size(),"resource_bytes":bytes,
 		"version":ProjectSettings.get_setting("application/config/version",""),"engine":Engine.get_version_info().string,
-		"scope":"Actual exported resource pack; network behavior and native inputs are tested separately.","files":manifest}
+		"scope":"Actual exported resource pack; network behavior and native inputs are tested separately.","files":manifest,"sha256":hashes}
 	DirAccess.make_dir_recursive_absolute(report_path.get_base_dir())
 	var output := FileAccess.open(report_path,FileAccess.WRITE)
 	if output == null:

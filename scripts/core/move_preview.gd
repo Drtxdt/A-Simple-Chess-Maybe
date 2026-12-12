@@ -37,7 +37,7 @@ static func king_escapes(state: BoardState, side: int) -> Array[int]:
 	var copy := state.copy()
 	copy.turn = side
 	for action: Dictionary in ChessRules.legal_actions(copy):
-		if int(action.get("from",-1)) == king: result.append(action.to)
+		if int(action.get("from",-1)) == king and not action.has("castle"): result.append(action.to)
 	return result
 
 static func inspect(state: BoardState, action: Dictionary) -> Dictionary:
@@ -53,7 +53,7 @@ static func inspect(state: BoardState, action: Dictionary) -> Dictionary:
 	var guards := ChessRules.attackers(after, target, -moving_side)
 	var text := CourtText.line("guide.inspect_02") if returned else CourtText.line("guide.inspect_03")
 	var outcome := ChessRules.evaluate_outcome(after)
-	if outcome == "black_win":
+	if outcome in ["black_win","white_win"]:
 		text = CourtText.line("guide.inspect_04")
 	elif outcome == "dead_position" and action.get("kind","") == "cannon":
 		text = CourtText.line("guide.inspect_05")
@@ -77,7 +77,7 @@ static func inspect(state: BoardState, action: Dictionary) -> Dictionary:
 		if not ray.is_empty(): rays.append(ray)
 	return {"legal": true, "state": after, "action": applied.action, "signature": signature(state),
 		"text": text, "outcome": outcome, "guards": guards, "rays": rays, "captured": captured, "captured_square": captured_square,
-		"final_piece": after.cells[target], "escapes_before": king_escapes(state, 1), "escapes_after": king_escapes(after, 1)}
+		"final_piece": after.cells[target], "escapes_before": king_escapes(state, -moving_side), "escapes_after": king_escapes(after, -moving_side)}
 
 static func explain_loss(before: BoardState, after: BoardState, reply: Dictionary) -> Dictionary:
 	if reply.is_empty(): return {}

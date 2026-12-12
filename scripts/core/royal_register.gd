@@ -16,10 +16,14 @@ var index: SaveStore
 var global: Dictionary
 var live: SaveStore
 var can_migrate := false
+var migration_failed := false
+var _issued := {}
 
-func _init(path: String, migrate: bool = false) -> void:
+func _init(path: String, migrate: bool = false, previous: String = "user://demo_05") -> void:
 	home = path
 	can_migrate = migrate
+	if can_migrate and not previous.is_empty():
+		migration_failed = not SeatLedger.migrate_directory(previous,home)
 	index = SaveStore.new(home.path_join("register"))
 	global = index.load_profile()
 	volumes = list_volumes()
@@ -29,8 +33,9 @@ func _init(path: String, migrate: bool = false) -> void:
 func list_volumes() -> Array[String]:
 	var result: Array[String] = []
 	for key in DirAccess.get_directories_at(home):
-		if key.length() != 11 or not key.begins_with("book-") or not key.right(6).is_valid_int(): continue
+		if not SeatLedger.book_key(key): continue
 		var path := home.path_join(key)
+		if FileAccess.file_exists(path.path_join(".copying-05")): continue
 		if FileAccess.file_exists(path.path_join("profile.json")) or FileAccess.file_exists(path.path_join("profile.backup.json")):
 			result.append(key)
 	result.sort()
@@ -40,14 +45,19 @@ func initial() -> Dictionary:
 	var path := home.path_join(active if not active.is_empty() else "book-000001")
 	live = SaveStore.new(path)
 	var state: Dictionary
-	if can_migrate and volumes.is_empty():
+	if can_migrate and volumes.is_empty() and not migration_failed:
 		state = live.load_or_migrate("user://demo_03","user://demo_02","user://demo_04")
 		if live.migrated and not state.session.is_empty():
 			volumes = list_volumes()
 			active = "book-000001"
+			SeatLedger.adopt(state,active)
 			remember(state.settings)
 	else:
 		state = live.load_profile()
+	# load_profile returns a blank placeholder when neither copy is readable.
+	# Keep the book listed, but never arm the title's settings or exit saves.
+	if live.diagnostic == "no_valid_profile": active = ""
+	if migration_failed and active.is_empty(): live.diagnostic = "migration_write_failed"
 	if global.has("current"): state.settings = global.settings.duplicate()
 	return state
 
@@ -75,20 +85,79 @@ func open_volume(key: String) -> Dictionary:
 	return state
 
 func allocate(settings: Dictionary) -> bool:
+	if migration_failed: return false
+	var key := _next_key()
+	if key.is_empty(): return false
+	var previous := active
+	active = key
+	if not remember(settings):
+		active = previous
+		return false
+	live = SaveStore.new(home.path_join(active))
+	# Only an existing committed ending may confer a receipt at birth.
+	_issued = SeatLedger.fresh(active,_ordinary_receipt(active))
+	return true
+
+func _next_key() -> String:
 	volumes = list_volumes()
 	var number := 1 if volumes.is_empty() else int(volumes.back().right(6))+1
 	while DirAccess.dir_exists_absolute(home.path_join("book-%06d" % number)) and number <= 999999:
 		var dir := home.path_join("book-%06d" % number)
 		if not FileAccess.file_exists(dir.path_join("profile.json")) and not FileAccess.file_exists(dir.path_join("profile.backup.json")) and not FileAccess.file_exists(dir.path_join("profile.tmp")): break
 		number += 1
-	if number > 999999: return false
-	var previous := active
-	active = "book-%06d" % number
-	if not remember(settings):
-		active = previous
-		return false
-	live = SaveStore.new(home.path_join(active))
+	return "" if number > 999999 else "book-%06d" % number
+
+func birth() -> Dictionary:
+	if _issued.get("book") != active: return SeatLedger.fresh(active)
+	return _issued.duplicate(true)
+
+func preview_birth() -> bool:
+	# This is only a preview for the new-book prompt. Reread at allocation
+	# so that moving or damaging a volume cannot leave behind a stale offer.
+	var next := _next_key()
+	return not next.is_empty() and not _ordinary_receipt(next).is_empty()
+
+func _ordinary_receipt(child: String) -> Dictionary:
+	var books := list_volumes()
+	books.reverse()
+	for key in books:
+		if key >= child: continue
+		var state := SaveStore.new(home.path_join(key)).load_profile()
+		if state.seat.ending.get("name") != "ordinary" or state.seat.book != key: continue
+		var mark := SeatLedger.receipt(state,child)
+		if not mark.is_empty(): return mark
+	return {}
+
+func reindex() -> bool:
+	volumes = list_volumes()
+	var update := global.duplicate(true)
+	update.endings = {}
+	for key in volumes:
+		var state := SaveStore.new(home.path_join(key)).load_profile()
+		if state.seat.ending.is_empty() or state.seat.book != key: continue
+		update.endings[key] = {"name":state.seat.ending.name,"hash":state.seat.ending.hash}
+	if not index.save_profile(update): return false
+	global = update
 	return true
+
+func fork_volume(source: String, node: int, expected_seal: String = "") -> Dictionary:
+	if migration_failed or source not in list_volumes(): return {}
+	var origin := SaveStore.new(home.path_join(source)).load_profile()
+	if origin.seat.book != source: return {}
+	if expected_seal != "" and origin.seat.ending.get("hash") != expected_seal: return {}
+	var key := _next_key()
+	var state := SeatLedger.copy_prefix(origin,node,key)
+	if state.is_empty(): return {}
+	state.settings = global.settings.duplicate()
+	var destination := SaveStore.new(home.path_join(key))
+	if not destination.save_profile(state): return {}
+	# The book itself, not the directory index, is the durable commit.
+	active = key
+	live = destination
+	_issued.clear()
+	volumes = list_volumes()
+	remember(global.settings)
+	return state
 
 static func rulings(profile: Dictionary) -> Dictionary:
 	var verdicts := {}

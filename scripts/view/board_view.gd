@@ -9,6 +9,7 @@ const BrushScene = preload("res://scenes/effects/brush.tscn")
 const BurstScene = preload("res://scenes/effects/burst.tscn")
 const PreviewMaterial = preload("res://assets/materials/preview.tres")
 var state: BoardState
+var preview_state: BoardState
 var pieces: Dictionary = {}
 var cache: Dictionary = {}
 var active_tween: Tween
@@ -66,6 +67,9 @@ func pick(camera: Camera3D, screen: Vector2) -> int:
 					closest = key
 					closest_depth = depth
 		if closest >= 0: return closest
+	return plane_pick(camera,screen)
+
+func plane_pick(camera: Camera3D, screen: Vector2) -> int:
 	var origin := to_local(camera.project_ray_origin(screen))
 	var direction := global_transform.basis.inverse()*camera.project_ray_normal(screen)
 	if absf(direction.y) < 0.001:
@@ -89,13 +93,22 @@ func _piece(piece: int, repaired: bool = false) -> Node3D:
 	var key := ("" if family == "hall" else family+"/") + "%s_%d" % ["white" if piece > 0 else "black",absi(piece)]
 	if repaired and absi(piece) == ChessRules.PAWN: key = ("white" if piece > 0 else "black")+"_return_1"
 	if not cache.has(key):
-		cache[key] = load("res://scenes/pieces/"+key+".tscn")
+		cache[key] = load("res://assets/seat_art/ferry/"+key.get_file()+".tscn") if key.begins_with("death/") and absi(piece)<=6 else load("res://scenes/pieces/"+key+".tscn")
 	var instance: Node3D = cache[key].instantiate()
 	if counter_style and absi(piece) not in [ChessRules.CANNON,ChessRules.XIANGQI_HORSE]:
 		for mesh: MeshInstance3D in instance.find_children("*","MeshInstance3D",true,false):
 			if mesh.name != "RepairSeam": mesh.material_override = load("res://assets/materials/counter_"+("brass" if mesh.name == "Inlay" else ("ivory" if piece > 0 else "ebony"))+".tres")
 	instance.scale = Vector3.ONE*0.79
 	return instance
+
+func face_white(enabled: bool) -> void:
+	rotation.y = PI if enabled else 0.0
+	for i in 8:
+		for prefix in ["File","Rank"]:
+			var label := get_node(prefix+str(i)) as Label3D
+			label.rotation = Vector3(-PI/2,rotation.y,0)
+			if prefix=="File": label.position.z = -2.259 if enabled else 2.259
+			else: label.position.x = -2.259 if enabled else 2.259
 
 func set_family(theme: String) -> void:
 	var restyle := counter_style != (theme == "counter")
@@ -257,15 +270,16 @@ func show_threat() -> void:
 			if absi(state.cells[source]) == ChessRules.XIANGQI_HORSE:
 				horse_path(source,king,Color(.79,.19,.083))
 				continue
-			line(source,king)
-			if absi(state.cells[source]) == ChessRules.CANNON:
-				var dx := signi(king%8-source%8)
-				var dy := signi(king/8-source/8)
-				var scan := source+dx+dy*8
-				while scan != king:
-					if state.cells[scan] != 0:
-						marker(scan,Color(.88,.70,.31,.8),true)
-					scan += dx+dy*8
+			var route := ChessRules.attack_path(state,source,king)
+			# A straight ray is one stroke, even when a cannon is screened.
+			# Only break it where the folded board actually changes direction.
+			var origin := source
+			for i in range(1,route.size()):
+				if i+1 == route.size() or route[i]-route[i-1] != route[i+1]-route[i]:
+					line(origin,route[i])
+					origin = route[i]
+				if i+1 < route.size() and (state.cells[route[i]] != 0 or SeatRules.blocked(state,route[i])):
+					marker(route[i],Color(.88,.70,.31,.8),true)
 
 func brush(source: int, target: int, white: bool) -> void:
 	var stroke := BrushScene.instantiate() as Node3D
@@ -368,7 +382,12 @@ func animate_action(action: Dictionary,next: BoardState,quick: bool = false) -> 
 	active_tween = create_tween()
 	active_tween.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
 	active_tween.tween_property(moving,"position",point(source,HEIGHT+lift),duration*.25)
-	if is_horse:
+	if state.seat.has("fold") and absi(state.cells[source]) in [ChessRules.ROOK,ChessRules.QUEEN,ChessRules.CANNON]:
+		var points := ChessRules.attack_path(state,source,target)
+		if points.size()<2: points = [source,target]
+		for i in range(1,points.size()):
+			active_tween.tween_property(moving,"position",point(points[i],HEIGHT+lift),duration*.55/(points.size()-1)).set_trans(Tween.TRANS_LINEAR)
+	elif is_horse:
 		active_tween.tween_property(moving,"position",point(horse_leg(source,target),HEIGHT+lift),duration*.21)
 		active_tween.tween_property(moving,"position",point(target,HEIGHT+lift),duration*.34)
 	else:
@@ -437,6 +456,7 @@ func animate_with_actor(action: Dictionary,next: BoardState,actor: OpponentActor
 		dashed(previous_square,target,Color(.48,.39,.28,.7))
 
 func clear_preview() -> void:
+	preview_state = null
 	if not is_node_ready(): return
 	_clear(preview_root)
 	for man: Node3D in pieces.values(): man.show()
@@ -456,14 +476,16 @@ func ghost(piece: int, square: int) -> void:
 
 func show_preview(next: BoardState, action: Dictionary, analysis: Dictionary) -> void:
 	clear_preview()
+	preview_state = next
 	_clear(marker_root)
 	_clear(path_root)
 	for index in range(64):
 		if next.cells[index] == state.cells[index]: continue
 		if pieces.has(index): pieces[index].hide()
 		if next.cells[index] != 0: ghost(next.cells[index], index)
-	if action.get("kind", "") != "return_pawn": dashed(action.from, action.to, Color(.24,.48,.40,.9))
-	else: show_return_source(state.turn)
+	if action.has("from"): dashed(action.from, action.to, Color(.24,.48,.40,.9))
+	elif action.kind == "return_pawn": show_return_source(state.turn)
+	else: marker(action.to, Color(.17,.78,.61,.94),true,.91)
 	for guard: int in analysis.get("guards", []):
 		marker(guard, Color(.72,.32,.14,.9), true)
 		line(guard, action.to, Color(.72,.32,.14))

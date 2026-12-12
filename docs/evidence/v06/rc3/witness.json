@@ -1,0 +1,195 @@
+{
+  "checks": 746,
+  "failures": [],
+  "journeys": [
+    {
+      "id": "witness-book-000005-01-000001",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 1,
+      "sent": false
+    },
+    {
+      "id": "witness-book-000006-05-000001",
+      "loan": true,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 5,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000007-06-000001",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 6,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000008-15-000008",
+      "loan": true,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 15,
+      "sent": false
+    },
+    {
+      "id": "witness-book-000009-17-000010",
+      "loan": true,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 17,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000010-17-000010",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 17,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000011-02-000001",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 2,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000012-03-000001",
+      "loan": true,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 3,
+      "sent": false
+    },
+    {
+      "id": "witness-book-000013-04-000001",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 4,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000014-07-000002",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 7,
+      "sent": false
+    },
+    {
+      "id": "witness-book-000015-08-000003",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 8,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000016-09-000003",
+      "loan": true,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 9,
+      "sent": false
+    },
+    {
+      "id": "witness-book-000017-10-000004",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 10,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000018-11-000005",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 11,
+      "sent": false
+    },
+    {
+      "id": "witness-book-000019-12-000006",
+      "loan": true,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 12,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000020-13-000006",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 13,
+      "sent": false
+    },
+    {
+      "id": "witness-book-000021-14-000007",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 14,
+      "sent": true
+    },
+    {
+      "id": "witness-book-000022-16-000009",
+      "loan": false,
+      "score": [
+        "a1b1",
+        "e2g2"
+      ],
+      "seat": 16,
+      "sent": true
+    },
+    {
+      "id": "book-000023-11-000005",
+      "main": true,
+      "score": [
+        "e4f4",
+        "e1e8"
+      ],
+      "seat": 11
+    }
+  ]
+}

@@ -7,7 +7,15 @@
 - 用户偏好短说明、直接可运行的 EXE。默认不制作 ZIP；只有再次明确要求时才归档。保留旧版本，不推送远端。
 - 修改前阅读 `docs/IMPLEMENTATION.md`、`docs/PROGRESS.md`；尊重已有改动。0.4 基于已原样合入的 0.3.2 补丁 `6a64163`（tree `49de13e6f446ec87a33099333436a5fc9e1323a2`）。历史验收不能冒充新包的结果。
 
-## 0.5.0 当前约定
+## 0.6.0 当前约定
+
+- 先从 [末席进度](docs/ROAD_TO_LAST_SEAT.md) 恢复。首章到换防沿用 0.5 的路径，签完值夜接到陈嫂。20 个编号节点分支收束，每册十五项正案。续册从封好的普通卷取得资格。旧册不能事后补资格。
+- 独立根 %APPDATA%/TheLastCourtesy/demo_06，schema 6。RoyalRegister 管册与设置，SeatLedger 按谱核验正案、亲邀、派生册和结局。旧 05 只向新根复制。封好的续册可以另抄，源册原件和备份只读。跑测试时使用独立 APPDATA 和 LOCALAPPDATA。
+- V 看一方的攻域，Shift 临时换边。试摆不能扣牌、算债、发邀请或落印。初见藏招由玩家决定是否打开。白榆只在求助时点破换岗。末席无荐招。
+- 重新创作主场景时接着运行 tools/author_seat.py。Blender 和动作源在 art/last_seat。当前复建、测试和白名单以 docs/REBUILD.md 顶部为准。保留各版本的 EXE、存档与证据。勿并发测帧时。
+- 玩家说明在 README.md，五结局及实谱单独见 docs/LAST_SEAT_SPOILERS.md，运行记录在 docs/evidence/v06/。工具与游戏不需要网络和密钥。
+
+## 0.5.0 历史约定
 
 - 本版副题《至王崩止》。下方沿革中的 0.3 / 0.4 棋谱、旧裁决、借炮、再战与存档约定只用于旧局兼容。正常标题只保留继续接待、开始接待、重摆旧局、享用晚餐、调整心绪。故事与未来构想见 docs/STORY_AND_IDEAS.md。
 - 正式根目录为 %APPDATA%/TheLastCourtesy/demo_05，schema 5。RoyalRegister 管目录和全局设置，各册各自保存。从 04、03、02 的有效旧档复制迁移，保留原件。新开一册不覆盖原档。重摆使用独立内存，唯一涉及正册的棋局操作是明确确认的还债。

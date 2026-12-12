@@ -11,7 +11,7 @@ func _init() -> void:
 
 func supports(state: BoardState) -> bool:
 	if state.white_box != 0 or state.black_box != 0: return false
-	if state.white_ticket != 0 or state.black_ticket != 0: return false
+	if not state.seat.is_empty() or state.white_ticket != 0 or state.black_ticket != 0: return false
 	if distances.size() != 5242880 or state.turn != -1:
 		return false
 	var pieces: Array[int] = []
@@ -29,7 +29,7 @@ func _transform(index: int, flip_x: bool, flip_y: bool, diagonal: bool) -> int:
 
 func distance(state: BoardState) -> int:
 	if state.white_box != 0 or state.black_box != 0: return 0
-	if state.white_ticket != 0 or state.black_ticket != 0: return 0
+	if not state.seat.is_empty() or state.white_ticket != 0 or state.black_ticket != 0: return 0
 	var wk := state.cells.find(6)
 	var bk := state.cells.find(-6)
 	var bishop := state.cells.find(-3)

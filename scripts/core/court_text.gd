@@ -2,7 +2,7 @@ class_name CourtText
 extends RefCounted
 ## Loaded once on first use and never mutated by hint or save workers.
 const FOLDER := "res://assets/data/text/zh_CN/"
-const BOOKS := ["court","scorebook","cases","guide","lessons","menu","rules","death","interface","archive","speakers"]
+const BOOKS := ["court","scorebook","cases","guide","lessons","menu","rules","death","interface","archive","speakers","tactics","seat","volumes"]
 static var catalog: Dictionary = _load_books()
 
 static func _load_books() -> Dictionary:

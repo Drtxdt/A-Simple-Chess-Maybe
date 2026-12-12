@@ -1,0 +1,1475 @@
+{
+	"checks": 1668,
+	"completed": true,
+	"debug_bridge": false,
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"final_positions": {
+		"06": "7607be7647397b3ee57e9024303d19fa88e1b3fb57b331c150205316080f9616",
+		"07": "dc933d71a8db1614b13ff0168aaa04ea48fc497a584baa4696c11dda5ce6f038",
+		"08": "9561f7366ec10541f5f267be9b7430fc607e3243f6f225edeace2de4224ea8af",
+		"09": "7e7e30a642e05ada48716b62f61ac8e831905f3fdc4f4f50233e8ce90888f324",
+		"10": "3c1f34334cf79cc27bd6341a08a61be059b55ee4192ecb601a5c6c657fb390ec",
+		"11": "4f2886326f6b7cc20d261926ffcbeedefa42073109b394e72bb2254dbbcdf00e",
+		"12": "d0310b6f37acbd840f684a18022bc4aa0c04c96b3f19e6faaba92b821bf496e2",
+		"13": "31cca715c89075bb92dbf324ca6dcda4a1d895c47761ffef1774819f6f89df89",
+		"14": "cdfe1eb7dfecd8755ca40d5e5b12beb4eeb11ebd9288271a5e90506ba6372e4c",
+		"15": "686bf05b0923b358a240553454ec4701f3b2e497c915fbaa0e9163ce98b451c6",
+		"16": "a7ea8cda57faa4d267d68f03274a2c25e7371f192d3333e38577c8597090582f",
+		"17": "765f56791c17e4d8a714fca2ce766df7c870c941121a6a3d47aad663534057f9",
+		"18": "36c498d773e38b40d457ff40aab9f8f672372c3108aaad386e905dcc322dbbd4",
+		"19": "a6c9e690c3664431092434932007587ec62ec81173d947cfc754a66ef9af8438",
+		"20": "4d16efb59814da31f6b7b0dc849ce8d2b4930efa1ae65cf83cbd4a738fc0a91b",
+		"21": "8d358984aad0a6361b59c57c0219d212f7a755cb50a5bced1df8fcac1fe9cc0a"
+	},
+	"frames": {
+		"01_cannon_before": {
+			"description": "Opening before a legal exchange",
+			"file": "01_cannon_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_cannon_hand": {
+			"description": "e4h7 b7h7c",
+			"file": "01_cannon_hand.png",
+			"fov": 36.0999984741211,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_cannon_low_hand": {
+			"description": "e4h7 b7h7c",
+			"file": "01_cannon_low_hand.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_cannon_low_peak": {
+			"description": "e4h7 b7h7c",
+			"file": "01_cannon_low_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.289, 1.36)",
+			"rotation": "(-1.251165, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_cannon_low_settled": {
+			"description": "e4h7 b7h7c",
+			"file": "01_cannon_low_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_cannon_peak": {
+			"description": "e4h7 b7h7c",
+			"file": "01_cannon_peak.png",
+			"fov": 36.0999984741211,
+			"height": 720,
+			"position": "(0.0, 4.289, 1.36)",
+			"rotation": "(-1.251165, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_cannon_settled": {
+			"description": "e4h7 b7h7c",
+			"file": "01_cannon_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_horse_before": {
+			"description": "Opening before a legal exchange",
+			"file": "01_horse_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_horse_hand": {
+			"description": "e4b7 h5g4 b7g2 g4f5 a2f2 e6f4h",
+			"file": "01_horse_hand.png",
+			"fov": 36.0999984741211,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_horse_peak": {
+			"description": "e4b7 h5g4 b7g2 g4f5 a2f2 e6f4h",
+			"file": "01_horse_peak.png",
+			"fov": 36.0999984741211,
+			"height": 720,
+			"position": "(0.0, 4.289, 1.36)",
+			"rotation": "(-1.251165, 0.0, 0.0)",
+			"width": 1280
+		},
+		"01_horse_settled": {
+			"description": "e4b7 h5g4 b7g2 g4f5 a2f2 e6f4h",
+			"file": "01_horse_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"02_before": {
+			"description": "",
+			"file": "02_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"02_hand": {
+			"description": "Paused pose used by the receipt sequence",
+			"file": "02_hand.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"02_settled": {
+			"description": "a6h6 P@h7",
+			"file": "02_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"02_variant": {
+			"description": "a6h6 P@h7",
+			"file": "02_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"03_before": {
+			"description": "",
+			"file": "03_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"03_hand": {
+			"description": "Paused pose used by the receipt sequence",
+			"file": "03_hand.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"03_settled": {
+			"description": "P@d2 f2e3 d2d1n",
+			"file": "03_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"03_variant": {
+			"description": "P@d2 f2e3 d2d1n",
+			"file": "03_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"04_before": {
+			"description": "",
+			"file": "04_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"04_hand": {
+			"description": "Paused pose used by the receipt sequence",
+			"file": "04_hand.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"04_settled": {
+			"description": "P@h6 P@h7",
+			"file": "04_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"04_variant": {
+			"description": "P@h6 P@h7",
+			"file": "04_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"05_before": {
+			"description": "",
+			"file": "05_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"05_hand": {
+			"description": "Paused pose used by the receipt sequence",
+			"file": "05_hand.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"05_low": {
+			"description": "Paused pose used by the receipt sequence",
+			"file": "05_low.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"05_settled": {
+			"description": "h4h2",
+			"file": "05_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"05_variant": {
+			"description": "h4h2",
+			"file": "05_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"06_before": {
+			"description": "Published start",
+			"file": "06_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"06_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "06_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.360669, 0.135769, 0.0)",
+			"width": 1280
+		},
+		"06_low": {
+			"description": "B@e5",
+			"file": "06_low.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"06_peak": {
+			"description": "B@e5",
+			"file": "06_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"06_settled": {
+			"description": "",
+			"file": "06_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"06_variant": {
+			"description": "B@e5",
+			"file": "06_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"07_before": {
+			"description": "Published start",
+			"file": "07_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"07_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "07_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"07_peak": {
+			"description": "a3g6",
+			"file": "07_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"07_settled": {
+			"description": "",
+			"file": "07_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"07_variant": {
+			"description": "a3g6",
+			"file": "07_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"08_before": {
+			"description": "Published start",
+			"file": "08_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"08_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "08_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"08_peak": {
+			"description": "a5a6 S@b6 S@b5",
+			"file": "08_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"08_settled": {
+			"description": "",
+			"file": "08_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"08_variant": {
+			"description": "a5a6 S@b6 S@b5",
+			"file": "08_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"09_before": {
+			"description": "Published start",
+			"file": "09_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"09_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "09_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.572279, 0.348697, 0.0)",
+			"width": 1280
+		},
+		"09_low": {
+			"description": "g3d6 M@a4",
+			"file": "09_low.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"09_peak": {
+			"description": "g3d6 M@a4",
+			"file": "09_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"09_settled": {
+			"description": "",
+			"file": "09_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"09_variant": {
+			"description": "g3d6 M@a4",
+			"file": "09_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"10_before": {
+			"description": "Published start",
+			"file": "10_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"10_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "10_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"10_peak": {
+			"description": "f6f7 b7b8q",
+			"file": "10_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"10_settled": {
+			"description": "",
+			"file": "10_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"10_variant": {
+			"description": "f6f7 b7b8q",
+			"file": "10_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"11_before": {
+			"description": "Published start",
+			"file": "11_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"11_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "11_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"11_peak": {
+			"description": "e4e1 d1e1",
+			"file": "11_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"11_settled": {
+			"description": "",
+			"file": "11_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"11_variant": {
+			"description": "e4e1 d1e1",
+			"file": "11_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"12_before": {
+			"description": "Published start",
+			"file": "12_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"12_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "12_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"12_peak": {
+			"description": "d4e3",
+			"file": "12_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"12_settled": {
+			"description": "",
+			"file": "12_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"12_variant": {
+			"description": "d4e3",
+			"file": "12_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"13_before": {
+			"description": "Published start",
+			"file": "13_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"13_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "13_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"13_peak": {
+			"description": "e4f5 h5h4",
+			"file": "13_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"13_settled": {
+			"description": "",
+			"file": "13_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"13_variant": {
+			"description": "e4f5 h5h4",
+			"file": "13_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"14_before": {
+			"description": "Published start",
+			"file": "14_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"14_copy": {
+			"description": "-bun@d5",
+			"file": "14_copy.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"14_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "14_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"14_low": {
+			"description": "+bun@e5",
+			"file": "14_low.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"14_peak": {
+			"description": "+bun@e5",
+			"file": "14_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"14_settled": {
+			"description": "",
+			"file": "14_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"14_variant": {
+			"description": "+bun@e5 -bun@d5",
+			"file": "14_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"15_before": {
+			"description": "Published start",
+			"file": "15_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"15_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "15_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"15_peak": {
+			"description": "a6h6 +bun@h7",
+			"file": "15_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"15_settled": {
+			"description": "",
+			"file": "15_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"15_variant": {
+			"description": "a6h6 +bun@h7",
+			"file": "15_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"16_before": {
+			"description": "Published start",
+			"file": "16_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"16_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "16_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"16_peak": {
+			"description": "h8f8",
+			"file": "16_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"16_settled": {
+			"description": "",
+			"file": "16_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"16_variant": {
+			"description": "h8f8",
+			"file": "16_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"17_before": {
+			"description": "Published start",
+			"file": "17_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"17_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "17_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.510669, -0.145794, 0.0)",
+			"width": 1280
+		},
+		"17_peak": {
+			"description": "h4h2",
+			"file": "17_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"17_settled": {
+			"description": "",
+			"file": "17_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"17_variant": {
+			"description": "h4h2",
+			"file": "17_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"18_before": {
+			"description": "Published start",
+			"file": "18_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"18_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "18_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"18_low": {
+			"description": "e5e8 d8e8",
+			"file": "18_low.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"18_peak": {
+			"description": "e5e8 d8e8",
+			"file": "18_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"18_settled": {
+			"description": "",
+			"file": "18_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"18_variant": {
+			"description": "e5e8 d8e8",
+			"file": "18_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"19_before": {
+			"description": "Published start",
+			"file": "19_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"19_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "19_hand.png",
+			"fov": 52.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.685381, 0.031014, 0.0)",
+			"width": 1280
+		},
+		"19_peak": {
+			"description": "e7c8 g1h1 c8e7 h1g1",
+			"file": "19_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"19_settled": {
+			"description": "",
+			"file": "19_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"19_variant": {
+			"description": "e7c8 g1h1 c8e7 h1g1",
+			"file": "19_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"20_before": {
+			"description": "Published start",
+			"file": "20_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"20_castle": {
+			"description": "e8c8",
+			"file": "20_castle.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"20_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "20_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"20_low": {
+			"description": "e8c8",
+			"file": "20_low.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"20_peak": {
+			"description": "e8c8",
+			"file": "20_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"20_settled": {
+			"description": "",
+			"file": "20_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"20_variant": {
+			"description": "e8c8",
+			"file": "20_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"21_before": {
+			"description": "Published start",
+			"file": "21_before.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"21_hand": {
+			"description": "Detail camera at the same animation sample",
+			"file": "21_hand.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.06, 1.866, 1.543)",
+			"rotation": "(-0.484756, 0.027316, 0.0)",
+			"width": 1280
+		},
+		"21_peak": {
+			"description": "",
+			"file": "21_peak.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"21_settled": {
+			"description": "",
+			"file": "21_settled.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"21_variant": {
+			"description": "",
+			"file": "21_variant.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.4, 0.1)",
+			"rotation": "(-1.570796, 0.0, 0.0)",
+			"width": 1280
+		},
+		"courtesy_000": {
+			"description": "",
+			"file": "courtesy_000.png",
+			"fov": 33.0,
+			"height": 720,
+			"position": "(0.089, 7.219, 1.711)",
+			"rotation": "(-0.011677, 0.041584, 0.0)",
+			"width": 1280
+		},
+		"courtesy_057": {
+			"description": "",
+			"file": "courtesy_057.png",
+			"fov": 33.0,
+			"height": 720,
+			"position": "(0.089, 7.219, 1.711)",
+			"rotation": "(-0.011677, 0.041584, 0.0)",
+			"width": 1280
+		},
+		"courtesy_100": {
+			"description": "",
+			"file": "courtesy_100.png",
+			"fov": 45.0,
+			"height": 720,
+			"position": "(0.21, 3.071, 3.617)",
+			"rotation": "(-0.652487, 0.059979, 0.0)",
+			"width": 1280
+		},
+		"courtesy_alone": {
+			"description": "Absent guardian",
+			"file": "courtesy_alone.png",
+			"fov": 33.0,
+			"height": 720,
+			"position": "(0.089, 7.219, 1.711)",
+			"rotation": "(-0.011576, 0.137968, 0.0)",
+			"width": 1280
+		},
+		"courtesy_low": {
+			"description": "",
+			"file": "courtesy_low.png",
+			"fov": 33.0,
+			"height": 720,
+			"position": "(0.089, 7.219, 1.711)",
+			"rotation": "(-0.011677, 0.041584, 0.0)",
+			"width": 1280
+		},
+		"ferry_hand": {
+			"description": "",
+			"file": "ferry_hand.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"ferry_slip": {
+			"description": "",
+			"file": "ferry_slip.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"ferry_table": {
+			"description": "",
+			"file": "ferry_table.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 4.23, 2.3)",
+			"rotation": "(-0.888, 0.0, 0.0)",
+			"width": 1280
+		},
+		"forever_000": {
+			"description": "",
+			"file": "forever_000.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"forever_057": {
+			"description": "",
+			"file": "forever_057.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"forever_100": {
+			"description": "",
+			"file": "forever_100.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"joint_000": {
+			"description": "",
+			"file": "joint_000.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"joint_057": {
+			"description": "",
+			"file": "joint_057.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"joint_100": {
+			"description": "",
+			"file": "joint_100.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"lineup_black": {
+			"description": "Six piece forms. The two rows share the same lens.",
+			"file": "lineup_black.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_counter": {
+			"description": "Six piece forms. The two rows share the same lens.",
+			"file": "lineup_counter.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_counter_black": {
+			"description": "Same camera, single row of six",
+			"file": "lineup_counter_black.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_counter_white": {
+			"description": "Same camera, single row of six",
+			"file": "lineup_counter_white.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_death": {
+			"description": "Six piece forms. The two rows share the same lens.",
+			"file": "lineup_death.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_death_black": {
+			"description": "Same camera, single row of six",
+			"file": "lineup_death_black.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_death_white": {
+			"description": "Same camera, single row of six",
+			"file": "lineup_death_white.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_ink": {
+			"description": "Six piece forms. The two rows share the same lens.",
+			"file": "lineup_ink.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_ink_black": {
+			"description": "Same camera, single row of six",
+			"file": "lineup_ink_black.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_ink_white": {
+			"description": "Same camera, single row of six",
+			"file": "lineup_ink_white.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"lineup_white": {
+			"description": "Six piece forms. The two rows share the same lens.",
+			"file": "lineup_white.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.0, 0.779, 1.673)",
+			"rotation": "(-0.310592, 0.0, 0.0)",
+			"width": 1280
+		},
+		"ordinary_000": {
+			"description": "",
+			"file": "ordinary_000.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"ordinary_057": {
+			"description": "",
+			"file": "ordinary_057.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"ordinary_100": {
+			"description": "",
+			"file": "ordinary_100.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"pair_06_a": {
+			"description": "Pale bamboo vs toasted bamboo",
+			"file": "pair_06_a.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"pair_06_b": {
+			"description": "Pale bamboo vs toasted bamboo",
+			"file": "pair_06_b.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"pair_14_a": {
+			"description": "Ivory duplicate vs indigo copy",
+			"file": "pair_14_a.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"pair_14_b": {
+			"description": "Ivory duplicate vs indigo copy",
+			"file": "pair_14_b.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		},
+		"pair_20_a": {
+			"description": "Old gilding vs cold electroplate",
+			"file": "pair_20_a.png",
+			"fov": 39.0,
+			"height": 720,
+			"position": "(-0.78, 0.968, 0.244)",
+			"rotation": "(-0.339927, -0.262964, 0.0)",
+			"width": 1280
+		},
+		"pair_20_b": {
+			"description": "Old gilding vs cold electroplate",
+			"file": "pair_20_b.png",
+			"fov": 39.0,
+			"height": 720,
+			"position": "(-0.78, 0.968, 0.244)",
+			"rotation": "(-0.339927, -0.262964, 0.0)",
+			"width": 1280
+		},
+		"successor_000": {
+			"description": "",
+			"file": "successor_000.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"successor_057": {
+			"description": "",
+			"file": "successor_057.png",
+			"fov": 45.9591178894043,
+			"height": 720,
+			"position": "(1.757956, 2.598018, -2.527632)",
+			"rotation": "(-0.561526, 2.536512, 0.0)",
+			"width": 1280
+		},
+		"successor_100": {
+			"description": "",
+			"file": "successor_100.png",
+			"fov": 47.939998626709,
+			"height": 720,
+			"position": "(-0.25, 2.727, -3.512)",
+			"rotation": "(-0.498326, -3.069897, 0.0)",
+			"width": 1280
+		},
+		"welcome_000": {
+			"description": "",
+			"file": "welcome_000.png",
+			"fov": 40.0,
+			"height": 720,
+			"position": "(0.25, 2.21, 2.56)",
+			"rotation": "(-0.709387, 0.103365, 0.0)",
+			"width": 1280
+		},
+		"welcome_057": {
+			"description": "",
+			"file": "welcome_057.png",
+			"fov": 41.611888885498,
+			"height": 720,
+			"position": "(0.169195, 2.465666, 3.007981)",
+			"rotation": "(-0.622981, 0.057252, 0.0)",
+			"width": 1280
+		},
+		"welcome_100": {
+			"description": "",
+			"file": "welcome_100.png",
+			"fov": 44.9869995117188,
+			"height": 720,
+			"position": "(0.0, 3.001, 3.946)",
+			"rotation": "(-0.497029, 0.0, 0.0)",
+			"width": 1280
+		},
+		"welcome_low": {
+			"description": "",
+			"file": "welcome_low.png",
+			"fov": 44.9869995117188,
+			"height": 720,
+			"position": "(0.0, 3.001, 3.946)",
+			"rotation": "(-0.497029, 0.0, 0.0)",
+			"width": 1280
+		},
+		"witness_held": {
+			"description": "",
+			"file": "witness_held.png",
+			"fov": 44.0,
+			"height": 720,
+			"position": "(0.0, 3.2, 3.85)",
+			"rotation": "(-0.55, 0.0, 0.0)",
+			"width": 1280
+		}
+	},
+	"gpu": true,
+	"renderer": "NVIDIA GeForce RTX 4070 Laptop GPU",
+	"scope": "Production cameras and geometry, sampled poses, legal model replays. Diagnostic renders exclude the HUD. No progression or input claims.",
+	"styles": {
+		"horse_crown_and_ink": {
+			"f4_top": "(565.794, 486.9616)",
+			"f5_top": "(560.1161, 509.8734)",
+			"separation_px": 23.6048538208008
+		},
+		"pair_06": {
+			"a": "(1.0, 1.0, 1.0, 0.0)",
+			"b": "(0.816, 0.686, 0.492, 0.117)",
+			"change": "Pale bamboo vs toasted bamboo",
+			"production": "(1.0, 1.0, 1.0, 0.0)",
+			"selected": "A",
+			"target": "Kitchen/Basket"
+		},
+		"pair_14": {
+			"a": "(1.0, 1.0, 1.0, 0.0)",
+			"b": "(0.269, 0.826, 1.566, 0.067)",
+			"change": "Ivory duplicate vs indigo copy",
+			"production": "(0.269, 0.826, 1.566, 0.067)",
+			"selected": "B",
+			"target": "Room14/Contract/Carbon"
+		},
+		"pair_20": {
+			"a": "(1.0, 1.0, 1.0, 0.0)",
+			"b": "(0.24, 1.384, 9.827, -0.07)",
+			"change": "Old gilding vs cold electroplate",
+			"production": "(1.0, 1.0, 1.0, 0.0)",
+			"selected": "A",
+			"target": "Dinner/Reserve"
+		}
+	},
+	"version": "0.6.0"
+}

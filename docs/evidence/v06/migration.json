@@ -1,0 +1,140 @@
+{
+  "checks": 79,
+  "failures": [],
+  "observations": [
+    {
+      "book": "book-000001",
+      "debt": 0.0,
+      "duty": "",
+      "from_sha256": "fdaeb30b6a55a446a3e473f451f6e251ad6adee0c7b1a8407091a3747af02559",
+      "group": "test-1916518",
+      "losses": 1,
+      "phase": "opening"
+    },
+    {
+      "book": "book-000001",
+      "debt": 0.0,
+      "duty": "",
+      "from_sha256": "fdaeb30b6a55a446a3e473f451f6e251ad6adee0c7b1a8407091a3747af02559",
+      "group": "test-2007124",
+      "losses": 1,
+      "phase": "opening"
+    },
+    {
+      "book": "book-000001",
+      "debt": 0.0,
+      "duty": "clerk",
+      "from_sha256": "52e3b8ef560c957da5e7a8bb8b5fb35e93c3b526a0de15784a0962cd7e625e75",
+      "group": "test-2057120",
+      "losses": 1,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000002",
+      "debt": 0.0,
+      "duty": "",
+      "from_sha256": "a680141d0c3c120e177bd73e860b35f97abbbabb48c8ed9cd06b9f7685b3cfb0",
+      "group": "test-2057120",
+      "losses": 0,
+      "phase": "departure"
+    },
+    {
+      "book": "book-000003",
+      "debt": 0.0,
+      "duty": "",
+      "from_sha256": "2aa9f5728fa0d16606fe3a239bbb61308569e5b4d2c47f2e290ce41432922af4",
+      "group": "test-2057120",
+      "losses": 0,
+      "phase": "departure"
+    },
+    {
+      "book": "book-000001",
+      "debt": 0.0,
+      "duty": "king",
+      "from_sha256": "35cab4cf2be3db2a67eca5fe426c78628b25c7be110e23ae61a24fa2026c5e57",
+      "group": "test-2079645",
+      "losses": 0,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000002",
+      "debt": 0.0,
+      "duty": "king",
+      "from_sha256": "47c6ac450f34f643a2124b182b847a44c5c40bed4546d7eee9f8b78fd9296bf0",
+      "group": "test-2079645",
+      "losses": 0,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000003",
+      "debt": 0.0,
+      "duty": "king",
+      "from_sha256": "6859a002914ea063a9ac3f336421f004b83382413d802b0ba8355a4ecf1fe735",
+      "group": "test-2079645",
+      "losses": 0,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000004",
+      "debt": 0.0,
+      "duty": "king",
+      "from_sha256": "5b3f62d89e4fef80e6184357fc254fda80a274f15f0ebc2cc97ddaf1b7b97db0",
+      "group": "test-2079645",
+      "losses": 0,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000005",
+      "debt": 0.0,
+      "duty": "king",
+      "from_sha256": "748ccf3f456c81800eb60da260e461edd08a3f4c60f5372ed4ddeb63fee2a9c0",
+      "group": "test-2079645",
+      "losses": 0,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000006",
+      "debt": 0.0,
+      "duty": "king",
+      "from_sha256": "5e84e7876635ac444a7149a85ae03bf95fcd5d3dc602eef73ba71097dc871563",
+      "group": "test-2079645",
+      "losses": 0,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000001",
+      "debt": 0.0,
+      "duty": "clerk",
+      "from_sha256": "52e3b8ef560c957da5e7a8bb8b5fb35e93c3b526a0de15784a0962cd7e625e75",
+      "group": "test-6047729",
+      "losses": 1,
+      "phase": "supper",
+      "roster": 6
+    },
+    {
+      "book": "book-000002",
+      "debt": 0.0,
+      "duty": "",
+      "from_sha256": "19419e15909b30b55c24df136a3f28396bcad0b754f2af3570d8b6888ca3e79d",
+      "group": "test-6047729",
+      "losses": 0,
+      "phase": "departure"
+    },
+    {
+      "book": "book-000003",
+      "debt": 0.0,
+      "duty": "",
+      "from_sha256": "748f20f0b34fb5a35a233e9c4b6909ebb92e7608207ef0b18cc3c7c234da29e6",
+      "group": "test-6047729",
+      "losses": 0,
+      "phase": "departure"
+    }
+  ]
+}

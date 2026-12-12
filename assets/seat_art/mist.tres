@@ -1,0 +1,9 @@
+[gd_resource type="QuadMesh" format=3]
+
+[ext_resource type="Shader" path="res://assets/seat_art/steam.gdshader" id="shader"]
+[sub_resource type="ShaderMaterial" id="mist"]
+shader = ExtResource("shader")
+
+[resource]
+material = SubResource("mist")
+size = Vector2(1,1)

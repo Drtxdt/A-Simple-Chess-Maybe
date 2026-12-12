@@ -18,6 +18,8 @@ var black_box: int = 0
 ## One fixed, previously captured pawn per enabled side; captures never refill it.
 var white_ticket: int = 0
 var black_ticket: int = 0
+## Empty on the original tables. Additional rights never occupy a piece code.
+var seat: Dictionary = {}
 var repetition: Dictionary = {}
 var last_move: Dictionary = {}
 
@@ -40,21 +42,23 @@ func copy() -> BoardState:
 	other.black_box = black_box
 	other.white_ticket = white_ticket
 	other.black_ticket = black_ticket
+	if not seat.is_empty(): other.seat = seat.duplicate(true)
 	other.repetition = repetition.duplicate()
-	other.last_move = last_move.duplicate()
+	other.last_move = last_move.duplicate(last_move.has("seal"))
 	return other
 
 func to_dict() -> Dictionary:
 	var result := {"cells": Array(cells), "turn": turn, "castling": castling,
 		"en_passant": en_passant, "halfmove": halfmove, "fullmove": fullmove,
 		"white_relic": white_relic, "black_relic": black_relic,
-		"repetition": repetition.duplicate(), "last_move": last_move.duplicate()}
+		"repetition": repetition.duplicate(), "last_move": last_move.duplicate(last_move.has("seal"))}
 	# Preserve the exact legacy serialization when no reserve remains.
 	if white_ticket != 0: result.white_ticket = white_ticket
 	if black_ticket != 0: result.black_ticket = black_ticket
 	if court: result.court = true
 	if white_box != 0: result.white_box = white_box
 	if black_box != 0: result.black_box = black_box
+	if not seat.is_empty(): result.seat = seat.duplicate(true)
 	return result
 
 static func from_dict(data: Dictionary) -> BoardState:
@@ -94,5 +98,8 @@ static func from_dict(data: Dictionary) -> BoardState:
 	if data.get("repetition", {}) is Dictionary:
 		result.repetition = data.get("repetition", {}).duplicate()
 	if data.get("last_move", {}) is Dictionary:
-		result.last_move = data.get("last_move", {}).duplicate()
+		result.last_move = data.get("last_move", {}).duplicate(true)
+	if data.has("seat"):
+		if not (data.seat is Dictionary): return null
+		if not SeatRulesSnapshot.read(result, data.seat): return null
 	return result

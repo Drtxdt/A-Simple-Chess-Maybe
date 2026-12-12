@@ -32,6 +32,8 @@ static func action_shape_valid(action: Dictionary) -> bool:
 	if not _integer(action.get("to"), 0, 63): return false
 	var kind: Variant = action.get("kind", "move")
 	if not kind is String: return false
+	if kind in SeatRules.KINDS: return SeatRules.valid_special(action)
+	if action.has("seal") and (kind != "move" or not SeatRules.valid_seal(action.seal)): return false
 	if kind == "return_pawn":
 		return action.size() == 2 and action.has("kind")
 	if kind not in ["move", "cannon", "horse"] or not _integer(action.get("from"), 0, 63): return false
@@ -45,12 +47,14 @@ static func action_shape_valid(action: Dictionary) -> bool:
 static func uci(action: Dictionary) -> String:
 	if not action_shape_valid(action): return ""
 	if action.get("kind", "move") == "return_pawn": return "P@" + coord(int(action.to))
+	if action.get("kind","move") in SeatRules.KINDS: return SeatRules.notation(action)
 	var value: String = coord(action.from) + coord(action.to)
 	if int(action.get("promotion", 0)) > 0:
 		value += LETTERS[int(action.promotion)]
 	match action.get("kind","move"):
 		"cannon": return value+"c"
 		"horse": return value+"h"
+	if action.has("seal"): value += "!" + action.seal.black + "!" + action.seal.white
 	return value
 
 static func court_opening() -> BoardState:
@@ -113,6 +117,10 @@ static func attacks_from(state: BoardState, source: int, target: int) -> bool:
 		return false
 	var piece: int = state.cells[source]
 	var kind := absi(piece)
+	if not state.seat.is_empty() and (state.seat.has("fold") or not state.seat.obstacles.is_empty()):
+		if SeatRules.blocked(state,target): return false
+		if kind in [ROOK,QUEEN,BISHOP,CANNON]:
+			return not SeatRulesMap.sliding_path(state,source,target).is_empty()
 	var dx := target % 8 - source % 8
 	var dy := target / 8 - source / 8
 	match kind:
@@ -121,7 +129,9 @@ static func attacks_from(state: BoardState, source: int, target: int) -> bool:
 		KNIGHT:
 			return absi(dx) * absi(dy) == 2
 		XIANGQI_HORSE:
-			return absi(dx)*absi(dy) == 2 and state.cells[source + (signi(dx) if absi(dx) == 2 else 8*signi(dy))] == 0
+			if absi(dx)*absi(dy) != 2: return false
+			var leg := source + (signi(dx) if absi(dx) == 2 else 8*signi(dy))
+			return state.cells[leg] == 0 and not SeatRules.blocked(state,leg)
 		KING:
 			return maxi(absi(dx), absi(dy)) == 1
 	var straight := dx == 0 or dy == 0
@@ -139,6 +149,17 @@ static func attacks_from(state: BoardState, source: int, target: int) -> bool:
 		f += step_x
 		r += step_y
 	return screens == (1 if kind == CANNON else 0)
+
+## Includes both endpoints. A blocked horse's path includes its elbow.
+static func attack_path(state: BoardState, source: int, target: int) -> Array[int]:
+	if mini(source,target) < 0 or maxi(source,target) >= 64 or not attacks_from(state,source,target): return []
+	match absi(state.cells[source]):
+		ROOK,QUEEN,BISHOP,CANNON: return SeatRulesMap.sliding_path(state,source,target)
+		XIANGQI_HORSE:
+			var dx := target%8 - source%8
+			var dy := target/8 - source/8
+			return [source,source+(signi(dx) if absi(dx)==2 else 8*signi(dy)),target]
+	return [source,target]
 
 static func is_attacked(state: BoardState, target: int, attacker: int) -> bool:
 	for i in range(64):
@@ -179,16 +200,19 @@ static func pseudo_actions(state: BoardState, source: int, as_cannon: bool = fal
 	var kind := CANNON if as_cannon else (XIANGQI_HORSE if as_horse else absi(piece))
 	var file := source % 8
 	var rank := source / 8
+	var terrain: bool = not state.seat.is_empty() and not state.seat.obstacles.is_empty()
 	if kind == PAWN:
 		var next := source + side*8
-		if next >= 0 and next < 64 and state.cells[next] == 0:
+		if next >= 0 and next < 64 and state.cells[next] == 0 and not (terrain and SeatRules.blocked(state,next)):
 			_pawn_add(result, source, next)
 			if rank == (1 if side == 1 else 6) and state.cells[source+side*16] == 0:
-				_add(result, source, source+side*16)
+				if not (terrain and SeatRules.blocked(state,source+side*16)) and not (state.seat.has("slow") and source in state.seat.slow):
+					_add(result, source, source+side*16)
 		for delta: int in [-1, 1]:
 			if not inside(file+delta, rank+side):
 				continue
 			var target := next+delta
+			if terrain and SeatRules.blocked(state,target): continue
 			if state.cells[target]*side < 0 and absi(state.cells[target]) != KING:
 				_pawn_add(result, source, target)
 			elif target == state.en_passant and state.cells[target] == 0 and state.cells[target-side*8] == -side*PAWN:
@@ -197,9 +221,11 @@ static func pseudo_actions(state: BoardState, source: int, as_cannon: bool = fal
 		var offsets: Array = STRAIGHT + DIAGONAL if kind == KING else HORSE
 		for offset: Vector2i in offsets:
 			if inside(file+offset.x, rank+offset.y):
-				if kind == XIANGQI_HORSE and state.cells[source + (signi(offset.x) if absi(offset.x) == 2 else 8*signi(offset.y))] != 0:
-					continue
+				if kind == XIANGQI_HORSE:
+					var leg := source + (signi(offset.x) if absi(offset.x) == 2 else 8*signi(offset.y))
+					if state.cells[leg] != 0 or (terrain and SeatRules.blocked(state,leg)): continue
 				var target := source+offset.y*8+offset.x
+				if terrain and SeatRules.blocked(state,target): continue
 				if state.cells[target]*side <= 0 and absi(state.cells[target]) != KING:
 					_add(result, source, target)
 		if kind == KING:
@@ -214,10 +240,15 @@ static func pseudo_actions(state: BoardState, source: int, as_cannon: bool = fal
 			var f := file + delta.x
 			var r := rank + delta.y
 			var screens := 0
+			var fold: String = state.seat.get("fold","") if delta.y == 0 else ""
 			while inside(f, r):
+				if fold != "": r = SeatRulesMap.step_rank(fold,f,r,delta.x)
 				var target := r*8+f
 				var occupied: int = state.cells[target]
-				if kind == CANNON:
+				if terrain and SeatRules.blocked(state,target):
+					if kind != CANNON or screens > 0: break
+					screens += 1
+				elif kind == CANNON:
 					if screens == 0:
 						if occupied == 0:
 							_add(result, source, target)
@@ -234,6 +265,10 @@ static func pseudo_actions(state: BoardState, source: int, as_cannon: bool = fal
 						break
 				f += delta.x
 				r += delta.y
+		if kind == QUEEN and state.seat.has("fold"):
+			var unique := {}
+			for action: Dictionary in result: unique[action.to] = action
+			result = unique.values()
 	if as_cannon or as_horse:
 		for action: Dictionary in result:
 			action.kind = "cannon" if as_cannon else "horse"
@@ -253,7 +288,7 @@ static func _castles(state: BoardState, source: int, result: Array) -> void:
 			continue
 		var clear := true
 		for f in ([5,6] if wing == 0 else [1,2,3]):
-			if state.cells[base+f] != 0:
+			if state.cells[base+f] != 0 or SeatRules.blocked(state,base+f):
 				clear = false
 		if not clear:
 			continue
@@ -271,7 +306,11 @@ static func legal_actions(state: BoardState, side: int = 0) -> Array:
 	if side != state.turn:
 		state = state.copy()
 		state.turn = side
+		if not state.seat.is_empty():
+			state.en_passant = -1
+			if state.seat.has("carbon"): state.seat.carbon = ""
 	var result := _ordinary_legal_actions(state)
+	if not state.seat.is_empty(): result.append_array(SeatRules.legal_special(state))
 	if ticket(state, side) > 0:
 		for target in range(8, 56):
 			if return_rejection(state, target).is_empty():
@@ -280,6 +319,11 @@ static func legal_actions(state: BoardState, side: int = 0) -> Array:
 		var swaps := _box_actions(state)
 		if not swaps.is_empty() and (side == -1 or _white_needs_box(state,result)):
 			result.append_array(swaps)
+	if state.seat.has("promises"):
+		var required := SeatRules.promised(state,side)
+		if required != "":
+			for action: Dictionary in result:
+				if uci(action) == required: return [action]
 	return result
 
 static func box(state: BoardState, side: int) -> int:
@@ -313,7 +357,7 @@ static func _white_needs_box(state: BoardState, evasions: Array) -> bool:
 ## _has_legal_action tests existence, without recursing into this lookahead.
 static func immediate_mate(state: BoardState) -> Dictionary:
 	var candidates: Array
-	if state.turn == -1:
+	if state.turn == -1 and state.seat.is_empty():
 		candidates = _ordinary_legal_actions(state)
 		if state.black_box > 0: candidates.append_array(_box_actions(state))
 	else:
@@ -344,6 +388,7 @@ static func ticket(state: BoardState, side: int) -> int:
 
 static func _has_legal_action(state: BoardState) -> bool:
 	if not _ordinary_legal_actions(state, true).is_empty(): return true
+	if not state.seat.is_empty() and not SeatRules.legal_special(state,true).is_empty(): return true
 	# A checked side with a geometric box escape always has *some* move.
 	# Either an ordinary return works or the box is enabled by its absence.
 	if box(state,state.turn) > 0 and (state.turn == -1 or in_check(state,1)):
@@ -357,7 +402,7 @@ static func return_rejection(state: BoardState, target: int) -> String:
 	if state.turn not in [-1, 1] or ticket(state, state.turn) != 1:
 		return CourtText.line("rules.return_rejection_01")
 	if target < 8 or target >= 56: return CourtText.line("rules.return_rejection_02")
-	if state.cells[target] != 0: return CourtText.line("rules.return_rejection_03")
+	if state.cells[target] != 0 or SeatRules.blocked(state,target): return CourtText.line("rules.return_rejection_03")
 	var after := apply_unchecked(state, {"kind": "return_pawn", "to": target})
 	if in_check(after, state.turn): return CourtText.line("rules.return_rejection_04")
 	# Every hypothetical return has already spent a ticket. At most one ticket
@@ -369,6 +414,16 @@ static func return_rejection(state: BoardState, target: int) -> String:
 static func apply_unchecked(state: BoardState, action: Dictionary, record: bool = false) -> BoardState:
 	# Internal fast path: callers must supply a canonical legal/generated action.
 	var next := state.copy()
+	if action.get("kind","move") in SeatRules.KINDS:
+		SeatRules.apply_special(state,next,action)
+		next.en_passant = -1
+		next.halfmove = 0
+		next.fullmove += int(state.turn == -1)
+		next.turn = -state.turn
+		next.last_move = action.duplicate()
+		SeatRules.finish(state,next,action)
+		_record(next,record)
+		return next
 	if action.get("kind", "move") == "return_pawn":
 		next.cells[int(action.to)] = state.turn * PAWN
 		if state.turn == 1: next.white_ticket -= 1
@@ -378,6 +433,7 @@ static func apply_unchecked(state: BoardState, action: Dictionary, record: bool 
 		next.fullmove += int(state.turn == -1)
 		next.turn = -state.turn
 		next.last_move = action.duplicate()
+		if not state.seat.is_empty(): SeatRules.finish(state,next,action)
 		_record(next, record)
 		return next
 	var source: int = action.from
@@ -415,7 +471,8 @@ static func apply_unchecked(state: BoardState, action: Dictionary, record: bool 
 	next.halfmove = 0 if captured != 0 or absi(moving) == PAWN or swapping else state.halfmove+1
 	next.fullmove = state.fullmove + (1 if side == -1 else 0)
 	next.turn = -side
-	next.last_move = action.duplicate()
+	next.last_move = action.duplicate(action.has("seal"))
+	if not state.seat.is_empty(): SeatRules.finish(state,next,action)
 	_record(next, record)
 	return next
 
@@ -426,14 +483,24 @@ static func _record(state: BoardState, record: bool) -> void:
 
 static func apply_action(state: BoardState, action: Dictionary) -> Dictionary:
 	if not action_shape_valid(action): return {"ok": false, "reason": CourtText.line("rules.apply_action_01")}
+	if action.has("seal"):
+		var opening := action.duplicate()
+		opening.erase("seal")
+		var sealed := SeatRules.seal(state,opening,action.seal.black,action.seal.white)
+		if sealed.is_empty(): return {"ok":false,"reason":CourtText.line("rules.apply_action_02")}
+		var next := apply_unchecked(state,sealed,true)
+		return {"ok":true,"state":next,"action":sealed,"capture":state.cells[sealed.to],"check":in_check(next,next.turn)}
 	if action.get("kind", "move") == "return_pawn":
+		if state.seat.has("promises") and SeatRules.promised(state,state.turn) != "" and not SeatRules.broken(state):
+			return {"ok":false,"reason":CourtText.line("rules.apply_action_02")}
 		var reason := return_rejection(state, int(action.to))
 		if not reason.is_empty(): return {"ok": false, "reason": reason}
 		var legal := {"kind": "return_pawn", "to": int(action.to)}
 		var next := apply_unchecked(state, legal, true)
 		return {"ok": true, "state": next, "action": legal, "capture": 0, "check": in_check(next, next.turn)}
 	var notation := uci(action)
-	var candidates := legal_actions(state) if box(state,state.turn) > 0 and action.get("kind","move") != "move" else _ordinary_legal_actions(state)
+	var complete: bool = (box(state,state.turn) > 0 and action.get("kind","move") != "move") or action.get("kind") in SeatRules.KINDS or state.seat.has("promises")
+	var candidates := legal_actions(state) if complete else _ordinary_legal_actions(state)
 	for legal: Dictionary in candidates:
 		if uci(legal) == notation:
 			# Optional special-move fields may be omitted by a coordinate input,
@@ -441,10 +508,15 @@ static func apply_action(state: BoardState, action: Dictionary) -> Dictionary:
 			if action.has("ep") and action.ep != legal.get("ep", false): continue
 			if action.has("castle") and action.castle != legal.get("castle", -1): continue
 			var next := apply_unchecked(state, legal, true)
-			return {"ok": true, "state": next, "action": legal, "capture": state.cells[legal.to], "check": in_check(next, next.turn)}
+			var capture: int = 0 if legal.kind in SeatRules.KINDS else state.cells[legal.to]
+			return {"ok": true, "state": next, "action": legal, "capture": capture, "check": in_check(next, next.turn)}
 	return {"ok": false, "reason": CourtText.line("rules.apply_action_02")}
 
 static func find_action(state: BoardState, notation: String) -> Dictionary:
+	if "!" in notation:
+		var codes := notation.split("!")
+		if codes.size() != 3 or not SeatRules.code_shape(codes[0]): return {}
+		return SeatRules.seal(state,find_action(state,codes[0]),codes[1],codes[2])
 	for action: Dictionary in legal_actions(state):
 		if uci(action) == notation:
 			return action
@@ -464,11 +536,13 @@ static func position_key(state: BoardState) -> String:
 		key += ":tickets:%d:%d" % [state.white_ticket, state.black_ticket]
 	if state.court or state.white_box != 0 or state.black_box != 0:
 		key += ":court:%d:%d:%d" % [int(state.court), state.white_box, state.black_box]
+	if not state.seat.is_empty(): key += SeatRules.position_suffix(state)
 	return key
 
 static func insufficient_material(state: BoardState) -> bool:
 	# A reserve pawn can still return and promote, even with only kings on board.
 	if state.white_ticket != 0 or state.black_ticket != 0: return false
+	if not state.seat.is_empty() and SeatRules.may_change_material(state): return false
 	# A lone cannon can only give check using its own king as a screen.
 	# From that line at least one sideways escape always remains.
 	if state.cells.count(0) == 61 and (state.cells.has(CANNON) or state.cells.has(-CANNON)):

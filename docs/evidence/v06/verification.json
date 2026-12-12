@@ -1,0 +1,3507 @@
+{
+  "rc2_full": [
+    {
+      "test": "first_import",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 18.7
+    },
+    {
+      "test": "v04_returns_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 249613,
+      "seconds": 24.21
+    },
+    {
+      "test": "ordinary_input_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 822,
+      "seconds": 49.84
+    },
+    {
+      "test": "rules_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 7280,
+      "seconds": 5.48
+    },
+    {
+      "test": "content_test",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 0.41
+    },
+    {
+      "test": "endgame_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 320,
+      "seconds": 0.86
+    },
+    {
+      "test": "flow_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 182,
+      "seconds": 64.12
+    },
+    {
+      "test": "campaign_test",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 14.03
+    },
+    {
+      "test": "ai_loop_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 16,
+      "seconds": 0.86
+    },
+    {
+      "test": "ink_reversal_proof",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 0.76
+    },
+    {
+      "test": "v04_geometry_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 6343,
+      "seconds": 64.38
+    },
+    {
+      "test": "v03_coach_smoke",
+      "passed": true,
+      "exit": 0,
+      "checks": 25,
+      "seconds": 1.06
+    },
+    {
+      "test": "v03_coach_contracts",
+      "passed": true,
+      "exit": 0,
+      "checks": 16,
+      "seconds": 0.96
+    },
+    {
+      "test": "v03_coach_history",
+      "passed": true,
+      "exit": 0,
+      "checks": 49,
+      "seconds": 1.77
+    },
+    {
+      "test": "v03_coach_rematch",
+      "passed": true,
+      "exit": 0,
+      "checks": 60,
+      "seconds": 1.31
+    },
+    {
+      "test": "v03_save_lifecycle_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 40,
+      "seconds": 94.98
+    },
+    {
+      "test": "demo_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 132,
+      "seconds": 31.81
+    },
+    {
+      "test": "v03_coach_actual_memory",
+      "passed": true,
+      "exit": 0,
+      "checks": 120,
+      "seconds": 2.42
+    },
+    {
+      "test": "v03_coach_variety",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 2.42
+    },
+    {
+      "test": "v03_coach_roots",
+      "passed": true,
+      "exit": 0,
+      "checks": 13,
+      "seconds": 2.07
+    },
+    {
+      "test": "v03_memory_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 272,
+      "seconds": 2.07
+    },
+    {
+      "test": "v03_memory_native_variant",
+      "passed": true,
+      "exit": 0,
+      "checks": 216,
+      "seconds": 2.17
+    },
+    {
+      "test": "v03_persistence_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 149,
+      "seconds": 1.82
+    },
+    {
+      "test": "v03_save_transaction_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 43,
+      "seconds": 4.03
+    },
+    {
+      "test": "v03_narrative_preparation_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 33,
+      "seconds": 5.39
+    },
+    {
+      "test": "v03_save_queue_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 47,
+      "seconds": 10.78
+    },
+    {
+      "test": "v03_preview_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 20,
+      "seconds": 1.52
+    },
+    {
+      "test": "v03_lessons_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 183,
+      "seconds": 1.62
+    },
+    {
+      "test": "v03_controller_contracts",
+      "passed": true,
+      "exit": 0,
+      "checks": 56,
+      "seconds": 11.64
+    },
+    {
+      "test": "v03_coach_session",
+      "passed": true,
+      "exit": 0,
+      "checks": 410,
+      "seconds": 16.61
+    },
+    {
+      "test": "v03_narrative_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 195,
+      "seconds": 3.18
+    },
+    {
+      "test": "routes_input_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 106,
+      "seconds": 55.14
+    },
+    {
+      "test": "camera_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 529,
+      "seconds": 4.34
+    },
+    {
+      "test": "ink_set_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 218,
+      "seconds": 0.66
+    },
+    {
+      "test": "v03_lesson_flow",
+      "passed": true,
+      "exit": 0,
+      "checks": 61,
+      "seconds": 16.97
+    },
+    {
+      "test": "rook_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 7844,
+      "seconds": 1.62
+    },
+    {
+      "test": "rook_branches",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 0.91
+    },
+    {
+      "test": "v03_slice_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 27,
+      "seconds": 15.98
+    },
+    {
+      "test": "v04_returns_fourth_probe",
+      "passed": true,
+      "exit": 0,
+      "checks": 276,
+      "seconds": 1.06
+    },
+    {
+      "test": "rook_coach_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 892,
+      "seconds": 5.39
+    },
+    {
+      "test": "opening_freedom_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 5622,
+      "seconds": 4.99
+    },
+    {
+      "test": "rook_input",
+      "passed": true,
+      "exit": 0,
+      "checks": 156,
+      "seconds": 8.65
+    },
+    {
+      "test": "v04_coach_returns",
+      "passed": true,
+      "exit": 0,
+      "checks": 61,
+      "seconds": 1.51
+    },
+    {
+      "test": "v04_save_migration",
+      "passed": true,
+      "exit": 0,
+      "checks": 91,
+      "seconds": 7.09
+    },
+    {
+      "test": "v04_save_campaign",
+      "passed": true,
+      "exit": 0,
+      "checks": 328,
+      "seconds": 12.07
+    },
+    {
+      "test": "v04_flow_recovery",
+      "passed": true,
+      "exit": 0,
+      "checks": 43,
+      "seconds": 11.06
+    },
+    {
+      "test": "v04_flow_recovery_async",
+      "passed": true,
+      "exit": 0,
+      "checks": 16,
+      "seconds": 8.65
+    },
+    {
+      "test": "v05_register",
+      "passed": true,
+      "exit": 0,
+      "checks": 64,
+      "seconds": 4.48
+    },
+    {
+      "test": "v04_flow_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 103,
+      "seconds": 17.8
+    },
+    {
+      "test": "v05_rule_boxes",
+      "passed": true,
+      "exit": 0,
+      "checks": 362,
+      "seconds": 1.06
+    },
+    {
+      "test": "last_seat_history",
+      "passed": true,
+      "exit": 0,
+      "checks": 129,
+      "seconds": 0.71
+    },
+    {
+      "test": "seat_control",
+      "passed": true,
+      "exit": 0,
+      "checks": 11867,
+      "seconds": 1.41
+    },
+    {
+      "test": "seat_safety",
+      "passed": true,
+      "exit": 0,
+      "checks": 23,
+      "seconds": 3.62
+    },
+    {
+      "test": "v05_north",
+      "passed": true,
+      "exit": 0,
+      "checks": 122,
+      "seconds": 9.21
+    },
+    {
+      "test": "seat_rules",
+      "passed": true,
+      "exit": 0,
+      "checks": 146,
+      "seconds": 0.41
+    },
+    {
+      "test": "v05_pressure_replay",
+      "passed": true,
+      "exit": 0,
+      "checks": 537,
+      "seconds": 9.41
+    },
+    {
+      "test": "seat_ledger_migration",
+      "passed": true,
+      "exit": 0,
+      "checks": 34,
+      "seconds": 1.97
+    },
+    {
+      "test": "seat_rules_cards",
+      "passed": true,
+      "exit": 0,
+      "checks": 683,
+      "seconds": 2.52
+    },
+    {
+      "test": "seat_defence",
+      "passed": true,
+      "exit": 0,
+      "checks": 9,
+      "seconds": 1.21
+    },
+    {
+      "test": "seat_opponent",
+      "passed": true,
+      "exit": 0,
+      "checks": 252,
+      "seconds": 1.86
+    },
+    {
+      "test": "seat_counterplay",
+      "passed": true,
+      "exit": 0,
+      "checks": 59,
+      "seconds": 1.97
+    },
+    {
+      "test": "seat_positions",
+      "passed": true,
+      "exit": 0,
+      "checks": 621,
+      "seconds": 5.03
+    },
+    {
+      "test": "seat_history",
+      "passed": true,
+      "exit": 0,
+      "checks": 236,
+      "seconds": 8.65
+    },
+    {
+      "test": "seat_ledger_routes",
+      "passed": true,
+      "exit": 0,
+      "checks": 371,
+      "seconds": 13.53
+    },
+    {
+      "test": "seat_ledger_ui",
+      "passed": true,
+      "exit": 0,
+      "checks": 235,
+      "seconds": 11.23
+    },
+    {
+      "test": "v05_rule_mixed",
+      "passed": true,
+      "exit": 0,
+      "checks": 1543200,
+      "seconds": 27.62
+    },
+    {
+      "test": "seat_witness",
+      "passed": true,
+      "exit": 0,
+      "checks": 358,
+      "seconds": 15.73
+    },
+    {
+      "test": "v03_narrative_flow",
+      "passed": true,
+      "exit": 0,
+      "checks": 879,
+      "seconds": 217.24
+    },
+    {
+      "test": "seat_matrix",
+      "passed": true,
+      "exit": 0,
+      "checks": 3008,
+      "seconds": 45.49
+    },
+    {
+      "test": "v03_narrative_interruption",
+      "passed": true,
+      "exit": 0,
+      "checks": 17,
+      "seconds": 14.27
+    },
+    {
+      "test": "presentation_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 34,
+      "seconds": 3.08
+    },
+    {
+      "test": "v03_reveal_test",
+      "passed": true,
+      "exit": 0,
+      "checks": 265,
+      "seconds": 4.44
+    },
+    {
+      "test": "v04_flow_stages",
+      "passed": true,
+      "exit": 0,
+      "checks": 64,
+      "seconds": 32.05
+    },
+    {
+      "test": "v04_flow_stage_additions",
+      "passed": true,
+      "exit": 0,
+      "checks": 78,
+      "seconds": 22.44
+    },
+    {
+      "test": "v05_coach_async",
+      "passed": true,
+      "exit": 0,
+      "checks": 695,
+      "seconds": 12.88
+    },
+    {
+      "test": "runtime_script_check",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 1.21
+    },
+    {
+      "test": "runtime_headless",
+      "passed": true,
+      "exit": 0,
+      "checks": 207,
+      "seconds": 34.91
+    },
+    {
+      "test": "runtime_headless_seat",
+      "passed": true,
+      "exit": 0,
+      "checks": 230,
+      "seconds": 11.52
+    },
+    {
+      "test": "runtime_headless_watch",
+      "passed": true,
+      "exit": 0,
+      "checks": 420,
+      "seconds": 53.63
+    },
+    {
+      "test": "runtime_headless_payment",
+      "passed": true,
+      "exit": 0,
+      "checks": 50,
+      "seconds": 4.94
+    }
+  ],
+  "rc2_exe": [
+    {
+      "test": "v05_register",
+      "passed": true,
+      "exit": 0,
+      "checks": 64,
+      "seconds": 4.93
+    },
+    {
+      "test": "v05_north",
+      "passed": true,
+      "exit": 0,
+      "checks": 122,
+      "seconds": 9.56
+    },
+    {
+      "test": "packaged_headless",
+      "passed": true,
+      "exit": 0,
+      "checks": 207,
+      "seconds": 34.65
+    },
+    {
+      "test": "packaged_headless_seat",
+      "passed": true,
+      "exit": 0,
+      "checks": 230,
+      "seconds": 11.59
+    },
+    {
+      "test": "packaged_headless_watch",
+      "passed": true,
+      "exit": 0,
+      "checks": 420,
+      "seconds": 61.34
+    },
+    {
+      "test": "packaged_headless_payment",
+      "passed": true,
+      "exit": 0,
+      "checks": 50,
+      "seconds": 3.73
+    },
+    {
+      "test": "package_audit",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 0.76
+    }
+  ],
+  "rc2_clean": [
+    {
+      "test": "v05_register",
+      "passed": true,
+      "exit": 0,
+      "checks": 64,
+      "seconds": 3.43
+    },
+    {
+      "test": "v05_north",
+      "passed": true,
+      "exit": 0,
+      "checks": 122,
+      "seconds": 6.6
+    },
+    {
+      "test": "packaged_headless",
+      "passed": true,
+      "exit": 0,
+      "checks": 207,
+      "seconds": 31.69
+    },
+    {
+      "test": "packaged_headless_seat",
+      "passed": true,
+      "exit": 0,
+      "checks": 230,
+      "seconds": 9.06
+    },
+    {
+      "test": "packaged_headless_payment",
+      "passed": true,
+      "exit": 0,
+      "checks": 50,
+      "seconds": 3.22
+    },
+    {
+      "test": "package_audit",
+      "passed": true,
+      "exit": 0,
+      "checks": null,
+      "seconds": 0.76
+    }
+  ],
+  "seat_control": {
+    "checks": 11867,
+    "failures": []
+  },
+  "seat_defence": {
+    "checks": 9,
+    "failures": []
+  },
+  "seat_rules": {
+    "checks": 146,
+    "failures": []
+  },
+  "seat_history": {
+    "checks": 236,
+    "failures": []
+  },
+  "seat_rules_cards": {
+    "checks": 683,
+    "failures": [],
+    "pairs": 212
+  },
+  "seat_matrix": {
+    "cases": 30,
+    "checks": 3008,
+    "elapsed_ms": 44297,
+    "failures": [],
+    "paths": 8
+  },
+  "seat_witness": {
+    "checks": 358,
+    "failures": [],
+    "journeys": [
+      {
+        "id": "witness-book-000004-01-000001",
+        "loan": false,
+        "score": [
+          "a1b1",
+          "e2g2"
+        ],
+        "seat": 1,
+        "sent": false
+      },
+      {
+        "id": "witness-book-000005-05-000001",
+        "loan": true,
+        "score": [
+          "a1b1",
+          "e2g2"
+        ],
+        "seat": 5,
+        "sent": true
+      },
+      {
+        "id": "witness-book-000006-06-000001",
+        "loan": false,
+        "score": [
+          "a1b1",
+          "e2g2"
+        ],
+        "seat": 6,
+        "sent": true
+      },
+      {
+        "id": "witness-book-000007-15-000008",
+        "loan": true,
+        "score": [
+          "a1b1",
+          "e2g2"
+        ],
+        "seat": 15,
+        "sent": false
+      },
+      {
+        "id": "witness-book-000008-17-000010",
+        "loan": true,
+        "score": [
+          "a1b1",
+          "e2g2"
+        ],
+        "seat": 17,
+        "sent": true
+      },
+      {
+        "id": "witness-book-000009-17-000010",
+        "loan": false,
+        "score": [
+          "a1b1",
+          "e2g2"
+        ],
+        "seat": 17,
+        "sent": true
+      },
+      {
+        "id": "book-000010-11-000005",
+        "main": true,
+        "score": [
+          "e4f4",
+          "e1e8"
+        ],
+        "seat": 11
+      }
+    ]
+  },
+  "seat_ledger_migration": {
+    "checks": 34,
+    "failures": []
+  },
+  "seat_ledger_routes": {
+    "checks": 371,
+    "failures": [],
+    "scope": "legal both-side transaction fixtures, not live AI acceptance"
+  },
+  "seat_ledger_ui": {
+    "checks": 235,
+    "failures": [],
+    "scope": "scene buttons and save lifecycle using legal score fixtures"
+  },
+  "seat_counterplay": {
+    "checks": 59,
+    "failures": [],
+    "pairs": [
+      [
+        "+bun@e5",
+        "-bun@d5",
+        4
+      ],
+      [
+        "+swap@a7b7",
+        "-swap@h2g2",
+        1
+      ],
+      [
+        "+archive@f3f4",
+        "-archive@g5g4",
+        1
+      ],
+      [
+        "+claim@d7",
+        "-claim@c2",
+        16
+      ],
+      [
+        "+remove@d5",
+        "-remove@e5",
+        1
+      ],
+      [
+        "+home@a2",
+        "-home@g2",
+        1
+      ]
+    ]
+  },
+  "seat_positions": {
+    "checks": 621,
+    "failures": [],
+    "lines": 60
+  },
+  "last_seat_history": {
+    "checks": 129,
+    "failures": [],
+    "invited": {
+      "checks": 15,
+      "fen": "r3k3/1b6/3K4/8/8/4q3/8/8 b q - 6 49",
+      "legal": [
+        "a8a1",
+        "a8a2",
+        "a8a3",
+        "a8a4",
+        "a8a5",
+        "a8a6",
+        "a8a7",
+        "a8b8",
+        "a8c8",
+        "a8d8",
+        "b7a6",
+        "b7c6",
+        "b7c8",
+        "b7d5",
+        "b7e4",
+        "b7f3",
+        "b7g2",
+        "b7h1",
+        "e3a3",
+        "e3a7",
+        "e3b3",
+        "e3b6",
+        "e3c1",
+        "e3c3",
+        "e3c5",
+        "e3d2",
+        "e3d3",
+        "e3d4",
+        "e3e1",
+        "e3e2",
+        "e3e4",
+        "e3e5",
+        "e3e6",
+        "e3e7",
+        "e3f2",
+        "e3f3",
+        "e3f4",
+        "e3g1",
+        "e3g3",
+        "e3g5",
+        "e3h3",
+        "e3h6",
+        "e8c8",
+        "e8d8",
+        "e8f7",
+        "e8f8"
+      ],
+      "mates": [
+        "e3e7",
+        "e8c8"
+      ]
+    },
+    "ordinary": {
+      "checks": 14,
+      "fen": "r3k3/1b6/3K4/8/8/4q3/8/8 b - - 6 49",
+      "legal": [
+        "a8a1",
+        "a8a2",
+        "a8a3",
+        "a8a4",
+        "a8a5",
+        "a8a6",
+        "a8a7",
+        "a8b8",
+        "a8c8",
+        "a8d8",
+        "b7a6",
+        "b7c6",
+        "b7c8",
+        "b7d5",
+        "b7e4",
+        "b7f3",
+        "b7g2",
+        "b7h1",
+        "e3a3",
+        "e3a7",
+        "e3b3",
+        "e3b6",
+        "e3c1",
+        "e3c3",
+        "e3c5",
+        "e3d2",
+        "e3d3",
+        "e3d4",
+        "e3e1",
+        "e3e2",
+        "e3e4",
+        "e3e5",
+        "e3e6",
+        "e3e7",
+        "e3f2",
+        "e3f3",
+        "e3f4",
+        "e3g1",
+        "e3g3",
+        "e3g5",
+        "e3h3",
+        "e3h6",
+        "e8d8",
+        "e8f7",
+        "e8f8"
+      ],
+      "mates": [
+        "e3e7"
+      ]
+    },
+    "start": "r3k3/1bK5/8/8/8/8/4q3/8 b q - 0 46"
+  },
+  "watch": [
+    {
+      "box": true,
+      "mode": "guided",
+      "score": [
+        "h4h3",
+        "g2h3",
+        "a1a8",
+        "h1a8",
+        "c5e3",
+        "f2e3",
+        "P@a2",
+        "h3g4",
+        "g8f8",
+        "P@e7",
+        "f8g8",
+        "e7e8q"
+      ]
+    },
+    {
+      "box": false,
+      "mode": "guided",
+      "score": [
+        "h4h3",
+        "g2h3",
+        "a1a8",
+        "h1a8",
+        "c5e3",
+        "f2e3",
+        "P@a2",
+        "h3g4",
+        "g8f8",
+        "P@e7",
+        "f8g8",
+        "e7e8q"
+      ]
+    },
+    {
+      "box": true,
+      "mode": "gentle",
+      "score": [
+        "h4h3",
+        "g2h3",
+        "a1a8",
+        "h1a8",
+        "c5e3",
+        "f2e3",
+        "P@a2",
+        "h3g4",
+        "g8f8",
+        "P@e7",
+        "f8g8",
+        "e7e8q"
+      ]
+    },
+    {
+      "box": false,
+      "mode": "gentle",
+      "score": [
+        "h4h3",
+        "g2h3",
+        "a1a8",
+        "h1a8",
+        "c5e3",
+        "f2e3",
+        "P@a2",
+        "h3g4",
+        "g8f8",
+        "P@e7",
+        "f8g8",
+        "e7e8q"
+      ]
+    },
+    {
+      "box": true,
+      "mode": "free",
+      "score": [
+        "h4h3",
+        "g2h3",
+        "a1a8",
+        "h1a8",
+        "c5e3",
+        "h3g4",
+        "P@b7",
+        "f1e3",
+        "g8f8",
+        "P@c7",
+        "f8g8",
+        "c7c8q"
+      ]
+    },
+    {
+      "box": false,
+      "mode": "free",
+      "score": [
+        "h4h3",
+        "g2h3",
+        "a1a8",
+        "h1a8",
+        "c5e3",
+        "h3g4",
+        "P@b7",
+        "f1e3",
+        "g8f8",
+        "P@c7",
+        "f8g8",
+        "c7c8q"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "book": "book-000101",
+      "investigate": "clock",
+      "map": "river",
+      "order": [
+        2,
+        3
+      ],
+      "seal": "51defcde91f51f526e06a0aac9451d60e103805523101f3325554934ef5cc390",
+      "token": "pawn",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "05423d714ca6d6c857fc48cfc8e472d71a3ee22efead8876b6bfff18f77ed999",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "river"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38",
+          "hash": "979de1aa9b4d7a6fad2be33a0c81a7d16acc7c94bb3939960a51913dc90da120",
+          "inputs": "a3g6",
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:9c5949526ae5d7ee320cf7f802794131417444d52e69aaf43bfd9bf1326594b7",
+          "hash": "a0fd030458ac74f8678c305f182a63650117493160a354af4e2ce5f8a044d9ce",
+          "inputs": "a5a6 S@b5",
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "seat": 8,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:268c7a569e2a26ce7644121c883f6de18e3ca898cf4ba90072833c9f55c85c6e"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "name"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "728fce6700117908488278c03db49a3b62f2757c0096c670c418288139535166",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "clock"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "c8d1c441467b321710d22938035db9bdeeb5b4279af89d0723abf441d3e112cf",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, -1, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36",
+          "hash": "ee5b054ce87a5d29f32f994d0554a26f50cc47a3be089b3fddf622271cde8149",
+          "inputs": "d4e3",
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "seat": 12,
+          "start": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, -1, 1, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:20:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "claim"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": true,
+              "river": true
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -5, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:a1b2075b1d673b09e36887e73fee40b945d1f9f3dcaea9031c97c11c0d339128",
+          "hash": "c30e99bc07f99a103569b85434fc45317d8e6961a0de876d431c6105162121b4",
+          "inputs": "+bun@e5 h3g4",
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:521194ccee2ea9f8e04a8337fa4ca1065062bcf0fe3a53f5feebcdc12fab3e89"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "remove"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": true,
+              "river": true
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:33c879c12013d3df029524b8550df2f48b0e0619aaf90dd94c5917bae11aebb1",
+          "hash": "69643c3062a95c5527b5e72934e81da0d157bbcf226f559fed378d37aa09822f",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:4acb80b4709ce1f88556941e2d0c2a3f577a0dccf9008e6c90cfc45afb0da053"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "5c3dd141ab6a1d35b6ae5d6bcbe994004957331370481e6bd279ac1d6a34e237",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "home"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": true,
+              "river": true
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:5852b29efa17466e6c7acd3c0c425e475c20e08d77356a74ce6b73696e90f88f",
+          "hash": "0b6e93bf2f83a07905aaa67dd7d842658b3dc89894779a424b41950b96c870d0",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:60d85c992b2df2bf36245117a5c5ebef4f5226e76a73a8735bd7cd3ca1302cfc"
+        }
+      ]
+    },
+    {
+      "book": "book-000102",
+      "investigate": "book",
+      "map": "river",
+      "order": [
+        2,
+        3
+      ],
+      "seal": "9363a77ce6beb37550163b39c89b11e3c2dc5551a02267ca72f5f832d537f83b",
+      "token": "pawn",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "d286f106e6605f20a4bf0c505ca338904e851bb8ac8109cc22ff1f4bd6afca38",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "river"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38",
+          "hash": "830090bb5a4ae4528f6a724d378e12dca43eb67aeab339406e1141fdd42fe900",
+          "inputs": "a3g6",
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:9c5949526ae5d7ee320cf7f802794131417444d52e69aaf43bfd9bf1326594b7",
+          "hash": "1110860ed2288bc0d440bb000be9313a58769cc184dbc6c1de1ed4a860269c6b",
+          "inputs": "a5a6 S@b5",
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "seat": 8,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:268c7a569e2a26ce7644121c883f6de18e3ca898cf4ba90072833c9f55c85c6e"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "name"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "b8eded21241d017e614f3492f24df3089690ff6052604219636ba5b5943d2500",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "book"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "9c524d780f1d86d4ace064a361f7fdb106c51948209ccd9f8b26eb240f4dbe5b",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {
+            "trap": "rook"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -5, 0, 0, -6, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 3, 0, 0, -2, 0, 4, 0, -4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc",
+          "hash": "1585990c3f697d3658962b9cd732fcda55e43097b95f8e2d72495a8f2f7abf81",
+          "inputs": "e4e5 f7h6 e5e2",
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "seat": 13,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, -4, 0, -2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:-1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "claim"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": true,
+              "river": true
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -5, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:a1b2075b1d673b09e36887e73fee40b945d1f9f3dcaea9031c97c11c0d339128",
+          "hash": "c017366e68c48750d8a0e5d90b3816b1b0460ef4661ca72689264e209b878901",
+          "inputs": "+bun@e5 h3g4",
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:521194ccee2ea9f8e04a8337fa4ca1065062bcf0fe3a53f5feebcdc12fab3e89"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "remove"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": true,
+              "river": true
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:33c879c12013d3df029524b8550df2f48b0e0619aaf90dd94c5917bae11aebb1",
+          "hash": "bd69f27f4ded45fb191be03904afdcc01f3e1ef44ce4711d617ecdde299a5b17",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:4acb80b4709ce1f88556941e2d0c2a3f577a0dccf9008e6c90cfc45afb0da053"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "617405cda5e1a6607d131acae2ae4693866370eb6760e07a1857b9a20aac11d8",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "home"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": true,
+              "river": true
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:5852b29efa17466e6c7acd3c0c425e475c20e08d77356a74ce6b73696e90f88f",
+          "hash": "5d60982b142fc53248e9e4766da29e68f6b7dd3a3f2f516200bee98d3bd471bf",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:60d85c992b2df2bf36245117a5c5ebef4f5226e76a73a8735bd7cd3ca1302cfc"
+        }
+      ]
+    },
+    {
+      "book": "book-000103",
+      "investigate": "clock",
+      "map": "city",
+      "order": [
+        2,
+        3
+      ],
+      "seal": "51f5975546dc948bbfc3d9c9089742241701d7d175e4db1dfe8cd10e66604e7a",
+      "token": "pawn",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "142a1dec9eb9c316257f59ebfad90ad88de428f7ee5c38660ffa176f57136cfe",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "city"
+          },
+          "end": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2",
+          "hash": "c4962e719880fb23de758908a638df4de9bb7bd1535336e440da15c0f0a5a758",
+          "inputs": "a4g5",
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -6]:1:0:-1:0:0:seat:22baa83e425c89ddb413e823d8b5da248ca04f3e3a31024ee89d4e39b988a953",
+          "hash": "53a081073837bb21a53805f461e6924f948307cd306a35fa2e1a448ec09590e3",
+          "inputs": "g3d6 d6b4 e8e2 b4d2",
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "seat": 9,
+          "start": "[2, 0, 0, 6, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, -5, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, -4, 0, 0, -6]:-1:0:-1:0:0:seat:86ada565d2313b43942811593b85678a637188fdb530e757ccdffaf095e619b8"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "number"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "e9cec40b46f881c679faa30b92d1c6d67928e8571ff1cfe6050082fa9fb134c7",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "clock"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "b459394e60b8a737f2db162ec0c1998b56a9b6e67220341be364c6d7a3824cf4",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, -1, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36",
+          "hash": "1812fc9e0802d557359be6fbd96753cb37ffb30ec6c8792a8482545748cb7fce",
+          "inputs": "d4e3",
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "seat": 12,
+          "start": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, -1, 1, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:20:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "claim"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": true,
+              "river": false
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -5, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:a1b2075b1d673b09e36887e73fee40b945d1f9f3dcaea9031c97c11c0d339128",
+          "hash": "670eefa2768ecb157cd1ff4bcb5ceffaef1f5f3aeceb2ec0d6f18e77a7ee02c2",
+          "inputs": "+bun@e5 h3g4",
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:521194ccee2ea9f8e04a8337fa4ca1065062bcf0fe3a53f5feebcdc12fab3e89"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": false,
+              "receipt": true,
+              "river": false
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:15357258d10ad687436e4fb6b510c4ada987a8cfe279f7c69bccc89a3d990453",
+          "hash": "0511b6e4a540438fc856883d60db20b2d8b579ae0ccf4e3cc2b0eed934fef573",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:b3cea86118dfca0d412a039cc4ba9ce670070b10c76b666b463a460d987cc08f"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "a4b37142aa6db1c31c62ad502525a5d4b646c9c225da125b98c6a0c49f4387ec",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": true,
+              "river": false
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "archive"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:f4ad23b4eff1fbc37eb23deb9b0454b305f4999ca1b86ab404f3733cb0e7b56b",
+          "hash": "e6c3d479785a1a1602d200593929c22a5f79c7efcc28eb66a0af30df52740c5c",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:f4ad23b4eff1fbc37eb23deb9b0454b305f4999ca1b86ab404f3733cb0e7b56b"
+        }
+      ]
+    },
+    {
+      "book": "book-000104",
+      "investigate": "book",
+      "map": "city",
+      "order": [
+        2,
+        3
+      ],
+      "seal": "1757b8d8ae58150682a6b7b7d1168e425e675fda42f9355f5be32c7bfe375277",
+      "token": "pawn",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "5461b70eec589376e68b882a9e4c06873e83c81e6412d5411c785884f14eb7d8",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "city"
+          },
+          "end": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2",
+          "hash": "76154594fe24e5bc69faf39ddb5122e46dc9ab808291f78974e922556f77ef21",
+          "inputs": "a4g5",
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -6]:1:0:-1:0:0:seat:22baa83e425c89ddb413e823d8b5da248ca04f3e3a31024ee89d4e39b988a953",
+          "hash": "bc64642cbe65722982d1317830f20b36190e145c0ba5c5fd96c4354caba647df",
+          "inputs": "g3d6 d6b4 e8e2 b4d2",
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "seat": 9,
+          "start": "[2, 0, 0, 6, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, -5, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, -4, 0, 0, -6]:-1:0:-1:0:0:seat:86ada565d2313b43942811593b85678a637188fdb530e757ccdffaf095e619b8"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "number"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "8760da1e2e17823918b9b08c4182e934feefd3684a74f2046dcaa7042689a4ba",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "book"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "ecb257568c4a399aa750b6db10870cc9b271893c77a4a6c07350ac37038e83e3",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {
+            "trap": "rook"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -5, 0, 0, -6, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 3, 0, 0, -2, 0, 4, 0, -4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc",
+          "hash": "65f2b0b33267fbf0091474bc2e5eb762ed9390ba02679493822edaf9f0f35b29",
+          "inputs": "e4e5 f7h6 e5e2",
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "seat": 13,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, -4, 0, -2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:-1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "claim"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": true,
+              "river": false
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -5, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:a1b2075b1d673b09e36887e73fee40b945d1f9f3dcaea9031c97c11c0d339128",
+          "hash": "b784d837a295e2cbc26aa9bea006ec6aaf750a4369207be9abd3c04a5dde0ce5",
+          "inputs": "+bun@e5 h3g4",
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:521194ccee2ea9f8e04a8337fa4ca1065062bcf0fe3a53f5feebcdc12fab3e89"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": false,
+              "receipt": true,
+              "river": false
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:15357258d10ad687436e4fb6b510c4ada987a8cfe279f7c69bccc89a3d990453",
+          "hash": "2e357c5661f3a23e760c453712d775fb9f9fe270d570b24e766918843957acb1",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:b3cea86118dfca0d412a039cc4ba9ce670070b10c76b666b463a460d987cc08f"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "0c6fa471015af2bfc9eaed130125e7d6adb607640c5382877f64325e8b3bca3c",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": true,
+              "river": false
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "archive"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:f4ad23b4eff1fbc37eb23deb9b0454b305f4999ca1b86ab404f3733cb0e7b56b",
+          "hash": "fec9b272845abeb6429af09d3f092364266f311cea6704f49eadd204652508fa",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:f4ad23b4eff1fbc37eb23deb9b0454b305f4999ca1b86ab404f3733cb0e7b56b"
+        }
+      ]
+    },
+    {
+      "book": "book-000105",
+      "investigate": "clock",
+      "map": "river",
+      "order": [
+        3,
+        2
+      ],
+      "seal": "007a0a71afed1de2f995f3f729f36e710e9ebea952fc4a64e9369b3c6a8f67a0",
+      "token": "ticket",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "016e2cc641e2cbc17ab89748bccd7a72c2430136bd1ff30c0ba812b076cc2eb5",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "river"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38",
+          "hash": "c1539af465152ed692502be88e65bfde05430d7d2a6256b47af831f370b61ef3",
+          "inputs": "a3g6",
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:9c5949526ae5d7ee320cf7f802794131417444d52e69aaf43bfd9bf1326594b7",
+          "hash": "1e7a8dc6da56efd80d24cf99c00b5c70cfcd2bb4e439efd2adce7f7823411292",
+          "inputs": "a5a6 S@b5",
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "seat": 8,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:268c7a569e2a26ce7644121c883f6de18e3ca898cf4ba90072833c9f55c85c6e"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "name"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "7dac1d2abe493212ad63f3c855c19ea9b644a5902c74c1813055409604d96c27",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "clock"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "24587482de77cb7e4bffe44bc107bfc9a1f5ad05cf18c9a3ab6149a762d9de5a",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, -1, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36",
+          "hash": "f13ac91baadaf20371e75edc563ccaa5209ef22bcc893143af47709668ad57b5",
+          "inputs": "d4e3",
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "seat": 12,
+          "start": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, -1, 1, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:20:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, -3, 0, 6, 0, 0, -4, 0, -7, 0, -2, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:c5e2dd7337bb09fc9f76fefde266b0a0787a387331df270c18a151895cf0d03c",
+          "hash": "cc669dad51096ea7beaa3c64564b9396910f64ac8c88b5da07edc7799de26ad1",
+          "inputs": "c7e6 +archive@h3h4 h4d4 b3d5 c5c6 d4f4",
+          "moves": [
+            "c7e6",
+            "g5f6",
+            "+archive@h3h4",
+            "+bun@g5",
+            "h4d4",
+            "f6f5",
+            "b3d5",
+            "f5g6",
+            "c5c6",
+            "g6f5",
+            "d4f4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:40836a69b469634bee6158a79de39cb98b0c8aee1ee086f0d01a9b99f85702ae"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "remove"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:33c879c12013d3df029524b8550df2f48b0e0619aaf90dd94c5917bae11aebb1",
+          "hash": "a16b658ac334ebeada4dee919497fbdc6514ed2f04d4b4def4e7daed2756dec9",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:4acb80b4709ce1f88556941e2d0c2a3f577a0dccf9008e6c90cfc45afb0da053"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "91d7ce8dbbb9036d7304f65b1bd82b1fb444d5cf039204f75a137175d069115a",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "home"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "petition": "",
+            "reply_cards": [
+              "archive",
+              "home"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:d11a537404c5374d9e2ef269356dde493d7be87c33d02d71ced7a628221833e6",
+          "hash": "4a635a11343851c875257a317ddef7440e3f208c947d5bbe8decf27dd7238545",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:81b237a41ce162a2757fb78135eb1a2979dd48b695a868a27e6ac50df4db5fdf"
+        }
+      ]
+    },
+    {
+      "book": "book-000106",
+      "investigate": "book",
+      "map": "river",
+      "order": [
+        3,
+        2
+      ],
+      "seal": "9fa91662bf540c1277f306d669c1e961f4c2a2f13a7a309b937d975304c8d0d5",
+      "token": "ticket",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "c1e6949bafb5c0458767ad21e0c1375f6151c39dce853fd29935a6d697ba2c23",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "river"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38",
+          "hash": "b546e883b0b4f685bf99076f81bc89a07ff1862be7d40a308903ba103a2814c5",
+          "inputs": "a3g6",
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:d6560740e15a659f2ace14c439ff4f9b83cd47d18295ef7712c3a478382c1e38"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:9c5949526ae5d7ee320cf7f802794131417444d52e69aaf43bfd9bf1326594b7",
+          "hash": "7b8585bb63c805de36a543d90572407e9a4bb7b21f7fbaaffb963012d48c6292",
+          "inputs": "a5a6 S@b5",
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "seat": 8,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:268c7a569e2a26ce7644121c883f6de18e3ca898cf4ba90072833c9f55c85c6e"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "name"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "662c442401d9c620ddb60b9721e3e8167e9a66e7168888dbcafb36f837110eef",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "book"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "783cafe0175fb26b5d0a8ace770a0bf79d2807e86895a4db641a24560e2c6819",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {
+            "trap": "rook"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -5, 0, 0, -6, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 3, 0, 0, -2, 0, 4, 0, -4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc",
+          "hash": "f3a52544f5fb9b1845b6f178c097c0a06084622e6eb3003006f4a77632a9d0e6",
+          "inputs": "e4e5 f7h6 e5e2",
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "seat": 13,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, -4, 0, -2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:-1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, -3, 0, 6, 0, 0, -4, 0, -7, 0, -2, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:c5e2dd7337bb09fc9f76fefde266b0a0787a387331df270c18a151895cf0d03c",
+          "hash": "24ff7249927f48b035389d223fa38fffae2447a1682891e0200f82cc414ae003",
+          "inputs": "c7e6 +archive@h3h4 h4d4 b3d5 c5c6 d4f4",
+          "moves": [
+            "c7e6",
+            "g5f6",
+            "+archive@h3h4",
+            "+bun@g5",
+            "h4d4",
+            "f6f5",
+            "b3d5",
+            "f5g6",
+            "c5c6",
+            "g6f5",
+            "d4f4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:40836a69b469634bee6158a79de39cb98b0c8aee1ee086f0d01a9b99f85702ae"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "remove"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:33c879c12013d3df029524b8550df2f48b0e0619aaf90dd94c5917bae11aebb1",
+          "hash": "7a64db2686dd307f5bdafce154d07ab364ea3c2eb64bf06481c075e2e56a0edb",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:4acb80b4709ce1f88556941e2d0c2a3f577a0dccf9008e6c90cfc45afb0da053"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "5ce9c2fac70bc40f322af6aaa25f55bde6c194b485a022845269edda1d5b61fa",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "home"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "petition": "",
+            "reply_cards": [
+              "archive",
+              "home"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:d11a537404c5374d9e2ef269356dde493d7be87c33d02d71ced7a628221833e6",
+          "hash": "d9ff4482660150a9470f0d4df6a4ed09092ed9c6a3aafdfd531dd0c0516dde5c",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, -4, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:81b237a41ce162a2757fb78135eb1a2979dd48b695a868a27e6ac50df4db5fdf"
+        }
+      ]
+    },
+    {
+      "book": "book-000107",
+      "investigate": "clock",
+      "map": "city",
+      "order": [
+        3,
+        2
+      ],
+      "seal": "d06e3b4392c41f12f17bcda12430bf759875d70a63a353d90fa67977a9fbaaf1",
+      "token": "ticket",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "47996e731c78b30f395a1067a2408714e1b6371403bddb087cb036610b99cef9",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "city"
+          },
+          "end": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2",
+          "hash": "fdd5ea11907ea802032fa1492c1bd1cdcac52e6995a4d105f049ce0ab884997d",
+          "inputs": "a4g5",
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -6]:1:0:-1:0:0:seat:22baa83e425c89ddb413e823d8b5da248ca04f3e3a31024ee89d4e39b988a953",
+          "hash": "4f7a34214e7a5a93918d92af99ff04f390d336eaaa6728f920d586f8fda49664",
+          "inputs": "g3d6 d6b4 e8e2 b4d2",
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "seat": 9,
+          "start": "[2, 0, 0, 6, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, -5, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, -4, 0, 0, -6]:-1:0:-1:0:0:seat:86ada565d2313b43942811593b85678a637188fdb530e757ccdffaf095e619b8"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "number"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "36d6ddd886030d661f980b6f57e5ab079cb50ed0605c9620a1b0c1ff0d604a68",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "clock"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "38e6d1cdafdbd0ef3ae0188370d80aaddc3570c71f56eb21d21e269619a90d12",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, -1, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36",
+          "hash": "2b3317159ff8b11fce145102baf2243fe15e940ed741b2b2c4f59abfb0a6aa87",
+          "inputs": "d4e3",
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "seat": 12,
+          "start": "[0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, -1, 1, 0, 0, 6, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:20:0:0:seat:7361ce89b252d2c7e0ce1a8d3e5fecb01dbaf2c8235a36d959a9a564983c9b36"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": false,
+              "river": false
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, -3, 0, 6, 0, 0, -4, 0, -7, 0, -2, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:c5e2dd7337bb09fc9f76fefde266b0a0787a387331df270c18a151895cf0d03c",
+          "hash": "4f8e5439b4dd11ec8ac37add03ed68404ede846ce35016b55ab40803d86eccdb",
+          "inputs": "c7e6 +archive@h3h4 h4d4 b3d5 c5c6 d4f4",
+          "moves": [
+            "c7e6",
+            "g5f6",
+            "+archive@h3h4",
+            "+bun@g5",
+            "h4d4",
+            "f6f5",
+            "b3d5",
+            "f5g6",
+            "c5c6",
+            "g6f5",
+            "d4f4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:40836a69b469634bee6158a79de39cb98b0c8aee1ee086f0d01a9b99f85702ae"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": false,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:15357258d10ad687436e4fb6b510c4ada987a8cfe279f7c69bccc89a3d990453",
+          "hash": "aa7eeb8d3fc047698241d661d039f5872dd35f59eac11c073f44cea19ab8de0c",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:b3cea86118dfca0d412a039cc4ba9ce670070b10c76b666b463a460d987cc08f"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "c9930a42f837e188ea66738962455b0e860eb31d15dadb3ba822fa79002556ce",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "",
+            "reply_cards": [
+              "archive",
+              "bun"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:8e64ca81b1af953b864e270246096987ea79253fade2951526b1f2ff4a739450",
+          "hash": "28f75cd44ca33e05b412bc43f838079d910b3a48b7d332673b316fa7583bbb09",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:8e64ca81b1af953b864e270246096987ea79253fade2951526b1f2ff4a739450"
+        }
+      ]
+    },
+    {
+      "book": "book-000108",
+      "investigate": "book",
+      "map": "city",
+      "order": [
+        3,
+        2
+      ],
+      "seal": "30b5277b6c87e36f91e14d82e5989386b780204b6b13ed4601fa802a48e534ff",
+      "token": "ticket",
+      "trace": [
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, -6, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, -5, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:court:1:1:0",
+          "inputs": "a2g2 e4g6 d6g3",
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "seat": 1,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:court:1:1:0"
+        },
+        {
+          "end": "[0, 0, 0, -2, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0",
+          "inputs": "P@d2 d2d1n",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "seat": 3,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, -4, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:tickets:0:1"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 2,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:0"
+        },
+        {
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, -6, 0, 1, 0, 0, 0, 0, -4, 0, 0, 6]:1:0:-1:0:0",
+          "inputs": "P@h6 e4e8",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "seat": 4,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "end": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:tickets:1:1",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 5,
+          "start": "[-4, 0, 0, 0, 0, 2, 6, 3, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:tickets:1:1"
+        },
+        {
+          "choice": {
+            "food": "stew"
+          },
+          "end": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:2c46bb608df6de0dd4f76559f0ecf33aee4219447042532a10fa42be3614bee7",
+          "hash": "82a2287c72ab8a7ed4622c682ab5b8c6a63fbf3063fcb962f51bfadf2e4f022a",
+          "inputs": "B@e5 c4b6",
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "seat": 6,
+          "start": "[0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:0cbe0147af69deb7873e85169e2b135e37007caa042135d2db664415ded3693e"
+        },
+        {
+          "choice": {
+            "map": "city"
+          },
+          "end": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2",
+          "hash": "8dac6ebd0236406f5f937a1bb7f9552609af825f6cd485ade3052dbd09d7eae0",
+          "inputs": "a4g5",
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "seat": 7,
+          "start": "[0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, -5, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]:-1:0:-1:0:0:seat:a01f52185d01b9b0c41b133dfb7f5eb3d1aed1aa0d3057b465f2cba96d4eb0e2"
+        },
+        {
+          "choice": {},
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -6]:1:0:-1:0:0:seat:22baa83e425c89ddb413e823d8b5da248ca04f3e3a31024ee89d4e39b988a953",
+          "hash": "cdbc4caeed4591c95e3cfb568ce61e4ae9c221aa41a1f90c8c9f22f5428ce2f7",
+          "inputs": "g3d6 d6b4 e8e2 b4d2",
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "seat": 9,
+          "start": "[2, 0, 0, 6, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, -5, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, -4, 0, 0, -6]:-1:0:-1:0:0:seat:86ada565d2313b43942811593b85678a637188fdb530e757ccdffaf095e619b8"
+        },
+        {
+          "choice": {
+            "first_promotion": 9,
+            "names": "number"
+          },
+          "end": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, -5, 0, 0, 5, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd",
+          "hash": "1df0a51465784dac9ac5caa9c2bf7b2d8cae1c956b540c9486c7e6f3c424d6ae",
+          "inputs": "f6f7 g2g7",
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "seat": 10,
+          "start": "[-4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:f62752d3e50de0ae2278edb919cb253dffc22b2f2731820cbcbe4833d013dcfd"
+        },
+        {
+          "choice": {
+            "investigate": "book"
+          },
+          "end": "[0, 0, 0, 0, -4, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:3fb17e95aafcee7aecf01f42780bc33e6533e4bddfa453c08163343b1fb8c397",
+          "hash": "df2d894614f64b4d4ed7b576077d9963a4470a6a8ad1883b9dd7274478ad9a8f",
+          "inputs": "e4e1!e1d1!d1e1 e8e1",
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "seat": 11,
+          "start": "[0, 0, 0, 4, 5, 0, 6, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, 0, 0, 0, 0, -4, 0, -6, 0]:-1:0:-1:0:0:seat:6e7569d945c85cf0251e277a2e139063ae01d0e736093a4388a371db7e18fe12"
+        },
+        {
+          "choice": {
+            "trap": "rook"
+          },
+          "end": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, -5, 0, 0, -6, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 3, 0, 0, -2, 0, 4, 0, -4, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc",
+          "hash": "a982f55e802bfd50253330944603ef028d6a9213ed76fd565340674c932cf366",
+          "inputs": "e4e5 f7h6 e5e2",
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "seat": 13,
+          "start": "[0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, -3, 3, 0, 0, 0, 0, 4, 0, -4, 0, -2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]:-1:0:-1:0:0:seat:9a8a0d0d6682d18efec877dbfb19b1f6132b16e2ab9b3a2c7b6dfccdb1a5a3fc"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": false,
+              "river": false
+            },
+            "print": "retire"
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, -3, 0, 6, 0, 0, -4, 0, -7, 0, -2, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:1:0:-1:0:0:seat:c5e2dd7337bb09fc9f76fefde266b0a0787a387331df270c18a151895cf0d03c",
+          "hash": "9825c48de49111eb7b875656c0b0897d16154976ce5e0f205915608429615eb3",
+          "inputs": "c7e6 +archive@h3h4 h4d4 b3d5 c5c6 d4f4",
+          "moves": [
+            "c7e6",
+            "g5f6",
+            "+archive@h3h4",
+            "+bun@g5",
+            "h4d4",
+            "f6f5",
+            "b3d5",
+            "f5g6",
+            "c5c6",
+            "g6f5",
+            "d4f4"
+          ],
+          "outcome": "black_win",
+          "seat": 14,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, -5, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 6, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0]:-1:0:-1:0:0:seat:40836a69b469634bee6158a79de39cb98b0c8aee1ee086f0d01a9b99f85702ae"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": false,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "end": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:1:0:-1:0:0:seat:15357258d10ad687436e4fb6b510c4ada987a8cfe279f7c69bccc89a3d990453",
+          "hash": "4da1ae9364af77e5cc1693dc1e097effb3192ea63752c73fdf197aefcb72349c",
+          "inputs": "a6h6 f4g6",
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "seat": 15,
+          "start": "[0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6]:-1:0:-1:0:0:seat:b3cea86118dfca0d412a039cc4ba9ce670070b10c76b666b463a460d987cc08f"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "transfer": true
+          },
+          "end": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, 0, -4, -6, 0]:1:0:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173",
+          "hash": "a6810dcba077f70a9e65d2cb03a6a65202090103be96eeec901ae6e31d9b3e51",
+          "inputs": "e8g8",
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "seat": 16,
+          "start": "[0, 2, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, -1, 0, 0, 0, 0, 0, 0, 0, -3, -4, 0, 0, 0, -6, 0, 0, -4]:-1:12:-1:0:0:seat:43ef027992c99a58f3cd8bcc593272a83f1ee1a1553f2d45f5e6b2b614619173"
+        },
+        {
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": false,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "",
+            "reply_cards": [
+              "archive",
+              "bun"
+            ]
+          },
+          "end": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, -5, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:1:0:-1:0:0:seat:8e64ca81b1af953b864e270246096987ea79253fade2951526b1f2ff4a739450",
+          "hash": "76f0695dd5fcdb5ee06627d18d2178eaf9dfd0e77343118d94a9974389d52086",
+          "inputs": "h4h2",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "seat": 17,
+          "start": "[0, 0, 0, 5, 0, 3, 2, 6, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0]:-1:0:-1:0:0:seat:8e64ca81b1af953b864e270246096987ea79253fade2951526b1f2ff4a739450"
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "book": "book-000001",
+      "duty": "clerk",
+      "fate": "execute",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000002",
+      "duty": "office",
+      "fate": "execute",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000003",
+      "duty": "execute",
+      "fate": "execute",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000004",
+      "duty": "king",
+      "fate": "execute",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000005",
+      "duty": "both",
+      "fate": "execute",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000006",
+      "duty": "clerk",
+      "fate": "execute",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000007",
+      "duty": "office",
+      "fate": "execute",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000008",
+      "duty": "execute",
+      "fate": "execute",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000009",
+      "duty": "king",
+      "fate": "execute",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000010",
+      "duty": "both",
+      "fate": "execute",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000011",
+      "duty": "clerk",
+      "fate": "spare",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000012",
+      "duty": "office",
+      "fate": "spare",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000013",
+      "duty": "execute",
+      "fate": "spare",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000014",
+      "duty": "king",
+      "fate": "spare",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000015",
+      "duty": "both",
+      "fate": "spare",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000016",
+      "duty": "clerk",
+      "fate": "spare",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000017",
+      "duty": "office",
+      "fate": "spare",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000018",
+      "duty": "execute",
+      "fate": "spare",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000019",
+      "duty": "king",
+      "fate": "spare",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000020",
+      "duty": "both",
+      "fate": "spare",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000021",
+      "duty": "clerk",
+      "fate": "release",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000022",
+      "duty": "office",
+      "fate": "release",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000023",
+      "duty": "execute",
+      "fate": "release",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000024",
+      "duty": "king",
+      "fate": "release",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000025",
+      "duty": "both",
+      "fate": "release",
+      "token": "ticket"
+    },
+    {
+      "book": "book-000026",
+      "duty": "clerk",
+      "fate": "release",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000027",
+      "duty": "office",
+      "fate": "release",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000028",
+      "duty": "execute",
+      "fate": "release",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000029",
+      "duty": "king",
+      "fate": "release",
+      "token": "pawn"
+    },
+    {
+      "book": "book-000030",
+      "duty": "both",
+      "fate": "release",
+      "token": "pawn"
+    }
+  ],
+  "motion_sha256": "841db346b40b2e5f4885b42b0379077a2145cb662da0d9a4b706d6ade5c2ed02",
+  "captures": {
+    "rc2_old": {
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "checks": 282,
+      "completed": true,
+      "window": "(1280, 720)",
+      "render_target": "(1024.0, 576.0)",
+      "frame_totals": {
+        "fps": 238.337672550916,
+        "frames": 26922,
+        "max_ms": 145.969,
+        "median_ms": 4.164,
+        "p95_ms": 4.341,
+        "p99_ms": 4.479,
+        "sample_seconds": 112.957384
+      },
+      "failures": [],
+      "png_files": 75,
+      "over_50ms": [
+        {
+          "at_ms": 4354.314,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 59.631,
+          "pending_save": true,
+          "plies": 8,
+          "stage": "startup",
+          "to_phase": "battle"
+        },
+        {
+          "at_ms": 65079.106,
+          "busy": false,
+          "from_phase": "title",
+          "ms": 74.879,
+          "pending_save": false,
+          "plies": 0,
+          "stage": "casebook",
+          "to_phase": "battle"
+        },
+        {
+          "at_ms": 85859.689,
+          "busy": false,
+          "from_phase": "title",
+          "ms": 145.969,
+          "pending_save": false,
+          "plies": 13,
+          "stage": "casebook",
+          "to_phase": "lost_found"
+        }
+      ]
+    },
+    "rc2_courtesy": {
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "checks": 537,
+      "completed": true,
+      "window": "(1280, 720)",
+      "render_target": "(1024.0, 576.0)",
+      "frame_totals": {
+        "fps": 231.89267171407,
+        "frames": 10344,
+        "max_ms": 60.221,
+        "median_ms": 4.161,
+        "p95_ms": 4.415,
+        "p99_ms": 10.173,
+        "sample_seconds": 44.6068429999997
+      },
+      "failures": [],
+      "png_files": 57,
+      "over_50ms": [
+        {
+          "at_ms": 123.856,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 60.221,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 179.194,
+          "busy": false,
+          "from_phase": "opening",
+          "ms": 50.15,
+          "pending_save": false,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 6932.033,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 52.155,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_17",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 8132.142,
+          "busy": true,
+          "from_phase": "battle",
+          "ms": 53.715,
+          "pending_save": true,
+          "plies": 10,
+          "stage": "seat_17",
+          "to_phase": "battle"
+        }
+      ]
+    },
+    "rc2_play": {
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "checks": 503,
+      "completed": true,
+      "window": "(1920, 1080)",
+      "render_target": "(2304.0, 1296.0)",
+      "frame_totals": {
+        "fps": 233.816140522022,
+        "frames": 10289,
+        "max_ms": 82.499,
+        "median_ms": 4.163,
+        "p95_ms": 4.395,
+        "p99_ms": 8.234,
+        "sample_seconds": 44.0046610000002
+      },
+      "failures": [],
+      "png_files": 47,
+      "over_50ms": [
+        {
+          "at_ms": 30415.529,
+          "busy": false,
+          "from_phase": "seat_bridge",
+          "ms": 82.499,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_11",
+          "to_phase": "seat_intro"
+        },
+        {
+          "at_ms": 52477.063,
+          "busy": false,
+          "from_phase": "seat_bridge",
+          "ms": 59.317,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_17",
+          "to_phase": "seat_intro"
+        }
+      ]
+    }
+  }
+}

@@ -1,4 +1,23 @@
-# 0.5.0 · 至王崩止
+# 0.6.0 · 末席
+
+[开发进度](ROAD_TO_LAST_SEAT.md) · [构建复核](REBUILD.md) · [验收证据](evidence/v06/README.md) · [分支与谱面，含剧透](LAST_SEAT_SPOILERS.md)
+
+## 从哪儿看实现
+
+| 事项 | 入口 | 约定 |
+|---|---|---|
+| 全军攻域 | scripts/core/control_map.gd、scripts/view/tactics.gd、scenes/effects/coverage.tscn | 每次只铺一个阵营，格上显示来源。不能拿攻域并集代替合法应手，炮架、蹩腿、钉住、将军与王离开原格都要单算。 |
+| 自主试摆 | scripts/core/defence_report.gd、scripts/flow/seat_director.gd | 玩家选定一手后才枚举逃、挡、吃和特例。保留真局、牌、谱、债、局号、易位权。隐藏变招先给一句话，已知变招列明。 |
+| 局面 | scripts/core/seat_positions.gd、seat_history.gd、seat_rules*.gd、seat_opponent.gd | 新地形、牌、承诺、放置物和历史进入局面校验。卡牌和普通棋能同时参与应手搜索。见 tests/seat_rules_cards.gd、seat_counterplay.gd、seat_matrix.gd。 |
+| 桌面 | scripts/flow/seat_director.gd、seat_exchange.gd、seat_papers.gd、seat_coda.gd | 从读回的 supper 进入 06，地图及调查各选其一，17 清点本册。标题与重摆仍有单独入口。 |
+| 存档 | scripts/core/save_store.gd、royal_register.gd、seat_ledger.gd | schema 6。复制旧根可恢复的册，母册封印、五席首判和每一局的落款分开验证。分岔只继承之前真实发生的记录和代价。封卷还债另页登记。 |
+| 亲邀 | scripts/flow/seat_ferry.gd、scripts/core/seat_ledger.gd | 对应本册实际败局，递签并返程。见证官另立局号，结束恢复原盘。亲邀、附状和赴席分别过账。 |
+| 美术 | art/last_seat、scenes/SeatStage.tscn、scripts/view/seat_stage.gd、seat_gestures.gd | Blender 关键帧控制实物轨迹，Godot 运行时求腕指接触。机位与俯视保留独立控制。 |
+| 复验 | scripts/qa/seat_acceptance.gd、seat_art_review.gd、tools/seat_review.py、tests/probes | 包内实谱、隔离压力测试和纯画面回放分别记账。验收驱动和场景预览不能给玩家档发回执。 |
+
+首册封印只发普通卷资格，已存在的更早册不回填。封过续册才可从其已到过的正案另抄。旧版的五种值夜和 0.6 的五种结局是两层独立结果。右键取消试摆、重看旧谱或用私藏重下都不改变正册。新文案索引见 [TEXT.md](TEXT.md)。
+
+## 0.5.0 · 至王崩止 · 历史记录
 
 先看 [故事和分支](STORY_AND_IDEAS.md)、[文案索引](TEXT.md)、[离线重建](REBUILD.md) 和 [实测证据](evidence/v05/README.md)。下方历史记录只描述当时版本。
 

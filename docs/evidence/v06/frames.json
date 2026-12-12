@@ -1,0 +1,3150 @@
+{
+  "rc2": {
+    "perf1080": {
+      "passed": true,
+      "seconds": 133.728,
+      "exit_code": 0,
+      "checks": 238,
+      "exe_sha256": "8389513c39d341e096a4f8b8e65d90613d14041ed568931f12c451af2073029b",
+      "existing_pipeline_cache": false,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 125.659,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 61.159,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 33.658,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 58.312,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 71.305,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 75.765,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 81.789,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 238.43,
+      "frames": 29214,
+      "over50": 0,
+      "input_to_first_draw_ms": {
+        "p50": 4.309,
+        "p95": 5.582,
+        "max": 5.582
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1920, 1080)",
+      "render_target": "(2304.0, 1296.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": false,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 238.908685773358,
+          "frames": 4165,
+          "max_ms": 26.968,
+          "median_ms": 4.165,
+          "p95_ms": 4.373,
+          "p99_ms": 4.536,
+          "sample_seconds": 17.433439
+        },
+        "seat_07": {
+          "fps": 240.027610059314,
+          "frames": 2092,
+          "max_ms": 11.028,
+          "median_ms": 4.164,
+          "p95_ms": 4.352,
+          "p99_ms": 4.467,
+          "sample_seconds": 8.71566400000001
+        },
+        "seat_09": {
+          "fps": 239.478790449854,
+          "frames": 4323,
+          "max_ms": 28.334,
+          "median_ms": 4.166,
+          "p95_ms": 4.352,
+          "p99_ms": 4.462,
+          "sample_seconds": 18.051703
+        },
+        "seat_10": {
+          "fps": 238.833658478466,
+          "frames": 2614,
+          "max_ms": 28.053,
+          "median_ms": 4.167,
+          "p95_ms": 4.583,
+          "p99_ms": 5.322,
+          "sample_seconds": 10.944856
+        },
+        "seat_11": {
+          "fps": 238.859089911428,
+          "frames": 2022,
+          "max_ms": 36.05,
+          "median_ms": 4.167,
+          "p95_ms": 4.363,
+          "p99_ms": 4.52,
+          "sample_seconds": 8.46524200000001
+        },
+        "seat_13": {
+          "fps": 239.119392738495,
+          "frames": 2303,
+          "max_ms": 28.256,
+          "median_ms": 4.165,
+          "p95_ms": 4.361,
+          "p99_ms": 4.741,
+          "sample_seconds": 9.63117200000002
+        },
+        "seat_14": {
+          "fps": 239.328923085077,
+          "frames": 4146,
+          "max_ms": 27.66,
+          "median_ms": 4.166,
+          "p95_ms": 4.448,
+          "p99_ms": 5.088,
+          "sample_seconds": 17.3234389999999
+        },
+        "seat_15": {
+          "fps": 239.7932542785,
+          "frames": 3875,
+          "max_ms": 16.09,
+          "median_ms": 4.167,
+          "p95_ms": 4.341,
+          "p99_ms": 4.463,
+          "sample_seconds": 16.159754
+        },
+        "seat_16": {
+          "fps": 238.933504781557,
+          "frames": 1986,
+          "max_ms": 32.208,
+          "median_ms": 4.165,
+          "p95_ms": 4.367,
+          "p99_ms": 4.533,
+          "sample_seconds": 8.311936
+        },
+        "seat_17": {
+          "fps": 231.576279278181,
+          "frames": 1153,
+          "max_ms": 46.597,
+          "median_ms": 4.169,
+          "p95_ms": 4.375,
+          "p99_ms": 7.643,
+          "sample_seconds": 4.97892099999999
+        },
+        "startup": {
+          "fps": 213.330398545047,
+          "frames": 535,
+          "max_ms": 46.631,
+          "median_ms": 4.165,
+          "p95_ms": 4.837,
+          "p99_ms": 25.654,
+          "sample_seconds": 2.507847
+        }
+      },
+      "startup": {
+        "first_visible_ms": 1762.824,
+        "ms": 5512.327,
+        "phases": [
+          {
+            "ms": 1105.936,
+            "world": "hall"
+          },
+          {
+            "ms": 1615.792,
+            "world": "ink"
+          },
+          {
+            "ms": 942.981,
+            "world": "death"
+          },
+          {
+            "ms": 54.416,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 238.434971415757,
+        "frames": 29214,
+        "max_ms": 46.631,
+        "median_ms": 4.166,
+        "p95_ms": 4.38,
+        "p99_ms": 4.83,
+        "sample_seconds": 122.523973
+      },
+      "over_50ms": [],
+      "moves": [
+        {
+          "apply_ms": 1.581,
+          "code": "B@e5",
+          "first_draw_ms": 4.499,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 0.979,
+          "code": "c4b6",
+          "first_draw_ms": 2.604,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 2.255,
+          "code": "a4g5",
+          "first_draw_ms": 3.965,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 2.423,
+          "code": "g3d6",
+          "first_draw_ms": 5.313,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.012,
+          "code": "d6b4",
+          "first_draw_ms": 2.522,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.391,
+          "code": "e8e2",
+          "first_draw_ms": 5.256,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.199,
+          "code": "b4d2",
+          "first_draw_ms": 4.309,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.057,
+          "code": "f6f7",
+          "first_draw_ms": 4.312,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 1.886,
+          "code": "g2g7",
+          "first_draw_ms": 4.508,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.835,
+          "code": "e8e1",
+          "first_draw_ms": 2.611,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 2.42,
+          "code": "e4e5",
+          "first_draw_ms": 4.932,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.643,
+          "code": "f7h6",
+          "first_draw_ms": 4.616,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.521,
+          "code": "e5e2",
+          "first_draw_ms": 5.352,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 3.299,
+          "code": "+bun@e5",
+          "first_draw_ms": 5.582,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 2.127,
+          "code": "h3g4",
+          "first_draw_ms": 3.771,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.61,
+          "code": "a6h6",
+          "first_draw_ms": 3.555,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 0.968,
+          "code": "f4g6",
+          "first_draw_ms": 2.475,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.19,
+          "code": "e8g8",
+          "first_draw_ms": 2.599,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 1.746,
+          "code": "h4h2",
+          "first_draw_ms": 3.651,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "perf720": {
+      "passed": true,
+      "seconds": 41.512,
+      "exit_code": 0,
+      "checks": 239,
+      "exe_sha256": "8389513c39d341e096a4f8b8e65d90613d14041ed568931f12c451af2073029b",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 135.033,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 58.894,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 32.797,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 60.971,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 67.075,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 75.486,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 77.22,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 234.96,
+      "frames": 8797,
+      "over50": 1,
+      "input_to_first_draw_ms": {
+        "p50": 3.956,
+        "p95": 7.027,
+        "max": 7.027
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1280, 720)",
+      "render_target": "(1024.0, 576.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": true,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 236.848092414653,
+          "frames": 1446,
+          "max_ms": 34.417,
+          "median_ms": 4.163,
+          "p95_ms": 4.356,
+          "p99_ms": 4.805,
+          "sample_seconds": 6.105179
+        },
+        "seat_07": {
+          "fps": 239.590949794144,
+          "frames": 560,
+          "max_ms": 13.521,
+          "median_ms": 4.166,
+          "p95_ms": 4.374,
+          "p99_ms": 8.001,
+          "sample_seconds": 2.337317
+        },
+        "seat_09": {
+          "fps": 237.960922767841,
+          "frames": 1152,
+          "max_ms": 26.062,
+          "median_ms": 4.166,
+          "p95_ms": 4.377,
+          "p99_ms": 5.864,
+          "sample_seconds": 4.84113099999999
+        },
+        "seat_10": {
+          "fps": 236.077557166145,
+          "frames": 664,
+          "max_ms": 24.513,
+          "median_ms": 4.163,
+          "p95_ms": 4.382,
+          "p99_ms": 8.866,
+          "sample_seconds": 2.812635
+        },
+        "seat_11": {
+          "fps": 236.192541746385,
+          "frames": 548,
+          "max_ms": 39.457,
+          "median_ms": 4.167,
+          "p95_ms": 4.406,
+          "p99_ms": 4.693,
+          "sample_seconds": 2.320141
+        },
+        "seat_13": {
+          "fps": 236.742948864262,
+          "frames": 641,
+          "max_ms": 25.658,
+          "median_ms": 4.157,
+          "p95_ms": 4.431,
+          "p99_ms": 8.523,
+          "sample_seconds": 2.707578
+        },
+        "seat_14": {
+          "fps": 238.007815793709,
+          "frames": 1417,
+          "max_ms": 29.468,
+          "median_ms": 4.163,
+          "p95_ms": 4.386,
+          "p99_ms": 4.879,
+          "sample_seconds": 5.95358599999999
+        },
+        "seat_15": {
+          "fps": 239.600432779702,
+          "frames": 1055,
+          "max_ms": 15.534,
+          "median_ms": 4.165,
+          "p95_ms": 4.373,
+          "p99_ms": 4.602,
+          "sample_seconds": 4.40316399999999
+        },
+        "seat_16": {
+          "fps": 235.853043761872,
+          "frames": 572,
+          "max_ms": 32.072,
+          "median_ms": 4.163,
+          "p95_ms": 4.403,
+          "p99_ms": 5.407,
+          "sample_seconds": 2.425239
+        },
+        "seat_17": {
+          "fps": 201.307017084938,
+          "frames": 177,
+          "max_ms": 48.003,
+          "median_ms": 4.121,
+          "p95_ms": 8.965,
+          "p99_ms": 33.232,
+          "sample_seconds": 0.879254
+        },
+        "startup": {
+          "fps": 212.788875020997,
+          "frames": 565,
+          "max_ms": 50.424,
+          "median_ms": 4.16,
+          "p95_ms": 4.879,
+          "p99_ms": 27.9,
+          "sample_seconds": 2.655214
+        }
+      },
+      "startup": {
+        "first_visible_ms": 325.149,
+        "ms": 714.593,
+        "phases": [
+          {
+            "ms": 107.727,
+            "world": "hall"
+          },
+          {
+            "ms": 115.648,
+            "world": "ink"
+          },
+          {
+            "ms": 84.42,
+            "world": "death"
+          },
+          {
+            "ms": 50.874,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 234.959858108498,
+        "frames": 8797,
+        "max_ms": 50.424,
+        "median_ms": 4.163,
+        "p95_ms": 4.39,
+        "p99_ms": 7.619,
+        "sample_seconds": 37.4404379999999
+      },
+      "over_50ms": [
+        {
+          "at_ms": 109.864,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 50.424,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening",
+          "interval": "transition"
+        }
+      ],
+      "moves": [
+        {
+          "apply_ms": 1.716,
+          "code": "B@e5",
+          "first_draw_ms": 4.717,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 1.203,
+          "code": "c4b6",
+          "first_draw_ms": 2.564,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 3.047,
+          "code": "a4g5",
+          "first_draw_ms": 5.096,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 1.166,
+          "code": "g3d6",
+          "first_draw_ms": 2.609,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.027,
+          "code": "d6b4",
+          "first_draw_ms": 2.64,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.365,
+          "code": "e8e2",
+          "first_draw_ms": 5.343,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.925,
+          "code": "b4d2",
+          "first_draw_ms": 3.956,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.246,
+          "code": "f6f7",
+          "first_draw_ms": 4.116,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 2.473,
+          "code": "g2g7",
+          "first_draw_ms": 4.878,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.874,
+          "code": "e8e1",
+          "first_draw_ms": 2.404,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 3.386,
+          "code": "e4e5",
+          "first_draw_ms": 7.027,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 1.366,
+          "code": "f7h6",
+          "first_draw_ms": 2.857,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.266,
+          "code": "e5e2",
+          "first_draw_ms": 4.314,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.639,
+          "code": "+bun@e5",
+          "first_draw_ms": 4.778,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 2.165,
+          "code": "h3g4",
+          "first_draw_ms": 3.958,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.322,
+          "code": "a6h6",
+          "first_draw_ms": 3.099,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.225,
+          "code": "f4g6",
+          "first_draw_ms": 3.044,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.26,
+          "code": "e8g8",
+          "first_draw_ms": 2.897,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 1.698,
+          "code": "h4h2",
+          "first_draw_ms": 3.436,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "perf1440": {
+      "passed": true,
+      "seconds": 41.948,
+      "exit_code": 0,
+      "checks": 239,
+      "exe_sha256": "8389513c39d341e096a4f8b8e65d90613d14041ed568931f12c451af2073029b",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 141.495,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 60.756,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 35.077,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 62.245,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 69.114,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 75.193,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 83.131,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 232.72,
+      "frames": 8778,
+      "over50": 1,
+      "input_to_first_draw_ms": {
+        "p50": 3.997,
+        "p95": 6.781,
+        "max": 6.781
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(2560, 1440)",
+      "render_target": "(4096.0, 2304.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": true,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 233.969951783551,
+          "frames": 1431,
+          "max_ms": 32.055,
+          "median_ms": 4.16,
+          "p95_ms": 4.411,
+          "p99_ms": 6.886,
+          "sample_seconds": 6.11617000000001
+        },
+        "seat_07": {
+          "fps": 237.889051284772,
+          "frames": 556,
+          "max_ms": 13.951,
+          "median_ms": 4.165,
+          "p95_ms": 4.433,
+          "p99_ms": 6.859,
+          "sample_seconds": 2.337224
+        },
+        "seat_09": {
+          "fps": 237.399840579695,
+          "frames": 1166,
+          "max_ms": 24.715,
+          "median_ms": 4.158,
+          "p95_ms": 4.401,
+          "p99_ms": 6.683,
+          "sample_seconds": 4.911545
+        },
+        "seat_10": {
+          "fps": 233.310749600114,
+          "frames": 666,
+          "max_ms": 26.006,
+          "median_ms": 4.163,
+          "p95_ms": 4.454,
+          "p99_ms": 11.377,
+          "sample_seconds": 2.854562
+        },
+        "seat_11": {
+          "fps": 235.373521973891,
+          "frames": 551,
+          "max_ms": 36.446,
+          "median_ms": 4.166,
+          "p95_ms": 4.408,
+          "p99_ms": 5.332,
+          "sample_seconds": 2.34096
+        },
+        "seat_13": {
+          "fps": 234.19555658828,
+          "frames": 639,
+          "max_ms": 24.043,
+          "median_ms": 4.165,
+          "p95_ms": 4.434,
+          "p99_ms": 10.329,
+          "sample_seconds": 2.728489
+        },
+        "seat_14": {
+          "fps": 237.194267621328,
+          "frames": 1419,
+          "max_ms": 30.547,
+          "median_ms": 4.165,
+          "p95_ms": 4.366,
+          "p99_ms": 5.254,
+          "sample_seconds": 5.982438
+        },
+        "seat_15": {
+          "fps": 239.376692219143,
+          "frames": 1052,
+          "max_ms": 17.329,
+          "median_ms": 4.165,
+          "p95_ms": 4.367,
+          "p99_ms": 4.727,
+          "sample_seconds": 4.394747
+        },
+        "seat_16": {
+          "fps": 233.468334235861,
+          "frames": 576,
+          "max_ms": 30.854,
+          "median_ms": 4.168,
+          "p95_ms": 4.396,
+          "p99_ms": 8.402,
+          "sample_seconds": 2.467144
+        },
+        "seat_17": {
+          "fps": 188.308952947797,
+          "frames": 173,
+          "max_ms": 46.903,
+          "median_ms": 4.15,
+          "p95_ms": 10.017,
+          "p99_ms": 39.546,
+          "sample_seconds": 0.918703
+        },
+        "startup": {
+          "fps": 205.821023436604,
+          "frames": 549,
+          "max_ms": 54.12,
+          "median_ms": 4.161,
+          "p95_ms": 5.886,
+          "p99_ms": 27.457,
+          "sample_seconds": 2.667366
+        }
+      },
+      "startup": {
+        "first_visible_ms": 349.062,
+        "ms": 816.454,
+        "phases": [
+          {
+            "ms": 133.796,
+            "world": "hall"
+          },
+          {
+            "ms": 127.174,
+            "world": "ink"
+          },
+          {
+            "ms": 100.205,
+            "world": "death"
+          },
+          {
+            "ms": 70.628,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 232.718762795159,
+        "frames": 8778,
+        "max_ms": 54.12,
+        "median_ms": 4.163,
+        "p95_ms": 4.418,
+        "p99_ms": 8.112,
+        "sample_seconds": 37.7193479999997
+      },
+      "over_50ms": [
+        {
+          "at_ms": 126.661,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 54.12,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening",
+          "interval": "transition"
+        }
+      ],
+      "moves": [
+        {
+          "apply_ms": 2.16,
+          "code": "B@e5",
+          "first_draw_ms": 5.214,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 0.952,
+          "code": "c4b6",
+          "first_draw_ms": 2.533,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 3.408,
+          "code": "a4g5",
+          "first_draw_ms": 5.887,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 2.222,
+          "code": "g3d6",
+          "first_draw_ms": 4.777,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 0.996,
+          "code": "d6b4",
+          "first_draw_ms": 2.771,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.87,
+          "code": "e8e2",
+          "first_draw_ms": 4.371,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.867,
+          "code": "b4d2",
+          "first_draw_ms": 3.997,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.267,
+          "code": "f6f7",
+          "first_draw_ms": 2.504,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 3.355,
+          "code": "g2g7",
+          "first_draw_ms": 6.781,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.874,
+          "code": "e8e1",
+          "first_draw_ms": 2.358,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 2.761,
+          "code": "e4e5",
+          "first_draw_ms": 5.37,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.635,
+          "code": "f7h6",
+          "first_draw_ms": 5.185,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.637,
+          "code": "e5e2",
+          "first_draw_ms": 4.947,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.788,
+          "code": "+bun@e5",
+          "first_draw_ms": 4.938,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 2.222,
+          "code": "h3g4",
+          "first_draw_ms": 3.85,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.013,
+          "code": "a6h6",
+          "first_draw_ms": 2.556,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.033,
+          "code": "f4g6",
+          "first_draw_ms": 2.78,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.461,
+          "code": "e8g8",
+          "first_draw_ms": 3.044,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 1.647,
+          "code": "h4h2",
+          "first_draw_ms": 3.276,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "perf1080hot": {
+      "passed": true,
+      "seconds": 127.968,
+      "exit_code": 0,
+      "checks": 238,
+      "exe_sha256": "8389513c39d341e096a4f8b8e65d90613d14041ed568931f12c451af2073029b",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 127.419,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 59.711,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 33.348,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 61.024,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 67.815,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 75.833,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 77.067,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 238.51,
+      "frames": 29221,
+      "over50": 0,
+      "input_to_first_draw_ms": {
+        "p50": 3.98,
+        "p95": 5.633,
+        "max": 5.633
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1920, 1080)",
+      "render_target": "(2304.0, 1296.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": false,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 238.903355017612,
+          "frames": 4165,
+          "max_ms": 27.459,
+          "median_ms": 4.167,
+          "p95_ms": 4.373,
+          "p99_ms": 4.487,
+          "sample_seconds": 17.4338280000001
+        },
+        "seat_07": {
+          "fps": 240.030021562487,
+          "frames": 2089,
+          "max_ms": 9.342,
+          "median_ms": 4.168,
+          "p95_ms": 4.338,
+          "p99_ms": 4.472,
+          "sample_seconds": 8.70307799999999
+        },
+        "seat_09": {
+          "fps": 239.588743509798,
+          "frames": 4321,
+          "max_ms": 25.808,
+          "median_ms": 4.165,
+          "p95_ms": 4.338,
+          "p99_ms": 4.461,
+          "sample_seconds": 18.035071
+        },
+        "seat_10": {
+          "fps": 239.105324297665,
+          "frames": 2619,
+          "max_ms": 27.239,
+          "median_ms": 4.165,
+          "p95_ms": 4.348,
+          "p99_ms": 4.513,
+          "sample_seconds": 10.953332
+        },
+        "seat_11": {
+          "fps": 238.983633041929,
+          "frames": 2026,
+          "max_ms": 37.223,
+          "median_ms": 4.167,
+          "p95_ms": 4.345,
+          "p99_ms": 4.487,
+          "sample_seconds": 8.477568
+        },
+        "seat_13": {
+          "fps": 239.106531339487,
+          "frames": 2307,
+          "max_ms": 25.617,
+          "median_ms": 4.165,
+          "p95_ms": 4.349,
+          "p99_ms": 4.519,
+          "sample_seconds": 9.64841900000001
+        },
+        "seat_14": {
+          "fps": 239.280126288208,
+          "frames": 4147,
+          "max_ms": 26.898,
+          "median_ms": 4.164,
+          "p95_ms": 4.37,
+          "p99_ms": 4.552,
+          "sample_seconds": 17.331151
+        },
+        "seat_15": {
+          "fps": 239.73018006132,
+          "frames": 3873,
+          "max_ms": 22.003,
+          "median_ms": 4.165,
+          "p95_ms": 4.344,
+          "p99_ms": 4.452,
+          "sample_seconds": 16.155663
+        },
+        "seat_16": {
+          "fps": 239.053291189659,
+          "frames": 1986,
+          "max_ms": 31.729,
+          "median_ms": 4.163,
+          "p95_ms": 4.37,
+          "p99_ms": 4.488,
+          "sample_seconds": 8.30777099999999
+        },
+        "seat_17": {
+          "fps": 232.14042759863,
+          "frames": 1150,
+          "max_ms": 46.252,
+          "median_ms": 4.16,
+          "p95_ms": 4.375,
+          "p99_ms": 7.572,
+          "sample_seconds": 4.953898
+        },
+        "startup": {
+          "fps": 214.110008767367,
+          "frames": 538,
+          "max_ms": 45.228,
+          "median_ms": 4.156,
+          "p95_ms": 4.923,
+          "p99_ms": 25.131,
+          "sample_seconds": 2.512727
+        }
+      },
+      "startup": {
+        "first_visible_ms": 315.241,
+        "ms": 717.031,
+        "phases": [
+          {
+            "ms": 118.327,
+            "world": "hall"
+          },
+          {
+            "ms": 117.251,
+            "world": "ink"
+          },
+          {
+            "ms": 80.282,
+            "world": "death"
+          },
+          {
+            "ms": 52.287,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 238.51442562117,
+        "frames": 29221,
+        "max_ms": 46.252,
+        "median_ms": 4.165,
+        "p95_ms": 4.358,
+        "p99_ms": 4.516,
+        "sample_seconds": 122.512506
+      },
+      "over_50ms": [],
+      "moves": [
+        {
+          "apply_ms": 1.841,
+          "code": "B@e5",
+          "first_draw_ms": 4.588,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 0.96,
+          "code": "c4b6",
+          "first_draw_ms": 2.606,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 2.179,
+          "code": "a4g5",
+          "first_draw_ms": 4.027,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 1.487,
+          "code": "g3d6",
+          "first_draw_ms": 3.09,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 0.977,
+          "code": "d6b4",
+          "first_draw_ms": 2.557,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.601,
+          "code": "e8e2",
+          "first_draw_ms": 3.448,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.935,
+          "code": "b4d2",
+          "first_draw_ms": 3.98,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.09,
+          "code": "f6f7",
+          "first_draw_ms": 4.108,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 1.85,
+          "code": "g2g7",
+          "first_draw_ms": 4.296,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.852,
+          "code": "e8e1",
+          "first_draw_ms": 2.532,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 2.801,
+          "code": "e4e5",
+          "first_draw_ms": 5.404,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.884,
+          "code": "f7h6",
+          "first_draw_ms": 5.633,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 1.921,
+          "code": "e5e2",
+          "first_draw_ms": 3.673,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.753,
+          "code": "+bun@e5",
+          "first_draw_ms": 4.918,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 2.331,
+          "code": "h3g4",
+          "first_draw_ms": 4.316,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.088,
+          "code": "a6h6",
+          "first_draw_ms": 2.719,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.305,
+          "code": "f4g6",
+          "first_draw_ms": 2.954,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.285,
+          "code": "e8g8",
+          "first_draw_ms": 2.837,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 2.399,
+          "code": "h4h2",
+          "first_draw_ms": 4.466,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "counter": {
+      "passed": true,
+      "seconds": 86.256,
+      "exit_code": 0,
+      "checks": 146,
+      "exe_sha256": "8389513c39d341e096a4f8b8e65d90613d14041ed568931f12c451af2073029b",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 59.974,
+          "resume": "death_intro",
+          "stage": "true_loss"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 58.895,
+          "resume": "departure",
+          "stage": "true_loss"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 161.871,
+          "resume": "battle",
+          "stage": "casebook"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 457.52,
+          "resume": "lost_found",
+          "stage": "casebook"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 36.191,
+          "resume": "supper",
+          "stage": "supper"
+        }
+      ],
+      "fps": 237.21,
+      "frames": 19527,
+      "over50": 3,
+      "input_to_first_draw_ms": {
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1280, 720)",
+      "render_target": "(1024.0, 576.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": false,
+      "mode": "counter",
+      "phase_samples": {
+        "casebook": {
+          "fps": 238.273511889543,
+          "frames": 14277,
+          "max_ms": 144.249,
+          "median_ms": 4.165,
+          "p95_ms": 4.347,
+          "p99_ms": 4.449,
+          "sample_seconds": 59.918536
+        },
+        "startup": {
+          "fps": 232.332294320007,
+          "frames": 1595,
+          "max_ms": 67.532,
+          "median_ms": 4.165,
+          "p95_ms": 4.38,
+          "p99_ms": 4.864,
+          "sample_seconds": 6.865167
+        },
+        "supper": {
+          "fps": 102.205364646029,
+          "frames": 9,
+          "max_ms": 25.563,
+          "median_ms": 3.825,
+          "p95_ms": 25.563,
+          "p99_ms": 25.563,
+          "sample_seconds": 0.088058
+        },
+        "true_loss": {
+          "fps": 236.022145169414,
+          "frames": 3646,
+          "max_ms": 44.983,
+          "median_ms": 4.167,
+          "p95_ms": 4.36,
+          "p99_ms": 4.576,
+          "sample_seconds": 15.447703
+        }
+      },
+      "startup": {
+        "first_visible_ms": 311.843,
+        "ms": 691.889,
+        "phases": [
+          {
+            "ms": 101.723,
+            "world": "hall"
+          },
+          {
+            "ms": 121.467,
+            "world": "ink"
+          },
+          {
+            "ms": 81.533,
+            "world": "death"
+          },
+          {
+            "ms": 45.668,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 237.209999326527,
+        "frames": 19527,
+        "max_ms": 144.249,
+        "median_ms": 4.165,
+        "p95_ms": 4.351,
+        "p99_ms": 4.476,
+        "sample_seconds": 82.3194639999998
+      },
+      "over_50ms": [
+        {
+          "at_ms": 3174.974,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 67.532,
+          "pending_save": true,
+          "plies": 8,
+          "stage": "startup",
+          "to_phase": "battle",
+          "interval": "transition"
+        },
+        {
+          "at_ms": 61428.211,
+          "busy": false,
+          "from_phase": "title",
+          "ms": 73.636,
+          "pending_save": false,
+          "plies": 0,
+          "stage": "casebook",
+          "to_phase": "battle",
+          "interval": "transition"
+        },
+        {
+          "at_ms": 82142.066,
+          "busy": false,
+          "from_phase": "title",
+          "ms": 144.249,
+          "pending_save": false,
+          "plies": 13,
+          "stage": "casebook",
+          "to_phase": "lost_found",
+          "interval": "transition"
+        }
+      ],
+      "moves": []
+    },
+    "old": {
+      "over_50ms": [
+        {
+          "at_ms": 4354.314,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 59.631,
+          "pending_save": true,
+          "plies": 8,
+          "stage": "startup",
+          "to_phase": "battle"
+        },
+        {
+          "at_ms": 65079.106,
+          "busy": false,
+          "from_phase": "title",
+          "ms": 74.879,
+          "pending_save": false,
+          "plies": 0,
+          "stage": "casebook",
+          "to_phase": "battle"
+        },
+        {
+          "at_ms": 85859.689,
+          "busy": false,
+          "from_phase": "title",
+          "ms": 145.969,
+          "pending_save": false,
+          "plies": 13,
+          "stage": "casebook",
+          "to_phase": "lost_found"
+        }
+      ],
+      "window": "(1280, 720)",
+      "scope": "Screenshots. Concurrent CPU work. Diagnostic only."
+    },
+    "play": {
+      "over_50ms": [
+        {
+          "at_ms": 30415.529,
+          "busy": false,
+          "from_phase": "seat_bridge",
+          "ms": 82.499,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_11",
+          "to_phase": "seat_intro"
+        },
+        {
+          "at_ms": 52477.063,
+          "busy": false,
+          "from_phase": "seat_bridge",
+          "ms": 59.317,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_17",
+          "to_phase": "seat_intro"
+        }
+      ],
+      "window": "(1920, 1080)",
+      "scope": "Screenshots. Concurrent CPU work. Diagnostic only."
+    },
+    "courtesy": {
+      "over_50ms": [
+        {
+          "at_ms": 123.856,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 60.221,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 179.194,
+          "busy": false,
+          "from_phase": "opening",
+          "ms": 50.15,
+          "pending_save": false,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 6932.033,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 52.155,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_17",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 8132.142,
+          "busy": true,
+          "from_phase": "battle",
+          "ms": 53.715,
+          "pending_save": true,
+          "plies": 10,
+          "stage": "seat_17",
+          "to_phase": "battle"
+        }
+      ],
+      "window": "(1280, 720)",
+      "scope": "Screenshots. Concurrent CPU work. Diagnostic only."
+    }
+  },
+  "rc3": {
+    "perf1080": {
+      "passed": true,
+      "seconds": 133.883,
+      "exit_code": 0,
+      "checks": 238,
+      "exe_sha256": "61e97101d26eb118ef7b3502cbd546a9aa125922d1dc7010cf1cd5a7eb546946",
+      "existing_pipeline_cache": false,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 126.267,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 59.942,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 33.412,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 58.506,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 69.986,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 74.14,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 76.271,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 238.42,
+      "frames": 29212,
+      "over50": 0,
+      "input_to_first_draw_ms": {
+        "p50": 4.172,
+        "p95": 6.064,
+        "max": 6.064
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1920, 1080)",
+      "render_target": "(2304.0, 1296.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": false,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 238.860046307307,
+          "frames": 4165,
+          "max_ms": 28.457,
+          "median_ms": 4.167,
+          "p95_ms": 4.403,
+          "p99_ms": 4.567,
+          "sample_seconds": 17.436989
+        },
+        "seat_07": {
+          "fps": 240.036315947829,
+          "frames": 2095,
+          "max_ms": 10.505,
+          "median_ms": 4.168,
+          "p95_ms": 4.351,
+          "p99_ms": 4.435,
+          "sample_seconds": 8.727846
+        },
+        "seat_09": {
+          "fps": 239.479956020255,
+          "frames": 4327,
+          "max_ms": 28.247,
+          "median_ms": 4.167,
+          "p95_ms": 4.357,
+          "p99_ms": 4.493,
+          "sample_seconds": 18.0683180000001
+        },
+        "seat_10": {
+          "fps": 238.833595403314,
+          "frames": 2621,
+          "max_ms": 25.19,
+          "median_ms": 4.166,
+          "p95_ms": 4.356,
+          "p99_ms": 4.521,
+          "sample_seconds": 10.974168
+        },
+        "seat_11": {
+          "fps": 238.986235502751,
+          "frames": 2024,
+          "max_ms": 35.256,
+          "median_ms": 4.168,
+          "p95_ms": 4.357,
+          "p99_ms": 4.478,
+          "sample_seconds": 8.469107
+        },
+        "seat_13": {
+          "fps": 239.10017010862,
+          "frames": 2305,
+          "max_ms": 24.594,
+          "median_ms": 4.164,
+          "p95_ms": 4.349,
+          "p99_ms": 4.499,
+          "sample_seconds": 9.64031099999998
+        },
+        "seat_14": {
+          "fps": 239.221181249376,
+          "frames": 4145,
+          "max_ms": 27.538,
+          "median_ms": 4.165,
+          "p95_ms": 4.344,
+          "p99_ms": 4.487,
+          "sample_seconds": 17.327061
+        },
+        "seat_15": {
+          "fps": 239.799336113619,
+          "frames": 3874,
+          "max_ms": 20.238,
+          "median_ms": 4.165,
+          "p95_ms": 4.345,
+          "p99_ms": 4.487,
+          "sample_seconds": 16.155174
+        },
+        "seat_16": {
+          "fps": 238.794455928595,
+          "frames": 1986,
+          "max_ms": 32.287,
+          "median_ms": 4.163,
+          "p95_ms": 4.371,
+          "p99_ms": 4.889,
+          "sample_seconds": 8.31677600000002
+        },
+        "seat_17": {
+          "fps": 231.925589528134,
+          "frames": 1146,
+          "max_ms": 44.945,
+          "median_ms": 4.162,
+          "p95_ms": 4.389,
+          "p99_ms": 7.77,
+          "sample_seconds": 4.94124000000001
+        },
+        "startup": {
+          "fps": 212.307601300911,
+          "frames": 524,
+          "max_ms": 45.366,
+          "median_ms": 4.166,
+          "p95_ms": 5.136,
+          "p99_ms": 25.442,
+          "sample_seconds": 2.468117
+        }
+      },
+      "startup": {
+        "first_visible_ms": 1861.313,
+        "ms": 5650.655,
+        "phases": [
+          {
+            "ms": 1140.871,
+            "world": "hall"
+          },
+          {
+            "ms": 1649.386,
+            "world": "ink"
+          },
+          {
+            "ms": 912.978,
+            "world": "death"
+          },
+          {
+            "ms": 55.395,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 238.416441456362,
+        "frames": 29212,
+        "max_ms": 45.366,
+        "median_ms": 4.166,
+        "p95_ms": 4.363,
+        "p99_ms": 4.542,
+        "sample_seconds": 122.525107
+      },
+      "over_50ms": [],
+      "moves": [
+        {
+          "apply_ms": 1.65,
+          "code": "B@e5",
+          "first_draw_ms": 4.375,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 0.949,
+          "code": "c4b6",
+          "first_draw_ms": 2.582,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 1.98,
+          "code": "a4g5",
+          "first_draw_ms": 3.81,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 1.271,
+          "code": "g3d6",
+          "first_draw_ms": 2.923,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.364,
+          "code": "d6b4",
+          "first_draw_ms": 2.972,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.94,
+          "code": "e8e2",
+          "first_draw_ms": 4.172,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.986,
+          "code": "b4d2",
+          "first_draw_ms": 4.12,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.962,
+          "code": "f6f7",
+          "first_draw_ms": 4.617,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 2.302,
+          "code": "g2g7",
+          "first_draw_ms": 5.178,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.748,
+          "code": "e8e1",
+          "first_draw_ms": 2.524,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 1.879,
+          "code": "e4e5",
+          "first_draw_ms": 4.047,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.331,
+          "code": "f7h6",
+          "first_draw_ms": 4.365,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.494,
+          "code": "e5e2",
+          "first_draw_ms": 4.739,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.822,
+          "code": "+bun@e5",
+          "first_draw_ms": 5.007,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 2.163,
+          "code": "h3g4",
+          "first_draw_ms": 4.224,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.92,
+          "code": "a6h6",
+          "first_draw_ms": 4.523,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.848,
+          "code": "f4g6",
+          "first_draw_ms": 3.977,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.268,
+          "code": "e8g8",
+          "first_draw_ms": 2.936,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 3.198,
+          "code": "h4h2",
+          "first_draw_ms": 6.064,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "perf720": {
+      "passed": true,
+      "seconds": 41.595,
+      "exit_code": 0,
+      "checks": 239,
+      "exe_sha256": "61e97101d26eb118ef7b3502cbd546a9aa125922d1dc7010cf1cd5a7eb546946",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 138.349,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 59.964,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 33.418,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 60.789,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 71.112,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 71.416,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 77.27,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 235.09,
+      "frames": 8803,
+      "over50": 1,
+      "input_to_first_draw_ms": {
+        "p50": 3.322,
+        "p95": 5.304,
+        "max": 5.304
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1280, 720)",
+      "render_target": "(1024.0, 576.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": true,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 236.822240239717,
+          "frames": 1440,
+          "max_ms": 29.765,
+          "median_ms": 4.168,
+          "p95_ms": 4.357,
+          "p99_ms": 5.593,
+          "sample_seconds": 6.08051
+        },
+        "seat_07": {
+          "fps": 240.032686039413,
+          "frames": 554,
+          "max_ms": 8.337,
+          "median_ms": 4.165,
+          "p95_ms": 4.388,
+          "p99_ms": 5.538,
+          "sample_seconds": 2.308019
+        },
+        "seat_09": {
+          "fps": 237.98712862385,
+          "frames": 1162,
+          "max_ms": 25.941,
+          "median_ms": 4.16,
+          "p95_ms": 4.378,
+          "p99_ms": 7.037,
+          "sample_seconds": 4.88261700000001
+        },
+        "seat_10": {
+          "fps": 236.067478980915,
+          "frames": 663,
+          "max_ms": 27.989,
+          "median_ms": 4.158,
+          "p95_ms": 4.388,
+          "p99_ms": 8.01,
+          "sample_seconds": 2.808519
+        },
+        "seat_11": {
+          "fps": 236.217603141566,
+          "frames": 551,
+          "max_ms": 37.821,
+          "median_ms": 4.162,
+          "p95_ms": 4.364,
+          "p99_ms": 4.621,
+          "sample_seconds": 2.332595
+        },
+        "seat_13": {
+          "fps": 237.259783795157,
+          "frames": 636,
+          "max_ms": 24.394,
+          "median_ms": 4.16,
+          "p95_ms": 4.42,
+          "p99_ms": 8.456,
+          "sample_seconds": 2.680606
+        },
+        "seat_14": {
+          "fps": 238.091437529562,
+          "frames": 1417,
+          "max_ms": 28.681,
+          "median_ms": 4.164,
+          "p95_ms": 4.368,
+          "p99_ms": 4.856,
+          "sample_seconds": 5.951495
+        },
+        "seat_15": {
+          "fps": 238.8894435431,
+          "frames": 1060,
+          "max_ms": 22.575,
+          "median_ms": 4.164,
+          "p95_ms": 4.373,
+          "p99_ms": 5.188,
+          "sample_seconds": 4.437199
+        },
+        "seat_16": {
+          "fps": 235.569817668144,
+          "frames": 577,
+          "max_ms": 35.279,
+          "median_ms": 4.167,
+          "p95_ms": 4.395,
+          "p99_ms": 7.415,
+          "sample_seconds": 2.44938
+        },
+        "seat_17": {
+          "fps": 200.902569142054,
+          "frames": 175,
+          "max_ms": 45.203,
+          "median_ms": 4.139,
+          "p95_ms": 11.576,
+          "p99_ms": 33.135,
+          "sample_seconds": 0.871069
+        },
+        "startup": {
+          "fps": 214.953497384228,
+          "frames": 568,
+          "max_ms": 50.313,
+          "median_ms": 4.157,
+          "p95_ms": 5.011,
+          "p99_ms": 26.28,
+          "sample_seconds": 2.642432
+        }
+      },
+      "startup": {
+        "first_visible_ms": 334.705,
+        "ms": 756.349,
+        "phases": [
+          {
+            "ms": 122.303,
+            "world": "hall"
+          },
+          {
+            "ms": 132.159,
+            "world": "ink"
+          },
+          {
+            "ms": 85.636,
+            "world": "death"
+          },
+          {
+            "ms": 50.419,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 235.094977115561,
+        "frames": 8803,
+        "max_ms": 50.313,
+        "median_ms": 4.163,
+        "p95_ms": 4.385,
+        "p99_ms": 7.704,
+        "sample_seconds": 37.4444410000001
+      },
+      "over_50ms": [
+        {
+          "at_ms": 103.903,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 50.313,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening",
+          "interval": "transition"
+        }
+      ],
+      "moves": [
+        {
+          "apply_ms": 2.05,
+          "code": "B@e5",
+          "first_draw_ms": 5.304,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 0.924,
+          "code": "c4b6",
+          "first_draw_ms": 2.483,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 1.443,
+          "code": "a4g5",
+          "first_draw_ms": 3.239,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 2.347,
+          "code": "g3d6",
+          "first_draw_ms": 4.32,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.001,
+          "code": "d6b4",
+          "first_draw_ms": 2.559,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.107,
+          "code": "e8e2",
+          "first_draw_ms": 4.195,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.591,
+          "code": "b4d2",
+          "first_draw_ms": 5.1,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.269,
+          "code": "f6f7",
+          "first_draw_ms": 2.731,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 1.247,
+          "code": "g2g7",
+          "first_draw_ms": 2.778,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.802,
+          "code": "e8e1",
+          "first_draw_ms": 2.384,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 2.594,
+          "code": "e4e5",
+          "first_draw_ms": 4.99,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.268,
+          "code": "f7h6",
+          "first_draw_ms": 4.319,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 1.469,
+          "code": "e5e2",
+          "first_draw_ms": 3.322,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.694,
+          "code": "+bun@e5",
+          "first_draw_ms": 4.445,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 2.195,
+          "code": "h3g4",
+          "first_draw_ms": 3.912,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.529,
+          "code": "a6h6",
+          "first_draw_ms": 3.698,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.495,
+          "code": "f4g6",
+          "first_draw_ms": 3.282,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.268,
+          "code": "e8g8",
+          "first_draw_ms": 2.837,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 1.637,
+          "code": "h4h2",
+          "first_draw_ms": 3.199,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "perf1440": {
+      "passed": true,
+      "seconds": 41.897,
+      "exit_code": 0,
+      "checks": 239,
+      "exe_sha256": "61e97101d26eb118ef7b3502cbd546a9aa125922d1dc7010cf1cd5a7eb546946",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 137.845,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 59.206,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 34.336,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 58.559,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 66.638,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 78.424,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 77.367,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 232.64,
+      "frames": 8777,
+      "over50": 1,
+      "input_to_first_draw_ms": {
+        "p50": 3.761,
+        "p95": 5.13,
+        "max": 5.13
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(2560, 1440)",
+      "render_target": "(4096.0, 2304.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": true,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 234.422263791721,
+          "frames": 1431,
+          "max_ms": 35.949,
+          "median_ms": 4.164,
+          "p95_ms": 4.396,
+          "p99_ms": 6.724,
+          "sample_seconds": 6.10436899999999
+        },
+        "seat_07": {
+          "fps": 237.45712936151,
+          "frames": 555,
+          "max_ms": 12.277,
+          "median_ms": 4.163,
+          "p95_ms": 4.433,
+          "p99_ms": 7.795,
+          "sample_seconds": 2.337264
+        },
+        "seat_09": {
+          "fps": 237.600785579129,
+          "frames": 1159,
+          "max_ms": 28.302,
+          "median_ms": 4.163,
+          "p95_ms": 4.401,
+          "p99_ms": 6.496,
+          "sample_seconds": 4.87793
+        },
+        "seat_10": {
+          "fps": 232.947979518848,
+          "frames": 663,
+          "max_ms": 28.467,
+          "median_ms": 4.165,
+          "p95_ms": 4.401,
+          "p99_ms": 9.623,
+          "sample_seconds": 2.846129
+        },
+        "seat_11": {
+          "fps": 234.533055752891,
+          "frames": 551,
+          "max_ms": 38.452,
+          "median_ms": 4.165,
+          "p95_ms": 4.394,
+          "p99_ms": 5.539,
+          "sample_seconds": 2.349349
+        },
+        "seat_13": {
+          "fps": 234.228067578434,
+          "frames": 644,
+          "max_ms": 23.381,
+          "median_ms": 4.153,
+          "p95_ms": 4.438,
+          "p99_ms": 8.704,
+          "sample_seconds": 2.749457
+        },
+        "seat_14": {
+          "fps": 237.02493121433,
+          "frames": 1419,
+          "max_ms": 26.673,
+          "median_ms": 4.16,
+          "p95_ms": 4.403,
+          "p99_ms": 5.53,
+          "sample_seconds": 5.98671199999999
+        },
+        "seat_15": {
+          "fps": 237.812235024834,
+          "frames": 1061,
+          "max_ms": 20.003,
+          "median_ms": 4.165,
+          "p95_ms": 4.393,
+          "p99_ms": 6.542,
+          "sample_seconds": 4.46150299999999
+        },
+        "seat_16": {
+          "fps": 234.301875836248,
+          "frames": 577,
+          "max_ms": 32.485,
+          "median_ms": 4.159,
+          "p95_ms": 4.443,
+          "p99_ms": 7.05,
+          "sample_seconds": 2.462635
+        },
+        "seat_17": {
+          "fps": 192.138108428088,
+          "frames": 173,
+          "max_ms": 44.831,
+          "median_ms": 4.137,
+          "p95_ms": 9.767,
+          "p99_ms": 35.569,
+          "sample_seconds": 0.900394
+        },
+        "startup": {
+          "fps": 205.061938883249,
+          "frames": 544,
+          "max_ms": 52.674,
+          "median_ms": 4.176,
+          "p95_ms": 5.859,
+          "p99_ms": 26.616,
+          "sample_seconds": 2.652857
+        }
+      },
+      "startup": {
+        "first_visible_ms": 340.265,
+        "ms": 792.383,
+        "phases": [
+          {
+            "ms": 129.865,
+            "world": "hall"
+          },
+          {
+            "ms": 128.081,
+            "world": "ink"
+          },
+          {
+            "ms": 89.053,
+            "world": "death"
+          },
+          {
+            "ms": 69.409,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 232.635195385867,
+        "frames": 8777,
+        "max_ms": 52.674,
+        "median_ms": 4.163,
+        "p95_ms": 4.426,
+        "p99_ms": 8.667,
+        "sample_seconds": 37.7285989999998
+      },
+      "over_50ms": [
+        {
+          "at_ms": 116.327,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 52.674,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening",
+          "interval": "transition"
+        }
+      ],
+      "moves": [
+        {
+          "apply_ms": 1.677,
+          "code": "B@e5",
+          "first_draw_ms": 4.353,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 1.002,
+          "code": "c4b6",
+          "first_draw_ms": 2.601,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 1.393,
+          "code": "a4g5",
+          "first_draw_ms": 3.017,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 1.48,
+          "code": "g3d6",
+          "first_draw_ms": 3.209,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.354,
+          "code": "d6b4",
+          "first_draw_ms": 2.93,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.478,
+          "code": "e8e2",
+          "first_draw_ms": 5.13,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.217,
+          "code": "b4d2",
+          "first_draw_ms": 4.877,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.077,
+          "code": "f6f7",
+          "first_draw_ms": 4.562,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 2.681,
+          "code": "g2g7",
+          "first_draw_ms": 5.126,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.958,
+          "code": "e8e1",
+          "first_draw_ms": 2.633,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 2.697,
+          "code": "e4e5",
+          "first_draw_ms": 5.067,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.321,
+          "code": "f7h6",
+          "first_draw_ms": 4.323,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 1.685,
+          "code": "e5e2",
+          "first_draw_ms": 3.761,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.787,
+          "code": "+bun@e5",
+          "first_draw_ms": 4.619,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 2.213,
+          "code": "h3g4",
+          "first_draw_ms": 3.809,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.634,
+          "code": "a6h6",
+          "first_draw_ms": 3.63,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.277,
+          "code": "f4g6",
+          "first_draw_ms": 3.104,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.205,
+          "code": "e8g8",
+          "first_draw_ms": 2.51,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 1.73,
+          "code": "h4h2",
+          "first_draw_ms": 3.677,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "perf1080hot": {
+      "passed": true,
+      "seconds": 126.876,
+      "exit_code": 0,
+      "checks": 238,
+      "exe_sha256": "61e97101d26eb118ef7b3502cbd546a9aa125922d1dc7010cf1cd5a7eb546946",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 135.675,
+          "resume": "supper",
+          "stage": "startup"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 59.806,
+          "resume": "seat_play",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 33.123,
+          "resume": "seat_signed",
+          "stage": "seat_06"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 60.188,
+          "resume": "seat_play",
+          "stage": "seat_09"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 67.104,
+          "resume": "seat_play",
+          "stage": "seat_10"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 75.407,
+          "resume": "seat_play",
+          "stage": "seat_14"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 77.033,
+          "resume": "seat_ending",
+          "stage": "seat_17"
+        }
+      ],
+      "fps": 238.47,
+      "frames": 29273,
+      "over50": 1,
+      "input_to_first_draw_ms": {
+        "p50": 4.026,
+        "p95": 5.787,
+        "max": 5.787
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1920, 1080)",
+      "render_target": "(2304.0, 1296.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": false,
+      "mode": "ordinary",
+      "phase_samples": {
+        "seat_06": {
+          "fps": 238.696445886106,
+          "frames": 4167,
+          "max_ms": 29.48,
+          "median_ms": 4.167,
+          "p95_ms": 4.357,
+          "p99_ms": 4.486,
+          "sample_seconds": 17.457319
+        },
+        "seat_07": {
+          "fps": 240.030462841699,
+          "frames": 2089,
+          "max_ms": 9.897,
+          "median_ms": 4.165,
+          "p95_ms": 4.355,
+          "p99_ms": 4.486,
+          "sample_seconds": 8.70306199999998
+        },
+        "seat_09": {
+          "fps": 239.589989379857,
+          "frames": 4327,
+          "max_ms": 26.457,
+          "median_ms": 4.165,
+          "p95_ms": 4.345,
+          "p99_ms": 4.481,
+          "sample_seconds": 18.06002
+        },
+        "seat_10": {
+          "fps": 238.929066021364,
+          "frames": 2624,
+          "max_ms": 27.943,
+          "median_ms": 4.165,
+          "p95_ms": 4.35,
+          "p99_ms": 4.553,
+          "sample_seconds": 10.982339
+        },
+        "seat_11": {
+          "fps": 239.21563758417,
+          "frames": 2023,
+          "max_ms": 36.106,
+          "median_ms": 4.167,
+          "p95_ms": 4.357,
+          "p99_ms": 4.536,
+          "sample_seconds": 8.456805
+        },
+        "seat_13": {
+          "fps": 239.207321564995,
+          "frames": 2312,
+          "max_ms": 24.795,
+          "median_ms": 4.164,
+          "p95_ms": 4.352,
+          "p99_ms": 4.634,
+          "sample_seconds": 9.665256
+        },
+        "seat_14": {
+          "fps": 239.2807666535,
+          "frames": 4149,
+          "max_ms": 25.859,
+          "median_ms": 4.165,
+          "p95_ms": 4.342,
+          "p99_ms": 4.477,
+          "sample_seconds": 17.339463
+        },
+        "seat_15": {
+          "fps": 239.805006464954,
+          "frames": 3874,
+          "max_ms": 23.767,
+          "median_ms": 4.165,
+          "p95_ms": 4.34,
+          "p99_ms": 4.462,
+          "sample_seconds": 16.154792
+        },
+        "seat_16": {
+          "fps": 238.786290968204,
+          "frames": 1982,
+          "max_ms": 28.921,
+          "median_ms": 4.164,
+          "p95_ms": 4.365,
+          "p99_ms": 4.55,
+          "sample_seconds": 8.30030899999999
+        },
+        "seat_17": {
+          "fps": 232.743165088849,
+          "frames": 1152,
+          "max_ms": 44.591,
+          "median_ms": 4.161,
+          "p95_ms": 4.371,
+          "p99_ms": 8.076,
+          "sample_seconds": 4.94966199999999
+        },
+        "startup": {
+          "fps": 213.948790201593,
+          "frames": 574,
+          "max_ms": 50.059,
+          "median_ms": 4.158,
+          "p95_ms": 5.106,
+          "p99_ms": 27.094,
+          "sample_seconds": 2.682885
+        }
+      },
+      "startup": {
+        "first_visible_ms": 330.121,
+        "ms": 750.424,
+        "phases": [
+          {
+            "ms": 116.864,
+            "world": "hall"
+          },
+          {
+            "ms": 126.646,
+            "world": "ink"
+          },
+          {
+            "ms": 85.421,
+            "world": "death"
+          },
+          {
+            "ms": 58.704,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 238.472863868711,
+        "frames": 29273,
+        "max_ms": 50.059,
+        "median_ms": 4.165,
+        "p95_ms": 4.353,
+        "p99_ms": 4.532,
+        "sample_seconds": 122.751912
+      },
+      "over_50ms": [
+        {
+          "at_ms": 109.391,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 50.059,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening",
+          "interval": "transition"
+        }
+      ],
+      "moves": [
+        {
+          "apply_ms": 1.691,
+          "code": "B@e5",
+          "first_draw_ms": 4.569,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 0.932,
+          "code": "c4b6",
+          "first_draw_ms": 2.822,
+          "stage": "seat_06"
+        },
+        {
+          "apply_ms": 1.424,
+          "code": "a4g5",
+          "first_draw_ms": 3.364,
+          "stage": "seat_07"
+        },
+        {
+          "apply_ms": 1.617,
+          "code": "g3d6",
+          "first_draw_ms": 3.734,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.061,
+          "code": "d6b4",
+          "first_draw_ms": 2.581,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 1.37,
+          "code": "e8e2",
+          "first_draw_ms": 3.018,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.448,
+          "code": "b4d2",
+          "first_draw_ms": 4.892,
+          "stage": "seat_09"
+        },
+        {
+          "apply_ms": 2.188,
+          "code": "f6f7",
+          "first_draw_ms": 4.257,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 1.989,
+          "code": "g2g7",
+          "first_draw_ms": 4.32,
+          "stage": "seat_10"
+        },
+        {
+          "apply_ms": 0.864,
+          "code": "e8e1",
+          "first_draw_ms": 2.472,
+          "stage": "seat_11"
+        },
+        {
+          "apply_ms": 2.699,
+          "code": "e4e5",
+          "first_draw_ms": 5.117,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.061,
+          "code": "f7h6",
+          "first_draw_ms": 3.75,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.181,
+          "code": "e5e2",
+          "first_draw_ms": 4.578,
+          "stage": "seat_13"
+        },
+        {
+          "apply_ms": 2.823,
+          "code": "+bun@e5",
+          "first_draw_ms": 5.033,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 3.652,
+          "code": "h3g4",
+          "first_draw_ms": 5.787,
+          "stage": "seat_14"
+        },
+        {
+          "apply_ms": 1.459,
+          "code": "a6h6",
+          "first_draw_ms": 4.026,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.14,
+          "code": "f4g6",
+          "first_draw_ms": 2.774,
+          "stage": "seat_15"
+        },
+        {
+          "apply_ms": 1.28,
+          "code": "e8g8",
+          "first_draw_ms": 2.797,
+          "stage": "seat_16"
+        },
+        {
+          "apply_ms": 2.185,
+          "code": "h4h2",
+          "first_draw_ms": 4.183,
+          "stage": "seat_17"
+        }
+      ]
+    },
+    "counter": {
+      "passed": true,
+      "seconds": 86.62,
+      "exit_code": 0,
+      "checks": 146,
+      "exe_sha256": "61e97101d26eb118ef7b3502cbd546a9aa125922d1dc7010cf1cd5a7eb546946",
+      "existing_pipeline_cache": true,
+      "reloads": [
+        {
+          "book": "book-000001",
+          "load_ms": 63.465,
+          "resume": "death_intro",
+          "stage": "true_loss"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 56.031,
+          "resume": "departure",
+          "stage": "true_loss"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 161.075,
+          "resume": "battle",
+          "stage": "casebook"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 456.423,
+          "resume": "lost_found",
+          "stage": "casebook"
+        },
+        {
+          "book": "book-000001",
+          "load_ms": 35.987,
+          "resume": "supper",
+          "stage": "supper"
+        }
+      ],
+      "fps": 237.62,
+      "frames": 19579,
+      "over50": 3,
+      "input_to_first_draw_ms": {
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "adapter": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "window": "(1280, 720)",
+      "render_target": "(1024.0, 576.0)",
+      "native_dpi": 144,
+      "quality": "forward_plus",
+      "reduced": false,
+      "mode": "counter",
+      "phase_samples": {
+        "casebook": {
+          "fps": 238.945504558659,
+          "frames": 14322,
+          "max_ms": 35.785,
+          "median_ms": 4.165,
+          "p95_ms": 4.342,
+          "p99_ms": 4.459,
+          "sample_seconds": 59.938353
+        },
+        "startup": {
+          "fps": 231.909323600235,
+          "frames": 1591,
+          "max_ms": 62.317,
+          "median_ms": 4.163,
+          "p95_ms": 4.357,
+          "p99_ms": 4.729,
+          "sample_seconds": 6.86044000000001
+        },
+        "supper": {
+          "fps": 103.082156478714,
+          "frames": 9,
+          "max_ms": 25.502,
+          "median_ms": 4.092,
+          "p95_ms": 25.502,
+          "p99_ms": 25.502,
+          "sample_seconds": 0.087309
+        },
+        "true_loss": {
+          "fps": 235.797124203572,
+          "frames": 3657,
+          "max_ms": 47.032,
+          "median_ms": 4.165,
+          "p95_ms": 4.347,
+          "p99_ms": 4.591,
+          "sample_seconds": 15.509095
+        }
+      },
+      "startup": {
+        "first_visible_ms": 323.755,
+        "ms": 717.101,
+        "phases": [
+          {
+            "ms": 105.326,
+            "world": "hall"
+          },
+          {
+            "ms": 121.33,
+            "world": "ink"
+          },
+          {
+            "ms": 85.755,
+            "world": "death"
+          },
+          {
+            "ms": 49.365,
+            "world": "counter"
+          }
+        ],
+        "rendered": true
+      },
+      "frame_totals": {
+        "fps": 237.623074073116,
+        "frames": 19579,
+        "max_ms": 62.317,
+        "median_ms": 4.165,
+        "p95_ms": 4.344,
+        "p99_ms": 4.477,
+        "sample_seconds": 82.395197
+      },
+      "over_50ms": [
+        {
+          "at_ms": 601.54,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 52.077,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "death",
+          "interval": "transition"
+        },
+        {
+          "at_ms": 2650.802,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 51.404,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "death",
+          "interval": "transition"
+        },
+        {
+          "at_ms": 3165.69,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 62.317,
+          "pending_save": true,
+          "plies": 8,
+          "stage": "startup",
+          "to_phase": "battle",
+          "interval": "transition"
+        }
+      ],
+      "moves": []
+    },
+    "old": {
+      "over_50ms": [
+        {
+          "at_ms": 1804.388,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 54.71,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "death"
+        },
+        {
+          "at_ms": 3894.711,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 53.894,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "death"
+        },
+        {
+          "at_ms": 4443.573,
+          "busy": false,
+          "from_phase": "revival",
+          "ms": 65.341,
+          "pending_save": true,
+          "plies": 8,
+          "stage": "startup",
+          "to_phase": "battle"
+        },
+        {
+          "at_ms": 18443.808,
+          "busy": true,
+          "from_phase": "battle",
+          "ms": 54.158,
+          "pending_save": true,
+          "plies": 10,
+          "stage": "true_loss",
+          "to_phase": "battle"
+        },
+        {
+          "at_ms": 65727.314,
+          "busy": false,
+          "from_phase": "title",
+          "ms": 51.95,
+          "pending_save": false,
+          "plies": 0,
+          "stage": "casebook",
+          "to_phase": "battle"
+        }
+      ],
+      "window": "(1280, 720)",
+      "scope": "Screenshots. Concurrent CPU work. Diagnostic only."
+    },
+    "play": {
+      "over_50ms": [
+        {
+          "at_ms": 117.025,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 55.971,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 7261.123,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 55.477,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_17",
+          "to_phase": "opening"
+        },
+        {
+          "at_ms": 32578.932,
+          "busy": false,
+          "from_phase": "seat_bridge",
+          "ms": 87.812,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_11",
+          "to_phase": "seat_intro"
+        },
+        {
+          "at_ms": 54975.766,
+          "busy": false,
+          "from_phase": "seat_bridge",
+          "ms": 66.708,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "seat_17",
+          "to_phase": "seat_intro"
+        }
+      ],
+      "window": "(1920, 1080)",
+      "scope": "Screenshots. Concurrent CPU work. Diagnostic only."
+    },
+    "courtesy": {
+      "over_50ms": [
+        {
+          "at_ms": 106.695,
+          "busy": false,
+          "from_phase": "arrival",
+          "ms": 52.192,
+          "pending_save": true,
+          "plies": 0,
+          "stage": "startup",
+          "to_phase": "opening"
+        }
+      ],
+      "window": "(1280, 720)",
+      "scope": "Screenshots. Concurrent CPU work. Diagnostic only."
+    }
+  }
+}

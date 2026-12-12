@@ -39,6 +39,12 @@ func _initialize() -> void:
 		for row in [[["h4h2"],"black_win",["clerk","execute","office"]],[Files.KEEP_BOTH,"claimed_draw",["both"]],[WHITE_MATE,"white_win",["king"]]]:
 			var settled := settle(p,"free",row[0],row[1] == "claimed_draw")
 			if settled.is_empty(): continue
+			var snapshot := settled.duplicate(true)
+			var loaded := RoyalAudience._for_play(func() -> Dictionary: return settled)
+			var memory := LostFoundCampaign.memories_for(settled,"free",Files.state("free"))
+			var branch: bool = LostFoundCampaign.ticket_record(settled).get("kind","") == "branch"
+			check(loaded.layout == {"memories":memory,"branch":branch},"reader prepares signed ticket layout")
+			check(loaded.state == snapshot,"ticket layout never mutates a save")
 			var witness: Dictionary = settled.chapter2.settled.free
 			check(witness.outcome == row[1],"verified "+row[1])
 			check(settled.ledger == p.ledger and settled.campaign == intent,"no revision to first visitor")
@@ -61,6 +67,7 @@ func _initialize() -> void:
 		for action: Dictionary in rights:
 			var after := ChessRules.apply_action(free,action).state as BoardState
 			check(after.black_box == 0 and after.black_ticket == 1 and after.white_ticket == 1,"independent one-time box")
+	check(RoyalAudience._for_play(func() -> Dictionary: return {}).is_empty(),"failed read has no layout")
 	check(all.size() == 10,"five signed outcomes with and without a box")
 	var report := {"checks":checks,"failures":failures,"outcomes":all}
 	DirAccess.make_dir_recursive_absolute("res://tests/output")

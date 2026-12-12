@@ -1,0 +1,142 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/seat_art/ferry/mirror.tres" id="wake"]
+[ext_resource type="Material" path="res://assets/seat_art/ferry/tide.tres" id="tide"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FerryLamp.res" id="FerryLamp"]
+[ext_resource type="Material" path="res://assets/seat_art/surface.tres" id="surface"]
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FerryWake.res" id="shadow"]
+
+[sub_resource type="PlaneMesh" id="pool"]
+size = Vector2(55,55)
+
+[node name="Shoal" type="Node3D"]
+position = Vector3(0.000000, 0.548000, 0.000000)
+
+[node name="Lamp-1_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.760000, 0.000000, -1.740000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(1.0,1.0,1.0)
+
+[node name="Wake-1_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.760000, 0.000000, -1.740000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(1.0,-1.0,1.0)
+
+[node name="Pearl-1_0" type="OmniLight3D" parent="."]
+position = Vector3(-1.760000, 0.360000, -1.740000)
+light_color = Color(0.4, 0.817, 1.0, 1)
+light_energy = 0.74
+omni_range = 2.78
+
+[node name="Lamp-1_1" type="MeshInstance3D" parent="."]
+position = Vector3(-3.210000, 0.000000, -4.500000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(0.84,0.84,0.84)
+
+[node name="Wake-1_1" type="MeshInstance3D" parent="."]
+position = Vector3(-3.210000, 0.000000, -4.500000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(0.84,-0.84,0.84)
+
+[node name="Lamp-1_2" type="MeshInstance3D" parent="."]
+position = Vector3(-4.650000, 0.000000, -7.100000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(0.65,0.65,0.65)
+
+[node name="Wake-1_2" type="MeshInstance3D" parent="."]
+position = Vector3(-4.650000, 0.000000, -7.100000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(0.65,-0.65,0.65)
+
+[node name="Lamp-1_3" type="MeshInstance3D" parent="."]
+position = Vector3(-7.410000, 0.000000, -11.200000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(0.5,0.5,0.5)
+
+[node name="Wake-1_3" type="MeshInstance3D" parent="."]
+position = Vector3(-7.410000, 0.000000, -11.200000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(0.5,-0.5,0.5)
+
+[node name="Lamp1_0" type="MeshInstance3D" parent="."]
+position = Vector3(1.760000, 0.000000, -1.740000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(1.0,1.0,1.0)
+
+[node name="Wake1_0" type="MeshInstance3D" parent="."]
+position = Vector3(1.760000, 0.000000, -1.740000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(1.0,-1.0,1.0)
+
+[node name="Pearl1_0" type="OmniLight3D" parent="."]
+position = Vector3(1.760000, 0.360000, -1.740000)
+light_color = Color(0.4, 0.817, 1.0, 1)
+light_energy = 0.74
+omni_range = 2.78
+
+[node name="Lamp1_1" type="MeshInstance3D" parent="."]
+position = Vector3(3.210000, 0.000000, -4.500000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(0.84,0.84,0.84)
+
+[node name="Wake1_1" type="MeshInstance3D" parent="."]
+position = Vector3(3.210000, 0.000000, -4.500000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(0.84,-0.84,0.84)
+
+[node name="Lamp1_2" type="MeshInstance3D" parent="."]
+position = Vector3(4.650000, 0.000000, -7.100000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(0.65,0.65,0.65)
+
+[node name="Wake1_2" type="MeshInstance3D" parent="."]
+position = Vector3(4.650000, 0.000000, -7.100000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(0.65,-0.65,0.65)
+
+[node name="Lamp1_3" type="MeshInstance3D" parent="."]
+position = Vector3(7.410000, 0.000000, -11.200000)
+mesh = ExtResource("FerryLamp")
+material_override = ExtResource("surface")
+cast_shadow = 0
+scale = Vector3(0.5,0.5,0.5)
+
+[node name="Wake1_3" type="MeshInstance3D" parent="."]
+position = Vector3(7.410000, 0.000000, -11.200000)
+mesh = ExtResource("shadow")
+cast_shadow = 0
+material_override = ExtResource("wake")
+scale = Vector3(0.5,-0.5,0.5)
+
+[node name="Tide" type="MeshInstance3D" parent="."]
+mesh = SubResource("pool")
+material_override = ExtResource("tide")
+cast_shadow = 0

@@ -13,6 +13,7 @@ for folder in ("assets","scenes","scripts","tools","art","tests/art","tests/fixt
     files.extend((root/folder).rglob("*"))
 for folder in ("tests","docs"):
     files.extend((root/folder).glob("*"))
+files.append(root/"docs/evidence/v05/coach/plan.json")
 files.extend((root/"docs/evidence/v05/coach").glob("*_proposals.txt"))
 files.extend((root/"docs/evidence/v04/coach").glob("cohort*.json"))
 files.extend([root/"docs/evidence/v04/PLAYTEST_CARD.md",root/"docs/evidence/v04/ART_REFERENCES.md"])

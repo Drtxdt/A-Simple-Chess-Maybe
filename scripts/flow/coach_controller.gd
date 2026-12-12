@@ -49,6 +49,7 @@ func _init(target: Node) -> void:
 	panel.get_node("Recovery/Review").pressed.connect(open_recovery)
 	panel.get_node("Recovery/Dismiss").pressed.connect(dismiss_recovery)
 	panel.get_node("Preview/Reply").pressed.connect(preview_reply)
+	panel.get_node("Preview/Details").pressed.connect(next_detail)
 	panel.get_node("Preview/Commit").pressed.connect(commit_preview)
 	panel.get_node("Preview/Cancel").pressed.connect(cancel_preview)
 	panel.get_node("Hint/More").pressed.connect(request_hint)
@@ -215,6 +216,9 @@ func _logged_black_move() -> Dictionary:
 func active() -> bool:
 	return game.board != null and game.phase == "battle" and not game.in_menu
 
+func trial_available() -> bool:
+	return active() or (game.board!=null and game.board.court and game.phase=="opening" and not game.in_menu)
+
 func invalidate() -> void:
 	_cancel_work(true)
 	token += 1
@@ -351,7 +355,7 @@ func tick() -> void:
 		worker = null
 		var cancelled := worker_cancellation != null and worker_cancellation.requested()
 		worker_cancellation = null
-		if not cancelled and worker_token == token and active() and job.signature == OpponentPolicy.signature(game.board,intent):
+		if not cancelled and worker_token == token and (active() or job.kind=="reply" and trial_available()) and job.signature == OpponentPolicy.signature(game.board,intent):
 			if job.kind == "solve":
 				stall = result.get("_stall",{})
 				var same_refusal: bool = result.get("_declined",false) == refused.has(ChessRules.position_key(game.board))
@@ -461,19 +465,36 @@ func display_hint() -> void:
 	refresh()
 
 func toggle_trial() -> void:
-	if not active() or game.busy or game.paused or game.board.turn != -1: return
+	if not trial_available() or game.busy or game.paused or game.board.turn != -1: return
+	if game.phase=="opening": game.lessons.stop_forecast()
 	trial_mode = not trial_mode
 	if not trial_mode: cancel_preview()
 	game.toast(CourtText.line("guide.toggle_trial_01") if trial_mode else CourtText.line("guide.toggle_trial_02"))
 	refresh()
 
 func preview_action(action: Dictionary) -> void:
-	if not active() or game.busy or game.paused: return
+	if not trial_available() or game.busy or game.paused: return
 	var report := MovePreview.inspect(game.board,action)
 	if not report.legal: return
 	_cancel_work()
 	token += 1
 	queued.clear()
+	var seen := []
+	for k in ["cannon","horse"]:
+		if k in game.profile.guide.get("seen",[]): seen.append(k)
+	for code: String in game.move_log:
+		if code.length()==5 and code.ends_with("h"): seen.append("horse")
+		if code.length()==5 and code.ends_with("c"): seen.append("cannon")
+	for score: Dictionary in game.profile.campaign.records:
+		for code in score.moves:
+			if len(code)==5 and code.ends_with("h"): seen.append("horse")
+			if len(code)==5 and code.ends_with("c"): seen.append("cannon")
+	var defence := DefenceReport.inspect(report.state,seen)
+	report.details = DefenceReport.pages(defence)
+	report.page = -1
+	report.text = DefenceReport.summary(defence)
+	panel.get_node("Preview/Details").text = CourtText.line("tactics.hollow" if not defence.hidden.is_empty() else "tactics.details")
+	panel.get_node("Preview/Details").visible = not report.details.is_empty()
 	preview = report
 	hint_requested = false
 	game.view.rook_choice.hide()
@@ -481,8 +502,31 @@ func preview_action(action: Dictionary) -> void:
 	panel.get_node("Preview/Reason").text = report.text
 	refresh()
 
+func next_detail() -> void:
+	if preview.is_empty() or not preview.has("details") or preview.details.is_empty(): return
+	_cancel_work()
+	queued.clear()
+	token += 1
+	preview.page = (preview.page+2)%(preview.details.size()+1)-1
+	var i := int(preview.page)
+	game.view.show_preview(preview.state,preview.action,preview)
+	var label := preview.text as String
+	if i >= 0:
+		var detail: Dictionary = preview.details[i]
+		label = detail.text
+		if detail.has("row"):
+			game.view.marker(detail.row.square,Color("#edb05d"),true)
+			for source in detail.row.guards: game.view.line(source,detail.row.square)
+		else:
+			if detail.action.kind in ["cannon","horse"] and detail.action.kind not in game.profile.guide.seen and game.profile.guide.seen is Array:
+				game.profile.guide.seen.append(detail.action.kind)
+			var reply := ChessRules.apply_action(preview.state,detail.action)
+			if reply.ok: game.view.show_preview(reply.state,detail.action,{})
+	panel.get_node("Preview/Reason").text = label
+	panel.get_node("Preview/Details").text = CourtText.line("tactics.original") if i+1==preview.details.size() else CourtText.line("tactics.next")%[i+2,preview.details.size()]
+
 func preview_reply() -> void:
-	if preview.is_empty() or not active() or preview.get("outcome","") != "": return
+	if preview.is_empty() or not trial_available() or preview.get("outcome","") != "": return
 	queue_job("reply",preview.state.copy())
 	panel.get_node("Preview/Reason").text = CourtText.line("guide.preview_reply_01")
 
@@ -499,7 +543,7 @@ func cancel_preview() -> void:
 	refresh()
 
 func commit_preview() -> void:
-	if preview.is_empty() or not active() or game.busy: return
+	if preview.is_empty() or not trial_available() or game.busy: return
 	if preview.signature != MovePreview.signature(game.board):
 		cancel_preview()
 		return
@@ -672,12 +716,13 @@ func open_box() -> void:
 
 func refresh() -> void:
 	if not is_instance_valid(panel): return
-	var usable: bool = active() and not game.modal_open and not game.paused
+	var usable: bool = trial_available() and not game.modal_open and not game.paused
 	panel.visible = usable
 	panel.get_node("Tools").visible = usable
 	panel.get_node("Tools/Trial").text = CourtText.line("guide.refresh_01") if trial_mode else CourtText.line("speakers.trial")
 	panel.get_node("Tools/Trial").disabled = game.busy or game.board == null or game.board.turn != -1
 	panel.get_node("Tools/Box").disabled = game.busy
+	panel.get_node("Tools/Box").visible = active()
 	panel.get_node("Preview").visible = usable and not preview.is_empty()
 	panel.get_node("Preview/Reply").disabled = preview.get("outcome","") != ""
 	panel.get_node("Hint").visible = usable and hint_requested and preview.is_empty()

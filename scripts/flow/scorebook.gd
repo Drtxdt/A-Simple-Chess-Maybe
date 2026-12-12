@@ -35,6 +35,7 @@ func close() -> void:
 
 func open(section: int = 0) -> void:
 	if game.busy: return
+	if game.get("seats"): game.seats.clear_title()
 	game.hide_modal()
 	owner.get_ref().clear_table(true)
 	game.view.hide()

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="lacquer"]
+transparency = 1
+shading_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+render_priority = -4
+
+[node name="Coverage" type="MeshInstance3D"]
+visible = false
+cast_shadow = 0
+material_override = SubResource("lacquer")

@@ -34,6 +34,7 @@ func _read(job: Callable) -> Variant:
 		reader = null
 		game.save_prepare_depth -= 1
 		game.busy = false
+		for i in range(6): game.ui.get_node("Modal/Stack/Choice"+str(i)).disabled = false
 		return job.call()
 	while reader and reader.is_alive(): await game.get_tree().process_frame
 	if reader == null: return null
@@ -54,7 +55,13 @@ static func summarize(home: String,keys: Array) -> Array:
 	var result := []
 	for key: String in keys:
 		var state := SaveStore.new(home.path_join(key)).load_profile()
-		result.append({"key":key,"session":{"phase":state.session.get("phase",""),"chapter":state.session.get("chapter",""),"chapter2":{"fixture":state.session.get("chapter2",{}).get("fixture","")}} if not state.session.is_empty() else {},"north":state.get("north",{}),"fate":state.fate,"campaign":{"migration":state.campaign.migration}})
+		var info: Dictionary = state.session.get("seat",{})
+		result.append({"key":key,"blank":state.session.is_empty(),"phase":state.session.get("phase",""),
+			"chapter":state.session.get("chapter",""),"fixture":state.session.get("chapter2",{}).get("fixture",""),
+			"node":int(info.get("node",0)),"witness":info.get("kind") == "witness",
+			"dinner":Register.is_decided(state),"fate":state.fate,"legacy":not state.campaign.migration.is_empty(),
+			"sequel":SeatLedger.eligible(state),"seal":state.seat.ending.get("hash",""),
+			"cuts":SeatLedger.available_cuts(state)})
 	return result
 
 func clear_table(book_open: bool = false) -> void:
@@ -67,13 +74,22 @@ func clear_table(book_open: bool = false) -> void:
 
 func _init(target: Node) -> void:
 	game = target
-	reg = Register.new("user://qa_05" if game.qa_mode else "user://demo_05",not game.qa_mode)
+	reg = Register.new("user://qa_06" if game.qa_mode else "user://demo_06",not game.qa_mode)
 	game.profile = reg.initial()
 	game.store = reg.live
 	book = Library.new(game,self)
 	supper = game.get_node("World/Supper")
 	field_box = game.get_node_or_null("World/FieldBox")
 	pass_tag = game.get_node_or_null("World/NorthPass")
+	var first: Button = game.ui.get_node("Modal/Stack/Choice0")
+	first.draw.connect(_title_note.bind(first))
+
+func _title_note(button: Button) -> void:
+	if game.phase != "title" or button.text != CourtText.line("interface.continue_audience"): return
+	if game.profile.seat.ending.get("name") != "forever": return
+	# A small note in the existing button, with no additional focus target.
+	button.draw_string(button.get_theme_font("font"),Vector2(134,button.size.y-7),CourtText.line("volumes.guest"),
+		HORIZONTAL_ALIGNMENT_LEFT,-1,16,Color(.88,.67,.41))
 
 func progress() -> bool:
 	return study.is_empty()
@@ -107,63 +123,135 @@ func title() -> void:
 	game.counter.display_keepsake()
 
 func new_volume() -> void:
-	if game.busy: return
-	if reg.active.is_empty() and game.profile.session.is_empty(): create()
-	else: game.show_modal(CourtText.line("court.new_volume_01"),CourtText.line("court.new_volume_02"),[[CourtText.line("court.new_volume_03"),create],[CourtText.line("court.new_volume_04"),game.show_main_menu]])
+	if game.busy or game.closing or not game.in_menu: return
+	if reg.active.is_empty() and game.profile.session.is_empty() and reg.volumes.is_empty():
+		create()
+		return
+	if not await _before_switch(): return
+	var sequel: Variant = await _read(reg.preview_birth)
+	if game.closing or sequel == null: return
+	var heading := CourtText.line("volumes.new") if sequel else CourtText.line("court.new_volume_01")
+	var body := CourtText.line("volumes.paper") if sequel else CourtText.line("court.new_volume_02")
+	var yes := CourtText.line("volumes.fresh") if sequel else CourtText.line("court.new_volume_03")
+	game.show_modal(heading,body,[[yes,create],[CourtText.line("court.new_volume_04"),game.show_main_menu]])
 
-func create() -> void:
-	if game.busy: return
+func _before_switch() -> bool:
+	if game.busy or game.closing or not game.in_menu: return false
 	game.busy = true
 	_disable()
-	if not await game.flush_saves() or not reg.allocate(game.profile.settings):
+	var ok: bool = await game.flush_saves()
+	if game.closing: return false
+	game.busy = false
+	if not ok:
+		game.show_main_menu()
+		game.toast(CourtText.line("court.choose_volume_01"))
+	return ok
+
+func create() -> void:
+	if not await _before_switch(): return
+	var allocated: Variant = await _read(reg.allocate.bind(game.profile.settings.duplicate()))
+	if game.closing: return
+	if allocated != true:
 		game.show_main_menu()
 		game.toast(CourtText.line("court.create_01"))
 		return
-	if game.closing: return
 	game.store = reg.live
 	chapter_step = 0
 	receipt_step = 0
 	game.begin_new()
 
 func choose_volume(page: int = 0) -> void:
-	if game.busy: return
-	game.busy = true
-	if not await game.flush_saves():
-		game.show_main_menu()
-		game.toast(CourtText.line("court.choose_volume_01"))
-		return
-	if game.closing: return
-	game.busy = false
+	if not await _before_switch(): return
 	reg.volumes = reg.list_volumes()
-	if reg.volumes.size() == 1 and page == 0:
-		resume(reg.volumes[0])
-		return
 	var options := []
 	var keys := reg.volumes.duplicate()
 	keys.reverse()
+	if page < 0 or page*4 >= keys.size(): page = 0
 	var rows: Variant = await _read(summarize.bind(reg.home,keys.slice(4*page,4*page+4)))
 	if game.closing or not rows is Array: return
+	if keys.size() == 1 and rows[0].cuts.is_empty():
+		resume(keys[0])
+		return
 	for entry: Dictionary in rows:
 		var key: String = entry.key
 		var where := CourtText.line("interface.chapter1")
-		if entry.session.is_empty(): where = CourtText.line("court.choose_volume_02")
-		elif Register.is_decided(entry): where = CourtText.line("interface.dinner")
-		elif entry.session.get("chapter","") == "lost_found": where = str(Files.TITLES.get(entry.session.chapter2.fixture,CourtText.line("interface.chapter2")))
+		if entry.blank: where = CourtText.line("court.choose_volume_02")
+		elif not entry.seal.is_empty(): where = CourtText.line("volumes.closed")
+		elif entry.witness: where = CourtText.line("volumes.witness")
+		elif entry.phase.begins_with("death"): where = CourtText.line("interface.underworld")
+		elif entry.chapter == "last_seat": where = _desk_title(entry.node)
+		elif entry.dinner: where = CourtText.line("interface.dinner")
+		elif entry.chapter == "lost_found": where = str(Files.TITLES.get(entry.fixture,CourtText.line("interface.chapter2")))
 		elif not entry.fate.is_empty(): where = CourtText.line("court.choose_volume_03")
-		elif entry.session.get("phase","").begins_with("death"): where = CourtText.line("interface.underworld")
-		elif not entry.campaign.migration.is_empty(): where = CourtText.line("court.choose_volume_04")
-		options.append([CourtText.line("court.choose_volume_05") % [int(key.right(6)),where,"　·" if key == reg.active else ""],resume.bind(key)])
+		elif entry.legacy: where = CourtText.line("court.choose_volume_04")
+		if entry.sequel: where = CourtText.line("volumes.sequel")+" · "+where
+		if not entry.cuts.is_empty(): where += " · "+CourtText.line("volumes.branch")
+		var action := resume.bind(key) if entry.cuts.is_empty() else _closed_volume.bind(entry,page)
+		options.append([CourtText.line("court.choose_volume_05") % [int(key.right(6)),where,"　·" if key == reg.active else ""],action])
 	if keys.size() > 4: options.append([CourtText.line("court.choose_volume_06"),choose_volume.bind((page+1)%ceili(keys.size()/4.0))])
 	options.append([CourtText.line("interface.close"),game.show_main_menu])
 	game.show_modal(CourtText.line("court.choose_volume_07"),"",options)
 
-func resume(key: String) -> void:
-	if game.busy: return
-	var state: Variant = await _read(reg.open_volume.bind(key))
+func _desk_title(node: int) -> String:
+	if node in range(2,6): return Files.TITLES[Files.ORDER[node-2]]
+	var label := "seat.%d_name" % node
+	return CourtText.line(label) if CourtText.catalog.has(label) and node != 20 else CourtText.line("volumes.later")
+
+func _closed_volume(entry: Dictionary,page: int) -> void:
+	if game.busy or not game.in_menu: return
+	game.show_modal(CourtText.line("volumes.source") % int(entry.key.right(6)),CourtText.line("volumes.sealed"),[
+		[CourtText.line("volumes.open"),resume.bind(entry.key)],
+		[CourtText.line("volumes.copy"),_select_cut.bind(entry,page,0)],
+		[CourtText.line("volumes.back"),choose_volume.bind(page)]])
+
+func _select_cut(entry: Dictionary,page: int,sheet: int) -> void:
+	if game.busy or not game.in_menu: return
+	var options := []
+	var cuts: Array = entry.cuts
+	for node: int in cuts.slice(4*sheet,4*sheet+4):
+		options.append([CourtText.line("volumes.where") % [node,_desk_title(node)],_confirm_cut.bind(entry,page,sheet,node)])
+	if cuts.size() > 4:
+		var n := ceili(cuts.size()/4.0)
+		options.append([CourtText.line("court.choose_volume_06")+"　%d / %d" % [sheet+1,n],_select_cut.bind(entry,page,(sheet+1)%n)])
+	options.append([CourtText.line("volumes.back"),choose_volume.bind(page)])
+	game.show_modal(CourtText.line("volumes.pick"),"",options)
+
+func _confirm_cut(entry: Dictionary,page: int,sheet: int,node: int) -> void:
+	if game.busy or not game.in_menu: return
+	game.show_modal(CourtText.line("volumes.copy_title") % _desk_title(node),CourtText.line("volumes.copy_body") % int(entry.key.right(6)),[
+		[CourtText.line("volumes.copy_now"),_copy_volume.bind(entry,node)],
+		[CourtText.line("volumes.earlier"),_select_cut.bind(entry,page,sheet)]])
+
+func _copy_volume(entry: Dictionary,node: int) -> void:
+	if not await _before_switch(): return
+	var result: Variant = await _read(_for_play.bind(reg.fork_volume.bind(entry.key,node,entry.seal)))
 	if game.closing: return
-	if not state is Dictionary or state.is_empty():
+	if not result is Dictionary or result.is_empty():
+		game.toast(CourtText.line("volumes.copy_failed"))
+		return
+	_adopt(result.state,result.layout)
+
+# Compute the ticket display on the same worker and from the exact book
+# being opened. Never persist or trust a layout supplied by a save file.
+static func _for_play(open_book: Callable) -> Dictionary:
+	var state: Dictionary = open_book.call()
+	if state.is_empty(): return {}
+	var layout := {}
+	if state.session.get("chapter","") == "lost_found":
+		var fixture := str(state.session.get("chapter2",{}).get("fixture",""))
+		layout = preload("res://scripts/flow/lost_found_controller.gd").ticket_layout(state,fixture,Files.state(fixture))
+	return {"state":state,"layout":layout}
+
+func resume(key: String) -> void:
+	if not await _before_switch(): return
+	var result: Variant = await _read(_for_play.bind(reg.open_volume.bind(key)))
+	if game.closing: return
+	if not result is Dictionary or result.is_empty():
 		game.toast(CourtText.line("court.resume_01"))
 		return
+	_adopt(result.state,result.layout)
+
+func _adopt(state: Dictionary,layout: Dictionary) -> void:
 	game.profile = state
 	game.store = reg.live
 	if game.store.recovered: game.toast(CourtText.line("court.resume_02"))
@@ -179,7 +267,7 @@ func resume(key: String) -> void:
 		state.session.board = ChessRules.from_fen(ChessRules.OPENING_FEN).to_dict()
 	if not state.campaign.migration.is_empty() and state.fate == "" and not state.session.board.get("court",false) and info.get("phase","") in ["battle","death","death_intro","death_fail","revival"]:
 		game.show_modal(CourtText.line("court.choose_volume_04"),CourtText.line("court.resume_03"),[[CourtText.line("interface.resume"),game.resume_game],[CourtText.line("interface.close"),game.show_main_menu]])
-	else: game.resume_game()
+	else: game.resume_game(layout)
 
 func begin_study(kind: String, with_box: bool = false) -> bool:
 	if game.busy or not progress(): return false
@@ -228,10 +316,11 @@ func to_dict() -> Dictionary:
 
 func restore(data: Dictionary) -> void:
 	chapter_step = clampi(int(data.get("step",0)),0,10)
-	receipt_step = clampi(int(data.get("receipt",0)),0,4)
+	receipt_step = clampi(int(data.get("receipt",0)),0,3)
 	reaction = ""
 
 func appearance() -> void:
+	game.get_node("World/FirstShoes").visible = game.phase=="arrival" and chapter_step in range(1,9)
 	supper.hide()
 	if examining:
 		examining = false
@@ -285,6 +374,9 @@ func present() -> bool:
 			game.status.text = CourtText.line("interface.chapter1")
 			game.piece_label.text = CourtText.line("court.present_11") if chapter_step >= 5 else CourtText.line("court.present_12")
 			game.rule_label.text = CourtText.line("court.present_13") if chapter_step >= 5 else ""
+			if progress() and SeatLedger.eligible(game.profile):
+				meeting[1] = meeting[0]
+				meeting[0] = [CourtText.line("volumes.margin"),CourtText.line("volumes.again")]
 			game.say(meeting[chapter_step][0],meeting[chapter_step][1])
 			opponent.get_node("Head").rotation.x = -.16 if chapter_step in [1,3,4,6] else .02
 		"inventory":
@@ -335,7 +427,7 @@ func advance() -> bool:
 		"inventory": game.phase = "verdict"
 		"supper":
 			if receipt_step == 3:
-				game.return_to_menu()
+				game.seats.start(6)
 				return true
 			receipt_step += 1
 		_: return false
@@ -375,6 +467,7 @@ func strike_finished(action: Dictionary,before: BoardState) -> void:
 	if not outcome.is_empty():
 		game.finish_outcome(outcome)
 		return
+	if action.kind=="horse": game.apply_camera(not game.profile.settings.reduced_motion)
 	reaction = CourtText.line("court.strike_finished_01") if action.kind == "horse" else CourtText.line("court.strike_finished_02")
 	game.show_phase()
 	if ChessRules.in_check(game.board,-1):
@@ -464,6 +557,12 @@ func resolve(decision: String) -> void:
 	game.set_theme("hall")
 	game.show_phase()
 
+func dinner_button() -> String:
+	match game.profile.get("north",{}).get("duty"):
+		"king": return CourtText.line("volumes.tower")
+		"both": return CourtText.line("volumes.change")
+	return CourtText.line("volumes.call")
+
 func serve() -> void:
 	var duty: String = game.profile.north.duty
 	var leaving := duty in ["both","king"]
@@ -473,7 +572,10 @@ func serve() -> void:
 		"execute":[CourtText.line("speakers.herald"),CourtText.line("court.serve_03")],
 		"king":[CourtText.line("speakers.herald"),CourtText.line("court.serve_04")],
 		"both":[CourtText.line("speakers.herald"),CourtText.line("court.serve_05")]}
-	var lines := [scene[duty],[CourtText.line("speakers.king"),CourtText.line("court.serve_06")],[CourtText.line("speakers.herald"),CourtText.line("court.serve_07")],[CourtText.line("speakers.herald"),CourtText.line("court.serve_08")]]
+	var lines := [scene[duty],
+		[CourtText.line("speakers.king"),CourtText.line("volumes."+str(game.profile.fate))],
+		[CourtText.line("speakers.herald"),CourtText.line("volumes.custom")],
+		[CourtText.line("speakers.herald"),CourtText.line("volumes.go") if leaving else CourtText.line("volumes.wait")]]
 	game.view.hide()
 	game.get_node("World/Opponent").hide()
 	game.get_node("World/PlayerHands").hide()
@@ -483,7 +585,7 @@ func serve() -> void:
 	game.ui.get_node("Side").hide()
 	game.ui.get_node("TopActions/View").hide()
 	game.ui.get_node("Header/Chapter").text = CourtText.line("court.serve_09")
-	game.status.text = CourtText.line("interface.dinner") if receipt_step < 3 else CourtText.line("court.serve_10")
+	game.status.text = CourtText.line("interface.dinner") if receipt_step < 3 else CourtText.line("volumes.kitchen")
 	clear_table(true)
 	supper.show()
 	supper.get_node("Covered").visible = leaving
@@ -527,8 +629,13 @@ func finish_debt() -> void:
 	game.busy = true
 	_disable()
 	game.save_barrier_depth += 1
-	var ticket: int = game.saves.enqueue(next,reg.live,true,game.generation)
-	var saved: bool = await game.saves.wait_for(ticket,game.get_tree())
+	var saved := false
+	if not original.seat.ending.is_empty():
+		var written: Variant = await _read(reg.live.repay_after_seal.bind(next))
+		saved = written == true
+	else:
+		var ticket: int = game.saves.enqueue(next,reg.live,true,game.generation)
+		saved = await game.saves.wait_for(ticket,game.get_tree())
 	game.save_barrier_depth -= 1
 	game.busy = false
 	if saved:

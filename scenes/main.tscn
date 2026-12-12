@@ -1,4 +1,11 @@
 [gd_scene format=3]
+[ext_resource type="PackedScene" path="res://scenes/effects/coverage.tscn" id="seat_Coverage"]
+[ext_resource type="PackedScene" path="res://scenes/ui/tactics.tscn" id="seat_Tactics"]
+[ext_resource type="PackedScene" path="res://scenes/SeatStage.tscn" id="seat_SeatStage"]
+[ext_resource type="PackedScene" path="res://scenes/effects/first_shoes.tscn" id="seat_FirstShoes"]
+[ext_resource type="PackedScene" path="res://scenes/../assets/seat_art/ferry/shoal.tscn" id="seat_Shoal"]
+[ext_resource type="PackedScene" path="res://scenes/ui/seat_desk.tscn" id="seat_SeatDesk"]
+[ext_resource type="PackedScene" path="res://scenes/ui/slip.tscn" id="seat_Slip"]
 [ext_resource type="PackedScene" path="res://scenes/scorebook.tscn" id="king_Scorebook"]
 [ext_resource type="PackedScene" path="res://scenes/world/volume.tscn" id="king_Volume"]
 [ext_resource type="PackedScene" path="res://scenes/world/supper.tscn" id="king_Supper"]
@@ -1725,3 +1732,12 @@ visible = false
 visible = false
 [node name="NorthPass" parent="World" instance=ExtResource("king_NorthPass")]
 visible = false
+
+; Last Seat
+[node name="Coverage" parent="World/Board" instance=ExtResource("seat_Coverage")]
+[node name="Tactics" parent="UI/Root" instance=ExtResource("seat_Tactics")]
+[node name="SeatStage" parent="World" instance=ExtResource("seat_SeatStage")]
+[node name="FirstShoes" parent="World" instance=ExtResource("seat_FirstShoes")]
+[node name="Shoal" parent="World/Water" instance=ExtResource("seat_Shoal")]
+[node name="SeatDesk" parent="UI/Root" instance=ExtResource("seat_SeatDesk")]
+[node name="Slip" parent="UI/Root" instance=ExtResource("seat_Slip")]

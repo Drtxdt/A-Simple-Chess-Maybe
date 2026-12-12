@@ -1,0 +1,3316 @@
+{
+  "ordinary": [
+    {
+      "book": "book-000001",
+      "ending": "ordinary",
+      "seal": "a86121f6155554ffc16465009701a4762f2e43fbad3806fbb4d9e9af0f29c495",
+      "mother": {},
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_12": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_8": "held",
+        "investigate": "clock",
+        "map": "river",
+        "names": "name",
+        "petition": "",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "spare",
+      "relic": true,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000001-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "f6ddf5fcc5c150c3892737d62113099915704ba8ff3dd381aa772426fae0332e"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000001-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "river"
+          },
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "hash": "116babb7e2aad0dfa69ceb280a4eb1f6af418fe5e57171f2a5a45079a826286d"
+        },
+        {
+          "node": 8.0,
+          "id": "book-000001-08-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_8": "held"
+          },
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "hash": "f54f494680815700e321f5cb96549086330fd84c4237a82b00300f3e41dfc87b"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000001-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "03f15117822ca0c1344955c4490bc0cce9e3053784218f434b9ead381f260f3f"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000001-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "clock"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "cdf907f1c68189195bcda4ebcd1b1443b81b59483255d0b1665f567a14cfdf8c"
+        },
+        {
+          "node": 12.0,
+          "id": "book-000001-12-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_12": "held"
+          },
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "hash": "2a328a1b02cc8cc4e3dbbf0fee4c2f828b45d2b44e80aed28ed9ec140526d497"
+        },
+        {
+          "node": 14,
+          "id": "book-000001-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "51d8d1d716d5e1aab564af22ed18553a915447d565986bbd14c6100ae5304685"
+        },
+        {
+          "node": 15,
+          "id": "book-000001-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "7a09c828307a59a1ab1b3bff2e970449ec17ee6ae1ea5a7dd3b35aaa213ff104"
+        },
+        {
+          "node": 16,
+          "id": "book-000001-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "1d88b0cfa108870501c22deffa848e8edb0f1ef5deee5635fbfd0bf096307288"
+        },
+        {
+          "node": 17,
+          "id": "book-000001-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "ed6ad822eb9a5d445d21db6008f2f2bce5018882149b7cc95712c4a20c2370cd"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    }
+  ],
+  "forever": [
+    {
+      "book": "book-000001",
+      "ending": "ordinary",
+      "seal": "fef24748bbe7a778107d504378c171eb6db837c5094e13ca1ee90b41492b2302",
+      "mother": {},
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_12": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_9": "held",
+        "investigate": "clock",
+        "map": "city",
+        "names": "name",
+        "petition": "",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "spare",
+      "relic": true,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000001-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "f6ddf5fcc5c150c3892737d62113099915704ba8ff3dd381aa772426fae0332e"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000001-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "city"
+          },
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "hash": "d745ddfd78cb4c187f4880d8ce71ef74a8b972a1333f7d3872c8986611fe8830"
+        },
+        {
+          "node": 9.0,
+          "id": "book-000001-09-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_9": "held"
+          },
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "hash": "76165d108a4a30cfb289f317714c6bfb23a0f46c921103fadc9ef03f4dd03964"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000001-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "03f15117822ca0c1344955c4490bc0cce9e3053784218f434b9ead381f260f3f"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000001-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "clock"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "cdf907f1c68189195bcda4ebcd1b1443b81b59483255d0b1665f567a14cfdf8c"
+        },
+        {
+          "node": 12.0,
+          "id": "book-000001-12-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_12": "held"
+          },
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "hash": "2a328a1b02cc8cc4e3dbbf0fee4c2f828b45d2b44e80aed28ed9ec140526d497"
+        },
+        {
+          "node": 14,
+          "id": "book-000001-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "ff656a024a41e940fbdbd88d196cdeac584ec47fd0a03d0b4cad4243b1bade3b"
+        },
+        {
+          "node": 15,
+          "id": "book-000001-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "3c3130c4e8b42dc168365f119ee19d8d7c542089be08464e98a0e7720d680ea9"
+        },
+        {
+          "node": 16,
+          "id": "book-000001-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "1d88b0cfa108870501c22deffa848e8edb0f1ef5deee5635fbfd0bf096307288"
+        },
+        {
+          "node": 17,
+          "id": "book-000001-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "4c069f34aab0de23abde27a4dcea8de635a6631e74876bfda3b9abd705e0ce25"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    },
+    {
+      "book": "book-000002",
+      "ending": "forever",
+      "seal": "57f64b8afa092ff5d574bc19c3be85ef6d4aaf704ad419b7ed7b179ecde96106",
+      "mother": {
+        "book": "book-000001",
+        "child": "book-000002",
+        "hash": "ba5b823879ecebfa4f17c20c3ad854c28f43981839221221d01cc0e4a565f2e0",
+        "investigate": "clock",
+        "map": "city",
+        "seal": "fef24748bbe7a778107d504378c171eb6db837c5094e13ca1ee90b41492b2302"
+      },
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_12": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_9": "held",
+        "investigate": "clock",
+        "map": "city",
+        "names": "name",
+        "petition": "king",
+        "print": "king",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "release",
+      "relic": false,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "de9e15c656d4fc70053c539663fc4cd61c73cfdf8babae3df05fc0521af7ef19"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000002-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "ac7e941f515409cf4b7307c7fdc83284ba16ffff578b70fee5b7e8a7e526d9af"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000002-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "city"
+          },
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "hash": "d74e30f38e68cc67c4cf5915ea3a92c531af8ff179ac5882f51517af3f6b7577"
+        },
+        {
+          "node": 9.0,
+          "id": "book-000002-09-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_9": "held"
+          },
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "hash": "27132a7ffc29e5e73b8e7b9a658affa989cfee96a554266f1234a235ecd9f98b"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000002-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "0ab7546056c09d1d18e8e05c6cf13fa8ea685dce73bfb2a910b0988a7ad266fd"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000002-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "clock"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "246416b1ba5331083710148814209381358d56a5e22fd44689898536d95aa5b4"
+        },
+        {
+          "node": 12.0,
+          "id": "book-000002-12-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_12": "held"
+          },
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "hash": "e51d3a08ab5389f028d45d2031fdb525e1903c1a0a680b823fd31cf6bf2256ec"
+        },
+        {
+          "node": 14,
+          "id": "book-000002-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "holder_14": "held",
+            "print": "king"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "cd31a3a0513174502b59a76ae083086fabc8ade9f549a40395092cdd60dfa531"
+        },
+        {
+          "node": 15,
+          "id": "book-000002-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "369a4e7ad8e50c91e2fb9c8cba0746d6e8b19c4297492d6009e509f82edc10e1"
+        },
+        {
+          "node": 16,
+          "id": "book-000002-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "a634ce524aa58d2c69991e77af940badf51bfe5b025b73bc51a926309efb6bc9"
+        },
+        {
+          "node": 17,
+          "id": "book-000002-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "king",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "5f8d529a63e68a3a6feaa5281b28eb0c5493eade0d2463894997d886602cf084"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    }
+  ],
+  "successor": [
+    {
+      "book": "book-000001",
+      "ending": "ordinary",
+      "seal": "9e12c7359053722b109407c4e16569614ba954b2aca07ee96d74b6f798c5035a",
+      "mother": {},
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_13": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_8": "held",
+        "investigate": "book",
+        "map": "river",
+        "names": "name",
+        "petition": "",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "spare",
+      "relic": true,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000001-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "f6ddf5fcc5c150c3892737d62113099915704ba8ff3dd381aa772426fae0332e"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000001-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "river"
+          },
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "hash": "116babb7e2aad0dfa69ceb280a4eb1f6af418fe5e57171f2a5a45079a826286d"
+        },
+        {
+          "node": 8.0,
+          "id": "book-000001-08-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_8": "held"
+          },
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "hash": "f54f494680815700e321f5cb96549086330fd84c4237a82b00300f3e41dfc87b"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000001-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "03f15117822ca0c1344955c4490bc0cce9e3053784218f434b9ead381f260f3f"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000001-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "book"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "99e9c7b1bc8a75987420e72611ec0485adee916c27112f31899168ce0fc4ad89"
+        },
+        {
+          "node": 13.0,
+          "id": "book-000001-13-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_13": "held",
+            "trap": "rook"
+          },
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "hash": "e617f3b48b5183872f75b812fa464caf6e0aefa1562de5ecaff96c26ad9e013a"
+        },
+        {
+          "node": 14,
+          "id": "book-000001-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "51d8d1d716d5e1aab564af22ed18553a915447d565986bbd14c6100ae5304685"
+        },
+        {
+          "node": 15,
+          "id": "book-000001-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "7a09c828307a59a1ab1b3bff2e970449ec17ee6ae1ea5a7dd3b35aaa213ff104"
+        },
+        {
+          "node": 16,
+          "id": "book-000001-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "1d88b0cfa108870501c22deffa848e8edb0f1ef5deee5635fbfd0bf096307288"
+        },
+        {
+          "node": 17,
+          "id": "book-000001-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "ed6ad822eb9a5d445d21db6008f2f2bce5018882149b7cc95712c4a20c2370cd"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    },
+    {
+      "book": "book-000002",
+      "ending": "successor",
+      "seal": "a8664bbd7233a834306691d06a2da15fbe5506c6ac635a9cf9176ed687b3b18f",
+      "mother": {
+        "book": "book-000001",
+        "child": "book-000002",
+        "hash": "a64557052a7c1b17e38b1d7e0a47d73b954878bc75845dc992a4ac74f19c8f47",
+        "investigate": "book",
+        "map": "river",
+        "seal": "9e12c7359053722b109407c4e16569614ba954b2aca07ee96d74b6f798c5035a"
+      },
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_13": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_8": "held",
+        "investigate": "book",
+        "map": "river",
+        "names": "name",
+        "petition": "transfer",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "release",
+      "relic": false,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "de9e15c656d4fc70053c539663fc4cd61c73cfdf8babae3df05fc0521af7ef19"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000002-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "ac7e941f515409cf4b7307c7fdc83284ba16ffff578b70fee5b7e8a7e526d9af"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000002-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "river"
+          },
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "hash": "7ae4e7bb94d9eac059759137413a5208af62ecfa75385b91b0fd78d90fa8db73"
+        },
+        {
+          "node": 8.0,
+          "id": "book-000002-08-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_8": "held"
+          },
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "hash": "3fa7fe64280e9cc5bf1abe4e712623653a53969b5f86878b957b352f6f6314c2"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000002-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "0ab7546056c09d1d18e8e05c6cf13fa8ea685dce73bfb2a910b0988a7ad266fd"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000002-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "book"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "ac4c484c9e31ec95949440b964405f23798cbe96ddd3944da88f6cd5aa220530"
+        },
+        {
+          "node": 13.0,
+          "id": "book-000002-13-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_13": "held",
+            "trap": "rook"
+          },
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "hash": "ff188bf32af1d2ac5bf162a7b0cc6d1d233ee20e6e6b1d4e6e11376f079ee713"
+        },
+        {
+          "node": 14,
+          "id": "book-000002-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "31ed45c6028a82583ec7ba4a0f71f8f71dfc7824981b3c9bea425111c516a7be"
+        },
+        {
+          "node": 15,
+          "id": "book-000002-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "4b5bed3d0c0618b7e42d9922be6ad44ef79669f5c49f74542ec25b37de79a112"
+        },
+        {
+          "node": 16,
+          "id": "book-000002-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "a634ce524aa58d2c69991e77af940badf51bfe5b025b73bc51a926309efb6bc9"
+        },
+        {
+          "node": 17,
+          "id": "book-000002-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "petition": "transfer",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "88557ee5c3970e01c0da398d8e31f6651968aee0409bddce04989864850d5515"
+        },
+        {
+          "node": 18,
+          "id": "book-000002-18-000011",
+          "kind": "final",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "reply_cards": [
+              "bun",
+              "archive"
+            ]
+          },
+          "moves": [
+            "e5e8",
+            "d8e8",
+            "e1e8"
+          ],
+          "outcome": "white_win",
+          "hash": "6949b6b201983b21c1120b165646f3b450ce21b463899c872e3e02c6e4b3c6c9"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    }
+  ],
+  "joint": [
+    {
+      "book": "book-000001",
+      "ending": "ordinary",
+      "seal": "5105388ee5b4a42344d0637dc553af1f8a16665c34f21d97473c03128633140f",
+      "mother": {},
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_13": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_9": "held",
+        "investigate": "book",
+        "map": "city",
+        "names": "name",
+        "petition": "",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "spare",
+      "relic": true,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000001-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "f6ddf5fcc5c150c3892737d62113099915704ba8ff3dd381aa772426fae0332e"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000001-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "city"
+          },
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "hash": "d745ddfd78cb4c187f4880d8ce71ef74a8b972a1333f7d3872c8986611fe8830"
+        },
+        {
+          "node": 9.0,
+          "id": "book-000001-09-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_9": "held"
+          },
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "hash": "76165d108a4a30cfb289f317714c6bfb23a0f46c921103fadc9ef03f4dd03964"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000001-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "03f15117822ca0c1344955c4490bc0cce9e3053784218f434b9ead381f260f3f"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000001-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "book"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "99e9c7b1bc8a75987420e72611ec0485adee916c27112f31899168ce0fc4ad89"
+        },
+        {
+          "node": 13.0,
+          "id": "book-000001-13-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_13": "held",
+            "trap": "rook"
+          },
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "hash": "e617f3b48b5183872f75b812fa464caf6e0aefa1562de5ecaff96c26ad9e013a"
+        },
+        {
+          "node": 14,
+          "id": "book-000001-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "ff656a024a41e940fbdbd88d196cdeac584ec47fd0a03d0b4cad4243b1bade3b"
+        },
+        {
+          "node": 15,
+          "id": "book-000001-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "3c3130c4e8b42dc168365f119ee19d8d7c542089be08464e98a0e7720d680ea9"
+        },
+        {
+          "node": 16,
+          "id": "book-000001-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "1d88b0cfa108870501c22deffa848e8edb0f1ef5deee5635fbfd0bf096307288"
+        },
+        {
+          "node": 17,
+          "id": "book-000001-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "4c069f34aab0de23abde27a4dcea8de635a6631e74876bfda3b9abd705e0ce25"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    },
+    {
+      "book": "book-000002",
+      "ending": "joint",
+      "seal": "fd7a6db0d3dcc5469b9da7ffda0c8b76a443020c2b96890e080581947750b464",
+      "mother": {
+        "book": "book-000001",
+        "child": "book-000002",
+        "hash": "788bdb141bd9faf20b1ea68ccad852db284c6d610bf0910020dab6835e1fa507",
+        "investigate": "book",
+        "map": "city",
+        "seal": "5105388ee5b4a42344d0637dc553af1f8a16665c34f21d97473c03128633140f"
+      },
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_13": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_9": "held",
+        "investigate": "book",
+        "map": "city",
+        "names": "name",
+        "petition": "retire",
+        "print": "retire",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "release",
+      "relic": false,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "de9e15c656d4fc70053c539663fc4cd61c73cfdf8babae3df05fc0521af7ef19"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000002-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "ac7e941f515409cf4b7307c7fdc83284ba16ffff578b70fee5b7e8a7e526d9af"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000002-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "city"
+          },
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "hash": "d74e30f38e68cc67c4cf5915ea3a92c531af8ff179ac5882f51517af3f6b7577"
+        },
+        {
+          "node": 9.0,
+          "id": "book-000002-09-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_9": "held"
+          },
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "hash": "27132a7ffc29e5e73b8e7b9a658affa989cfee96a554266f1234a235ecd9f98b"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000002-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "0ab7546056c09d1d18e8e05c6cf13fa8ea685dce73bfb2a910b0988a7ad266fd"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000002-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "book"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "ac4c484c9e31ec95949440b964405f23798cbe96ddd3944da88f6cd5aa220530"
+        },
+        {
+          "node": 13.0,
+          "id": "book-000002-13-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_13": "held",
+            "trap": "rook"
+          },
+          "moves": [
+            "e4e5",
+            "h5g4",
+            "f7h6",
+            "g4f3",
+            "e5e2"
+          ],
+          "outcome": "black_win",
+          "hash": "ff188bf32af1d2ac5bf162a7b0cc6d1d233ee20e6e6b1d4e6e11376f079ee713"
+        },
+        {
+          "node": 14,
+          "id": "book-000002-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "holder_14": "held",
+            "print": "retire"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "b98c76f03bdb1ddc657d094ed1318be7b8bda2cd43efcf0d4cd7d7b63af258da"
+        },
+        {
+          "node": 15,
+          "id": "book-000002-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "369a4e7ad8e50c91e2fb9c8cba0746d6e8b19c4297492d6009e509f82edc10e1"
+        },
+        {
+          "node": 16,
+          "id": "book-000002-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "a634ce524aa58d2c69991e77af940badf51bfe5b025b73bc51a926309efb6bc9"
+        },
+        {
+          "node": 17,
+          "id": "book-000002-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "retire",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "89de4781e311de5fa172623be40d3b5c2e08df818c6f71b4bfd113d7e3f797bb"
+        },
+        {
+          "node": 19,
+          "id": "book-000002-19-000011",
+          "kind": "final",
+          "choice": {
+            "cosign": true
+          },
+          "moves": [
+            "e7d5",
+            "e2d4",
+            "d5f4",
+            "d4e2",
+            "f4d5",
+            "e2d4",
+            "d5f4",
+            "d4e2"
+          ],
+          "outcome": "claimed_draw",
+          "hash": "3fe34cfe3d984fa3c963313e3582f25d0bb13830182f75cd2ca351826465b0c6"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    }
+  ],
+  "courtesy": [
+    {
+      "book": "book-000001",
+      "ending": "ordinary",
+      "seal": "a86121f6155554ffc16465009701a4762f2e43fbad3806fbb4d9e9af0f29c495",
+      "mother": {},
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_12": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_8": "held",
+        "investigate": "clock",
+        "map": "river",
+        "names": "name",
+        "petition": "",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "spare",
+      "relic": true,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000001-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "f6ddf5fcc5c150c3892737d62113099915704ba8ff3dd381aa772426fae0332e"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000001-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "river"
+          },
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "hash": "116babb7e2aad0dfa69ceb280a4eb1f6af418fe5e57171f2a5a45079a826286d"
+        },
+        {
+          "node": 8.0,
+          "id": "book-000001-08-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_8": "held"
+          },
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "hash": "f54f494680815700e321f5cb96549086330fd84c4237a82b00300f3e41dfc87b"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000001-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "03f15117822ca0c1344955c4490bc0cce9e3053784218f434b9ead381f260f3f"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000001-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "clock"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "cdf907f1c68189195bcda4ebcd1b1443b81b59483255d0b1665f567a14cfdf8c"
+        },
+        {
+          "node": 12.0,
+          "id": "book-000001-12-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_12": "held"
+          },
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "hash": "2a328a1b02cc8cc4e3dbbf0fee4c2f828b45d2b44e80aed28ed9ec140526d497"
+        },
+        {
+          "node": 14,
+          "id": "book-000001-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "51d8d1d716d5e1aab564af22ed18553a915447d565986bbd14c6100ae5304685"
+        },
+        {
+          "node": 15,
+          "id": "book-000001-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "7a09c828307a59a1ab1b3bff2e970449ec17ee6ae1ea5a7dd3b35aaa213ff104"
+        },
+        {
+          "node": 16,
+          "id": "book-000001-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "1d88b0cfa108870501c22deffa848e8edb0f1ef5deee5635fbfd0bf096307288"
+        },
+        {
+          "node": 17,
+          "id": "book-000001-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "ed6ad822eb9a5d445d21db6008f2f2bce5018882149b7cc95712c4a20c2370cd"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    },
+    {
+      "book": "book-000002",
+      "ending": "courtesy",
+      "seal": "8d435496882cd1c4e8871560a80a89e0f7a2ccbbb9bcaee2de38616823b6b07a",
+      "mother": {
+        "book": "book-000001",
+        "child": "book-000002",
+        "hash": "39923833bf445cff8fe1bd1828413898364c442433449bdf70a48a37e3a433f2",
+        "investigate": "clock",
+        "map": "river",
+        "seal": "a86121f6155554ffc16465009701a4762f2e43fbad3806fbb4d9e9af0f29c495"
+      },
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_12": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_8": "held",
+        "investigate": "clock",
+        "map": "river",
+        "names": "name",
+        "petition": "invite",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 1.0,
+        "debt_unlocked": true,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 1.0,
+        "revivals": 1.0
+      },
+      "duty": "clerk",
+      "fate": "release",
+      "relic": false,
+      "campaign": [
+        {
+          "moves": [
+            "e4b1",
+            "b7b1",
+            "a2e2",
+            "e6f7",
+            "d6c7",
+            "f7d5",
+            "e2e5",
+            "h5g4",
+            "c7b8",
+            "b1h1"
+          ],
+          "outcome": "white_win",
+          "hash": "cb7b93fce5e914954be9399700d41d3219996030f7934f3314eed7814d20c667"
+        },
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "de9e15c656d4fc70053c539663fc4cd61c73cfdf8babae3df05fc0521af7ef19"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000002-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "ac7e941f515409cf4b7307c7fdc83284ba16ffff578b70fee5b7e8a7e526d9af"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000002-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "river"
+          },
+          "moves": [
+            "a3g6"
+          ],
+          "outcome": "black_win",
+          "hash": "7ae4e7bb94d9eac059759137413a5208af62ecfa75385b91b0fd78d90fa8db73"
+        },
+        {
+          "node": 8.0,
+          "id": "book-000002-08-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_8": "held"
+          },
+          "moves": [
+            "a5a6",
+            "S@b6",
+            "S@b5"
+          ],
+          "outcome": "black_win",
+          "hash": "3fa7fe64280e9cc5bf1abe4e712623653a53969b5f86878b957b352f6f6314c2"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000002-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "0ab7546056c09d1d18e8e05c6cf13fa8ea685dce73bfb2a910b0988a7ad266fd"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000002-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "clock"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "246416b1ba5331083710148814209381358d56a5e22fd44689898536d95aa5b4"
+        },
+        {
+          "node": 12.0,
+          "id": "book-000002-12-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_12": "held"
+          },
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "hash": "e51d3a08ab5389f028d45d2031fdb525e1903c1a0a680b823fd31cf6bf2256ec"
+        },
+        {
+          "node": 14,
+          "id": "book-000002-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "31ed45c6028a82583ec7ba4a0f71f8f71dfc7824981b3c9bea425111c516a7be"
+        },
+        {
+          "node": 15,
+          "id": "book-000002-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "4b5bed3d0c0618b7e42d9922be6ad44ef79669f5c49f74542ec25b37de79a112"
+        },
+        {
+          "node": 16,
+          "id": "book-000002-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "a634ce524aa58d2c69991e77af940badf51bfe5b025b73bc51a926309efb6bc9"
+        },
+        {
+          "node": 17,
+          "id": "book-000002-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": true
+            },
+            "petition": "invite",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "ea36a3f5c3e4a8ee9052ee59416579ffbe164d9c0ad8754e2029245b3144435d"
+        },
+        {
+          "node": 20,
+          "id": "book-000002-20-000011",
+          "kind": "final",
+          "choice": {},
+          "moves": [
+            "e3e7"
+          ],
+          "outcome": "black_win",
+          "hash": "8d0265fafdf85360008df1b7bd6af8dd12135e51aea37f2963865ba5ed75b602"
+        },
+        {
+          "node": 20,
+          "id": "book-000002-20-000012",
+          "kind": "final",
+          "choice": {},
+          "moves": [
+            "e8c8"
+          ],
+          "outcome": "black_win",
+          "hash": "e0ff5d9edcb25fe275857d13993e8d81d69ac85ace2d2cd5e259bfc9e4674169"
+        }
+      ],
+      "losses": [
+        {
+          "node": 1.0,
+          "id": "table-000001",
+          "kind": "loss",
+          "choice": {
+            "source": "cb7b93fce5e914954be9399700d41d3219996030f7934f3314eed7814d20c667"
+          },
+          "moves": [
+            "e4b1",
+            "b7b1",
+            "a2e2",
+            "e6f7",
+            "d6c7",
+            "f7d5",
+            "e2e5",
+            "h5g4",
+            "c7b8",
+            "b1h1"
+          ],
+          "outcome": "white_win",
+          "hash": "3a24a271d1f0c9fcb55cf8293d651547bc9fe25fbd9f5cfa899adf3301697e20"
+        }
+      ],
+      "invite": {
+        "deferred": false,
+        "hash": "d789b09c1b0729a013ea4fe89527bb09a454841cf4bcebb9febb48e740b750e5",
+        "paper": {
+          "book": "book-000002",
+          "hash": "0e3167044b395618f25814ec528da7c048d459a06933908486ae3e9432e660ba",
+          "id": "table-000001",
+          "kind": "audience",
+          "loss": "3a24a271d1f0c9fcb55cf8293d651547bc9fe25fbd9f5cfa899adf3301697e20",
+          "mother": "39923833bf445cff8fe1bd1828413898364c442433449bdf70a48a37e3a433f2",
+          "node": 1.0
+        },
+        "returned": true
+      }
+    }
+  ],
+  "witness": [
+    {
+      "book": "book-000001",
+      "ending": "ordinary",
+      "seal": "fef24748bbe7a778107d504378c171eb6db837c5094e13ca1ee90b41492b2302",
+      "mother": {},
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_12": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_9": "held",
+        "investigate": "clock",
+        "map": "city",
+        "names": "name",
+        "petition": "",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 0.0,
+        "debt_unlocked": false,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 0.0
+      },
+      "duty": "clerk",
+      "fate": "spare",
+      "relic": true,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "7d583524083b8a3c3aa4e1506077eafd82a21437b19cc882a709406ef93f5251"
+        }
+      ],
+      "audience": [
+        {
+          "node": 6.0,
+          "id": "book-000001-06-000001",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "f6ddf5fcc5c150c3892737d62113099915704ba8ff3dd381aa772426fae0332e"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000001-07-000002",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "city"
+          },
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "hash": "d745ddfd78cb4c187f4880d8ce71ef74a8b972a1333f7d3872c8986611fe8830"
+        },
+        {
+          "node": 9.0,
+          "id": "book-000001-09-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_9": "held"
+          },
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "hash": "76165d108a4a30cfb289f317714c6bfb23a0f46c921103fadc9ef03f4dd03964"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000001-10-000004",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "03f15117822ca0c1344955c4490bc0cce9e3053784218f434b9ead381f260f3f"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000001-11-000005",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "clock"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "cdf907f1c68189195bcda4ebcd1b1443b81b59483255d0b1665f567a14cfdf8c"
+        },
+        {
+          "node": 12.0,
+          "id": "book-000001-12-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_12": "held"
+          },
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "hash": "2a328a1b02cc8cc4e3dbbf0fee4c2f828b45d2b44e80aed28ed9ec140526d497"
+        },
+        {
+          "node": 14,
+          "id": "book-000001-14-000007",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "ff656a024a41e940fbdbd88d196cdeac584ec47fd0a03d0b4cad4243b1bade3b"
+        },
+        {
+          "node": 15,
+          "id": "book-000001-15-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "3c3130c4e8b42dc168365f119ee19d8d7c542089be08464e98a0e7720d680ea9"
+        },
+        {
+          "node": 16,
+          "id": "book-000001-16-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "1d88b0cfa108870501c22deffa848e8edb0f1ef5deee5635fbfd0bf096307288"
+        },
+        {
+          "node": 17,
+          "id": "book-000001-17-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "4c069f34aab0de23abde27a4dcea8de635a6631e74876bfda3b9abd705e0ce25"
+        }
+      ],
+      "losses": [],
+      "invite": {}
+    },
+    {
+      "book": "book-000002",
+      "ending": "courtesy",
+      "seal": "ff85be013f2e047bd40a26fec0e498bdf75de74530d40784a524cbfe60722a30",
+      "mother": {
+        "book": "book-000001",
+        "child": "book-000002",
+        "hash": "ba5b823879ecebfa4f17c20c3ad854c28f43981839221221d01cc0e4a565f2e0",
+        "investigate": "clock",
+        "map": "city",
+        "seal": "fef24748bbe7a778107d504378c171eb6db837c5094e13ca1ee90b41492b2302"
+      },
+      "facts": {
+        "child": "name",
+        "food": "stew",
+        "holder_11": "held",
+        "holder_12": "held",
+        "holder_14": "held",
+        "holder_16": "held",
+        "holder_7": "held",
+        "holder_9": "held",
+        "investigate": "clock",
+        "map": "city",
+        "names": "name",
+        "petition": "invite",
+        "print": "regular",
+        "transfer": true
+      },
+      "ledger": {
+        "deaths": 1.0,
+        "debt_unlocked": true,
+        "debts": 0.0,
+        "failures": 0.0,
+        "repaid": 0.0,
+        "retries": 0.0,
+        "revivals": 1.0
+      },
+      "duty": "clerk",
+      "fate": "release",
+      "relic": false,
+      "campaign": [
+        {
+          "moves": [
+            "a2g2",
+            "b7f7",
+            "e4g6",
+            "h5h4",
+            "d6g3"
+          ],
+          "outcome": "black_win",
+          "hash": "33ecdc145a8d7950600f721fa650cd744de565660ea959338d1ba2513cc72ffd"
+        }
+      ],
+      "counter": [
+        {
+          "fixture": "yours",
+          "match_id": "counter-000001",
+          "moves": [
+            "P@d2",
+            "f2e3",
+            "d2d1n"
+          ],
+          "outcome": "black_win",
+          "record_hash": "af27b3b2c7fcf2ef4645d2e3f1a407efca2b053f26512f8bfed932e3e72ba253"
+        },
+        {
+          "fixture": "theirs",
+          "match_id": "counter-000002",
+          "moves": [
+            "a6h6",
+            "P@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "record_hash": "cd893c98043a28ce099cf5cdb4a6ea1adc169fbeefd5d3f947ecc315b15e3db7"
+        },
+        {
+          "fixture": "both",
+          "match_id": "counter-000003",
+          "moves": [
+            "P@h6",
+            "P@h7",
+            "e4e8"
+          ],
+          "outcome": "black_win",
+          "record_hash": "a9edd8990f193b556c0ab735d81feb82ad262cf56248d4963e9e5e8acc182099"
+        },
+        {
+          "fixture": "free",
+          "match_id": "counter-000004",
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "record_hash": "de9e15c656d4fc70053c539663fc4cd61c73cfdf8babae3df05fc0521af7ef19"
+        }
+      ],
+      "audience": [
+        {
+          "node": 5.0,
+          "id": "witness-book-000002-05-000001",
+          "kind": "witness",
+          "choice": {},
+          "moves": [
+            "a1b1",
+            "e2g2"
+          ],
+          "outcome": "white_win",
+          "hash": "ced4dc1bf707e686b271537db4cf2ff47fc50b80ac5d3f519202d48ed106cc1d"
+        },
+        {
+          "node": 6.0,
+          "id": "book-000002-06-000002",
+          "kind": "audience",
+          "choice": {
+            "food": "stew"
+          },
+          "moves": [
+            "B@e5",
+            "B@e7",
+            "c4b6"
+          ],
+          "outcome": "black_win",
+          "hash": "5e8c67c6ffaea03e6015c8d55d35936df8fb0c80701f8e38b535f7e08699dd31"
+        },
+        {
+          "node": 7.0,
+          "id": "book-000002-07-000003",
+          "kind": "audience",
+          "choice": {
+            "holder_7": "held",
+            "map": "city"
+          },
+          "moves": [
+            "a4g5"
+          ],
+          "outcome": "black_win",
+          "hash": "19f6ddbbdf3a78f00836327e43007f8f3fac1cf9ec5ac03b004b4727e3d45803"
+        },
+        {
+          "node": 9.0,
+          "id": "book-000002-09-000004",
+          "kind": "audience",
+          "choice": {
+            "holder_9": "held"
+          },
+          "moves": [
+            "g3d6",
+            "M@a4",
+            "d6b4",
+            "d1c2",
+            "e8e2",
+            "c2d3",
+            "b4d2"
+          ],
+          "outcome": "black_win",
+          "hash": "27e5d12914c9e1b5c17cacb3e7cca31e194070513ffddde483a29a3c97410c5b"
+        },
+        {
+          "node": 10.0,
+          "id": "book-000002-10-000005",
+          "kind": "audience",
+          "choice": {
+            "first_promotion": 9.0,
+            "names": "name"
+          },
+          "moves": [
+            "f6f7",
+            "b7b8q",
+            "g2g7"
+          ],
+          "outcome": "black_win",
+          "hash": "06db4400e4995860ba7a1246538384c6798bc72b3efb62c6f33612c80ff573b8"
+        },
+        {
+          "node": 11.0,
+          "id": "book-000002-11-000006",
+          "kind": "audience",
+          "choice": {
+            "holder_11": "held",
+            "investigate": "clock"
+          },
+          "moves": [
+            "e4e1!e1d1!d1e1",
+            "d1e1",
+            "e8e1"
+          ],
+          "outcome": "black_win",
+          "hash": "24b7704269adc7d61ea8a9ce0887482914b0a6fa25fb2fb7bded2940acdb6a33"
+        },
+        {
+          "node": 12.0,
+          "id": "book-000002-12-000007",
+          "kind": "audience",
+          "choice": {
+            "holder_12": "held"
+          },
+          "moves": [
+            "d4e3"
+          ],
+          "outcome": "black_win",
+          "hash": "7e94800be85546b684ea81df2ec831f7a19992cfe797aee10a3fd7c2427429ae"
+        },
+        {
+          "node": 14,
+          "id": "book-000002-14-000008",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "holder_14": "held",
+            "print": "regular"
+          },
+          "moves": [
+            "+bun@e5",
+            "-bun@d5",
+            "h3g4"
+          ],
+          "outcome": "black_win",
+          "hash": "bdbd23213f5577896861476ea36d523b7004c8ea4f8433e2ba184df9262bb7cc"
+        },
+        {
+          "node": 15,
+          "id": "book-000002-15-000009",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "child": "name",
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            }
+          },
+          "moves": [
+            "a6h6",
+            "+bun@h7",
+            "f4g6"
+          ],
+          "outcome": "black_win",
+          "hash": "9b027317d96044ca5da0fbbd4d339464be8f8f29f2d04cd98b15bb2ff3def638"
+        },
+        {
+          "node": 16,
+          "id": "book-000002-16-000010",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "holder_16": "held",
+            "transfer": true
+          },
+          "moves": [
+            "e8g8"
+          ],
+          "outcome": "black_win",
+          "hash": "c91366eff0a8e20b6970ed84289b94c7863ad612ad767bed7b1c37bf291a37d4"
+        },
+        {
+          "node": 17,
+          "id": "book-000002-17-000011",
+          "kind": "audience",
+          "choice": {
+            "cards": [
+              "bun",
+              "archive"
+            ],
+            "evidence": {
+              "names": true,
+              "receipt": false,
+              "river": false
+            },
+            "petition": "invite",
+            "reply_cards": [
+              "bun",
+              "home"
+            ]
+          },
+          "moves": [
+            "h4h2"
+          ],
+          "outcome": "black_win",
+          "hash": "9dbe707cf79ded2846daf0740a249eabeb9d9802e5ed9171c9868de7ccb0a747"
+        },
+        {
+          "node": 20,
+          "id": "book-000002-20-000012",
+          "kind": "final",
+          "choice": {},
+          "moves": [
+            "e3e7"
+          ],
+          "outcome": "black_win",
+          "hash": "c33f4a1f7c0f18eee7eb8661d598b384caa641845ebcffdc15c5b7cec4cd779c"
+        },
+        {
+          "node": 20,
+          "id": "book-000002-20-000013",
+          "kind": "final",
+          "choice": {},
+          "moves": [
+            "e8c8"
+          ],
+          "outcome": "black_win",
+          "hash": "29eca1dca7b3d76a49b65c2a63113a8ab50487381d850468ff853f6e237b0ca2"
+        }
+      ],
+      "losses": [
+        {
+          "node": 5.0,
+          "id": "witness-book-000002-05-000001",
+          "kind": "witness",
+          "choice": {},
+          "moves": [
+            "a1b1",
+            "e2g2"
+          ],
+          "outcome": "white_win",
+          "hash": "ced4dc1bf707e686b271537db4cf2ff47fc50b80ac5d3f519202d48ed106cc1d"
+        }
+      ],
+      "invite": {
+        "deferred": false,
+        "hash": "533a08beffcb5863ace2663d79124136438f8dbe9deb00abae03282703bed547",
+        "paper": {
+          "book": "book-000002",
+          "hash": "8712e0139d68493adb6d2fca3cec32fc4a03657c7024493f1e233edd3c242b5a",
+          "id": "witness-book-000002-05-000001",
+          "kind": "witness",
+          "loss": "ced4dc1bf707e686b271537db4cf2ff47fc50b80ac5d3f519202d48ed106cc1d",
+          "mother": "ba5b823879ecebfa4f17c20c3ad854c28f43981839221221d01cc0e4a565f2e0",
+          "node": 5.0
+        },
+        "returned": true
+      }
+    }
+  ]
+}

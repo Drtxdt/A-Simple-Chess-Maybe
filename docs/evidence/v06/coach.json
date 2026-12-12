@@ -1,0 +1,162 @@
+{
+  "frozen_at": "LastSeatM5",
+  "verified_identical_files_at_rc2": {
+    "scripts/core/board_state.gd": "a7a5540d0d556b00e558c851c52573f39084d630faa7dd952c35e47415c6efde",
+    "scripts/core/rules.gd": "af2fa863a30c4c35b3a9610f8ab369b461f67b36a268660df3577c6e029e6bb7",
+    "scripts/core/chess_ai.gd": "109b7771acdc5c0452175c5b7a4bf83fd36c6764ff442070bc9a8c7128da02e5",
+    "scripts/core/endgame_guide.gd": "f06d6ee2db71af73eb945a21a83281e355b5020d4e7027d361d06770a98fb964",
+    "scripts/core/prologue.gd": "ce4ea914193e03d1e4c17304c24707bea80d6ba5ebf28a987b65a7f3478b1da3",
+    "scripts/core/opponent_policy.gd": "c9571621de523b2b5683ac678de596ca3b331740deb191bdfe69196251a9788b",
+    "scripts/core/coach_solver.gd": "230442b3a06717f1a212a320b42c55c989754dbefb760195c8e56a2fc374194f",
+    "scripts/core/coach_history.gd": "123e9243ab27c132713721b5da29ac54ed54e6eddc7a71382a54a7b2b4965c9b",
+    "scripts/core/coach_session.gd": "72ff464e6447637fcce7a50a9fa825e42d5e77709d1ad6932b26b1564541658c",
+    "scripts/core/opening_freedom.gd": "44f9a0465d5a8cd0b21f005fa123268a222ceb64488c2a9ac555c7badea0579e",
+    "scripts/core/rook_guide.gd": "6fdba77f5baf0dabdc6e8e304421e61f8c0474b7db90686b57b0e7af008cb9fe",
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc",
+    "scripts/core/save_store.gd": "0a3f2ec6475751dc68f80b957b761304f718d04f2d605d1a0fbf2a2188a37b42",
+    "scripts/core/encounter_memory.gd": "7f51428adf52adfeb2e59163aea6a07f3c6ec69eb1ba2fd9a8b94ac3e1a5a7f5",
+    "scripts/core/lost_found_campaign.gd": "24d67e73f2f5d4b6b00320706e66831f74a14cfe2772e68016cbd35b0eb8b70c",
+    "scripts/core/lost_found_content.gd": "54e322f8ac7e47a8c5727902397ecf5ca7f3b0cc70f7f61e973dedc2a21b9310",
+    "assets/data/coach_proofs_v04.json": "67af94a8779aeef3b4610228cc60c2b882a19a81a0db715f8e03d0b35e1f1adc",
+    "tests/v03_coach_smoke.gd": "1b27a983d7722fdd0914387c0c3e6094bc8aeaea38078d6a509a27c590a67ce0",
+    "tests/v03_coach_contracts.gd": "76fc3e1210726af6f77440559b6315a7cac3363c92f707ca07bb4435b5594ca4",
+    "tests/v03_coach_history.gd": "ca55ffab675005dd83fd8f1da986da52a4701fddd6a561f6f0b66518843941a7",
+    "tests/v03_coach_rematch.gd": "0e52f819a4c1923ad70a919e653ec5b6667c8a277aaa6dc428d8705cb4978c32",
+    "tests/v03_coach_actual_memory.gd": "1490f26887c736668b509be055152eed030898f3225426c7607151679bca98fa",
+    "tests/v03_coach_variety.gd": "5d18011c1823c675ae8414c77bc0fda5619f1beec001157a17856911aaa03e4a",
+    "tests/v03_coach_roots.gd": "fee81c851904c5fd1e69ed88a1c6365a7a89335a2a2c3ae410a0eeef22e8d815",
+    "tests/v04_coach_cache.gd": "60fde7219ca6b65a95af01043cba29f5042ed839a1d3c8f4fefd074ec09b1431",
+    "tests/v04_coach_cancel.gd": "ef70e92485d02576d3af27a186c4cce9dbdc8b970381d09c0d1bd27ccc33ac05",
+    "tests/v04_coach_returns.gd": "da9b61ad9924d9821a76fed342f521886284162a77fdf459e9cd7a6ead593849",
+    "tests/v04_coach_opening.gd": "4158b908523feae23f9577a749d348897175f9b1efd400829cc1aea350427451",
+    "tests/v03_coach_coverage.gd": "faa356efe4d8a2d58b7ac4dbee487a62c167b98557c4fc8a1d4e496e3acda545",
+    "tests/v03_coach_double.gd": "fb4e9f16b48de694fb60a7c588db3b56075e8f7705999ff0ffc10681f722d4dc",
+    "tests/v03_coach_two_ply.gd": "b97df244e5da168db4dbd8737302573d6a20502dcaae84a33ebaa4c9c65f9b3d",
+    "tests/v03_coach_rematch_short.gd": "4a60dca135b4cd07403d899134f4c2b1c78384893279b14691fafbacbd5be9d2",
+    "tests/v03_coach_long.gd": "00832de0232183f1b8abae041a5bd3f255af15bbf753d4d3da63c2d781c4355d",
+    "tests/v03_coach_replay.gd": "fb77e85c8adfcbc17874c45bdeca91daee1dadf3d96bd1b655be340414d89268",
+    "tests/v04_coach_single_extension.gd": "def91aabdabef08db8138c1d140e2e0bc55849c4b7189de41f9c26372a1aedfa",
+    "tests/v04_coach_modes.gd": "e4295199e453a7dd998b672ceb7614fc830f65ae88778cf34783134df04d6c65",
+    "tests/v04_coach_habits.gd": "c70094aa4e58f1a37a58b10699eb6ea268018acda2331e32cb388261a09eb35e",
+    "tests/fixtures/v03/goal_baseline.json": "dc5072db1443827629077e0c4ed84d071b4575a553d6ec3989e7557c975a9d1e",
+    "tests/fixtures/v03/coverage_template.csv": "4dfd43a22a85c3af7e0d168ef0a7134e62f4c93dae8580a3b55c113e6bbafb49",
+    "tests/fixtures/v04/single_296.json": "33ed793297e82b2be4bcd53bace4d9ea220fd4e7c935ab6c1cd8b3efc67557f9",
+    "docs/evidence/v032/coach/coverage_v03.csv": "3e30eb4bf4cb68e191bb93119e27588d29b9c017e3ba9c3b6c221232948263bc",
+    "docs/evidence/v032/coach/frozen_256.json": "c6ec0de2baee1998a084e83b1e2b419a5508fbe68d24c517a95eb3dda0eb6785",
+    "tools/coach_verify.py": "b4561013298160806afaf75b54f7177d7e0aefc6852eb655c0be18b75d8ab68c",
+    "tools/coach_score_coverage.py": "649a941492905cac11b2bf72878e47ce71ccff20320c433df537befc0fb0aabf",
+    "tests/fixtures/v03/detour_0.json": "70d0c5cd36464f1d12c40dc97ed55c546521c5087ea08b1af5676d6f7ce650a8",
+    "tests/fixtures/v03/detour_1.json": "46caa97895ab2eb755eed7e344f1ace0d6809194d08261ba442363305471de4d",
+    "tests/fixtures/v03/detour_2.json": "cb9fef745cbd72154f8c66fc23f63c668eeab0176afc718897e43c22f45ffb3f",
+    "tests/fixtures/v03/detour_3.json": "02e03f8583c403f57df3a3c61079b25175bcf72dfea1ef5a5f09844a124b4509",
+    "tests/fixtures/v03/detour_4.json": "9834218b0fbf1726dd9149adc5193933505d2a0f93bdfb73b225aa4b7dd2c0a5",
+    "tests/fixtures/v03/detour_5.json": "690c0953dfc2b16e3797078d85f5863a2e5f5256b59927b709e1059937965b93"
+  },
+  "results": [
+    {
+      "test": "v03_coach_smoke",
+      "passed": true,
+      "seconds": 1.04
+    },
+    {
+      "test": "v03_coach_contracts",
+      "passed": true,
+      "seconds": 0.93
+    },
+    {
+      "test": "v03_coach_history",
+      "passed": true,
+      "seconds": 1.85
+    },
+    {
+      "test": "v03_coach_rematch",
+      "passed": true,
+      "seconds": 1.3
+    },
+    {
+      "test": "v03_coach_actual_memory",
+      "passed": true,
+      "seconds": 2.6
+    },
+    {
+      "test": "v03_coach_variety",
+      "passed": true,
+      "seconds": 2.41
+    },
+    {
+      "test": "v03_coach_roots",
+      "passed": true,
+      "seconds": 1.94
+    },
+    {
+      "test": "v04_coach_cache",
+      "passed": true,
+      "seconds": 1.21
+    },
+    {
+      "test": "v04_coach_cancel",
+      "passed": true,
+      "seconds": 1.76
+    },
+    {
+      "test": "v04_coach_returns",
+      "passed": true,
+      "seconds": 1.48
+    },
+    {
+      "test": "v04_coach_opening",
+      "passed": true,
+      "seconds": 2.03
+    },
+    {
+      "test": "v03_coach_coverage",
+      "passed": true,
+      "seconds": 123.89
+    },
+    {
+      "test": "v03_coach_double",
+      "passed": true,
+      "seconds": 220.35
+    },
+    {
+      "test": "v03_coach_two_ply",
+      "passed": true,
+      "seconds": 326.62
+    },
+    {
+      "test": "v03_coach_rematch_short",
+      "passed": true,
+      "seconds": 26.09
+    },
+    {
+      "test": "v03_coach_long",
+      "passed": true,
+      "seconds": 10.18
+    },
+    {
+      "test": "v03_coach_replay",
+      "passed": true,
+      "seconds": 86.18
+    },
+    {
+      "test": "v04_coach_single_extension",
+      "passed": true,
+      "seconds": 9.34
+    },
+    {
+      "test": "v04_coach_modes",
+      "passed": true,
+      "seconds": 44.24
+    },
+    {
+      "test": "v04_coach_habits",
+      "passed": true,
+      "seconds": 49.33
+    },
+    {
+      "test": "coverage_csv_audit",
+      "passed": true
+    }
+  ]
+}

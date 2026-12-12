@@ -2,21 +2,25 @@ class_name SaveStore
 extends RefCounted
 ## Checksummed, atomic local saves. Migration never writes into the old slot.
 
-const VERSION := 5
+const VERSION := 6
 const LEGACY_VERSION := 1
 const PREVIOUS_VERSION := 3
 const MAX_HISTORY := 2048
-var root: String = "user://demo_05"
+var root: String = "user://demo_06"
 var recovered: bool = false
 var migrated: bool = false
 var diagnostic: String = ""
 var _verified_envelope_hash := ""
+var _sealed := ""
+var _payment_source := ""
+var _payment_count := 0
+var _payment_limit := 0
 # A hash identifies the complete record content, not an object identity or a path.
 # Mutating any nested field invalidates this cache and forces full validation.
 static var _verified_records: Dictionary = {}
 static var _record_cache_mutex := Mutex.new()
 
-func _init(directory: String = "user://demo_05") -> void:
+func _init(directory: String = "user://demo_06") -> void:
 	root = directory
 	DirAccess.make_dir_recursive_absolute(root)
 
@@ -41,7 +45,7 @@ static func valid_board(data: Dictionary) -> bool:
 	if not _integer(data.en_passant, -1, 63): return false
 	if not _integer(data.halfmove, 0, 1000000) or not _integer(data.fullmove, 1, 1000000): return false
 	if not _integer(data.white_relic, 0, 1) or not _integer(data.black_relic, 0, 1): return false
-	if not data.get("court",false) is bool: return false
+	if not data.get("seat",{}) is Dictionary or not data.get("court",false) is bool: return false
 	if data.get("court",false):
 		if data.get("black_box",0) != 0 or data.white_relic != 0 or data.black_relic != 0 or data.get("white_ticket",0) != 0 or data.get("black_ticket",0) != 0: return false
 	elif data.get("white_box",0) != 0: return false
@@ -78,14 +82,14 @@ static func fresh_profile() -> Dictionary:
 		"ledger": {"deaths": 0, "revivals": 0, "failures": 0, "debts": 0, "debt_unlocked": false, "retries": 0, "repaid": 0},
 		"settings": {"overhead": false, "reduced_motion": false, "fullscreen": false}, "session": {},
 		"guide": {"mode": "guided", "seen": [], "hint_levels": {}},
-		"chapter2": LostFoundCampaign.fresh_progress(),
+		"chapter2": LostFoundCampaign.fresh_progress(), "seat": SeatLedger.fresh(),
 		"campaign": {"match_serial": 0, "current_match": {}, "first_victory": {}, "last_record": {},
 			"records": [], "settlements": {}, "loan_receipts": {}, "migration": {}}}
 
 static func _normalise(raw: Dictionary) -> Dictionary:
 	var result := raw.duplicate(true)
 	var defaults := fresh_profile()
-	for key in ["schema_version", "guide", "campaign", "chapter2"]:
+	for key in ["schema_version", "guide", "campaign", "chapter2", "seat"]:
 		if not result.has(key): result[key] = defaults[key]
 	if result.get("ledger") is Dictionary:
 		for key in defaults.ledger:
@@ -104,12 +108,30 @@ static func _normalise(raw: Dictionary) -> Dictionary:
 	result.schema_version = VERSION
 	return result
 
+static func valid_cases(chapter: Dictionary) -> bool:
+	# A signed counter never changes on the later desks. Avoid rebuilding
+	# every pawn-return game each time a later half-move is saved.
+	if not chapter.get("settled") is Dictionary or chapter.settled.is_empty():
+		return LostFoundCampaign.valid_progress(chapter)
+	var key := "cases:" + JSON.stringify(chapter).sha256_text()
+	_record_cache_mutex.lock()
+	var checked := _verified_records.has(key)
+	_record_cache_mutex.unlock()
+	if checked: return true
+	if not LostFoundCampaign.valid_progress(chapter): return false
+	_record_cache_mutex.lock()
+	_verified_records[key] = true
+	while _verified_records.size() > 128: _verified_records.erase(_verified_records.keys()[0])
+	_record_cache_mutex.unlock()
+	return true
+
 static func _valid_profile(profile: Dictionary) -> bool:
+	if profile.has("payments") and (not profile.payments is Dictionary or not SeatLedger.valid_payments(profile.payments)): return false
 	var defaults := fresh_profile()
-	for key in ["tutorial_done", "relic", "fate", "practice", "ledger", "settings", "session", "guide", "campaign", "chapter2"]:
+	for key in ["tutorial_done", "relic", "fate", "practice", "ledger", "settings", "session", "guide", "campaign", "chapter2", "seat"]:
 		if not profile.has(key) or typeof(profile[key]) != typeof(defaults[key]): return false
 	if profile.fate not in ["", "execute", "spare", "release"]: return false
-	if not LostFoundCampaign.valid_progress(profile.chapter2): return false
+	if not valid_cases(profile.chapter2): return false
 	if not profile.session is Dictionary or not RoyalRegister.valid_north(profile): return false
 	if profile.session.has("audience"):
 		var route: Variant = profile.session.audience
@@ -146,10 +168,13 @@ static func _valid_profile(profile: Dictionary) -> bool:
 	if not first.is_empty():
 		if not first.get("match_id") is String or not first.get("record") is Dictionary: return false
 		if first.get("fate", "") not in ["", "execute", "spare", "release"] or not _valid_record(first.record): return false
+	if not SeatLedger.validate(profile): return false
 	var session: Dictionary = profile.session
 	if not session.is_empty():
+		if session.get("chapter", "courtesy") == "last_seat": return SeatLedger.valid_session(profile)
 		if session.get("chapter", "courtesy") not in ["courtesy", "lost_found"]: return false
 		if not session.get("board") is Dictionary or not valid_board(session.board): return false
+		if not session.board.get("seat",{}).is_empty(): return false
 		if not session.get("move_log", []) is Array or session.get("move_log", []).size() > MAX_HISTORY: return false
 		for move: Variant in session.get("move_log", []):
 			if not valid_notation(move): return false
@@ -313,14 +338,17 @@ static func _archive_games(campaign: Dictionary, writing: bool) -> bool:
 static func _decode(text: String) -> Dictionary:
 	var envelope: Variant = _parse(text)
 	if not envelope is Dictionary or not _integer(envelope.get("version"), 1, VERSION): return {}
-	if int(envelope.version) not in [LEGACY_VERSION, PREVIOUS_VERSION, 4, VERSION]: return {}
+	if int(envelope.version) not in [LEGACY_VERSION, PREVIOUS_VERSION, 4, 5, VERSION]: return {}
 	if not envelope.get("body") is String: return {}
 	var body: String = envelope.body
 	if body.sha256_text() != envelope.get("sha256", ""): return {}
 	var raw: Variant = _parse(body)
-	if not raw is Dictionary or not raw.get("ledger") is Dictionary: return {}
-	if raw.has("schema_version") and (not _integer(raw.schema_version, 1, VERSION) or int(raw.schema_version) not in [LEGACY_VERSION, PREVIOUS_VERSION, 4, VERSION]): return {}
+	if not raw is Dictionary or not raw.get("ledger") is Dictionary or not raw.get("session",{}) is Dictionary: return {}
+	if raw.has("schema_version") and (not _integer(raw.schema_version, 1, VERSION) or int(raw.schema_version) not in [LEGACY_VERSION, PREVIOUS_VERSION, 4, 5, VERSION]): return {}
 	if int(envelope.version) != LEGACY_VERSION and raw.get("schema_version", int(envelope.version)) != envelope.version: return {}
+	if int(envelope.version) < VERSION:
+		if raw.get("session",{}).get("chapter","") == "last_seat": return {}
+		raw.erase("seat")
 	var profile := _normalise(raw)
 	if not profile.campaign is Dictionary or not _archive_games(profile.campaign,false): return {}
 	if not _valid_profile(profile) or not _valid_saved_court(profile): return {}
@@ -331,6 +359,7 @@ static func _valid_saved_court(profile: Dictionary) -> bool:
 	if session.is_empty() or not session.has("audience"): return true
 	var chapter := str(session.get("chapter",""))
 	var phase := str(session.get("phase",""))
+	if chapter == "last_seat": return true # validated by SeatLedger.valid_session
 	if RoyalRegister.is_decided(profile) and phase != "supper": return false
 	if session.get("board",{}).get("court",false):
 		if chapter != "courtesy" or phase not in ["opening","battle","mate_view","verdict","inventory","draw","departure","docket"]: return false
@@ -351,14 +380,17 @@ func load_profile() -> Dictionary:
 	recovered = false
 	diagnostic = ""
 	_verified_envelope_hash = ""
+	_sealed = ""
 	for name in ["profile.json", "profile.backup.json"]:
 		var path := root.path_join(name)
 		if not FileAccess.file_exists(path): continue
 		var envelope := FileAccess.get_file_as_string(path)
 		var profile := _decode(envelope)
-		if not profile.is_empty():
+		if not profile.is_empty() and _owns(profile):
+			if SeatLedger.book_key(root.get_file()): SeatLedger.adopt(profile,root.get_file())
 			recovered = name != "profile.json"
 			_verified_envelope_hash = envelope.sha256_text() if not recovered else ""
+			_sealed = _read_afterword(profile)
 			return profile
 	if FileAccess.file_exists(root.path_join("profile.json")) or FileAccess.file_exists(root.path_join("profile.backup.json")):
 		diagnostic = "no_valid_profile"
@@ -369,7 +401,7 @@ func load_or_migrate(legacy_directory: String = "user://demo_03", older_director
 	# A valid new primary or backup always wins, even if an old slot is newer.
 	# A stale marker/partial temporary file is never a committed migration.
 	var current := load_profile()
-	if _verified_envelope_hash != "" or recovered: return current
+	if _verified_envelope_hash != "" or recovered or not diagnostic.is_empty(): return current
 	var visited: Array[String] = []
 	for directory in [newest_directory, legacy_directory, older_directory]:
 		if directory.is_empty() or directory == root or directory in visited: continue
@@ -392,7 +424,7 @@ func load_or_migrate(legacy_directory: String = "user://demo_03", older_director
 			if profile.fate != "" and profile.campaign.first_victory.is_empty():
 				profile.campaign.first_victory = {"legacy": true, "fate": profile.fate, "match_id": "legacy-02", "record": {}}
 			var previous: Dictionary = profile.campaign.migration.duplicate(true)
-			profile.campaign.migration = {"from": "demo_02" if source_version == LEGACY_VERSION else ("demo_04" if source_version == 4 else "demo_03"), "source": name,
+			profile.campaign.migration = {"from": "demo_02" if source_version == LEGACY_VERSION else ("demo_05" if source_version == 5 else ("demo_04" if source_version == 4 else "demo_03")), "source": name,
 				"source_version": source_version, "source_sha256": original.sha256_text(), "history_trusted": audit.trusted, "to": VERSION}
 			if not previous.is_empty(): profile.campaign.migration.previous = previous
 			profile = LostFoundCampaign.unlock(profile)
@@ -450,18 +482,105 @@ static func audit_session(session: Dictionary) -> Dictionary:
 	result.history = {"snapshots": snapshots, "checkpoint": {"state": Prologue.checkpoint().to_dict(), "move_log": Prologue.COUNTER.duplicate(), "intent": {"mode": "guided", "variant": "first", "seed": 0}, "meta": {"known_checkpoint": true}, "proof": {}, "decision": 0}, "nearest_anchor": {}, "branches": [], "decision": decision}
 	return result
 
+func _owns(profile: Dictionary) -> bool:
+	if _payment_source != "" and root.get_file() == "afterword":
+		return profile.get("payments",{}).get("source") == _payment_source and profile.payments.owed == _payment_limit
+	var key := root.get_file()
+	var bound: Variant = profile.get("seat",{}).get("book","") if profile.get("seat",{}) is Dictionary else null
+	return not SeatLedger.book_key(key) or bound in ["",key]
+
+static func envelope_for(profile: Dictionary) -> String:
+	if not _archive_games(profile.campaign,true): return ""
+	var body := JSON.stringify(profile)
+	return JSON.stringify({"version": VERSION, "body": body, "sha256": body.sha256_text()})
+
+func _closing_token(profile: Dictionary) -> String:
+	if not SeatLedger.book_key(root.get_file()) or profile.seat.ending.is_empty(): return ""
+	# The session may be displaying the last page and preferences live in
+	# the separate register. Neither should rotate a sealed original.
+	return EncounterMemory.record_hash({"signed":profile.seat.ending.hash,
+		"ledger":profile.ledger,"loans":profile.campaign.loan_receipts})
+
+func _appendix() -> SaveStore:
+	var store := SaveStore.new(root.path_join("afterword"))
+	store._payment_source = _payment_source
+	store._payment_limit = _payment_limit
+	return store
+
+func _read_afterword(profile: Dictionary) -> String:
+	var source := _closing_token(profile)
+	if source.is_empty(): return ""
+	_payment_source = source
+	_payment_limit = int(profile.ledger.debts)
+	_payment_count = 0
+	if _payment_limit == 0 or not DirAccess.dir_exists_absolute(root.path_join("afterword")): return source
+	var store := _appendix()
+	var appendix := store.load_profile()
+	if not appendix.has("payments"): return source
+	_payment_count = appendix.payments.games.size()
+	profile.ledger.debts -= _payment_count
+	profile.ledger.repaid += _payment_count
+	profile.campaign.last_payment = appendix.payments.games.back().score
+	return _closing_token(profile)
+
+func repay_after_seal(proposed: Dictionary) -> bool:
+	# Re-read the committed base and its separately rotated receipts before
+	# accepting a click. A retry can never consume the next obligation.
+	if not SeatLedger.book_key(root.get_file()) or not _valid_profile(proposed): return false
+	var source := load_profile()
+	if source.seat.ending.is_empty() or source.ledger.debts < 1 or not proposed.campaign.has("last_payment"): return false
+	source.ledger.debts -= 1
+	source.ledger.repaid += 1
+	if _closing_token(source) != _closing_token(proposed): return false
+	var store := _appendix()
+	var page := store.load_profile()
+	if not store.diagnostic.is_empty(): return false
+	if not page.has("payments"):
+		page.payments = {"source":_payment_source,"owed":_payment_limit,"games":[]}
+	var games: Array = page.payments.games
+	if games.size() != _payment_count: return false
+	var prior: String = games.back().hash if not games.is_empty() else _payment_source
+	games.append(SeatLedger._stamp({"ordinal":games.size()+1,"prior":prior,"score":proposed.campaign.last_payment.duplicate(true)}))
+	if not store.save_profile(page): return false
+	_sealed = _closing_token(source)
+	return true
+
 func save_profile(profile: Dictionary) -> bool:
+	if diagnostic == "no_valid_profile" and SeatLedger.book_key(root.get_file()): return false
 	diagnostic = ""
 	var normalised := _normalise(profile)
-	if not _valid_profile(normalised):
+	if not _owns(normalised) or not _valid_profile(normalised):
 		diagnostic = "invalid_profile"
 		return false
-	if not _archive_games(normalised.campaign,true):
+	if SeatLedger.book_key(root.get_file()):
+		SeatLedger.adopt(normalised,root.get_file())
+		SeatLedger.keep_loss(normalised)
+	var envelope := envelope_for(normalised)
+	if envelope.is_empty():
 		diagnostic = "invalid_archive"
 		return false
-	var body := JSON.stringify(normalised)
-	var envelope := JSON.stringify({"version": VERSION, "body": body, "sha256": body.sha256_text()})
 	var path := root.path_join("profile.json")
+	var backup := root.path_join("profile.backup.json")
+	var rotation := false
+	var protected := ""
+	if FileAccess.file_exists(path):
+		var previous := FileAccess.get_file_as_string(path)
+		var unchanged := not _verified_envelope_hash.is_empty() and previous.sha256_text() == _verified_envelope_hash
+		var existing := {} if unchanged else _decode(previous)
+		rotation = unchanged or (not existing.is_empty() and _owns(existing))
+		if rotation: protected = _sealed if unchanged else _read_afterword(existing)
+	if not rotation and SeatLedger.book_key(root.get_file()) and (FileAccess.file_exists(path) or FileAccess.file_exists(backup)):
+		# Both copies may have changed since load, including while the previous
+		# save was in flight. Never replace the last recoverable raw bytes.
+		var fallback := _decode(FileAccess.get_file_as_string(backup)) if FileAccess.file_exists(backup) else {}
+		if fallback.is_empty() or not _owns(fallback):
+			diagnostic = "no_valid_profile"
+			return false
+		protected = _read_afterword(fallback)
+	if not protected.is_empty():
+		if protected == _closing_token(normalised): return true
+		diagnostic = "book_sealed"
+		return false
 	var temporary := root.path_join("profile.tmp")
 	var file := FileAccess.open(temporary, FileAccess.WRITE)
 	if file == null:
@@ -474,15 +593,14 @@ func save_profile(profile: Dictionary) -> bool:
 	if write_error != OK:
 		diagnostic = "temp_write_failed"
 		return false
-	if FileAccess.file_exists(path):
-		var previous := FileAccess.get_file_as_string(path)
-		var unchanged := not _verified_envelope_hash.is_empty() and previous.sha256_text() == _verified_envelope_hash
-		if unchanged or not _decode(previous).is_empty():
-			if DirAccess.copy_absolute(path, root.path_join("profile.backup.json")) != OK:
-				diagnostic = "backup_write_failed"
-				return false
+	if rotation:
+		var spare := root.path_join("backup.tmp")
+		if DirAccess.copy_absolute(path,spare) != OK or DirAccess.rename_absolute(spare,backup) != OK:
+			diagnostic = "backup_write_failed"
+			return false
 	if DirAccess.rename_absolute(temporary, path) != OK:
 		diagnostic = "commit_failed"
 		return false
 	_verified_envelope_hash = envelope.sha256_text()
+	_sealed = _closing_token(normalised)
 	return true

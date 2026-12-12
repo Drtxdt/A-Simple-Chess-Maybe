@@ -1,0 +1,67 @@
+{
+  "baseline": "d320cf1770821ebe246436d458290ca12cd93fea",
+  "releases": {
+    "LastSeatM0": {
+      "path": "builds/A-Simple-Chess-Maybe-0.5.1-LastSeatM0-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.5.1",
+      "sha256": "995c2654380ebdb5738a754e1e57b88a8144e67f7f37c5c92695cf0ece957d0e",
+      "bytes": 162612784
+    },
+    "LastSeatM0a": {
+      "path": "builds/A-Simple-Chess-Maybe-0.5.1-LastSeatM0a-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.5.1",
+      "sha256": "a2354775904f86bbb03fdb20efe95ed62c85ff635e3daa2944c7fe87d35fff89",
+      "bytes": 162613136
+    },
+    "LastSeatM1": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatM1-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "a8b7f9d72e979db2a51ac99f89f06eae00b166ca96c27052dd4616d8bf59fa0a",
+      "bytes": 165335416
+    },
+    "LastSeatM2": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatM2-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "5ac0e8658e049294c7dc3b1fdefb348b019ac7cf20c749025412e2e79d347199",
+      "bytes": 168055440
+    },
+    "LastSeatM3": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatM3-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "5e833adb56598e49f58843b3f47f821dad672154aeec6f663449311ddc2bf9e0",
+      "bytes": 171701808
+    },
+    "LastSeatM4": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatM4-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "2fe638a755a3380fe9f19b302e99d9cfa3c4039f6e26e4cd7b4e9bb2ab6658cf",
+      "bytes": 174498440
+    },
+    "LastSeatM5": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatM5-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "e650f527ab3fea6292b6174a680c374b12b4059e35937c0f597f580dc05fb642",
+      "bytes": 176647272
+    },
+    "LastSeatM6": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatM6-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "35175ac7e5fccd0179b6ba7a98b0690b74078298db0a9360c4d42f3c0b352bfc",
+      "bytes": 176672824
+    },
+    "LastSeatRC1": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC1-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "0759c96bdf441ac91d3f6d6689d060c99d960596fa916bc756c233a2f0cdf1b7",
+      "bytes": 176680168
+    },
+    "LastSeatRC2": {
+      "path": "builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC2-Windows/A-Simple-Chess-Maybe.exe",
+      "version": "0.6.0",
+      "sha256": "8389513c39d341e096a4f8b8e65d90613d14041ed568931f12c451af2073029b",
+      "bytes": 176680424
+    }
+  },
+  "film_sha256": "c7d311558db6aa72b2fee02e3ce55e907c35a035b4bb920696126719cecb6466",
+  "python": "3.13.1"
+}

@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/seat_art/mesh/FerryOnyx2.res" id="FerryOnyx2"]
+[ext_resource type="Material" path="res://assets/seat_art/surface.tres" id="surface"]
+
+[node name="Piece" type="Node3D"]
+
+[node name="Carving" type="MeshInstance3D" parent="."]
+mesh = ExtResource("FerryOnyx2")
+material_override = ExtResource("surface")

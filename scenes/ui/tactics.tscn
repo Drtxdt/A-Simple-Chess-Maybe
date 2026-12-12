@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/view/tactics.gd" id="tactics"]
+
+[node name="Tactics" type="Control"]
+visible = false
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -341.0
+offset_top = 94.0
+offset_right = -40.0
+offset_bottom = 193.0
+mouse_filter = 2
+script = ExtResource("tactics")
+
+[node name="Tools" type="HBoxContainer" parent="."]
+anchor_right = 1.0
+offset_bottom = 42.0
+alignment = 2
+mouse_filter = 2
+
+[node name="Switch" type="Button" parent="Tools"]
+visible = false
+theme_override_font_sizes/font_size = 17
+text = "~tactics.other"
+
+[node name="Pin" type="Button" parent="Tools"]
+toggle_mode = true
+theme_override_font_sizes/font_size = 19
+text = "~tactics.control"
+
+[node name="Readout" type="Label" parent="."]
+visible = false
+offset_left = -120.0
+anchor_right = 1.0
+offset_top = 46.0
+offset_bottom = 102.0
+theme_override_font_sizes/font_size = 17
+theme_override_constants/outline_size = 6
+theme_override_colors/font_outline_color = Color(0.04,0.032,0.025,0.9)
+mouse_filter = 2
+horizontal_alignment = 2
+vertical_alignment = 0
+autowrap_mode = 3

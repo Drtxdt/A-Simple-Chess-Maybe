@@ -19,6 +19,8 @@ for name,digest in LOCK['templates'].items():
     assert sha(TEMPLATES/name)==digest, 'Pinned export template hash differs: '+name
 BUILD=ROOT/'builds'
 BUILD.mkdir(exist_ok=True)
+if (BUILD/release_name).exists():
+    raise SystemExit('This build already exists. Give the next milestone a new name.')
 (BUILD/'.gdignore').touch()
 stamp=datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
 STAGE=BUILD/'_staging'/stamp
@@ -77,7 +79,7 @@ manifest={'version':LOCK['version'],'milestone':args.milestone,'engine':LOCK['go
           'source_files':{str(p.relative_to(STAGE)).replace('\\','/'):sha(p) for folder in ('assets','scenes','scripts') for p in sorted((STAGE/folder).rglob('*')) if p.is_file() and p.suffix not in ('.import','.uid')},
           'offline':True,'audio':False,'debug_bridge':False}
 manifest['source_files'].update({name:sha(STAGE/name) for name in ('project.godot','export_presets.cfg','icon.svg')})
-manifest['baseline']='801e215 + preserved local 0.4.0 (see docs/evidence/v05/baseline.json)'
+manifest['baseline']='d320cf1 + Last Seat (see docs/ROAD_TO_LAST_SEAT.md)'
 (DEST/'build.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
 archive=None
 if not args.no_zip:

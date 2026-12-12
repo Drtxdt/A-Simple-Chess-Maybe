@@ -4,6 +4,9 @@
 
 | 想改哪一句 | 文件 | 从哪儿找 |
 | --- | --- | --- |
+| 攻域、试摆、解将、初见藏招 | [tactics.json](../assets/data/text/zh_CN/tactics.json) | control、secret、escapes、capture、block 等短句 |
+| 分册、另抄、见证、接待簿 | [volumes.json](../assets/data/text/zh_CN/volumes.json) | copy、where、witness 等按钮和说明 |
+| 06–20 的每位来客、牌、邀请和五个结尾 | [seat.json](../assets/data/text/zh_CN/seat.json) | 按席位查 6_intro 至 20_rule 等键。16_help 只在主动求助时出现 |
 | 北关、旧令、棋盒、空椅、晚餐 | [court.json](../assets/data/text/zh_CN/court.json) | meeting_01 至 11 为开场，present_17 和 18 为两种清单，serve 为晚餐 |
 | 名册、票、还兵、升变、结案 | [cases.json](../assets/data/text/zh_CN/cases.json) | 标题和案卷说明都在这里 |
 | 死神、借据与归来 | [death.json](../assets/data/text/zh_CN/death.json) | 三道残局及正册遭遇 |

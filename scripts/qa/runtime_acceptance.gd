@@ -187,13 +187,16 @@ func report() -> void:
 	collecting = false
 	var performance := {}
 	for key in frame_samples: performance[key] = metrics(frame_samples[key])
-	var data := {"completed":completed,"scope":"1080p_render_no_readbacks" if performance_only else ("preview_reply_only" if preview_only else "full_runtime"),
+	var all_frames := []
+	for series in frame_samples.values(): all_frames.append_array(series)
+	var data := {"frame_totals":metrics(all_frames),"completed":completed,"scope":"render_no_readbacks" if performance_only else ("preview_reply_only" if preview_only else "full_runtime"),
 		"slowest_observed_save":slow_write,"slowest_observed_coach_search":slow_search,
 		"observer_note":"Durations for worker windows are frame-sampled. Worker-only wall times are logged separately.","checks":checks,"failures":failures,"screenshots":shots,
 		"first_match":first_record,"actual_losses":loss_records,"performance":performance,"frame_outliers":frame_outliers,"operations":operations,"chapter2":chapter_report,
 		"saved_fate":game.profile.fate,"debt":game.profile.ledger.debts,"practice_count":game.profile.practice.size(),
 		"mode":"gpu" if capture else "headless","qa_shortened_motion":not capture,"render_target":str(game.get_viewport().get_texture().get_size()) if capture else "none",
-		"window":str(game.get_window().size),"adapter":RenderingServer.get_video_adapter_name() if capture else "headless",
+		"window":str(game.get_window().size),"native_dpi":DisplayServer.screen_get_dpi() if capture else 0,
+		"render_method":ProjectSettings.get_setting("rendering/renderer/rendering_method","forward_plus"),"adapter":RenderingServer.get_video_adapter_name() if capture else "headless",
 		"engine":Engine.get_version_info().string,"executable":OS.get_executable_path(),"debug_bridge":game.get_tree().root.has_node("ForgeRuntime"),
 		"save_snapshot_ms":metrics(game.saves.snapshot_ms),"save_write_ms":metrics(game.saves.write_ms),
 		"coach_jobs":game.coach.search_metrics,"history_jobs":game.coach.rebuild_metrics,"startup":game.startup_metrics,

@@ -22,7 +22,7 @@ func _initialize() -> void:
 		var body: Dictionary = JSON.parse_string(original.body)
 		var store := SaveStore.new(base.path_join(name))
 		var state := store.load_or_migrate("","",source)
-		check(original.version == 4 and store.migrated and state.schema_version == 5 and state.campaign.migration.get("from") == "demo_04",name+" schema 4 -> 5")
+		check(original.version == 4 and store.migrated and state.schema_version == SaveStore.VERSION and state.campaign.migration.get("from") == "demo_04",name+" schema 4 -> current")
 		if not store.migrated: continue
 		check(state.session.phase == body.session.phase and state.session.move_log == body.session.move_log,name+" phase and actual score")
 		check(state.ledger == body.ledger and state.fate == body.fate and state.settings == body.settings,name+" original ledger and settings")
@@ -50,6 +50,35 @@ func _initialize() -> void:
 		var restored := RoyalRegister.new(desk.home)
 		restored.initial()
 		check(restored.active == key,"selected volume survives restart")
+		# Opening a damaged book must not arm the title's autosave/exit writer.
+		var primary := restored.live.root.path_join("profile.json")
+		var backup := restored.live.root.path_join("profile.backup.json")
+		check(restored.live.save_profile(reopened),"rotate a verified backup")
+		var damage := FileAccess.open(primary,FileAccess.WRITE)
+		damage.store_string("damaged primary")
+		damage.close()
+		var fallback := RoyalRegister.new(desk.home)
+		check(fallback.initial().session == first.session and fallback.live.recovered and fallback.active == key,"verified backup remains writable")
+		damage = FileAccess.open(backup,FileAccess.WRITE)
+		damage.store_string("damaged backup")
+		damage.close()
+		var isolated := RoyalRegister.new(desk.home)
+		var blank := isolated.initial()
+		check(blank.session.is_empty() and isolated.active.is_empty() and key in isolated.volumes,"no active writer for unreadable book")
+		check(isolated.open_volume(key).is_empty() and isolated.active.is_empty(),"failed continue stays detached")
+		blank.settings.overhead = not blank.settings.overhead
+		check(isolated.remember(blank.settings) and RoyalRegister.new(desk.home).initial().settings == blank.settings,"title settings still persist")
+		check(isolated.allocate(blank.settings) and isolated.active == "book-000008" and isolated.live.save_profile(first),"new book writes elsewhere")
+		check(FileAccess.get_file_as_string(primary) == "damaged primary" and FileAccess.get_file_as_string(backup) == "damaged backup","both damaged originals retained")
+	var legacy := SaveStore.fresh_profile()
+	legacy.chapter2.unlocked = true
+	for mode in ["guided","free","gentle"]:
+		legacy.guide.mode = mode
+		for fixture in LostFoundCampaign.FIXTURES:
+			var intent := preload("res://scripts/flow/lost_found_controller.gd").fixture_intent(legacy.guide.mode,fixture)
+			var expected := "free" if mode == "free" else "guided"
+			var started := LostFoundCampaign.begin_match(legacy,fixture,LostFoundCampaign.fixture_origin(fixture),fixture,intent)
+			check(started.accepted and started.profile.session.intent.mode == expected and started.profile.guide.mode == mode,"canonical intent for %s / %s" % [mode,fixture])
 	var court := ChessRules.court_opening()
 	check(SaveStore.valid_board(court.to_dict()),"valid court root")
 	for key in ["black_box","black_ticket","black_relic","white_relic"]:

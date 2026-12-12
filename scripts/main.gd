@@ -52,6 +52,8 @@ var reveal: RevealController
 var worker_signature := ""
 var counter: RefCounted
 var audience: RoyalAudience
+var seats: SeatDirector
+@onready var tactics = $UI/Root/Tactics
 
 @onready var view: BoardView = $World/Board
 @onready var camera: Camera3D = $World/Camera
@@ -83,6 +85,8 @@ func _ready() -> void:
 	narrative = NarrativeController.new(self)
 	reveal = RevealController.new(self)
 	counter = LostFound.new(self)
+	tactics.attach(self)
+	seats = SeatDirector.new(self)
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN if profile.settings.fullscreen else DisplayServer.WINDOW_MODE_WINDOWED)
 	for i in range(6):
 		var button := ui.get_node("Modal/Stack/Choice"+str(i)) as Button
@@ -105,8 +109,10 @@ func _ready() -> void:
 	show_main_menu()
 	if store.recovered:
 		toast(CourtText.line("menu.ready_02"))
+	elif audience and store.diagnostic == "no_valid_profile":
+		toast(CourtText.line("court.resume_01"))
 	if qa_mode and ("--acceptance" in OS.get_cmdline_user_args() or "--capture" in OS.get_cmdline_user_args()):
-		qa_runner = load("res://scripts/qa/runtime_acceptance_05.gd" if audience else "res://scripts/qa/runtime_acceptance.gd").new()
+		qa_runner = load("res://scripts/qa/seat_acceptance.gd" if "--seat" in OS.get_cmdline_user_args() else ("res://scripts/qa/runtime_acceptance_05.gd" if audience else "res://scripts/qa/runtime_acceptance.gd")).new()
 		qa_runner.call_deferred("run",self)
 
 func _process(delta: float) -> void:
@@ -118,6 +124,8 @@ func _process(delta: float) -> void:
 		counter.tick(delta)
 		counter.hover_table()
 	if coach: coach.tick()
+	tactics.tick()
+	seats.tick(delta)
 	if worker and not worker.is_alive():
 		var result: Dictionary = worker.wait_to_finish()
 		worker = null
@@ -135,10 +143,6 @@ func _process(delta: float) -> void:
 		if index != last_hover:
 			last_hover = index
 			update_piece_text(index if selected < 0 else selected)
-			if coach.trial_mode and selected >= 0 and index >= 0:
-				var hover_moves := selected_moves.filter(func(action:Dictionary)->bool:return action.to == index)
-				if hover_moves.size() == 1 and get_viewport().gui_get_hovered_control() == null:
-					coach.preview_action(hover_moves[0])
 
 func _deliver_later(result: Dictionary,kind: String,token: int) -> void:
 	while (paused or in_menu) and token == generation and not closing:
@@ -170,10 +174,11 @@ func _deliver_search(result: Dictionary,kind: String) -> void:
 	_refresh_controls()
 
 func _exit_tree() -> void:
+	if seats: seats.shutdown()
 	if audience: audience.shutdown()
 	if narrative: narrative.shutdown()
 	if counter: counter.shutdown()
-	if pending_profile_save and store != null:
+	if pending_profile_save and store != null and _owns_writer():
 		saves.enqueue(profile, store, true, generation)
 		pending_profile_save = false
 	saves.flush_sync()
@@ -206,7 +211,9 @@ func _on_close() -> void:
 		await get_tree().process_frame
 	if board != null and not in_menu and phase != "replay" and lessons.reference_return.is_empty(): _capture_session()
 	pending_profile_save = false
-	if audience and (not audience.progress() or audience.reg.active.is_empty()):
+	# A concurrent resume may have switched the register before this scene
+	# adopted its loaded profile. Do not commit the previous title placeholder.
+	if audience and (not audience.progress() or audience.reg.active.is_empty() or store != audience.reg.live):
 		await flush_saves()
 		get_tree().quit()
 		return
@@ -224,6 +231,12 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 		return
 	if event is InputEventKey and event.echo: return
+	if tactics.consume(event):
+		get_viewport().set_input_as_handled()
+		return
+	if seats and seats.consume(event):
+		get_viewport().set_input_as_handled()
+		return
 	if audience and audience.book.consume(event):
 		get_viewport().set_input_as_handled()
 		return
@@ -280,6 +293,10 @@ func _unhandled_input(event: InputEvent) -> void:
 	if closing or booting or paused or in_menu:
 		return
 	if event is InputEventMouseButton and not modal_open and not busy:
+		if seats and seats.running:
+			if event.pressed and event.button_index == MOUSE_BUTTON_RIGHT: seats.cancel()
+			elif event.pressed and event.button_index == MOUSE_BUTTON_LEFT: seats.pick(view.pick(camera,event.position))
+			return
 		if counter and counter.pointer(event):
 			get_viewport().set_input_as_handled()
 			return
@@ -310,7 +327,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_WM_WINDOW_FOCUS_OUT:
 		click_origin = -1
-		if is_node_ready() and not closing and not in_menu and not paused: toggle_pause()
+		if is_node_ready() and not closing and not in_menu and not paused and not qa_runner: toggle_pause()
 
 func _choose(index: int) -> void:
 	if closing or (audience and audience.reader != null): return
@@ -383,6 +400,7 @@ func archive_branch(discarded_ply: int = -1) -> void:
 		profile.campaign["discard"] = {"record_hash":record.hash,"ply":discarded_ply}
 
 func show_main_menu() -> void:
+	if seats: seats.exit()
 	if audience: audience.end_study()
 	in_menu = true
 	if counter: counter.reset()
@@ -403,6 +421,7 @@ func show_main_menu() -> void:
 	$UI/Root/Header.hide()
 	if audience:
 		audience.title()
+		if seats: seats.title_echo()
 		return
 	var options: Array = []
 	if not profile.get("session",{}).is_empty():
@@ -429,6 +448,7 @@ func begin_new() -> void:
 	second_line = audience == null and not profile.get("session",{}).is_empty()
 	var settings: Dictionary = profile.settings.duplicate()
 	profile = SaveStore.fresh_profile()
+	if audience: profile.seat = audience.reg.birth()
 	profile.settings = settings
 	coach.reset()
 	lessons.restore({})
@@ -447,7 +467,7 @@ func begin_new() -> void:
 	show_phase()
 	queue_game_save()
 
-func resume_game() -> void:
+func resume_game(ticket_layout: Dictionary = {}) -> void:
 	var resume_epoch := generation
 	busy = true
 	var flushed := await flush_saves()
@@ -459,6 +479,9 @@ func resume_game() -> void:
 	generation += 1
 	busy = false
 	var data: Dictionary = profile.get("session",{})
+	if data.get("chapter","") == "last_seat":
+		seats.restore(data)
+		return
 	var restored := BoardState.from_dict(data.get("board",{}))
 	if restored == null:
 		begin_new()
@@ -476,7 +499,7 @@ func resume_game() -> void:
 	move_log = data.get("move_log",[]).duplicate()
 	second_line = data.get("second_line",false)
 	if audience: audience.restore(data.get("audience",{}))
-	counter.restore(data)
+	counter.restore(data,ticket_layout)
 	coach.restore(data.get("coach",{}),data.get("coach_history",null),data.get("intent",null))
 	lessons.restore(data.get("lessons",{}))
 	narrative.restore(data.get("narrative",{}))
@@ -486,6 +509,7 @@ func resume_game() -> void:
 	in_menu = false
 	set_theme(str(data.get("theme","hall")))
 	view.present(board)
+	apply_camera(false)
 	if phase == "battle" and resume_terminal(): return
 	show_phase()
 	if board.turn == 1 and phase in ["battle","death"]:
@@ -519,6 +543,9 @@ func resume_terminal() -> bool:
 	return true
 
 func _capture_session() -> bool:
+	if seats and seats.running:
+		profile.session = seats.snapshot()
+		return true
 	if board == null or in_menu or phase in ["replay","counter_inspect"] or not lessons.reference_return.is_empty():
 		return false
 	if counter and counter.context.get("stage","") in ["pickup","catalog"]: return false
@@ -533,8 +560,12 @@ func _capture_session() -> bool:
 	if counter: counter.augment_session(profile.session)
 	return true
 
+func _owns_writer() -> bool:
+	if not audience or not audience.progress(): return true
+	return not audience.reg.active.is_empty() and store == audience.reg.live
+
 func queue_game_save() -> bool:
-	if closing or not _capture_session(): return false
+	if closing or not _owns_writer() or not _capture_session(): return false
 	pending_profile_save = true
 	return true
 
@@ -542,7 +573,7 @@ func queue_profile_save() -> void:
 	if audience:
 		if not audience.reg.remember(profile.settings): toast(CourtText.line("menu.queue_profile_save_01"))
 		if not audience.progress(): audience.original.settings = profile.settings.duplicate()
-		if audience.reg.active.is_empty(): return
+		if not _owns_writer(): return
 	# Settings during replay/reference work keep the original session intact.
 	if not closing: pending_profile_save = true
 
@@ -550,7 +581,7 @@ func _poll_saves() -> void:
 	saves.tick()
 	if pending_profile_save and save_barrier_depth == 0 and save_prepare_depth == 0 and not closing:
 		pending_profile_save = false
-		saves.enqueue(profile, store, false, generation)
+		if _owns_writer(): saves.enqueue(profile, store, false, generation)
 
 func has_pending_save() -> bool:
 	return pending_profile_save or saves.busy() or save_barrier_depth > 0 or save_prepare_depth > 0
@@ -558,14 +589,14 @@ func has_pending_save() -> bool:
 func _flush_pending_sync() -> bool:
 	if pending_profile_save:
 		pending_profile_save = false
-		saves.enqueue(profile, store, true, generation)
+		if _owns_writer(): saves.enqueue(profile, store, true, generation)
 	return saves.flush_sync()
 
 func flush_saves() -> bool:
 	while true:
 		if pending_profile_save and save_barrier_depth == 0 and save_prepare_depth == 0:
 			pending_profile_save = false
-			saves.enqueue(profile, store, false, generation)
+			if _owns_writer(): saves.enqueue(profile, store, false, generation)
 		var saved: bool = await saves.flush_async(get_tree())
 		if not has_pending_save(): return saved
 		await get_tree().process_frame
@@ -573,14 +604,14 @@ func flush_saves() -> bool:
 
 func save_game() -> bool:
 	# Explicit synchronous barrier for diagnostics and compatibility tests.
-	if not _capture_session(): return false
+	if not _owns_writer() or not _capture_session(): return false
 	pending_profile_save = false
 	var ticket := saves.enqueue(profile, store, true, generation)
 	saves.flush_sync()
 	return bool(saves.outcome(ticket).get("success", false))
 
 func save_game_durable() -> bool:
-	if not _capture_session(): return false
+	if not _owns_writer() or not _capture_session(): return false
 	pending_profile_save = false
 	save_barrier_depth += 1
 	var ticket := saves.enqueue(profile, store, true, generation)
@@ -593,6 +624,10 @@ func say(who: String,text: String) -> void:
 	line_label.text = text
 
 func show_phase() -> void:
+	if seats and seats.running:
+		hide_modal()
+		seats.refresh()
+		return
 	if camera.h_offset != 0:
 		camera.h_offset = 0
 		apply_camera(false)
@@ -713,6 +748,7 @@ func battle_line() -> void:
 		else: say(CourtText.line("speakers.herald"),CourtText.line("menu.battle_line_10"))
 
 func _refresh_controls() -> void:
+	if seats and seats.running: return
 	if not is_node_ready():
 		return
 	next_button.visible = (phase in ["arrival","inventory","supper","pawn_question","memory_end","death_intro","tutorial","practice","manifest","mate_view"] or (phase == "other_continue" and narrative.continue_started.size() >= 3) or rewind_offered) and not modal_open
@@ -723,7 +759,7 @@ func _refresh_controls() -> void:
 	if phase == "death_intro": next_button.text = CourtText.line("menu.refresh_controls_07")
 	if phase == "mate_view": next_button.text = CourtText.line("menu.refresh_controls_08") if audience else CourtText.line("interface.verdict")
 	if phase == "inventory": next_button.text = CourtText.line("interface.verdict")
-	if phase == "supper" and audience and audience.receipt_step >= 3: next_button.text = CourtText.line("menu.refresh_controls_09")
+	if phase == "supper" and audience and audience.receipt_step >= 3: next_button.text = audience.dinner_button()
 	if phase == "other_continue": next_button.text = CourtText.line("menu.refresh_controls_04")
 	hint_button.visible = phase in ["tutorial","opening","battle","practice","death","manifest"] and not modal_open
 	hint_button.disabled = phase != "manifest" and (busy or board == null or board.turn != -1)
@@ -745,6 +781,9 @@ func _refresh_controls() -> void:
 	if counter: counter.refresh()
 
 func advance() -> void:
+	if seats and seats.running:
+		if seats.next_input.is_valid() and not busy: seats.next_input.call()
+		return
 	if paused or in_menu:
 		return
 	if counter and counter.active() and phase == "lost_found":
@@ -808,6 +847,8 @@ func start_opening() -> void:
 	if counter: counter.reset()
 	generation += 1
 	coach.reset()
+	if profile.has("seat") and profile.seat.pending.get("node")==1 and profile.seat.pending.get("loss")=="":
+		profile.seat.pending = {}
 	narrative.begin_match(false,"first")
 	profile.tutorial_done = true
 	phase = "opening"
@@ -846,7 +887,11 @@ func clear_selection() -> void:
 	update_piece_text(-1)
 
 func select_square(index: int) -> void:
+	if seats and seats.running:
+		seats.pick(index)
+		return
 	if phase == "opening": lessons.stop_forecast()
+	if coach.trial_available() and not coach.preview.is_empty(): return
 	if phase == "tutorial" and lessons.defending:
 		lessons.defend(index)
 		return
@@ -872,13 +917,13 @@ func select_square(index: int) -> void:
 				var chosen := action.duplicate()
 				options.append([GameContent.PIECE_NAMES[int(action.promotion)],func() -> void:
 					hide_modal()
-					if phase == "battle" and coach.trial_mode: coach.preview_action(chosen)
+					if coach.trial_available() and coach.trial_mode: coach.preview_action(chosen)
 					else: perform(chosen)])
 			options.append([CourtText.line("menu.select_square_01"),func() -> void: hide_modal(); clear_selection()])
 			show_modal(CourtText.line("menu.select_square_02"),CourtText.line("menu.select_square_03"),options)
 			return
 		if candidates.size() == 1:
-			if phase == "battle" and coach.trial_mode: coach.preview_action(candidates[0])
+			if coach.trial_available() and coach.trial_mode: coach.preview_action(candidates[0])
 			else: perform(candidates[0])
 			return
 	if selected >= 0 and board.cells[index] >= 0:
@@ -1356,6 +1401,7 @@ func toggle_pause() -> void:
 				options.append([CourtText.line("menu.show_phase_30"),func() -> void: paused=false;get_tree().paused=false;show_practice_menu()])
 			elif phase in ["tutorial","opening","arrival","memory_end","memory_intro","pawn_question"]:
 				options.append([CourtText.line("menu.toggle_pause_03"),func() -> void: paused=false;get_tree().paused=false;restart_encounter()])
+			if seats and seats.ferry.can_witness(): options.append([SeatDirector.text("witness"),seats.ferry.witness])
 			if not audience or audience.progress(): options.append([CourtText.line("interface.save_title"),return_to_menu])
 		if phase in ["death_intro","death","death_fail"]:
 			show_modal(CourtText.line("menu.toggle_pause_04"),CourtText.line("menu.toggle_pause_05"),options)
@@ -1427,6 +1473,10 @@ func apply_camera(animated: bool) -> void:
 	var overhead: bool = profile.settings.overhead
 	var pos := Vector3(0,4.4,.1) if overhead else Vector3(0,3.2,3.85)
 	var rot := Vector3(-PI / 2.0,0,0) if overhead else Vector3(-.55,0,0)
+	# The oblique crown must clear a one-rank-deep horse after the ink settles.
+	if not overhead and board != null and board.court and board.cells.has(ChessRules.XIANGQI_HORSE):
+		pos = Vector3(0,4.23,2.30)
+		rot = Vector3(-.888,0,0)
 	# Keep one lens throughout the move. A perpendicular perspective camera
 	# projects every point on the flat board at equal depth, so cells are square.
 	# Switching to orthographic before moving used to pop the entire picture.
@@ -1464,7 +1514,9 @@ func _costume(node: Node, death: bool) -> void:
 			_costume(child,death)
 
 func set_theme(theme: String) -> void:
+	if seats: seats.clear_title()
 	theme_name = theme
+	$World/FirstShoes.hide()
 	if has_node("World/Keepsake"): $World/Keepsake.hide()
 	$World/CapturedRook.hide()
 	# Theme changes enter a different presentation; an old Continue hand or

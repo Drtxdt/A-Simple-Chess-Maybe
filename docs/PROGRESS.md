@@ -1,3 +1,11 @@
+# 0.6.0 · 末席 · Windows x64 RC3
+
+2026-12-12 · [运行最新候选](../builds/A-Simple-Chess-Maybe-0.6.0-LastSeatRC3-Windows/A-Simple-Chess-Maybe.exe) · [试玩](../README.md) · [进度与失败记录](ROAD_TO_LAST_SEAT.md) · [实测](evidence/v06/README.md) · [五个结局，含剧透](LAST_SEAT_SPOILERS.md)
+
+从 0.5 的晚餐直接续到厨房。全军攻域、试摆、两张地图、两条调查、正副联、白榆的换岗题、两周目与另抄一册已随包。五种落印各自通过条件和实谱校验。RC3 通过 80 项冻结验证、Windows 主包和独立重建包复验、六条从空档起步的自动对局。正常游玩不使用测试存档。无在线依赖，无声音。
+
+本轮修了损坏存档的接管、旧温和模式进柜台、首章名签遮挡、攻域键盘刷新、普通棋盘的威胁线和柜台读回时重复阻塞画面等问题。尚待真人首玩。帧时和已知限制见 [性能页](evidence/v06/PERFORMANCE.md)。以后从 [RC4 复建](REBUILD.md) 开始。下面仅保留历史记录。
+
 # 0.5.0 · 至王崩止
 
 2026-12-12 · [运行 Windows Final](../builds/A-Simple-Chess-Maybe-0.5.0-Final-Windows/A-Simple-Chess-Maybe.exe) · [试玩卡](evidence/v05/PLAYTEST.md) · [73 张原图](evidence/v05/gallery.html) · [验收与复建](evidence/v05/README.md) · [剧情分支](STORY_AND_IDEAS.md) · [文案管理](TEXT.md)

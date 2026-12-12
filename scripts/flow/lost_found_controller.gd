@@ -130,13 +130,17 @@ func reset() -> void:
 	actor.hide()
 	panel.hide()
 
-func restore(session: Dictionary) -> void:
+static func ticket_layout(profile: Dictionary,fixture: String,origin: BoardState) -> Dictionary:
+	return {"memories":Campaign.memories_for(profile,fixture,origin),
+		"branch":Campaign.ticket_record(profile).get("kind","") == "branch"}
+
+func restore(session: Dictionary,layout: Dictionary = {}) -> void:
 	reset()
 	if session.get("chapter","") == "lost_found":
 		context = session.get("chapter2",{}).duplicate(true)
 		if context.get("stage") == "ending_animation": context.stage = "ending"
 		refresh_wear()
-		apply_memories()
+		apply_memories(layout)
 
 func augment_session(session: Dictionary) -> void:
 	if not context.is_empty():
@@ -188,6 +192,10 @@ func pick_up() -> void:
 		game.queue_game_save()
 	else: await start_fixture("theirs",true)
 
+static func fixture_intent(mode: String, fixture: String) -> Dictionary:
+	# Legacy "gentle" is a guide preference, not a third opponent policy.
+	return {"mode":"free" if mode == "free" else "guided","variant":"first","seed":1472,"chapter":"lost_found","fixture":fixture}
+
 func start_fixture(fixture: String, introduction: bool = false) -> void:
 	if game.busy or game.closing or _review != null: return
 	var use_box: bool = game.get("audience") != null and fixture == "free" and game.profile.relic
@@ -198,14 +206,13 @@ func start_fixture(fixture: String, introduction: bool = false) -> void:
 	while game.profile.chapter2.settled.has(id) or context.get("match_id","") == id:
 		serial += 1
 		id = "counter-%06d" % serial
-	var intent := {"mode":game.profile.guide.mode,"variant":"first","seed":1472,"chapter":"lost_found","fixture":fixture}
+	var intent := fixture_intent(game.profile.guide.mode,fixture)
 	var epoch: int = game.generation
 	var data: Dictionary = game.profile.duplicate(true)
 	var prepare := func() -> Dictionary:
 		var prepared := Campaign.begin_match(data,fixture,origin,id,intent)
 		if prepared.accepted:
-			prepared.memories = Campaign.memories_for(prepared.profile,fixture,origin)
-			prepared.branch = Campaign.ticket_record(prepared.profile).get("kind","") == "branch"
+			prepared.merge(ticket_layout(prepared.profile,fixture,origin),true)
 		return prepared
 	game.busy = true
 	var job := _begin_review(prepare)
@@ -239,6 +246,8 @@ func start_fixture(fixture: String, introduction: bool = false) -> void:
 	apply_memories(result)
 	if context.stage == "transition": prepare_transition()
 	game.show_phase()
+	if game.audience and game.audience.progress() and game._capture_session():
+		SeatLedger.checkpoint(game.profile,Content.ORDER.find(fixture)+2)
 	await game.save_game_durable()
 
 func advance() -> void:
@@ -663,12 +672,10 @@ func apply_memories(prepared: Dictionary = {}) -> void:
 	# Settled memories cannot change during this match. Only load or a new
 	# deal changes which evidence belongs to the same fixture and origin.
 	if prepared.is_empty():
-		_has_branch = Campaign.ticket_record(game.profile).get("kind","") == "branch"
 		var fixture := str(context.get("fixture",""))
-		_memories = Campaign.memories_for(game.profile,fixture,Content.state(fixture))
-	else:
-		_has_branch = prepared.branch
-		_memories = prepared.memories
+		prepared = ticket_layout(game.profile,fixture,Content.state(fixture))
+	_has_branch = prepared.branch
+	_memories = prepared.memories
 	for part in ["TicketLeft","TicketRight"]: room.get_node(part+"/Notch").visible = _has_branch
 	for memory: Dictionary in _memories:
 		if memory.get("kind","") == "player_touched_first" and memory.get("subject","") in ["black_pawn","black_ticket"]:

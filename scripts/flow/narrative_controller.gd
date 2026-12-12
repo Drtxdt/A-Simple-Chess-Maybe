@@ -189,6 +189,7 @@ func settle(outcome: String, claimed: bool = false) -> Dictionary:
 	var updated: Dictionary = game.profile.duplicate(true)
 	updated.campaign = result.profile.campaign
 	updated.ledger = result.profile.ledger
+	if updated.has("seat") and game.get("audience") != null and game.audience.progress(): SeatLedger.keep_loss(updated)
 	result.profile = updated
 	game.profile = updated
 	# The caller can render this terminal directly. A repayment loss never opens
@@ -467,6 +468,8 @@ func return_from_death() -> bool:
 	var coaching: Dictionary = death_snapshot.get("coach", {}).duplicate(true)
 	var previous_id := str(_current().get("id", ""))
 	var new_profile := Memory.begin_attempt(game.profile)
+	if new_profile.get("seat",{}).get("pending",{}).get("id")==previous_id:
+		if not SeatLedger.return_from_death(new_profile,previous_id): return false
 	if new_profile.campaign.current_match.get("id", "") == _current().get("id", ""): return false
 	var previous := {"profile": game.profile.duplicate(true), "board": game.board.copy(), "move_log": game.move_log.duplicate(),
 		"phase": game.phase, "theme": game.theme_name, "evasions": game.campaign_evasions, "generation": game.generation,

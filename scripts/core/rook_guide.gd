@@ -24,7 +24,7 @@ static func _load_table() -> PackedByteArray:
 
 static func _owner(s: BoardState) -> int:
 	if s.white_box != 0 or s.black_box != 0: return 0
-	if s.white_ticket != 0 or s.black_ticket != 0: return 0
+	if not s.seat.is_empty() or s.white_ticket != 0 or s.black_ticket != 0: return 0
 	if _table.is_empty() or s.cells.count(0) != 61: return 0
 	if s.cells.has(-ChessRules.ROOK): return -1
 	if s.cells.has(ChessRules.ROOK): return 1

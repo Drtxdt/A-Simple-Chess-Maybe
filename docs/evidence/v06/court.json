@@ -1,0 +1,74 @@
+{
+  "mode": "court",
+  "source": {
+    "assets/data/coach_graph.json": "79d378e3ade1c8c225ac87527e8c1d4e28f94b799b8377d698a49aecb81073d5",
+    "assets/data/coach_proofs_v04.json": "67af94a8779aeef3b4610228cc60c2b882a19a81a0db715f8e03d0b35e1f1adc",
+    "assets/data/coach_proofs_v05.json": "b2f947142f25ca6fdfa4a57a9d5bf79311c1000acbd0d2cdcb378a7f4c92dbc1",
+    "assets/data/kbnk.bin": "26b5f68bc15f1e41632721d6da734cecc7f183261ecb92100f5ab98eef4f6f2d",
+    "assets/data/krk.bin": "c84b58ca17c5214df7524e2889ab9f8b68526ee16dba8dcb2ce2ed20d35466bc",
+    "docs/evidence/v032/coach/frozen_256.json": "c6ec0de2baee1998a084e83b1e2b419a5508fbe68d24c517a95eb3dda0eb6785",
+    "docs/evidence/v05/coach/plan.json": "7fd37da89385c8e7c6b98ad5abe9258ccf82c961db206416e44011f3ee0d8db5",
+    "scripts/core/board_state.gd": "a7a5540d0d556b00e558c851c52573f39084d630faa7dd952c35e47415c6efde",
+    "scripts/core/chess_ai.gd": "109b7771acdc5c0452175c5b7a4bf83fd36c6764ff442070bc9a8c7128da02e5",
+    "scripts/core/coach_history.gd": "123e9243ab27c132713721b5da29ac54ed54e6eddc7a71382a54a7b2b4965c9b",
+    "scripts/core/coach_session.gd": "72ff464e6447637fcce7a50a9fa825e42d5e77709d1ad6932b26b1564541658c",
+    "scripts/core/coach_solver.gd": "230442b3a06717f1a212a320b42c55c989754dbefb760195c8e56a2fc374194f",
+    "scripts/core/content.gd": "cf5823c213f45f45fc530e229d68ee10791216c361857e8838704ec55a28cde3",
+    "scripts/core/control_map.gd": "eb24d643bcc095da02d81643909ca8c6e5cd79aa0c88002f5233dd45296d9ca8",
+    "scripts/core/court_text.gd": "a9c7a4061d71757b870cba48f53de7295df862e6b75f3b14d13ce863a51703bf",
+    "scripts/core/defence_report.gd": "691aa39a3a3e2d0a4eb6a3c58901033fa380a2881fbcea1c8a82c7c77bad07ce",
+    "scripts/core/encounter_memory.gd": "7f51428adf52adfeb2e59163aea6a07f3c6ec69eb1ba2fd9a8b94ac3e1a5a7f5",
+    "scripts/core/endgame_guide.gd": "f06d6ee2db71af73eb945a21a83281e355b5020d4e7027d361d06770a98fb964",
+    "scripts/core/lesson_model.gd": "9de4b579d9393ecff508847ef0498afbce2a9ae1754a6b21410dc71460117ecf",
+    "scripts/core/lost_found_campaign.gd": "24d67e73f2f5d4b6b00320706e66831f74a14cfe2772e68016cbd35b0eb8b70c",
+    "scripts/core/lost_found_content.gd": "54e322f8ac7e47a8c5727902397ecf5ca7f3b0cc70f7f61e973dedc2a21b9310",
+    "scripts/core/move_preview.gd": "ab13abcfd1f12f36ce436d1affcd63f5af81dc26f409dac12fd5ef6d65e2bd91",
+    "scripts/core/opening_freedom.gd": "44f9a0465d5a8cd0b21f005fa123268a222ceb64488c2a9ac555c7badea0579e",
+    "scripts/core/opponent_policy.gd": "c9571621de523b2b5683ac678de596ca3b331740deb191bdfe69196251a9788b",
+    "scripts/core/prologue.gd": "ce4ea914193e03d1e4c17304c24707bea80d6ba5ebf28a987b65a7f3478b1da3",
+    "scripts/core/rook_guide.gd": "6fdba77f5baf0dabdc6e8e304421e61f8c0474b7db90686b57b0e7af008cb9fe",
+    "scripts/core/royal_register.gd": "72487fc1ed815707b29dc90d79a23c27d425a2b66524aea9518ea762f2207fee",
+    "scripts/core/rules.gd": "af2fa863a30c4c35b3a9610f8ab369b461f67b36a268660df3577c6e029e6bb7",
+    "scripts/core/save_store.gd": "0a3f2ec6475751dc68f80b957b761304f718d04f2d605d1a0fbf2a2188a37b42",
+    "scripts/core/seat_history.gd": "725683a31a8562317817cc52de85698bd9f7c365fc83d4b5a02c0f96bbca5edf",
+    "scripts/core/seat_ledger.gd": "886260361275a9d383774c460c1be04c3519922392187a610efe2dd753b8149f",
+    "scripts/core/seat_opponent.gd": "37a453d58bce43ffdf420a381bc09c00f72c97eb2bfa59d28c94be00f4ade53c",
+    "scripts/core/seat_positions.gd": "5bb202f704df1820097895926acf114810f8292e24e24c4e9c3967b91cdd6e47",
+    "scripts/core/seat_rules.gd": "14dff6faa514fa5d54dd7cd0d462b2d03cab48791e0bf5ac0f28dc07da6ad6fa",
+    "scripts/core/seat_rules_cards.gd": "6ea2e1592ed48ae59cd16400fda673699e53d0f88deab72eabbc94acba33a1ba",
+    "scripts/core/seat_rules_map.gd": "913f0fa72468d32e6ef2e17389a346b3280faa1ef33ea11f20c405596798d30c",
+    "scripts/core/seat_rules_snapshot.gd": "16ac5e977e87d4cc435129824f3a3d13b14839f690528a71220aac7ee39bb743",
+    "tests/v05_coach_cohort.gd": "cf1cd984bcc5b52beda658b3107f6a963ee6e8288dffb745dbbde5e233a7547f",
+    "tests/v05_coach_frozen.gd": "9963e9a8ce92f56fd5551d0d4aa37335734d5dd80e4c9dcd7a47a0013d4986d0",
+    "tests/v05_coach_replay.gd": "d4874a911b603cbab51b2485d919c3da045c737038937dc2f390af2dc28a8b2c"
+  },
+  "started_epoch": 1797086254.1461692,
+  "wrapper": "71e138a7f78136659fe710f642d25e5eb29a4b0bef22cfa797a01ebca510cd7b",
+  "corpus_sha256": "323b438249b8f4be9f4ebc35569ff40fd01b2af377205745ef368e0c733b85c2",
+  "scores": [
+    {
+      "budget_ms": 500,
+      "wins": 133,
+      "checked": 256,
+      "unplayed_alternatives": 123,
+      "failure_kind": {
+        "timeout_unproven": 123
+      },
+      "sha256": "78eeb8d94aac6bf0c126746e24b667f3ca74ab63c9c5e46d514c5953726b537c"
+    },
+    {
+      "budget_ms": 1200,
+      "wins": 154,
+      "checked": 256,
+      "unplayed_alternatives": 102,
+      "failure_kind": {
+        "timeout_unproven": 95,
+        "search_unproven": 7
+      },
+      "sha256": "56f101fc2947fcea46ee1c8e1c4154a458878e4b031435a87092fb236116405f"
+    }
+  ],
+  "finished_epoch": 1797086477.438445,
+  "source_unchanged": true,
+  "corpus_unchanged": true
+}
