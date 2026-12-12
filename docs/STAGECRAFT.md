@@ -41,3 +41,9 @@ TableEvent 仅接收公用规则完成的棋步，记录持有人、原格、目
 |[Godot 的导入说明](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)指出直接导入 .blend 也会经过 glTF。|保留独立烘焙，给原流加 UV2 与 CUSTOM0，使分区与接触磨损能复导，运行不依赖 Blender。|[六种表面三轮校准及源文件](evidence/v07/art/README.md)|
 
 参考作品只用于研究。证据目录中的角色、舞台、棋局均来自本项目。
+
+## M3 · 棋谱也有下文
+
+本地 StagecraftM3b 的 SHA-256 为 `f7221dfb808581ce9a68e4670c261b7c8d37ed9037433915ce1d3350a9cc0911`。[六条路线](evidence/v07/m3b/routes.json)和[实机三桌](evidence/v07/m3b/report.json)通过。初版 M3 走通后，另测将过期的副联时发现未受将的帮助会遇到数组类型错误。修复后，14、17、18 的对应情形已纳入[实谱复验](evidence/v07/gameplay/ROUTES.md)，新手局面记录含选错的代价。固定种子和自动输入能验证行动，真人是否看得出取舍仍需观察。
+
+06、09、13、14、17、18 各可从右页「另摆私稿」或 G 键另开。正册本身的「重摆」仍照原来的局面。用相同版本引擎加载导出包，各在隔离目录打开 [RC5 的 11 本封册](evidence/v07/m3b/legacy.json)与 [M3b 的 11 本](evidence/v07/m3b/new.json)。每组 173 份记录，分别复演 474、840 手，六处变体逐处重开、还原原页、复核原文件和资格。交接候选还需重验实际分辨率、速度、跨桌物件和输入。
