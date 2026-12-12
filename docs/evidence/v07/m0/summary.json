@@ -1,0 +1,143 @@
+{
+  "unchanged": 24,
+  "legacy": {
+    "books": 11,
+    "dealt": [
+      "audience6",
+      "audience7",
+      "audience8",
+      "audience10",
+      "audience11",
+      "audience12",
+      "audience14",
+      "audience15",
+      "audience16",
+      "audience17",
+      "final20",
+      "audience9",
+      "audience13",
+      "final19",
+      "final18",
+      "witness5"
+    ],
+    "failures": [],
+    "plies": 474,
+    "records": 173,
+    "seals": [
+      "ordinary",
+      "courtesy",
+      "forever",
+      "joint",
+      "successor"
+    ]
+  },
+  "routes": {
+    "ordinary": {
+      "passed": true,
+      "seconds": 9.424,
+      "exit_code": 0,
+      "checks": 249,
+      "exe_sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+      "seal": "ordinary",
+      "count": 15
+    },
+    "forever": {
+      "passed": true,
+      "seconds": 17.018,
+      "exit_code": 0,
+      "checks": 476,
+      "exe_sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+      "seal": "forever",
+      "count": 15
+    },
+    "successor": {
+      "passed": true,
+      "seconds": 17.48,
+      "exit_code": 0,
+      "checks": 482,
+      "exe_sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+      "seal": "successor",
+      "count": 15
+    },
+    "joint": {
+      "passed": true,
+      "seconds": 17.286,
+      "exit_code": 0,
+      "checks": 499,
+      "exe_sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+      "seal": "joint",
+      "count": 15
+    },
+    "courtesy": {
+      "passed": true,
+      "seconds": 19.417,
+      "exit_code": 0,
+      "checks": 522,
+      "exe_sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+      "seal": "courtesy",
+      "count": 15
+    },
+    "witness": {
+      "passed": true,
+      "seconds": 18.023,
+      "exit_code": 0,
+      "checks": 522,
+      "exe_sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+      "seal": "courtesy",
+      "count": 15
+    }
+  },
+  "coda": {
+    "cases": [
+      "welcome false release",
+      "ordinary false release",
+      "forever false release",
+      "successor false release",
+      "joint false release",
+      "courtesy false release",
+      "courtesy false execute",
+      "welcome true release",
+      "ordinary true release",
+      "forever true release",
+      "successor true release",
+      "joint true release",
+      "courtesy true release",
+      "courtesy true execute"
+    ],
+    "checks": 426,
+    "failures": [],
+    "qa_mode": false
+  },
+  "opening": {
+    "checks": 271,
+    "current": "v06",
+    "failures": [],
+    "old_sha256": "b6d1028ea14c268792aa432778a6ef4d8381d2b8bce703cee5fe66879a7092f3",
+    "replayed": [
+      {
+        "hash": "44648c48c9a6aedede08c2281a8d28aac0783c25a4533a90432acf1e9ee72067",
+        "line": "e8d7 e1e8 c4b6",
+        "revision": "v06",
+        "tagged_at_start": false
+      },
+      {
+        "hash": "44648c48c9a6aedede08c2281a8d28aac0783c25a4533a90432acf1e9ee72067",
+        "line": "e8d7 e1e8 c4b6",
+        "revision": "v06",
+        "tagged_at_start": true
+      },
+      {
+        "hash": "be91e80dd23869249100073a0b7c0514143b427fd343a4577cc0079c06480277",
+        "line": "B@g5 B@d4 e5f4 e1d2 b6b4 d2d3 e8e3 d3c2 e3e2 c2d3 e2d2",
+        "revision": "v07-kitchen",
+        "tagged_at_start": true
+      },
+      {
+        "hash": "6d01f02a0438830dffb1b74bdb10cc7cbef1aa3fcf90eedef06c544d2e5d4073",
+        "line": "e5d6 B@e5 b6e3 e1d1 d6d5 d1c2 e8c8 c2b2 e3b6 b2a3 c8a8",
+        "revision": "v07-kitchen",
+        "tagged_at_start": true
+      }
+    ]
+  }
+}

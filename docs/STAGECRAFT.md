@@ -1,0 +1,11 @@
+# v0.7 对面坐着谁
+
+基线为 9fb320c4。保留二十个编号、普通册十五项正案和分岔。开发切片、测试存档和最终发行候选分开。构建名见各阶段，目录为 `builds/A-Simple-Chess-Maybe-0.7.0-Stagecraft<阶段>-Windows`。
+
+## M0　历史谱与分段
+
+- Windows x64 M0 · `999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4`。场景和脚本快照 3b8d6bf。导出命令 `python -X utf8 tools/build.py --milestone StagecraftM0 --no-zip`。已有同名包时改用新后缀。
+- 继续使用 demo_06、schema 6。首发开局保存在 `seat_positions_v06.gd`。EncounterRevision 绑定局面、选择解释与公用规则。仅新接待取 current，已有桌、出示旧谱、按旧谱重摆、派生起点及盖章沿用各自的版本。没有 revision 即 v06；显式空值、错版本与未知版本拒绝。碰到历史 proof 不补字段、不重签。改了规则或选项的语义要另建版本并保留旧解释器。M0 新桌仍发 v06，目录已能同时核验 v07-kitchen。
+- [迁移前 SHA-256](evidence/v07/m0/legacy_inputs.json) 来自原版 EXE 在隔离 QA 目录跑出的六条路线。对照 [结果](evidence/v07/m0/summary.json)，用同版本控制台加载 M0 导出包，脚本 `tests/probes/scorebook_archive.gd` 只复制 QA 正本到临时目录，在界面逐谱回放到终局、按类型重摆、回原册。11 册、173 条、474 手、16 类重摆，封签、母册与亲邀资格保持。24 份输入与备份未变。未打开玩家个人档。
+- `tests/stagecraft_coda.gd` 在源工程关闭 QA 快进，真实鼠标按钮和键盘事件走 Viewport。20 秒为注入的游戏时间，另测 0.25 秒后继续、长按重复、Esc、H、重看、两种动态和两种陪伴。每段到姿势即停。演出没有签收权。原有 ending(t) 仅供旧画面探针和标题。
+- M0 EXE 重走普通、千秋、白方先行、各守半夜、最后的礼节和附局，均正常。自动路线检查正案流程，不能度量新手难度。另用 Godot 控制台加载同一导出包，`python tools/stage_record.py M0 m0_new --flags all`，通过 Coda 输入与时钟拍摄 46 张动作与停留图，留存[取样索引](evidence/v07/m0/log.json)和七张重点图。该组使用构造的首判上下文。尚待改善末客额头出框、纸面与印的材质、其他结局专属物件。

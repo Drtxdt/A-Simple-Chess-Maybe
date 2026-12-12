@@ -1,0 +1,12 @@
+{
+  "exe_sha256": "999ffe5480e9fd08f3a88d03ea02a2aef7ff523dd7bfabde091e2d423c471ba4",
+  "milestone": "M0",
+  "probe": "tests/probes/stage_reels.gd",
+  "probe_sha256": "ef4dd00be0c5b2fae4f22a04467c36f9a3a97f61f6b2fc03f73d5bcb1607aff3",
+  "resolution": "1280x720",
+  "engine": true,
+  "headless": false,
+  "flags": [
+    "all"
+  ]
+}
