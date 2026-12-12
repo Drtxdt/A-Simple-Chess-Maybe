@@ -1,0 +1,33 @@
+{
+  "checks": 69,
+  "failures": [],
+  "origin": "isolated scene fixtures",
+  "shots": [
+    "meal_stew_in",
+    "meal_stew",
+    "meal_queue_in",
+    "meal_queue",
+    "meal_split_in",
+    "meal_split",
+    "at_gate_in",
+    "at_gate",
+    "at_press_in",
+    "at_press",
+    "typecase_in",
+    "typecase",
+    "boot_eldest_in",
+    "boot_eldest",
+    "boot_name_in",
+    "boot_name",
+    "lesson_in",
+    "lesson",
+    "door_in",
+    "door",
+    "crown_in",
+    "crown",
+    "note_6",
+    "note_14",
+    "note_18",
+    "note_20"
+  ]
+}

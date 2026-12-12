@@ -1,0 +1,10 @@
+{
+  "exe_sha256": "874de2d10cc90d8adbb1c6c8287edc7f3eb0a4452509a18599e6ef8c71fa8da6",
+  "milestone": "M4",
+  "probe": "tests/stagecraft_coda.gd",
+  "probe_sha256": "75627bc2dcf091aa31821991c853b51dfddcd555c8c2e5c86b99e826d53cd5bd",
+  "resolution": "1280x720",
+  "engine": true,
+  "headless": true,
+  "flags": []
+}

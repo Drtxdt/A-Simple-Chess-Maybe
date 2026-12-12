@@ -1,0 +1,10 @@
+{
+  "exe_sha256": "874de2d10cc90d8adbb1c6c8287edc7f3eb0a4452509a18599e6ef8c71fa8da6",
+  "milestone": "M4",
+  "probe": "tests/probes/stage_objects.gd",
+  "probe_sha256": "11310caaec8476c44407dfa2e0680ad60c05a7ff7561f8e6c340fd8d1f6775c4",
+  "resolution": "1280x720",
+  "engine": true,
+  "headless": false,
+  "flags": []
+}

@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"cases":["welcome false release","ordinary false release","forever false release","successor false release","joint false release","courtesy false release","courtesy false execute","welcome true release","ordinary true release","forever true release","successor true release","joint true release","courtesy true release","courtesy true execute"],"checks":804,"failures":[],"qa_mode":false}

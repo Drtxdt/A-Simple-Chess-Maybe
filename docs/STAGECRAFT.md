@@ -47,3 +47,11 @@ TableEvent 仅接收公用规则完成的棋步，记录持有人、原格、目
 本地 StagecraftM3b 的 SHA-256 为 `f7221dfb808581ce9a68e4670c261b7c8d37ed9037433915ce1d3350a9cc0911`。[六条路线](evidence/v07/m3b/routes.json)和[实机三桌](evidence/v07/m3b/report.json)通过。初版 M3 走通后，另测将过期的副联时发现未受将的帮助会遇到数组类型错误。修复后，14、17、18 的对应情形已纳入[实谱复验](evidence/v07/gameplay/ROUTES.md)，新手局面记录含选错的代价。固定种子和自动输入能验证行动，真人是否看得出取舍仍需观察。
 
 06、09、13、14、17、18 各可从右页「另摆私稿」或 G 键另开。正册本身的「重摆」仍照原来的局面。用相同版本引擎加载导出包，各在隔离目录打开 [RC5 的 11 本封册](evidence/v07/m3b/legacy.json)与 [M3b 的 11 本](evidence/v07/m3b/new.json)。每组 173 份记录，分别复演 474、840 手，六处变体逐处重开、还原原页、复核原文件和资格。交接候选还需重验实际分辨率、速度、跨桌物件和输入。
+
+## M4 · 物证随人走
+
+StagecraftM4 的 SHA-256 为 `874de2d10cc90d8adbb1c6c8287edc7f3eb0a4452509a18599e6ef8c71fa8da6`。[六条路线](evidence/v07/m4/routes.json)、[旧册](evidence/v07/m4/legacy.json)、[804 次分段检查](evidence/v07/m4/coda_renderer.log)和[减弱动态俯视复拍](evidence/v07/m4/stage_report.json)通过。
+
+- 用[人物表](CAST_v07.md)核对两次落印、称呼和去向。陈嫂在[领条](evidence/v07/m4/meal_split_in.png)上按手，油印留到[地图](evidence/v07/m4/at_gate.png)和[送饭单](evidence/v07/m4/at_press.png)。[蓝纸圈](evidence/v07/m4/typecase.png)从字匣回到[新王手中](evidence/v07/m4/crown.png)。[小满](evidence/v07/m4/boot_name.png)认出[那晚我去](evidence/v07/m4/lesson.png)的笔迹，[白榆](evidence/v07/m4/door.png)还在等。物件用隔离选择排演，不计入通关。
+- [旧靴和字匣移到桌下](evidence/v07/m4/supper/successor_1.png)，[叩窗](evidence/v07/m4/supper/forever_2.png)之后才看见戒指。钟摆和[分针](evidence/v07/m4/supper/joint_3.png)各走各的。[最后的桌上](evidence/v07/m4/supper/courtesy_4.png)只有一副普通棋。结局分段在[拍摄清单](evidence/v07/m4/supper/log.json)中。
+- 从[灰阶与形体试验](evidence/v07/art/index.html)回到游戏镜头。[危险来源](evidence/v07/m4/note_6.png)和[执白的副联去向](evidence/v07/m4/note_18.png)只在相应操作时出现。前排高子有时挡住后排底座，仍可点露出的棋身或用 Tab 俯视。签名、组织构图与输入时序将用同一候选包复验。
