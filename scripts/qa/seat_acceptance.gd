@@ -5,6 +5,16 @@ var wanted := "ordinary"
 var route := "ordinary"
 var witness_test := false
 var show_full := true
+func wait_idle(proof: bool = true) -> bool:
+	var deadline := Time.get_ticks_msec()+45000
+	while table and game.busy and table.page=="play":
+		if table.animation.get("waiting",false):
+			if capture: await shot("hold_%02d_%02d"%[table.node,game.move_log.size()])
+			table.press(0)
+		if Time.get_ticks_msec()>deadline: return demand(false,"seat performance timed out")
+		await game.get_tree().process_frame
+	return await super.wait_idle(proof)
+
 func tap(index: int, left: bool=false) -> bool:
 	if not await wait_idle(false): return false
 	var target: Button = table.panel.get_node(("Left/Paper" if left else "Right/Act")+str(index))
@@ -30,7 +40,7 @@ func seat_move(code: String, image: String="") -> bool:
 		operations.append({"stage":stage,"code":code,"apply_ms":(applied-issued)/1000.,"first_draw_ms":(Time.get_ticks_usec()-issued)/1000.})
 	if capture and not image.is_empty() and not table.animation.is_empty():
 		await shot(image+"_start",true)
-		while not table.animation.is_empty() and table.animation.elapsed < 3.3: await game.get_tree().process_frame
+		while not table.animation.is_empty() and not table.animation.get("waiting",false) and table.animation.elapsed < 3.3: await game.get_tree().process_frame
 		await shot(image+"_peak",true)
 	if not await wait_idle(false): return false
 	if capture and not image.is_empty(): await shot(image+"_end")
@@ -128,13 +138,15 @@ func ordinary_line() -> bool:
 	var initial := MovePreview.signature(game.board)
 	table._toggle_trial()
 	table.select_action("bun")
-	game.select_square(ChessRules.square("e5"))
+	game.select_square(ChessRules.square("g5"))
 	if not demand(not table.preview.is_empty() and game.move_log.is_empty() and initial==MovePreview.signature(game.board),"test bread without consuming"): return false
 	await shot("06_try")
 	table.cancel()
-	if not await seat_move("B@e5","06_bun"): return false
+	if not await seat_move("B@g5","06_bun"): return false
+	if not demand(game.move_log.back()=="B@d4","the second bun cuts the diagonal"): return false
 	if not await reopen("seat_play"): return false
-	if not await seat_move("c4b6"): return false
+	for code in ["e5f4","b6b4","e8e3","e3e2","e2d2"]:
+		if not await seat_move(code): return false
 	if not demand(table.page=="result" and table.info.outcome=="black_win","kitchen genuine result"): return false
 	number.keycode = KEY_SPACE
 	if not demand(table.consume(number) and table.page=="result" and not table.transacting,"skip cannot make food choice"): return false

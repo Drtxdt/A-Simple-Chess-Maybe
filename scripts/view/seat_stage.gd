@@ -2,6 +2,7 @@ extends Node3D
 ## A presentation sampled by the encounter's clock. There are no autonomous
 ## tweens, delayed commits or per-frame mesh allocations during a reveal.
 const Gesture = preload("res://scripts/view/seat_gestures.gd")
+const Performer = preload("res://scripts/view/seat_performer.gd")
 const COOK := 6
 const PLANE := .1296
 var seat := 0
@@ -130,6 +131,11 @@ func _rest() -> void:
 	var nod := .0 if reduced else .012*sin(1.85*_time)
 	var head := _visitor.get_node("Head") as Node3D
 	var gaze := _point(_look) if _look >= 0 else Vector3(0,0,.28)
+	var cue: StringName = &"look" if _look>=0 else &"wait"
+	if options.get("finished",false): cue = &"withdraw"
+	elif options.get("pressure",false): cue = &"shift"
+	elif options.get("consider",false): cue = &"understand"
+	if Performer.pose(self,_visitor,seat,cue,gaze,_time,reduced): return
 	head.rotation = Vector3(-.146+nod,clampf(gaze.x*.34,-.44,.44),-.033+.47*nod)
 	if seat==15:
 		_pose_arm(_visitor,-1,Vector3(-.598,.199,-1.236),.14)
@@ -149,15 +155,16 @@ func _pose_arm(actor: Node3D, sign_value: int, wrist: Vector3, grip: float, tilt
 	# Wrist is the constraint. The prop is read from the hand's Grip socket.
 	var s := float(sign_value)
 	var arm := actor.get_node("West" if s<0. else "East") as Node3D
-	var start := Vector3(s*.509,1.079,.084)
+	var start := Performer.shoulder(actor,s)
 	var end := actor.transform.affine_inverse()*wrist
 	var axis := end-start
 	var length := maxf(.001,axis.length())
 	var u := axis/length
 	var pole := Vector3(s*.93,.19,-.32)
 	var q := (pole-u*u.dot(pole)).normalized()
-	var a := .575
-	var b := .497
+	var lengths := Performer.lengths(actor)
+	var a := lengths.x
+	var b := lengths.y
 	var x := clampf((a*a-b*b+length*length)/(2.*length),0.,a)
 	var joint := start+u*x+q*sqrt(maxf(.001,a*a-x*x))
 	_shaft(arm.get_node("Upper"),start,joint,.56)
@@ -185,74 +192,80 @@ func reveal(t: float, cell: int) -> void:
 	if seat==COOK: _steamer(_progress,cell)
 	elif _room: _props(_progress,cell)
 
-func _steamer(t: float, cell: int) -> void:
-	var kitchen := $Kitchen
+func bread(t: float, cell: int, mine: bool) -> void:
+	_progress = t
+	_current_cell = cell
+	if _visitor: _rest()
+	_place_obstacles()
+	_steamer(t,cell,mine)
+
+func _steamer(t: float, cell: int, mine: bool=false) -> void:
 	var basket := $Kitchen/Basket as Node3D
 	var lid := $Kitchen/Basket/Lid as Node3D
+	var loaf := $Kitchen/Basket/Loaf as Node3D
 	var bite := $Kitchen/Bite as Node3D
 	var dots := $Kitchen/Motes as Node3D
 	var cook := $Kitchen/Chen as Node3D
-	var end_position := _point(cell if cell>=0 else 36)
-	var flight := smoothstep(.723,.909,t)
-	var prep := smoothstep(.045,.318,t)
-	var lift := smoothstep(.31,.515,t)
-	var leave := smoothstep(.668,.932,t)
-	var pinch := smoothstep(.445,.619,t)
-	var tear := Gesture.pose(Gesture.PINCH,t)
-	var withdraw := smoothstep(.767,.96,t)
-	basket.visible = t>0. and t<.94
-	bite.visible = t>.511 and t<1. and cell>=0
-	dots.visible = t>.618 and t<.85
-	kitchen.get_node("Wrap").visible = t>.882 or bool(options.get("carried",false))
-	if reduced:
-		basket.visible = t>.21 and t<.66
-		lid.visible = t<.39
-		lid.position = Vector3(0,.50,0)
-		lid.rotation = Vector3.ZERO
-		basket.position = Vector3(-.676,.833,-.27)
-		basket.rotation = Vector3(.192,0,0)
-		dots.hide()
-		bite.visible = t>=.66 and t<1. and cell>=0
-		bite.position = end_position
-		bite.rotation = Vector3.ZERO
-		_steam($Kitchen/Basket/Steam,0.,.16)
-		_steam($Kitchen/Soup/Steam,0.,.21)
+	var active := cell>=0 and t>0. and t<1.
+	var window := $Kitchen/Window as OmniLight3D
+	var lamp := $Kitchen/Softbox as OmniLight3D
+	var mist := smoothstep(.0,.17,t)-smoothstep(.51,.83,t)
+	window.light_energy = 1.807+(.0 if mine or reduced else 1.31*mist)
+	lamp.light_energy = .42+(.0 if mine or reduced else .38*mist)
+	basket.visible = active and not mine and t<.91
+	bite.visible = active and (mine or t>.29)
+	dots.visible = active and not reduced and not mine and t>.537 and t<.76
+	$Kitchen/Wrap.visible = t>.93 or bool(options.get("carried",false))
+	if not active: return
+	var end := _point(cell)
+	var fly := clampf((t-.684)/(.837-.684),0.,1.)
+	if mine:
+		var slide := smoothstep(.08,.837,t)
+		bite.position = Vector3(.997,.322,1.202).lerp(end,slide)
+		bite.position.y += .316*sin(PI*slide)
+		bite.rotation = Vector3(-.23*(1.-slide),.12*cell,.0)
+		bite.scale = Vector3.ONE
 		return
-	if t<=0. or t>=1.: return
-	basket.position = Vector3(-.115-.848*lift-3.84*leave,
-		.798+3.2*(1.-prep)-leave*.37,-.244-.27*lift+.26*leave+1.281*(1.-smoothstep(.156,.327,t)))
-	basket.rotation = Vector3(.115+.19*lift,.035+lift*.175,.04-.108*lift)
-	lid.visible = lift<.996
-	lid.position = Vector3(.21*lift,.502+2.35*lift,.0)
-	lid.rotation = Vector3(-.34*lift,.35*lift,.0)
-	_steam($Kitchen/Basket/Steam,t*2.6,smoothstep(.311,.44,t)*(1.-leave))
+	var enter := smoothstep(.028,.221,t)
+	var lift := smoothstep(.21,.394,t)
+	var release := smoothstep(.692,.906,t)
+	var leave := smoothstep(.697,.914,t)
+	var reach := smoothstep(.313,.472,t)
+	var pinch := smoothstep(.416,.505,t)-smoothstep(.526,.587,t)
+	var tear := smoothstep(.524,.683,t)
+	basket.position = Vector3(-.938-3.17*(1.-enter+leave),.639+.10*enter-.13*leave,-.527)
+	basket.rotation = Vector3(.24+.064*lift,.19,-.061)
+	lid.position = Vector3(-.697*lift,.562+.452*lift,-.113*lift)
+	lid.rotation = Vector3(-.544*lift,-.31*lift,.902*lift)
+	loaf.scale = Vector3(1.+.062*pinch-.063*tear,1.-.216*pinch,1.+.054*pinch)
+	_steam($Kitchen/Basket/Steam,t*2.6,(.28+.57*lift)*(1.-leave))
+	var watch := &"prop" if t<.687 else (&"shift" if t<.837 else &"withdraw")
+	Performer.face(cook,seat,watch,end,_time,reduced)
 	var head := cook.get_node("Head") as Node3D
-	head.rotation = Vector3(-.146-.131*prep+.189*pinch,
-		(-.258*lift+.275*tear+end_position.x*.28*flight)*(1.-withdraw),-.112*lift+.076*withdraw)
-	var anchor := Transform3D(Basis.from_euler(Vector3(.305,.21,-.068)),Vector3(-.963,.798,-.514))
-	var grasp := anchor*Vector3(.797,.239,.10)
-	var wrist := Vector3(.753,.209,-1.239).lerp(grasp+Vector3(.093,.153,-.179),pinch)
-	wrist += Vector3(.437+end_position.x*.29,.18,.268)*tear
-	wrist = wrist.lerp(Vector3(.753,.209,-1.239),withdraw)
-	var grip := _pose_arm(cook,1,wrist,pinch*(1.-smoothstep(.702,.825,t)),.225*pinch*(1.-withdraw))
-	var steady := Vector3(-.754,.219,-1.234).lerp(Vector3(-.953,.714,-1.104),lift*(1.-leave))
-	_pose_arm(cook,-1,steady,.15+.43*lift*(1.-leave),-.15)
-	# Exact release socket remains independent of the withdrawal animation.
-	if t<.723:
-		bite.position = grasp.lerp(grip.origin,smoothstep(.605,.653,t))
-	else:
-		var end_wrist := grasp+Vector3(.093,.153,-.179)+Vector3(.437+end_position.x*.29,.18,.268)
-		var release := end_wrist+Basis.from_euler(Vector3(.491,-.405,.297))*Vector3(0,-.046,.197)
-		var u := clampf((t-.723)/(.909-.723),0.,1.)
-		bite.position = release.lerp(end_position,u)
-		bite.position.y += .867*u*(1.-u)+.025*absf(sin((t-.909)*57.))*smoothstep(.909,.93,t)*(1.-smoothstep(.931,.991,t))
-	bite.rotation = Vector3(.59*(1.-flight),2.6*flight,.212*(1.-flight))
-	for i in range(dots.get_child_count()):
+	head.rotation.y = -.267*enter+.126*tear+.419*fly*end.x
+	var west := Vector3(-.831,.204,-1.291)
+	var handle := basket.transform*lid.transform*Vector3(.161,.069,-.103)
+	var take := smoothstep(.13,.23,t)*(1.-smoothstep(.671,.776,t))
+	_pose_arm(cook,-1,west.lerp(handle+Vector3(.072,.102,-.203),take),.11+.72*take,-.193*take)
+	# The lump is visible on the loaf from the lid lift. Solve the palm
+	# backwards from the contact, then release from that exact socket.
+	var contact := Vector3(-.938,.739,-.527)+basket.basis*Vector3(.793,.24-.06*pinch,.10)
+	var departure := Vector3(.158+.213*end.x,1.164,-.229)
+	var target := contact.lerp(departure,tear)
+	var grip := reach*.917*(1.-release)
+	var palm := Basis.from_euler(Vector3(.266+.217*reach*(1.-release),-(.135+.27*grip),.087+.21*grip))
+	var rest := Vector3(.984,.243,-1.229)
+	var wrist := rest.lerp(target-palm*Vector3(.0,-.046,.197),reach*(1.-release))
+	var socket := _pose_arm(cook,1,wrist,grip,.217*reach*(1.-release))
+	bite.position = contact.lerp(socket.origin,reach) if t<.684 else departure.lerp(end,fly)
+	bite.position.y += .961*fly*(1.-fly)
+	bite.rotation = Vector3(.31*(1.-fly),.12*cell*fly,.112*(1.-fly))
+	bite.scale = Vector3(1.+.16*pinch,1.-.261*pinch,1.+.086*pinch)
+	for i in dots.get_child_count():
 		var dot := dots.get_child(i) as Node3D
-		var age := clampf((t-.625-i*.002)/.2,0.,1.)
-		dot.position = grasp+Vector3(sin(i*1.7)*.33,.85-3.6*age,cos(i*1.8)*.32)*age
+		var age := clampf((t-.537-i*.002)/.189,0.,1.)
+		dot.position = contact+Vector3(sin(i*1.7)*.35,1.02-2.29*age,cos(i*1.8)*.32)*age
 		dot.scale = Vector3.ONE*(1.-age)
-
 
 func _cast_height(t: float) -> float:
 	return (0. if t<.5 else 1.) if reduced else smoothstep(.41,.834,t)

@@ -1,0 +1,251 @@
+{
+  "entries": [
+    {
+      "choice": {},
+      "fen": "K3k3/8/2nn4/2q5/2n5/8/8/4R3 b - - 0 1",
+      "legal": 17,
+      "seat": 6,
+      "terminal": {}
+    },
+    {
+      "choice": {},
+      "fen": "8/6k1/6P1/6K1/3q4/r5n1/2R5/8 b - - 0 1",
+      "legal": 47,
+      "seat": 7,
+      "terminal": {
+        "a3g6": "black_win"
+      }
+    },
+    {
+      "choice": {
+        "map": "city"
+      },
+      "fen": "8/8/6k1/6P1/r5K1/3q4/6n1/2R5 b - - 0 1",
+      "legal": 43,
+      "seat": 7,
+      "terminal": {
+        "a4g5": "black_win"
+      }
+    },
+    {
+      "choice": {},
+      "fen": "2k5/1n6/2K5/r7/2b5/8/7N/7R b - - 0 1",
+      "legal": 44,
+      "seat": 8,
+      "terminal": {}
+    },
+    {
+      "choice": {},
+      "fen": "2r1r2k/8/8/8/8/6qB/PP4PP/N2K4 b - - 0 1",
+      "legal": 45,
+      "seat": 9,
+      "terminal": {
+        "g3d3": "black_win",
+        "g3e1": "black_win"
+      }
+    },
+    {
+      "choice": {},
+      "fen": "7K/1P4P1/5k2/3P4/P1P1PP1P/8/6q1/r7 b - - 0 1",
+      "legal": 31,
+      "seat": 10,
+      "terminal": {
+        "g2g7": "black_win"
+      }
+    },
+    {
+      "choice": {},
+      "fen": "4r1k1/5ppp/8/8/4q3/8/5PPP/3RQ1K1 b - - 0 1",
+      "legal": 40,
+      "seat": 11,
+      "terminal": {}
+    },
+    {
+      "choice": {},
+      "fen": "8/8/8/r7/r2pP2K/8/6k1/2N5 b - e3 0 1",
+      "legal": 23,
+      "seat": 12,
+      "terminal": {
+        "d4e3": "black_win"
+      }
+    },
+    {
+      "choice": {},
+      "fen": "8/1R3n2/3bB3/7K/4q3/8/r6k/8 b - - 0 1",
+      "legal": 56,
+      "seat": 13,
+      "terminal": {}
+    },
+    {
+      "choice": {
+        "trap": "queen"
+      },
+      "fen": "7K/8/r7/6rb/1k2b3/N7/pP6/8 b - - 0 1",
+      "legal": 53,
+      "seat": 13,
+      "terminal": {
+        "a6a8": "black_win",
+        "a6h6": "black_win"
+      }
+    },
+    {
+      "choice": {
+        "trap": "rook"
+      },
+      "fen": "3N4/1R1r1n2/3bB3/7K/4q3/8/r6k/8 b - - 0 1",
+      "legal": 60,
+      "seat": 13,
+      "terminal": {}
+    },
+    {
+      "choice": {
+        "trap": "cannon"
+      },
+      "fen": "7K/5k2/8/1r6/8/1q6/8/R5c1 b - - 0 1",
+      "legal": 47,
+      "seat": 13,
+      "terminal": {
+        "b3h3": "black_win",
+        "b5h5": "black_win"
+      }
+    },
+    {
+      "choice": {},
+      "fen": "4k3/1pn5/r7/2c3K1/r7/1b5q/1P6/1N2R3 b - - 0 1",
+      "legal": 17,
+      "seat": 14,
+      "terminal": {}
+    },
+    {
+      "choice": {},
+      "fen": "7K/5k2/r7/7b/5n2/8/1P6/1N6 b - - 0 1",
+      "legal": 78,
+      "seat": 15,
+      "terminal": {}
+    },
+    {
+      "choice": {},
+      "fen": "r3k2r/7b/5K1p/8/8/4q3/1P6/1N2R3 b kq - 0 1",
+      "legal": 75,
+      "seat": 16,
+      "terminal": {
+        "e8g8": "black_win"
+      }
+    },
+    {
+      "choice": {},
+      "fen": "6k1/4np2/8/2b5/7q/5n2/5PPP/3Q1BNK b - - 0 1",
+      "legal": 87,
+      "seat": 17,
+      "terminal": {
+        "h4h2": "black_win"
+      }
+    },
+    {
+      "choice": {
+        "reply_cards": [
+          "bun",
+          "archive"
+        ]
+      },
+      "fen": "6k1/4np2/8/2b5/7q/5n2/5PPP/3Q1BNK b - - 0 1",
+      "legal": 87,
+      "seat": 17,
+      "terminal": {
+        "h4h2": "black_win"
+      }
+    },
+    {
+      "choice": {
+        "reply_cards": [
+          "bun",
+          "swap"
+        ]
+      },
+      "fen": "6k1/4np2/8/2b5/7q/5n2/5PPP/3Q1BNK b - - 0 1",
+      "legal": 87,
+      "seat": 17,
+      "terminal": {
+        "h4h2": "black_win"
+      }
+    },
+    {
+      "choice": {
+        "reply_cards": [
+          "archive",
+          "swap"
+        ]
+      },
+      "fen": "6k1/4np2/8/2b5/7q/5n2/5PPP/3Q1BNK b - - 0 1",
+      "legal": 87,
+      "seat": 17,
+      "terminal": {
+        "h4h2": "black_win"
+      }
+    },
+    {
+      "choice": {},
+      "fen": "3rq1k1/5ppp/8/4Q3/8/8/5PPP/4R1K1 w - - 0 1",
+      "legal": 82,
+      "seat": 18,
+      "terminal": {}
+    },
+    {
+      "choice": {
+        "reply_cards": [
+          "bun",
+          "archive"
+        ]
+      },
+      "fen": "3rq1k1/5ppp/8/4Q3/8/8/5PPP/4R1K1 w - - 0 1",
+      "legal": 82,
+      "seat": 18,
+      "terminal": {}
+    },
+    {
+      "choice": {
+        "reply_cards": [
+          "bun",
+          "swap"
+        ]
+      },
+      "fen": "3rq1k1/5ppp/8/4Q3/8/8/5PPP/4R1K1 w - - 0 1",
+      "legal": 82,
+      "seat": 18,
+      "terminal": {}
+    },
+    {
+      "choice": {
+        "reply_cards": [
+          "archive",
+          "swap"
+        ]
+      },
+      "fen": "3rq1k1/5ppp/8/4Q3/8/8/5PPP/4R1K1 w - - 0 1",
+      "legal": 82,
+      "seat": 18,
+      "terminal": {}
+    },
+    {
+      "choice": {},
+      "fen": "6k1/4np2/8/8/8/8/4NP2/6K1 b - - 0 1",
+      "legal": 12,
+      "seat": 19,
+      "terminal": {}
+    },
+    {
+      "choice": {},
+      "fen": "r3k3/1b6/3K4/8/8/4q3/8/8 b q - 6 49",
+      "legal": 46,
+      "seat": 20,
+      "terminal": {
+        "a8c8": "stalemate",
+        "e3e7": "black_win",
+        "e8c8": "black_win",
+        "e8d8": "stalemate"
+      }
+    }
+  ],
+  "godot": "4.7.2-stable (official)",
+  "revision": "9fb320c4b6c5a626e6a763d434b4cb2ac8c9c18d"
+}

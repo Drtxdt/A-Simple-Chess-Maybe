@@ -7,6 +7,10 @@ const Ferry = preload("res://scripts/flow/seat_ferry.gd")
 var ferry: Ferry
 const Coda = preload("res://scripts/flow/seat_coda.gd")
 var coda: Coda
+const Counsel = preload("res://scripts/flow/seat_counsel.gd")
+var counsel: Counsel
+const PerformanceScene = preload("res://scripts/flow/seat_performance.gd")
+var performance: PerformanceScene
 const History = preload("res://scripts/core/seat_history.gd")
 const Paper = preload("res://scripts/flow/seat_papers.gd")
 const Exchange = preload("res://scripts/flow/seat_exchange.gd")
@@ -44,6 +48,8 @@ func _init(root: Node) -> void:
 	game = root
 	paper = Paper.new(self)
 	coda = Coda.new(self)
+	counsel = Counsel.new(self)
+	performance = PerformanceScene.new(self)
 	exchange = Exchange.new(self)
 	slip = game.ui.get_node("Slip")
 	# Packed scene instances can keep their root size but lose the offset.
@@ -146,6 +152,8 @@ func exit() -> void:
 	game.view.face_white(false)
 	paper.reset()
 	coda.reset()
+	counsel.reset()
+	performance.reset()
 	exchange.reset()
 	game.tactics.seat_side = -1
 	game.tactics.reset()
@@ -156,6 +164,7 @@ func exit() -> void:
 	_clear()
 
 func shutdown() -> void:
+	counsel.shutdown()
 	epoch += 1
 	if thinking:
 		thinking.wait_to_finish()
@@ -167,6 +176,8 @@ func start(number: int) -> void:
 	epoch += 1
 	node = number
 	coda.reset()
+	counsel.reset()
+	performance.reset()
 	paper.reset()
 	exchange.reset()
 	game.generation += 1
@@ -203,6 +214,8 @@ func study(proof: Dictionary,at: int=-1) -> void:
 	paper.reset()
 	exchange.reset()
 	coda.reset()
+	counsel.reset()
+	performance.reset()
 	job.clear()
 	node=int(proof.node)
 	var history := {"predicted":"","games":0,"piece":0,"square":-1,"traits":{}}
@@ -246,6 +259,8 @@ func restore(data: Dictionary) -> void:
 	info = data.seat.duplicate(true)
 	node = int(info.node)
 	coda.reset()
+	counsel.reset()
+	performance.reset()
 	paper.reset()
 	exchange.reset()
 	exchange.stopped = info.get("stopped",false)
@@ -272,6 +287,8 @@ func _page(name: String, save: bool=true) -> void:
 	refresh()
 
 func _clear() -> void:
+	counsel.dismiss()
+	counsel.focus_cell = -1
 	selected = -1
 	candidates.clear()
 	preview.clear()
@@ -327,12 +344,14 @@ func refresh() -> void:
 	_story("")
 	_turn("")
 	if coda.running!="": coda.controls()
+	elif counsel.level!=0: counsel.controls()
 	elif coda.roll>=0: coda.show_roll()
 	elif not paper.reading.is_empty(): paper.show_history()
 	elif paper.menu=="lesson": coda.lesson_inputs()
 	elif paper.menu=="ink": paper.show_ink()
 	elif paper.menu!="": paper.show_menu()
 	elif not exchange.sheet.is_empty(): exchange.show_sheet()
+	elif performance.event!=null: performance.controls()
 	elif not animation.is_empty():
 		_story(line("rule"),text("pause"))
 		_button(text("continue" if halt else "paused"),_pause_animation)
@@ -534,11 +553,15 @@ func _play_controls() -> void:
 	if board.seat.has("carbon"): paper.actions()
 	if game.move_log.size()>0 and preview.is_empty():
 		_button(text("last_turn"),_recent,true)
+	performance.link()
 	var claim := ChessRules.draw_claim(board)
 	if not claim.is_empty(): _button(text("draw") if claim.current else text("intend_draw")%ChessRules.uci(claim.move),_finish.bind("claimed_draw"))
 	if node==20: _button(text("book_turn"),coda.new_history,true)
 	_button(text("in_trial" if trial else "trial"),_toggle_trial)
-	_button(text("rules"),_help)
+	_button(text("rules") if node==20 else Counsel.t("open"),_help)
+	if counsel.suggest():
+		panel.get_node("Left/Note").text = Counsel.t("help_ask")
+		_button(Counsel.t("decline"),counsel.decline,true)
 
 func _recent() -> void:
 	if page!="play" or not info.has("origin"): return
@@ -549,21 +572,16 @@ func _toggle_trial() -> void:
 	refresh()
 
 func _help() -> void:
-	if page!="play": return
-	if node!=20 and game.board.turn==player and game.board.cells.count(0)==61 and game.board.cells.has(player*ChessRules.ROOK):
-		# Only ask the orthodox KRK table if there are no remaining alternate
-		# rights, irreversible objects, promises or altered rays on this table.
-		var b: BoardState = game.board.copy()
-		if b.seat.get("obstacles",{}).is_empty() and not b.seat.has("fold") and b.seat.get("promises",{}).is_empty() and SeatRules.hand(b,1).is_empty() and SeatRules.hand(b,-1).is_empty() and b.seat.get("carbon","")=="" and SeatRules.left(b,1)+SeatRules.left(b,-1)==0:
-			b.seat = {}
-			var action := RookGuide.choose(b)
-			if not action.is_empty() and not ChessRules.find_action(game.board,ChessRules.uci(action)).is_empty():
-				_story(RookGuide.explain(b,action),ChessRules.uci(action))
-				game.view.hint_ghost(action)
-				return
-	_story(line("rule"),text({6:"note_bun",7:"upright",16:"16_help"}.get(node,"helptip")))
+	if page!="play" or not preview.is_empty(): return
+	if node==20:
+		_story(line("rule"),text("helptip"))
+		return
+	counsel.open()
 
 func cancel() -> void:
+	if counsel.level!=0:
+		counsel.close()
+		return
 	if paper.menu!="" or not paper.reading.is_empty():
 		paper.close()
 		return
@@ -585,6 +603,7 @@ func select_action(kind: String, card: String="", copy: bool=false) -> void:
 	_turn(text("choose"),text("rule_"+card) if card!="" else line("rule"))
 
 func pick(index: int) -> void:
+	if counsel.level!=0: return
 	if index<0 or game.busy or transacting or not paper.reading.is_empty(): return
 	if page=="duel":
 		ferry.pick(index)
@@ -609,10 +628,15 @@ func pick(index: int) -> void:
 			game.show_modal(text("choose"),"",choices)
 		return
 	if game.board.cells[index]*player<=0:
+		counsel.focus_cell = index
+		if selected>=0:
+			_turn(text("black" if player<0 else "white"),Counsel.t("open"))
+			return
 		selected = -1
 		candidates.clear()
 		game.view.highlight(-1,[])
 		return
+	counsel.focus_cell = -1
 	selected = index
 	candidates = ChessRules.legal_actions(game.board).filter(func(a:Dictionary)->bool:return a.get("from",-1)==index and a.kind!="card")
 	game.view.highlight(index,candidates)
@@ -675,6 +699,7 @@ func _commit(action: Dictionary) -> void:
 	if game.closing or page!="play" or transacting or not animation.is_empty(): return
 	var step := ChessRules.apply_action(game.board,action)
 	if not step.ok: return
+	var scene := performance.prepare(step)
 	_clear()
 	if node==10 and int(action.get("promotion",0))!=0 and not info.choice.has("first_promotion"):
 		info.choice.first_promotion = SeatRules.origin(game.board,action.from)
@@ -685,6 +710,15 @@ func _commit(action: Dictionary) -> void:
 	game.board = step.state
 	game.move_log.append(ChessRules.uci(step.action))
 	game.busy = true
+	if scene:
+		if not scene.short: info.revealed = true
+		game.queue_game_save()
+		if ChessRules.evaluate_outcome(game.board)!="":
+			game.view.present(game.board)
+			stage.set_obstacles(game.board)
+			_settled_turn()
+		else: performance.start(scene)
+		return
 	stage.set_obstacles(game.board)
 	stage.look_at_square(step.action.to)
 	game.queue_game_save()
@@ -715,17 +749,22 @@ func _commit(action: Dictionary) -> void:
 			if not move.is_empty(): _commit(move)
 
 func _pause_animation() -> void:
+	if animation.get("waiting",false): return
 	halt = not halt
 	refresh()
 
 func _skip() -> void:
 	if animation.is_empty(): return
+	if performance.event:
+		performance.advance()
+		return
 	stage.reveal(1.0,animation.cell)
 	animation.clear()
 	halt = false
 	_settled_turn()
 
 func tick(delta: float) -> void:
+	counsel.tick()
 	ferry.tick(delta)
 	if thinking and not thinking.is_alive():
 		var answer: Dictionary = thinking.wait_to_finish()
@@ -735,6 +774,9 @@ func tick(delta: float) -> void:
 	if not running or game.closing or game.paused or game.modal_open: return
 	if coda.running!="":
 		coda.tick(delta)
+		return
+	if performance.event:
+		performance.tick(delta)
 		return
 	if not animation.is_empty():
 		if halt: return
@@ -749,7 +791,7 @@ func tick(delta: float) -> void:
 		if action.is_empty(): _settled_turn()
 		elif node==11 and exchange.open(action,false): return
 		else: _commit(action)
-	elif page=="play" and not game.busy:
+	elif page=="play" and not game.busy and counsel.level==0:
 		var cell: int = game.view.plane_pick(game.camera,game.get_viewport().get_mouse_position())
 		if hovered!=cell:
 			if node==10 and preview.is_empty():
@@ -765,6 +807,9 @@ func _settled_turn() -> void:
 		_finish(outcome)
 		return
 	game.busy = game.board.turn!=player
+	stage.options.consider = game.busy
+	stage.options.pressure = ChessRules.in_check(game.board,game.board.turn)
+	stage.look_at_square(hovered)
 	refresh()
 	game.queue_game_save()
 	if not game.busy: return
@@ -781,6 +826,8 @@ func _settled_turn() -> void:
 func _finish(outcome: String) -> void:
 	if page!="play" or (outcome=="claimed_draw" and not ChessRules.can_claim_draw(game.board)): return
 	info.outcome = outcome
+	stage.options.finished = true
+	stage.look_at_square(-1)
 	if node==20 and outcome=="black_win" and not game.board.last_move.has("castle"):
 		stage.options.rematch = true
 		stage.set_obstacles(game.board)
@@ -835,6 +882,10 @@ func consume(event: InputEvent) -> bool:
 		if event.keycode in range(KEY_0,KEY_9+1) and not event.ctrl_pressed and not event.alt_pressed:
 			press((event.keycode-KEY_0+9)%10,event.shift_pressed)
 			return true
+		if counsel.level!=0:
+			if event.keycode==KEY_ESCAPE: counsel.close()
+			elif event.keycode==KEY_H: counsel.open()
+			return event.keycode in [KEY_ESCAPE,KEY_H,KEY_SPACE,KEY_ENTER,KEY_KP_ENTER,KEY_LEFT,KEY_RIGHT,KEY_UP,KEY_DOWN]
 		if event.keycode==KEY_ESCAPE and (paper.menu!="" or not paper.reading.is_empty() or not exchange.sheet.is_empty()):
 			cancel()
 			return true

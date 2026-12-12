@@ -5,7 +5,7 @@ extends SceneTree
 
 const Gesture = preload("res://scripts/view/seat_gestures.gd")
 const TAKES := {
-	6:"B@e5",7:"a3g6",8:"a5a6 S@b6 S@b5",9:"g3d6 M@a4",10:"f6f7 b7b8q",
+	6:"B@g5 B@d4",7:"a3g6",8:"a5a6 S@b6 S@b5",9:"g3d6 M@a4",10:"f6f7 b7b8q",
 	11:"e4e1 d1e1",12:"d4e3",13:"e4f5 h5h4",14:"+bun@e5",15:"a6h6 +bun@h7",
 	16:"h8f8",17:"h4h2",18:"e5e8 d8e8",19:"e7c8 g1h1 c8e7 h1g1",
 	20:"e8c8"
@@ -275,7 +275,7 @@ func archive() -> void:
 
 func station(number: int, reduced: bool) -> void:
 	var key := "%02d"%number
-	var board := SeatPositions.start(number) if number<21 else SeatPositions.start(6,{},"witness")
+	var board := SeatPositions.start(number,{},"audience",EncounterRevision.current(number)) if number<21 else SeatPositions.start(6,{},"witness")
 	check(board!=null,"Published start "+key)
 	if board==null: return
 	var mode := "_low" if reduced else "_peak"

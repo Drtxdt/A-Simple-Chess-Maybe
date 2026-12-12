@@ -111,7 +111,10 @@ func _ready() -> void:
 		toast(CourtText.line("menu.ready_02"))
 	elif audience and store.diagnostic == "no_valid_profile":
 		toast(CourtText.line("court.resume_01"))
-	if qa_mode and ("--acceptance" in OS.get_cmdline_user_args() or "--capture" in OS.get_cmdline_user_args()):
+	if qa_mode and "--stage-show" in OS.get_cmdline_user_args():
+		qa_runner = load("res://scripts/qa/stage_player.gd").new()
+		qa_runner.call_deferred("run",self)
+	elif qa_mode and ("--acceptance" in OS.get_cmdline_user_args() or "--capture" in OS.get_cmdline_user_args()):
 		qa_runner = load("res://scripts/qa/seat_acceptance.gd" if "--seat" in OS.get_cmdline_user_args() else ("res://scripts/qa/runtime_acceptance_05.gd" if audience else "res://scripts/qa/runtime_acceptance.gd")).new()
 		qa_runner.call_deferred("run",self)
 
@@ -561,7 +564,8 @@ func _capture_session() -> bool:
 	return true
 
 func _owns_writer() -> bool:
-	if not audience or not audience.progress(): return true
+	if not audience: return true
+	if not audience.progress(): return store is RoyalRegister.StudyStore
 	return not audience.reg.active.is_empty() and store == audience.reg.live
 
 func queue_game_save() -> bool:
