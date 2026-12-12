@@ -1,0 +1,63 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "cut": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.9711, -0.238674), Z: (0.0, 0.238674, 0.9711), O: (0.0, 0.722, 1.894)]",
+      "description": "Wood, paper, cloth, bone, metal, glaze",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "b8bd5141ef67fad2576eaf17f1fe134a8bb08611d4e174343d8c670f80d8ff3b"
+    },
+    "cut_far": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.9711, -0.238674), Z: (0.0, 0.238674, 0.9711), O: (0.0, 1.319, 4.344)]",
+      "description": "Same objects, representative hand size",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "d8cb102c4d9e54a9575da597be1850b512c0b258e2d6bf4b6d01bea6514be4c9"
+    },
+    "no_emit": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.9711, -0.238674), Z: (0.0, 0.238674, 0.9711), O: (0.0, 0.722, 1.894)]",
+      "description": "Wood, paper, cloth, bone, metal, glaze",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "c20a6ba02f4f2ae0a441d6a3453d5887fa1a23e7d3c19814dd5c6affc7a7ebba"
+    },
+    "no_emit_far": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.9711, -0.238674), Z: (0.0, 0.238674, 0.9711), O: (0.0, 1.319, 4.344)]",
+      "description": "Same objects, representative hand size",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "fb55c4ba6b70fcdcb5402d903d6faa8a9cfea4c900d9e2c702d442ac562ba8f7"
+    },
+    "old": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.9711, -0.238674), Z: (0.0, 0.238674, 0.9711), O: (0.0, 0.722, 1.894)]",
+      "description": "Wood, paper, cloth, bone, metal, glaze",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "bd8789be9bda9b158d728ef24ccd9d8dd1d45ec5823d95a7accf21604e04084f"
+    },
+    "old_far": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.9711, -0.238674), Z: (0.0, 0.238674, 0.9711), O: (0.0, 1.319, 4.344)]",
+      "description": "Same objects, representative hand size",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "4d5d81f1f0ce550f4eccb969066f2f46a002d6513eda25bee807eb802aa5811a"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "bench05"
+}

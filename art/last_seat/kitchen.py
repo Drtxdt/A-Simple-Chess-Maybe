@@ -118,9 +118,9 @@ def bun(m,r,h,p,n=48):
         a=rng.uniform(0,tau)
         w=rng.uniform(.15,.55)
         orb('bread',(p[0]+r*w*cos(a),p[1]+h*(1.-.249*w*w),p[2]+r*w*sin(a)),r*.023,r*.013,r*.035,turn(y=a),8,4)
-def bamboo():
+def bamboo(split=False):
     # Full latch, bound willow joints, layered woven lid. Both layers pivot together.
-    part('Basket',(0,.83,0),'Kitchen')
+    part('Steamer' if split else 'Basket',(0,.83,0),'Kitchen')
     profile('bamboo',(0,0,0),[(0,-.19),(1.08,-.19),(1.117,-.151),(1.128,.065),(1.1,.102),(1.061,.096),(1.033,-.107),(0,-.121)],72)
     for i in range(-11,12):
         length=sqrt(1.045**2-(i*.087)**2)
@@ -136,9 +136,13 @@ def bamboo():
     for s in (-1,1):
         rod('pear',(s*1.13,0,-.224),(s*1.13,.187,-.233),.045)
         ring('rope',(s*1.13,.205,-.243),.151,.025,turn(z=pi/2),n=26)
-    bun('dough',.686,.52,(.221,-.026,.071),76)
+    if not split: bun('dough',.686,.52,(.221,-.026,.071),76)
     for a in (-.87,.09,.94):
         bun('flour',.232,.19,(-.616*cos(a),.009,.778*sin(a)),26)
+    if split:
+        part('Loaf',(.221,.804,.071),'Kitchen')
+        bun('dough',.686,.52,(0,0,0),76)
+        return
     part('Lid',(0,1.531,0),'Kitchen')
     profile('pear',(0,0,0),[(0,.028),(1.111,.002),(1.151,.027),(1.15,.123),(1.062,.138),(1.027,.064),(0,.063)],72)
     # A deep rim seals the basket until the whole lid is lifted.

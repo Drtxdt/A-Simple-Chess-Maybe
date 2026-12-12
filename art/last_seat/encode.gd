@@ -15,6 +15,12 @@ func _initialize() -> void:
 		var nor := PackedVector3Array()
 		var col := PackedColorArray()
 		var uv := PackedVector2Array()
+		var cut := PackedVector2Array()
+		var contact := PackedByteArray()
+		var painted: bool = manifest[key].size() > 2
+		if painted:
+			cut.resize(size)
+			contact.resize(4 * size)
 		pos.resize(size)
 		nor.resize(size)
 		col.resize(size)
@@ -25,12 +31,19 @@ func _initialize() -> void:
 			if nor[i].length_squared() < .5: nor[i] = Vector3.UP
 			col[i] = Color8(f.get_8(),f.get_8(),f.get_8(),f.get_8())
 			uv[i] = Vector2(f.get_float(),f.get_float())
+			if painted:
+				cut[i] = Vector2(f.get_float(),f.get_float())
+				for channel in 4:
+					contact[4*i + channel] = f.get_8()
 		var items: Array = []
 		items.resize(Mesh.ARRAY_MAX)
 		items[Mesh.ARRAY_VERTEX] = pos
 		items[Mesh.ARRAY_NORMAL] = nor
 		items[Mesh.ARRAY_COLOR] = col
 		items[Mesh.ARRAY_TEX_UV] = uv
+		if painted:
+			items[Mesh.ARRAY_TEX_UV2] = cut
+			items[Mesh.ARRAY_CUSTOM0] = contact # CUSTOM_RGBA8_UNORM
 		items[Mesh.ARRAY_INDEX] = f.get_buffer(count*4).to_int32_array()
 		var mesh := ArrayMesh.new()
 		mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,items)

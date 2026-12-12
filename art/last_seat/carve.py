@@ -12,7 +12,8 @@ from collections import defaultdict
 SOURCES = {
     'kitchen':'Guesthouse.blend', 'ferry':'Ferry.blend',
     'estuary':'Estuary.blend', 'printing':'Imposition.blend',
-    'portico':'SchoolAndSupper.blend', 'banquet':'Threshold.blend'
+    'portico':'SchoolAndSupper.blend', 'banquet':'Threshold.blend',
+    'workshop':'Wardrobe.blend'
 }
 here = Path(__file__).resolve().parent
 root = here.parents[1]
@@ -190,13 +191,16 @@ def snapshot(source):
             f.material_index=slots[key]
             f.use_smooth=s
         dst.update()
+        if 'workshop' in jobs:
+            from wear import paint
+            paint(name,dst)
         obj=bpy.data.objects.new(name,dst)
         groups[section].objects.link(obj)
         obj.location=blender(pos)
         objects[name]=obj
     for group in groups.values(): group.hide_render=False
     bpy.context.view_layer.update()
-    bpy.ops.wm.save_as_mainfile(filepath=str(here/source),compress=True)
+    bpy.ops.wm.save_as_mainfile(filepath=str((work if '--study' in jobs else here)/source),compress=True)
     pack_meshes(objects)
 def from_blend(source):
     """Respect edits in mesh space. The scene generator owns the transforms."""
@@ -226,6 +230,9 @@ def pack_meshes(objs):
         cn = [v.vector.copy() for v in dst.corner_normals]
         co = [v.co.copy() for v in dst.vertices]
         mats = [surfaces[m.name] for m in dst.materials]
+        linen=dst.uv_layers.get("Cut")
+        dirt=dst.color_attributes.get("Contact")
+        if bool(linen)!=bool(dirt): raise ValueError("Both Cut and Contact are required on "+name)
         vert,idx=[],[]
         used={}
         for f in dst.loop_triangles:
@@ -234,13 +241,20 @@ def pack_meshes(objs):
                 i=dst.loops[l].vertex_index
                 norm=cn[l]
                 k=(i,*(round(x,4) for x in norm),f.material_index)
+                surface=()
+                if linen:
+                    cut=linen.uv[l].vector
+                    channels=dirt.data[l].color
+                    surface=(*cut,*(round(255*max(0,min(1,x))) for x in channels))
+                    k+=surface
                 if k not in used:
                     used[k]=len(used)
                     p=co[i]
-                    vert.append((p.x,p.z,-p.y,norm.x,norm.z,-norm.y,*mats[f.material_index]))
+                    vert.append((p.x,p.z,-p.y,norm.x,norm.z,-norm.y,*mats[f.material_index],*surface))
                 idx.append(used[k])
         info[name]=[len(vert),len(idx)//3]
-        raw=struct.Struct('<6f4B2f')
+        if linen: info[name].append(2)
+        raw=struct.Struct('<6f4B4f4B' if linen else '<6f4B2f')
         with (work/(name+'.raw')).open('wb') as io:
             io.write(struct.pack('<II',len(vert),len(idx)))
             io.write(b''.join(raw.pack(*params) for params in vert))
@@ -256,6 +270,9 @@ if __name__ == '__main__':
         jobs=['kitchen']
     if '--from-blend' in jobs:
         from_blend(SOURCES[jobs[0]])
+    elif 'workshop' in jobs:
+        import tableau
+        tableau.build(jobs[jobs.index('--study')+1] if '--study' in jobs else '')
     elif 'kitchen' in jobs:
         import kitchen
         kitchen.build()

@@ -1,0 +1,126 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "before": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Reference puppet. Original surface, same board and lens.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "d1aad9c9d5cca770cfd7dc076c08de9b6ce9caa0ee2a453ef3d8d8643e44926a"
+    },
+    "face": {
+      "camera": "[X: (0.981485, 0.0, -0.191538), Y: (-0.029976, 0.987678, -0.153604), Z: (0.189177, 0.156501, 0.969391), O: (0.281, 1.865, 0.21)]",
+      "description": "Resting mask.",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "b2bb5c3166b58915187cea626bda0bf3540e9a2893943d13a61ce844d090c83b"
+    },
+    "front": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.022, 2.31)]",
+      "description": "Orthographic, table removed",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "b02f3f4a29779556184dca86608958d2141aae014f9da056b0be5ec51fc7bce4"
+    },
+    "hand": {
+      "camera": "[X: (0.87573, 0.0, 0.482801), Y: (0.355601, 0.676396, -0.645008), Z: (-0.326565, 0.736538, 0.59234), O: (0.124247, 1.300386, -0.178242)]",
+      "description": "Finger, wrist and sleeve detail.",
+      "fov": 30.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "09533a3f4ce7210c25ad67a6c5367d3d8a90f2c3a05411cb7ee3f5950ec21dd7"
+    },
+    "look": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production lens, sampled cue look",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "9aec6e0dd92c2c3baaf8f7455721be701e2c5e07337140b2aa8957bced2c53d7"
+    },
+    "prop": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production lens, sampled cue prop",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "0f3e83d8bb7ab4feaf25091a680a5bebe4c11df0a6768c4aad70bea8b0bd6738"
+    },
+    "reaction": {
+      "camera": "[X: (0.981485, 0.0, -0.191538), Y: (-0.029976, 0.987678, -0.153604), Z: (0.189177, 0.156501, 0.969391), O: (0.281, 1.865, 0.21)]",
+      "description": "Received a counter.",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "5b853c02739f9cf44cb08d624fa3efb9ba25b0e76393fe1227eba63cb5a1abd7"
+    },
+    "shift": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production lens, sampled cue shift",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "224e29d9a4ef5032f23d06fbc29f5b5c2d406e85867982952c1cc4a39433f63b"
+    },
+    "side": {
+      "camera": "[X: (-0.0, 0.0, -1.0), Y: (0.0, 1.0, 0.0), Z: (1.0, 0.0, -0.0), O: (4.0, 1.022, -1.69)]",
+      "description": "Right elevation",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "02bc845877c77468cd4f30a71ea8a0e3ed38c10893a299b8cc38c9b1ca1017ff"
+    },
+    "silhouette": {
+      "camera": "[X: (0.981697, 0.0, -0.190449), Y: (-0.000935, 0.999988, -0.004819), Z: (0.190447, 0.004908, 0.981685), O: (0.776, 1.042, 2.31)]",
+      "description": "Black enamel cutout",
+      "fov": 38.5,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "5db96a0406dd2d1d622db8d60ec43260dcb59ab2bc985438032643d7934b8997"
+    },
+    "table": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Live game viewpoint. No HUD.",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "39b4df3f9208563f14c0169b8e82be5b9273e35fea6227c8d54ef7df547d5b44"
+    },
+    "understand": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production lens, sampled cue understand",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "ca9c8fcfcea57a31fb76ccac2bbaf5d2aa0b41c157facca8dc6f169f6f422674"
+    },
+    "withdraw": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.852525, -0.522687), Z: (0.0, 0.522687, 0.852525), O: (0.0, 3.2, 3.85)]",
+      "description": "Production lens, sampled cue withdraw",
+      "fov": 44.0,
+      "height": 720,
+      "projection": 0,
+      "width": 1280,
+      "sha256": "b117de35b7b1429fc0665d716f26e1f39ab07ffc913544ee5dfab26846a4d9d9"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "06B02"
+}

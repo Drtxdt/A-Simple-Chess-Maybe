@@ -31,6 +31,7 @@ def v(x):
 class Scene:
     def __init__(self):
         self.ext={}
+        self.cast={}
         self.lines=[]
     def extref(self,t,path,key):
         self.ext[key]=f'[ext_resource type="{t}" path="res://{path}" id="{key}"]'
@@ -43,7 +44,9 @@ class Scene:
         return parent+'/'+name if parent else name
     def mesh(self,parent,name,key,pos=None,extras='',shadow=True):
         asset=self.extref('ArrayMesh','assets/seat_art/mesh/'+key+'.res',key)
-        mat=self.extref('Material','assets/seat_art/surface.tres','surface')
+        painted = key.startswith(('Cook','Binder','Caller')) or key in ('Loaf','Steamer')
+        style = 'workwear' if painted else 'surface'
+        mat=self.extref('Material','assets/seat_art/'+style+'.tres',style)
         extra=f'mesh = {asset}\nmaterial_override = {mat}'
         if not shadow: extra+='\ncast_shadow = 0'
         if extras: extra+='\n'+extras
@@ -55,18 +58,33 @@ class Scene:
             self.node(group,f'Mist{i}','MeshInstance3D',((i-1.5)*scl[0]*.312,scl[1]*.46,i*.006),
                 f'mesh = {geom}\ncast_shadow = 0\nscale = '+v(scl)+f'\ninstance_shader_parameters/phase = {i*2.72}')
     def actor(self,parent,name,model,torso='Apron',head=(0,1.655,.015),pos=(0,0,-1.69),scale=1.):
-        anchor=self.node(parent,name,pos=pos,extras='scale = '+v((scale,)*3) if scale!=1. else '')
+        model=self.cast.get(model,model)
+        armature={
+            'Cook':((-.049,1.592,.209),.055,.151,.075),
+            'Binder':((.031,1.629,.109),.042,.134,.09),
+            'Caller':((.0,1.59,.047),.043,.14,.087)
+        }
+        head,span,knuckle,tip=armature.get(model,(head,.047,.135,.065))
+        if model in armature: torso='Coat'
+        extra='scale = '+v((scale,)*3)+'\nmetadata/portrait = &"'+model+'"'
+        anchor=self.node(parent,name,pos=pos,extras=extra)
         self.mesh(anchor,'Body',model+torso)
-        self.mesh(anchor,'Head',model+'Head',head)
+        skull=self.mesh(anchor,'Head',model+'Head',head)
+        if model in ('Cook','Binder'):
+            for k in ('Smile','Hush','Glance','Half','BrowL','BrowR'):
+                self.mesh(skull,k,model+k,extras='visible = false' if k in ('Hush','Half') else '',shadow=False)
+        if model=='Caller':
+            self.mesh(skull,'Mask',model+'Mask')
         for sign in (-1,1):
             arm=self.node(anchor,'West' if sign<0 else 'East')
             for key in ('Joint','Upper','Fore'): self.mesh(arm,key,model+key)
             palm=self.mesh(arm,'Palm',model+'Palm')
             self.node(palm,'Grip',pos=(0,-.046,.197))
             for j in range(5):
-                pos=((j-1.5)*sign*.047,.002,.135) if j<4 else (-sign*.068,-.011,.06)
-                phalanx=self.mesh(palm,f'Finger{j}',model+'Phalanx',pos,shadow=False)
-                self.mesh(phalanx,'Tip',model+'Tip',(0,.001,.065),shadow=False)
+                pos=((j-1.5)*sign*span,.002,knuckle) if j<4 else (-sign*span*1.42,-.011,.066)
+                length=[.991,1.061,.988,.837,.854][j] if model in armature else 1.
+                phalanx=self.mesh(palm,f'Finger{j}',model+'Phalanx',pos,extras='scale = '+v((1.,1.,length)) if length!=1. else '',shadow=False)
+                self.mesh(phalanx,'Tip',model+('InkTip' if model=='Binder' and j in (0,4) else 'Tip'),(0,.001,tip),shadow=False)
         return anchor
     def light(self,parent,name,pos,color,energy,radius):
         self.node(parent,name,'OmniLight3D',pos, f'light_color = Color({color}, 1)\nlight_energy = {energy}\nomni_range = {radius}')
@@ -75,13 +93,16 @@ class Scene:
         dest.write_text('\n'.join(['[gd_scene format=3]','',*self.ext.values(),*self.lines,'']),encoding='utf8')
 def scene(output,jobs):
     t=Scene()
+    folder=output/'assets/seat_art/mesh'
+    for old,new in (('Chen','Cook'),('Printer','Binder'),('Guest','Caller')):
+        if (folder/(new+'Head.res')).exists(): t.cast[old]=new
     script=t.extref('Script','scripts/view/seat_stage.gd','controller')
     t.node(None,'SeatStage',extras='visible = false\nscript = '+script)
     room=t.node('','Kitchen',extras='visible = false')
-    t.mesh(room,'Hearth','Hearth',shadow=False)
+    t.mesh(room,'Hearth','Hearth',shadow=False,extras='instance_shader_parameters/finish_tint = Vector4(0.663,0.631,0.691,0.05)\ninstance_shader_parameters/flame = 0.315')
     for j in (-1,1):
-        t.light(room,f'Vault{j}',(j*1.66,1.42,-2.198),'1, 0.563, 0.224',.90,3.8)
-    t.light(room,'Window',(0,2.05,-3.09),'0.386, 0.714, 1',1.4,4.3)
+        t.light(room,f'Vault{j}',(j*1.66,1.42,-2.198),'1, 0.563, 0.224',.495,3.16)
+    t.light(room,'Window',(0,2.05,-3.09),'0.386, 0.714, 1',1.807,3.47)
     t.light(room,'Softbox',(.06,1.804,-.469),'1, 0.821, 0.663',.42,2.981)
     t.actor(room,'Chen','Chen')
     t.mesh(room,'Parcel','Parcel',(-1.319,.093,-.253))
@@ -89,7 +110,9 @@ def scene(output,jobs):
     soup=t.mesh(room,'Soup','Soup',(1.319,.093,.115))
     t.steam(soup,(0,.135,0))
     t.mesh(room,'Cup','Cup',(1.323,.094,-.431))
-    basket=t.mesh(room,'Basket','Basket',extras='visible = false')
+    separate=(folder/'Loaf.res').exists()
+    basket=t.mesh(room,'Basket','Steamer' if separate else 'Basket',extras='visible = false')
+    if separate: t.mesh(basket,'Loaf','Loaf',(.221,-.026,.071))
     t.mesh(basket,'Lid','Lid',(0,.562,0))
     t.steam(basket,(.377,.414,.13),(1.1,.86,1))
     t.node(basket,'Grip',pos=(.797,.239,.10))
@@ -112,7 +135,7 @@ def scene(output,jobs):
 def materials(output):
     dst=output/'assets/seat_art'
     dst.mkdir(exist_ok=True,parents=True)
-    for key in ('surface','steam'):
+    for key in ('surface','steam','workwear'):
         shutil.copyfile(AUTHOR/(key+'.gdshader'),dst/(key+'.gdshader'))
     (dst/'surface.tres').write_text("""[gd_resource type="ShaderMaterial" format=3]
 
@@ -121,6 +144,7 @@ def materials(output):
 [resource]
 shader = ExtResource("shader")
 """)
+    (dst/'workwear.tres').write_text((dst/'surface.tres').read_text().replace('surface.gdshader','workwear.gdshader'))
     (dst/'mist.tres').write_text("""[gd_resource type="QuadMesh" format=3]
 
 [ext_resource type="Shader" path="res://assets/seat_art/steam.gdshader" id="shader"]
@@ -138,21 +162,25 @@ def run():
     mode.add_argument('--stage-only',action='store_true',help='Only regenerate scene and materials')
     cli.add_argument('--private',action='store_true',help='Author under builds/_studio/project for visual iteration')
     mode.add_argument('--encode-only',action='store_true',help='Use the working vertex streams')
-    cli.add_argument('--section',choices=['all','kitchen','ferry','estuary','printing','portico','banquet'],default='all')
+    cli.add_argument('--section',choices=['all','kitchen','ferry','estuary','printing','portico','banquet','workshop'],default='all')
+    cli.add_argument('--study', help='Offline study in a scratch project only, e.g. bench or cook-A')
     args=cli.parse_args()
+    if args.study and (args.section!='workshop' or args.stage_only or args.from_blend or args.encode_only or not (ROOT/'builds/allow-studies').exists()):
+        cli.error('Use --study with --section workshop in the isolated art project.')
     if args.encode_only and args.section=='all':
         cli.error('Raw streams have one active section. Supply --section with --encode-only.')
     output=PRIVATE if args.private else ROOT
     PRIVATE.mkdir(exist_ok=True,parents=True)
     ignore=ROOT/'builds/.gdignore'
     if not ignore.exists(): ignore.touch()
-    jobs=['kitchen','ferry','estuary','printing','portico','banquet'] if args.section=='all' else [args.section]
+    jobs=['kitchen','ferry','estuary','printing','portico','banquet','workshop'] if args.section=='all' else [args.section]
     sys.path.insert(0,str(AUTHOR))
     for name in jobs:
         if args.stage_only: break
         if not args.encode_only:
             cmd=[BLENDER,'--background','--factory-startup','--disable-autoexec','--python-exit-code','1','--python',AUTHOR/'carve.py','--',name]
             if args.from_blend: cmd.append('--from-blend')
+            if args.study: cmd.extend(['--study',args.study])
             call(cmd)
         if not (PRIVATE/'project.godot').exists():
             (PRIVATE/'project.godot').write_text('[application]\nconfig/name="Atelier"\n')
@@ -169,7 +197,10 @@ def run():
         if args.from_blend: cmd.append('--from-blend')
         call(cmd)
     materials(output)
-    if any(job!='ferry' for job in jobs): scene(output,jobs)
+    if args.study=='bench':
+        import bench
+        bench.scene(output,Scene)
+    elif any(job!='ferry' for job in jobs): scene(output,jobs)
     if 'ferry' in jobs:
         import emit_ferry
         emit_ferry.emit(output,AUTHOR,Scene)

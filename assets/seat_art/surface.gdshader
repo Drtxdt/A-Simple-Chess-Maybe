@@ -6,6 +6,7 @@ render_mode cull_disabled, diffuse_burley, specular_schlick_ggx;
 // sleeves and adjoining plates exactly aligned with the carved geometry.
 // Independent dye and roughness for individual props cast from the same mould.
 instance uniform vec4 finish_tint = vec4(1.,1.,1.,0.);
+instance uniform float flame = 1.0;
 varying vec3 local;
 float fleck(vec2 a) {
 	vec3 p=fract(a.xyx*vec3(.1031,.103,.0973));
@@ -66,6 +67,5 @@ void fragment() {
 	METALLIC=UV.x;
 	ROUGHNESS=clamp(roughness+wear*.17+grit*.18+finish_tint.w,.12,.94);
 	ALBEDO=pigment*(1.+wear)*finish_tint.rgb;
-	float rim=pow(1.-clamp(dot(n,VIEW),.0,1.),4.);
-	EMISSION=(finish==5 ? .97 : .044+rim*.134+UV.x*.11)*pigment;
+	if(finish==5) EMISSION=.97*flame*pigment;
 }

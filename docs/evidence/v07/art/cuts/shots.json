@@ -1,0 +1,63 @@
+{
+  "base": "9fb320c + stagecraft study",
+  "engine": "4.7.2-stable (official)",
+  "frames": {
+    "Binder_clay": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.19, 4.436)]",
+      "description": "A, B, C. Rough volume study. Constant stance within each cast.",
+      "fov": 75.0,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "7feb5783724e9ae0ce01bfab6f038170b0bc66109c775b417a9a200b5f7713b3"
+    },
+    "Binder_solid": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.19, 4.436)]",
+      "description": "A, B, C. Rough volume study. Constant stance within each cast.",
+      "fov": 75.0,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "6331b03134808bee24e962e2cf7744d2771dc8a83bf5a7e417d5644b7fac4df9"
+    },
+    "Caller_clay": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.19, 4.436)]",
+      "description": "A, B, C. Rough volume study. Constant stance within each cast.",
+      "fov": 75.0,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "3ec11f24ce252f6494084d684b3e8021ee26339c69d5c6f87333881efed48725"
+    },
+    "Caller_solid": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.19, 4.436)]",
+      "description": "A, B, C. Rough volume study. Constant stance within each cast.",
+      "fov": 75.0,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "b81e5bbce4ba2cac57ac5883dec3ccf3c386520741f48ddcc04b6f441f62f8ad"
+    },
+    "Cook_clay": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.19, 4.436)]",
+      "description": "A, B, C. Rough volume study. Constant stance within each cast.",
+      "fov": 75.0,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "8a0fb7573579477c1116fdff40985374704b9562fbe5081bc9b820fb35169a82"
+    },
+    "Cook_solid": {
+      "camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 1.19, 4.436)]",
+      "description": "A, B, C. Rough volume study. Constant stance within each cast.",
+      "fov": 75.0,
+      "height": 720,
+      "projection": 1,
+      "width": 1280,
+      "sha256": "caac63d09c5d128b7e3ba1f7b238b9fd973462a068b9773292a8055c31e7607b"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "scope": "Offline Godot source fixture, HUD disabled. No input or package assertions.",
+  "take": "cuts01"
+}
